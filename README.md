@@ -1,6 +1,6 @@
 # Pretraining for Network Traffic Analysis
 
-Companion data for *Pretraining for Network Traffic Analysis: Trends, Limitations, and Future Directions* by Seonghoon Jeong and Chaeyoung Lee.
+Companion data for *Pretraining for Network Traffic Analysis: Trends, Limitations, and Future Directions* by Chaeyoung Lee and Seonghoon Jeong.
 
 ## Find a study or a comparison
 
