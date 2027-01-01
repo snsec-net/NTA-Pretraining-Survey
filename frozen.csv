@@ -1,0 +1,77 @@
+key,study,dataset,metric,full,frozen,scratch,condition,table,page,full_model,frozen_model,scratch_model,edition,page_basis
+F1,93,KDD CUP99,F1,99.96,99.91,,same distribution,Table 12,14,CL-SKD-F,CL-SKD-L,,Journal article,PDF
+F2,93,NSL-KDD,F1,99.95,97.49,,same distribution,Table 13,14,CL-SKD-F,CL-SKD-L,,Journal article,PDF
+F3,93,CIC-IDS2017,F1,99.84,97.88,,same distribution,Table 14,14,CL-SKD-F,CL-SKD-L,,Journal article,PDF
+F4,93,BoT-IoT,F1,99.97,97.54,,same distribution,Table 15,14,CL-SKD-F,CL-SKD-L,,Journal article,PDF
+F7,255,ISCXVPN2016,F1,95.55,94.08,,same distribution,Table 13,22,Full fine-tuning,Linear probing,,"Electronics PDF, published 2026-07-23",PDF
+F9,363,CrossPlatform-Android,F1,96.69,76.54,,same distribution,Table II,10,LiMTa-all,LiMTa-linear,,Journal article,PDF
+F10,363,CrossPlatform-iOS,F1,97.45,67.55,,same distribution,Table II,10,LiMTa-all,LiMTa-linear,,Journal article,PDF
+F11,363,CICIoT2022,F1,99.49,87.43,,same distribution,Table II,10,LiMTa-all,LiMTa-linear,,Journal article,PDF
+F12,363,USTC-TFC2016,F1,99.92,86.49,,same distribution,Table II,10,LiMTa-all,LiMTa-linear,,Journal article,PDF
+F13,69,WUSTL-EHMS,F1,94.88,80.07,,few labels,Table 5,10,Fine-tuned Encoder / Phase 2 / Classical,Self-Supervised Encoder / Phase 1 / Classical,,Conference paper,PDF
+F14,69,WUSTL-IIoT,F1,69.25,67.69,,few labels,Table 5,10,Fine-tuned Encoder / Phase 2 / Classical,Self-Supervised Encoder / Phase 1 / Classical,,Conference paper,PDF
+F15,69,BoT-IoT,F1,56.45,50.43,,few labels,Table 5,10,Fine-tuned Encoder / Phase 2 / Classical,Self-Supervised Encoder / Phase 1 / Classical,,Conference paper,PDF
+F16,370,CSTNET-TLS1.3 (flow),F1,89.20,64.22,,same distribution,Table IV,7,AlignTraffic,AlignTraffic,,arXiv 2611.07452v1,PDF
+F17,370,ISCX-Direct (flow),F1,83.92,65.04,,same distribution,Table IV,7,AlignTraffic,AlignTraffic,,arXiv 2611.07452v1,PDF
+F18,370,ISCX-Direct (packet),F1,74.34,64.87,,same distribution,Table V,7,AlignTraffic,AlignTraffic,,arXiv 2611.07452v1,PDF
+F19,370,ISCXVPN2016 (packet),F1,83.36,74.31,,same distribution,Table V,7,AlignTraffic,AlignTraffic,,arXiv 2611.07452v1,PDF
+F20,105,"Kyoto 2006+, IID split",AUC,98.99,98.64,97.53,same distribution,Table III,6,SwapCon (2+1)* / With Pretrain* / No-Fix,SwapCon (2+1)* / With Pretrain* / Fix*,SwapCon (2+1)* / Without Pretrain / No-Fix,Conference paper,PDF
+F21,105,"Kyoto 2006+, NEAR split",AUC,98.12,98.32,95.14,later period,Table III,6,SwapCon (2+1)* / With Pretrain* / No-Fix,SwapCon (2+1)* / With Pretrain* / Fix*,SwapCon (2+1)* / Without Pretrain / No-Fix,Conference paper,PDF
+F22,105,"Kyoto 2006+, FAR split",AUC,70.99,72.31,64.78,later period,Table III,6,SwapCon (2+1)* / With Pretrain* / No-Fix,SwapCon (2+1)* / With Pretrain* / Fix*,SwapCon (2+1)* / Without Pretrain / No-Fix,Conference paper,PDF
+F23,253,CICIoT2022,accuracy,98.97,83.58,,same distribution,Table 1,4,CAPT(our),CAPT(our),,"IEEE ICASSP 2026 proceedings PDF, 5 pp",PDF
+F24,253,USTC-TFC2016,accuracy,98.22,81.93,,same distribution,Table 1,4,CAPT(our),CAPT(our),,"IEEE ICASSP 2026 proceedings PDF, 5 pp",PDF
+F25,253,ISCX-VPN2016,accuracy,98.05,82.94,,same distribution,Table 1,4,CAPT(our),CAPT(our),,"IEEE ICASSP 2026 proceedings PDF, 5 pp",PDF
+F26,253,ISCX-Tor2016,accuracy,98.47,87.77,,same distribution,Table 1,4,CAPT(our),CAPT(our),,"IEEE ICASSP 2026 proceedings PDF, 5 pp",PDF
+F29,298,"own IPv6 address set, subset D2",F1,91.41,87.76,66.10,few labels,Table VII,12,6Falcon (Full Model),6Falcon w/o Fine-tuning,6Falcon w/o Pre-training,Journal article,PDF
+F30,298,"own IPv6 address set, subset D3",F1,91.66,89.55,67.86,few labels,Table VII,12,6Falcon (Full Model),6Falcon w/o Fine-tuning,6Falcon w/o Pre-training,Journal article,PDF
+F31,298,"own IPv6 address set, subset D4",F1,89.57,86.57,64.77,few labels,Table VII,12,6Falcon (Full Model),6Falcon w/o Fine-tuning,6Falcon w/o Pre-training,Journal article,PDF
+F32,298,"own IPv6 address set, subset D5",F1,92.01,88.53,64.29,few labels,Table VII,12,6Falcon (Full Model),6Falcon w/o Fine-tuning,6Falcon w/o Pre-training,Journal article,PDF
+F33,357,"CSTNET-APP, time-based split",F1 macro,72.14,67.89,,later period,Table 4,11,Ours (Unfrozen),Ours (Frozen),,arXiv 2611.07550v1,PDF
+F34,357,"CSTNET-SERVICE, time-based split",F1 macro,82.19,73.02,,later period,Table 4,11,Ours (Unfrozen),Ours (Frozen),,arXiv 2611.07550v1,PDF
+F35,357,"CSTNET-APP, random split",F1 macro,90.67,86.85,,same distribution,Table 5,11,Ours (Unfrozen),Ours (Frozen),,arXiv 2611.07550v1,PDF
+F36,357,"CSTNET-SERVICE, random split",F1 macro,94.37,90.47,,same distribution,Table 5,11,Ours (Unfrozen),Ours (Frozen),,arXiv 2611.07550v1,PDF
+F37,376,CipherSpectrum,F1,89.3,51.8,81.7,same distribution,Table II / Table I / Table II (No pretrain),7,ProtoTab,ProtoTab,No pretrain (field arch),arXiv 2603.10051v3,PDF
+F38,376,CSTNET-TLS1.3 (TLS-120),F1,83.8,51.3,79.1,same distribution,Table II / Table I / Table II (No pretrain),7,ProtoTab,ProtoTab,No pretrain (field arch),arXiv 2603.10051v3,PDF
+F39,376,ISCX-VPN,F1,68.5,42.7,54.6,same distribution,Table II / Table I / Table II (No pretrain),7,ProtoTab,ProtoTab,No pretrain (field arch),arXiv 2603.10051v3,PDF
+F40,376,USTC-TFC,F1,98.4,89.0,95.9,same distribution,Table II / Table I / Table II (No pretrain),7,ProtoTab,ProtoTab,No pretrain (field arch),arXiv 2603.10051v3,PDF
+F41,101,ISCX-VPN App (TLS),F1,89.67,80.10,80.35,same distribution,Table II / Table II / Table IV (w/o PT),7 / 7 / 8,Ours (FT),Ours (LP),w/o PT,Conference paper,PDF
+F42,101,ISCX-VPN Service (TLS),F1,92.45,88.76,86.41,same distribution,Table II / Table II / Table IV (w/o PT),7 / 7 / 8,Ours (FT),Ours (LP),w/o PT,Conference paper,PDF
+F43,101,CIC-AAGM2017 (TLS),F1,91.24,82.99,82.61,same distribution,Table II / Table II / Table IV (w/o PT),7 / 7 / 8,Ours (FT),Ours (LP),w/o PT,Conference paper,PDF
+F44,101,"DataCon (TLS), out of distribution",F1,50.97,77.93,,other,Table III,7,Ours (FT),Ours (LP),,Conference paper,PDF
+F45,328,CrossPlatform (Android),accuracy,92.58,59.40,88.85,same distribution,Table 8 / Table 8 / Table 7 (w/o Pretraining),11,PT+FT,PT+FREEZE,w/o Pretraining,Journal article,PDF
+F46,328,CrossPlatform (iOS),accuracy,96.90,79.28,,same distribution,Table 8,11,PT+FT,PT+FREEZE,,Journal article,PDF
+F47,328,ISCXVPN2016,accuracy,98.69,89.08,94.64,same distribution,Table 8 / Table 8 / Table 7 (w/o Pretraining),11,PT+FT,PT+FREEZE,w/o Pretraining,Journal article,PDF
+F48,355,ISCX-VPN App,F1,84.01,79.81,,same distribution,Table II,8,Ours (FT),Ours (LP),,Journal article,PDF
+F49,355,ISCX-VPN Service,F1,87.81,86.85,,same distribution,Table II,8,Ours (FT),Ours (LP),,Journal article,PDF
+F50,355,CIC-AAGM2017,F1,89.06,82.02,,same distribution,Table II,8,Ours (FT),Ours (LP),,Journal article,PDF
+F51,372,ISCXVPN2016 (application),accuracy,77.44,73.25,75.71,same distribution,Table VI,13,Fine-Tuned Model,k-NN Transfer,From Scratch,Journal article,PDF
+F52,372,MIRAGE19,accuracy,85.31,84.75,82.49,same distribution,Table VI,13,Fine-Tuned Model,k-NN Transfer,From Scratch,Journal article,PDF
+F53,372,MIRAGE22,accuracy,98.67,98.19,98.48,same distribution,Table VI,13,Fine-Tuned Model,k-NN Transfer,From Scratch,Journal article,PDF
+F54,372,UCDAVIS19 (human test),accuracy,89.64,84.82,78.07,other,Table VI,13,Fine-Tuned Model,k-NN Transfer,From Scratch,Journal article,PDF
+F55,317,USTC (20 classes),F1 weighted,96.74,92.59,,same distribution,Table 6,11,netFound-large (Unfrozen),netFound-large (Frozen),,arXiv 2310.17025v5,PDF
+F56,317,ISCX-VPN,F1 weighted,90.04,80.98,,same distribution,Table 6,11,netFound-large (Unfrozen),netFound-large (Frozen),,arXiv 2310.17025v5,PDF
+F57,317,CIC-IDS-2017,F1 weighted,99.98,99.38,,same distribution,Table 6,11,netFound-large (Unfrozen),netFound-large (Frozen),,arXiv 2310.17025v5,PDF
+F58,317,Crossmarket (210 apps),accuracy at 10,65.38,45.61,,same distribution,Table 6,11,netFound-large (Unfrozen),netFound-large (Frozen),,arXiv 2310.17025v5,PDF
+F62,479,TelecomTS (congestion),F1,99,72,,same distribution,Table 3,8,TimeRANFF,TimeRANLP,,arXiv 2604.04271v1,PDF
+F63,623,CSE-CIC-IDS2018,F1,95,86,,few labels,Table 5 / Table 4,7,CRND as a pretrained model,linear classification protocol,,"Hindawi research article, Security and Communication Networks, 2022, 9 pp",PDF
+F64,14,"Universidad del Cauca 2017 (one day, 54 applications)",F1,89.05,87.49,,same distribution,Table II,6,Our model,SSAE+RF,,"Six-page IEEE ICNP proceedings paper, 2020, HDR-Nets workshop",PDF
+F68,328,"ISCXVPN-2016 (VPN binary, flow split and prediction)",F1,93.75,80.91,,same distribution,Table 6,10,PaT unfrozen,PaT frozen,,Journal article,PDF
+F69,479,Tractor (services),F1,97,71,,same distribution,Table 3,8,TimeRANFF,TimeRANLP,,arXiv 2604.04271v1,PDF
+F70,479,Tractor (slice type),F1,99,80,,same distribution,Table 3,8,TimeRANFF,TimeRANLP,,arXiv 2604.04271v1,PDF
+F71,435,CICIDS2017,AUROC,87.46,79.47,,later period,Table 3,9,CEDAR,CLvMF,,Conference paper,PDF
+F72,435,NF3-CSE-CIC-IDS2018,AUROC,90.74,85.86,,later period,Table 3,9,CEDAR,CLvMF,,Conference paper,PDF
+F73,435,NF3-UNSW-NB15,AUROC,99.63,99.46,,later period,Table 3,9,CEDAR,CLvMF,,Conference paper,PDF
+F74,745,"CICIoT2022, natural samples",accuracy,99.23,69.78,,same distribution,Table 1,9,SAT4RIDS (Full Training + Adv),SAT4RIDS (Head Only + Adv),,Conference paper,PDF
+F75,745,"CICIoT2022, adversarial samples",accuracy,87.53,64.49,,other,Table 1,9,SAT4RIDS (Full Training + Adv),SAT4RIDS (Head Only + Adv),,Conference paper,PDF
+F76,745,"ISCXVPN2016, natural samples",accuracy,99.86,65.44,,same distribution,Table 1,9,SAT4RIDS (Full Training + Adv),SAT4RIDS (Head Only + Adv),,Conference paper,PDF
+F77,745,"ISCXVPN2016, adversarial samples",accuracy,86.74,61.12,,other,Table 1,9,SAT4RIDS (Full Training + Adv),SAT4RIDS (Head Only + Adv),,Conference paper,PDF
+F82,845,CHNAPP,macro F1,96.0,62.9,,same distribution,Table 1,8,CMTE (Fine-tune + head),CMTE (Retrieve + Top-1),,Anonymous submission under double-blind review,PDF
+F83,845,CrossNet2021,macro F1,46.4,16.3,,other,Table 1,8,CMTE (Fine-tune + head),CMTE (Retrieve + Top-1),,Anonymous submission under double-blind review,PDF
+F84,845,ITC-Net-Blend-60,macro F1,72.4,44.5,,not described,Table 1,8,CMTE (Fine-tune + head),CMTE (Retrieve + Top-1),,Anonymous submission under double-blind review,PDF
+F85,845,ITC-Net-MingledApp,macro F1,66.5,37.9,,other,Table 1,8,CMTE (Fine-tune + head),CMTE (Retrieve + Top-1),,Anonymous submission under double-blind review,PDF
+F86,867,Own capture of 15 wireless cameras,F1,97.96,97.43,,other,Table I,5,Pre-Finetuned-LSTM,Pre-Nonfinetuned-LSTM,,Conference paper,PDF
+F87,991,"NSL-KDD, target part, 500 training samples",accuracy,89.76,90.92,,few labels,Fig. 7 and text,5,Fine-tuning,Freezing,,Conference paper,PDF
+F88,991,"NSL-KDD, target part, 1000 training samples",accuracy,93.67,90.14,,few labels,Fig. 7 and text,5,Fine-tuning,Freezing,,Conference paper,PDF
+F89,991,"NSL-KDD, target part, 1500 training samples",accuracy,95.32,90.8,,few labels,Fig. 7 and text,5,Fine-tuning,Freezing,,Conference paper,PDF
+F90,992,NSL-KDD (KDDTest+),accuracy,80.92,82.73,,same distribution,Fig. 7,5,sDSAE,sDSAE-ELM,,Conference paper,PDF
+F91,992,NSL-KDD (KDDTest-21),accuracy,63.74,65.89,,same distribution,Fig. 7,5,sDSAE,sDSAE-ELM,,Conference paper,PDF

@@ -1,0 +1,403 @@
+scenario,sample,omitted,comparisons,studies,wins,ties,losses,studies_with_loss,median_pp,by_study_pp,shares,median_share_pct,by_study_share_pct
+reported,C,0,763,311,670,10,83,48,9.60,9.56,0,,
+reported,C same,0,112,54,98,3,11,9,4.26,4.83,0,,
+reported,C other,0,528,201,473,6,49,28,12.64,11.60,0,,
+reported,C unclear,0,123,64,99,1,23,12,4.98,8.56,0,,
+reported,G,0,973,375,868,11,94,44,4.55,5.04,972,46.23,47.50
+reported,G matched,0,393,145,374,3,16,8,4.82,5.66,393,47.08,47.43
+reported,G none,0,310,118,298,2,10,5,5.01,6.05,310,49.38,47.84
+reported,G explicit start,0,107,33,100,1,6,3,3.60,4.65,107,46.51,44.77
+reported,G direct,0,98,37,86,2,10,5,3.67,3.01,98,38.61,37.11
+reported,F,0,76,24,70,0,6,4,8.12,5.43,0,,
+reported,Fixed vs reference,0,20,6,11,0,9,4,0.75,0.68,0,,
+reported,Full vs reference,0,20,6,20,0,0,0,6.13,5.02,0,,
+reported,Fixed vs none,0,16,5,7,0,9,4,-0.27,0.38,0,,
+reported,Full vs none,0,16,5,16,0,0,0,4.38,3.89,0,,
+reported,Fixed vs explicit start,0,9,3,5,0,4,2,1.11,0.99,0,,
+reported,Full vs explicit start,0,9,3,9,0,0,0,2.98,2.98,0,,
+identity,C,70,693,284,601,10,82,47,9.15,9.50,0,,
+identity,C same,4,108,51,94,3,11,9,4.04,4.12,0,,
+identity,C other,57,471,184,417,6,48,27,11.93,11.27,0,,
+identity,C unclear,9,114,57,90,1,23,12,5.70,8.76,0,,
+identity,G,59,914,340,809,11,94,44,4.47,5.02,913,45.24,47.21
+identity,G matched,19,374,132,355,3,16,8,4.86,5.69,374,47.03,47.16
+identity,G none,16,294,106,282,2,10,5,5.01,6.17,294,49.59,47.78
+identity,G explicit start,2,105,31,98,1,6,3,3.60,4.65,105,46.51,44.77
+identity,G direct,1,97,36,85,2,10,5,3.73,3.05,97,38.17,36.81
+identity,F,4,72,23,66,0,6,4,9.03,5.97,0,,
+protocol,C,330,433,188,376,8,49,28,8.50,9.32,0,,
+protocol,C same,42,70,34,61,2,7,6,4.50,6.61,0,,
+protocol,C other,201,327,132,287,6,34,19,11.03,10.24,0,,
+protocol,C unclear,87,36,23,28,0,8,3,4.05,8.00,0,,
+protocol,G,292,681,256,600,9,72,32,4.36,5.00,680,44.44,47.42
+protocol,G matched,104,289,109,273,2,14,7,4.40,5.05,289,43.75,47.74
+protocol,G none,68,242,91,230,2,10,5,4.13,5.20,242,47.03,47.85
+protocol,G explicit start,28,79,26,72,1,6,3,3.10,4.07,79,40.58,44.67
+protocol,G direct,20,78,31,66,2,10,5,2.58,2.98,78,34.06,36.51
+protocol,F,28,48,18,44,0,4,2,9.03,5.45,0,,
+protocol,Fixed vs reference,5,15,6,8,0,7,4,0.38,0.68,0,,
+protocol,Full vs reference,5,15,6,15,0,0,0,4.05,4.47,0,,
+protocol,Fixed vs none,2,14,5,7,0,7,4,0.07,0.38,0,,
+protocol,Full vs none,2,14,5,14,0,0,0,3.89,3.89,0,,
+training,C,57,706,289,625,7,74,43,10.22,10.14,0,,
+training,C same,21,91,45,79,2,10,8,4.08,4.63,0,,
+training,C other,19,509,195,461,4,44,26,13.21,12.50,0,,
+training,C unclear,17,106,57,85,1,20,10,5.96,8.76,0,,
+training,G,424,549,234,502,4,43,20,5.80,6.46,548,48.44,50.00
+training,G matched,161,232,89,225,2,5,3,6.82,7.18,232,50.70,47.85
+training,G none,94,216,86,209,2,5,3,6.10,7.50,216,52.88,49.77
+training,G explicit start,26,81,28,76,1,4,2,4.05,4.85,81,52.94,49.10
+training,G direct,35,63,24,57,2,4,2,4.01,3.88,63,42.53,39.93
+training,F,11,65,20,62,0,3,2,9.17,6.29,0,,
+selection,C,187,576,239,520,9,47,30,10.33,9.56,0,,
+selection,C same,35,77,38,67,3,7,6,5.30,5.73,0,,
+selection,C other,110,418,159,382,5,31,19,13.08,12.50,0,,
+selection,C unclear,42,81,46,71,1,9,5,6.50,8.75,0,,
+selection,G,390,583,245,537,6,40,22,4.40,5.32,583,47.54,49.03
+selection,G matched,88,305,112,297,3,5,3,5.95,6.45,305,47.08,47.66
+selection,G none,70,240,94,235,2,3,2,5.72,6.69,240,47.78,47.66
+selection,G explicit start,27,80,25,77,1,2,1,4.22,7.10,80,43.87,44.77
+selection,G direct,26,72,27,68,2,2,1,4.00,4.65,72,38.61,41.75
+selection,F,17,59,18,58,0,1,1,9.47,6.29,0,,
+selection,Fixed vs reference,6,14,5,5,0,9,4,-1.38,-1.38,0,,
+selection,Full vs reference,6,14,5,14,0,0,0,6.82,6.15,0,,
+selection,Fixed vs none,5,11,4,2,0,9,4,-5.56,-9.44,0,,
+selection,Full vs none,5,11,4,11,0,0,0,4.70,5.02,0,,
+selection,Fixed vs explicit start,5,4,2,0,0,4,2,-4.01,-9.44,0,,
+selection,Full vs explicit start,5,4,2,4,0,0,0,2.73,2.43,0,,
+dependence,C,144,619,272,533,9,77,44,8.07,9.02,0,,
+dependence,C same,21,91,45,80,2,9,7,4.36,5.03,0,,
+dependence,C other,113,415,173,364,6,45,26,10.65,10.33,0,,
+dependence,C unclear,10,113,61,89,1,23,12,4.51,8.10,0,,
+dependence,G,208,765,340,687,10,68,37,4.20,4.99,764,47.63,46.97
+dependence,G matched,68,325,136,307,3,15,8,3.88,5.02,325,47.29,45.71
+dependence,G none,51,259,112,248,2,9,5,4.11,5.69,259,47.92,47.46
+dependence,G explicit start,18,89,30,83,1,5,3,2.93,3.88,89,46.51,44.03
+dependence,G direct,10,88,34,77,2,9,5,3.25,3.00,88,38.12,36.81
+dependence,F,7,69,22,65,0,4,3,9.05,6.00,0,,
+dependence,Fixed vs reference,3,17,5,8,0,9,4,-0.25,0.38,0,,
+dependence,Full vs reference,3,17,5,17,0,0,0,7.60,6.15,0,,
+dependence,Fixed vs none,3,13,4,4,0,9,4,-2.46,-8.56,0,,
+dependence,Full vs none,3,13,4,13,0,0,0,4.70,5.02,0,,
+dependence,Fixed vs explicit start,3,6,2,2,0,4,2,-1.38,-8.26,0,,
+dependence,Full vs explicit start,3,6,2,6,0,0,0,3.28,3.08,0,,
+conflict,C,128,635,267,558,9,68,41,9.75,9.61,0,,
+conflict,C same,24,88,43,76,2,10,8,4.04,4.00,0,,
+conflict,C other,84,444,177,403,6,35,22,13.25,12.50,0,,
+conflict,C unclear,20,103,53,79,1,23,12,3.80,4.75,0,,
+conflict,G,207,766,312,678,9,79,38,4.68,4.98,765,44.64,45.91
+conflict,G matched,80,313,125,297,2,14,7,5.15,4.97,313,46.51,46.51
+conflict,G none,57,253,102,241,2,10,5,5.33,5.69,253,47.82,47.62
+conflict,G explicit start,17,90,30,83,1,6,3,3.39,3.88,90,44.77,44.67
+conflict,G direct,20,78,31,66,2,10,5,3.50,4.24,78,38.12,38.12
+conflict,F,2,74,24,68,0,6,4,7.52,5.43,0,,
+conflict,Fixed vs reference,1,19,6,11,0,8,4,1.11,0.68,0,,
+conflict,Full vs reference,1,19,6,19,0,0,0,6.21,5.10,0,,
+conflict,Fixed vs none,1,15,5,7,0,8,4,-0.25,0.38,0,,
+conflict,Full vs none,1,15,5,15,0,0,0,4.70,4.05,0,,
+conflict,Fixed vs explicit start,1,8,3,5,0,3,2,1.69,0.99,0,,
+conflict,Full vs explicit start,1,8,3,8,0,0,0,2.90,2.98,0,,
+tuning,C,75,688,284,600,10,78,46,8.79,9.36,0,,
+tuning,C same,20,92,46,79,3,10,8,3.04,3.03,0,,
+tuning,C other,46,482,185,431,6,45,27,11.92,11.26,0,,
+tuning,C unclear,9,114,60,90,1,23,12,4.73,8.24,0,,
+tuning,G,84,889,350,786,10,93,43,4.49,5.07,888,43.67,46.52
+tuning,G matched,28,365,137,346,3,16,8,4.90,5.68,365,44.44,46.51
+tuning,G none,25,285,112,273,2,10,5,5.14,6.17,285,47.08,47.46
+tuning,G explicit start,12,95,30,88,1,6,3,3.73,5.17,95,43.48,44.03
+tuning,G direct,4,94,36,82,2,10,5,3.67,3.05,94,38.12,36.81
+tuning,F,5,71,22,67,0,4,3,9.05,6.00,0,,
+tuning,Fixed vs reference,4,16,5,7,0,9,4,-0.27,0.38,0,,
+tuning,Full vs reference,4,16,5,16,0,0,0,6.82,6.15,0,,
+tuning,Fixed vs none,3,13,4,4,0,9,4,-2.46,-8.56,0,,
+tuning,Full vs none,3,13,4,13,0,0,0,4.70,5.02,0,,
+tuning,Fixed vs explicit start,3,6,2,2,0,4,2,-1.38,-8.26,0,,
+tuning,Full vs explicit start,3,6,2,6,0,0,0,3.28,3.08,0,,
+scope,C,16,747,304,660,10,77,46,10.00,9.82,0,,
+scope,C same,4,108,52,94,3,11,9,4.66,5.19,0,,
+scope,C other,5,523,198,470,6,47,27,12.79,11.94,0,,
+scope,C unclear,7,116,61,96,1,19,10,5.96,8.76,0,,
+scope,G,271,702,280,640,6,56,27,5.02,5.43,702,47.58,47.98
+scope,G matched,53,340,127,328,2,10,5,4.66,5.40,340,48.62,47.85
+scope,G none,24,286,110,277,2,7,4,4.41,5.54,286,49.75,48.08
+scope,G explicit start,16,91,29,87,1,3,2,3.08,3.10,91,51.00,51.69
+scope,G direct,15,83,31,75,2,6,3,3.00,3.00,83,39.05,38.12
+scope,F,21,55,17,53,0,2,1,9.40,8.25,0,,
+scope,Fixed vs reference,4,16,5,9,0,7,3,0.75,0.38,0,,
+scope,Full vs reference,4,16,5,16,0,0,0,6.91,6.15,0,,
+scope,Fixed vs none,4,12,4,5,0,7,3,-2.91,-8.56,0,,
+scope,Full vs none,4,12,4,12,0,0,0,5.37,5.02,0,,
+scope,Fixed vs explicit start,4,5,2,3,0,2,1,1.11,-7.16,0,,
+scope,Full vs explicit start,4,5,2,5,0,0,0,3.73,3.44,0,,
+recurring,C,37,726,301,633,10,83,48,9.17,9.49,0,,
+recurring,C other,31,497,193,442,6,49,28,12.14,11.60,0,,
+recurring,C unclear,6,117,62,93,1,23,12,4.70,8.24,0,,
+recurring,G,10,963,375,858,11,94,44,4.55,5.04,962,45.97,47.41
+recurring,G matched,10,383,145,364,3,16,8,4.82,5.66,383,46.65,46.53
+recurring,G none,10,300,118,288,2,10,5,5.01,6.05,300,48.62,47.62
+arithmetic,C,33,730,303,637,10,83,48,9.50,9.49,0,,
+arithmetic,C same,2,110,53,96,3,11,9,4.50,5.03,0,,
+arithmetic,C other,26,502,196,447,6,49,28,12.64,11.60,0,,
+arithmetic,C unclear,5,118,61,94,1,23,12,4.73,7.62,0,,
+arithmetic,G,17,956,365,852,11,93,43,4.55,5.03,955,45.71,47.41
+arithmetic,G matched,5,388,141,369,3,16,8,4.69,5.40,388,47.03,46.90
+arithmetic,G none,4,306,115,294,2,10,5,4.69,5.70,306,49.38,47.82
+arithmetic,G explicit start,3,104,31,97,1,6,3,3.39,3.10,104,47.86,44.77
+arithmetic,G direct,2,96,36,84,2,10,5,3.50,3.00,96,38.12,36.81
+arithmetic,F,3,73,23,67,0,6,4,9.00,5.97,0,,
+common_weights,C,45,718,298,626,10,82,47,9.45,9.50,0,,
+common_weights,C same,2,110,53,96,3,11,9,4.50,5.03,0,,
+common_weights,C other,32,496,193,442,6,48,27,12.34,11.60,0,,
+common_weights,C unclear,11,112,59,88,1,23,12,4.41,7.62,0,,
+common_weights,G,24,949,360,847,11,91,41,4.55,5.04,948,45.75,47.42
+common_weights,G matched,8,385,140,366,3,16,8,4.67,5.30,385,46.98,46.72
+common_weights,G none,7,303,114,291,2,10,5,4.67,5.69,303,49.21,47.78
+common_weights,G explicit start,3,104,31,97,1,6,3,3.39,3.10,104,47.86,44.77
+common_weights,G direct,2,96,36,84,2,10,5,3.50,3.00,96,38.12,36.81
+common_weights,F,3,73,23,67,0,6,4,9.00,5.97,0,,
+pooled,C,236,527,233,445,10,72,43,6.53,7.00,0,,
+pooled,C same,23,89,46,78,3,8,8,4.00,3.03,0,,
+pooled,C other,182,346,142,299,6,41,24,9.20,9.55,0,,
+pooled,C unclear,31,92,50,68,1,23,12,2.70,4.74,0,,
+pooled,G,152,821,307,728,11,82,37,4.26,4.85,820,44.50,46.12
+pooled,G matched,72,321,115,303,3,15,7,4.10,4.95,321,43.48,44.57
+pooled,G none,54,256,95,245,2,9,4,4.06,5.04,256,48.51,46.53
+pooled,G explicit start,11,96,28,90,1,5,2,3.09,3.05,96,47.86,44.67
+pooled,G direct,8,90,32,79,2,9,4,3.05,3.00,90,36.36,36.35
+pooled,F,15,61,20,56,0,5,3,9.06,5.74,0,,
+pooled,Fixed vs reference,3,17,5,9,0,8,3,1.11,0.99,0,,
+pooled,Full vs reference,3,17,5,17,0,0,0,4.70,3.89,0,,
+pooled,Fixed vs none,3,13,4,5,0,8,3,-2.46,-8.26,0,,
+pooled,Full vs none,3,13,4,13,0,0,0,3.73,3.44,0,,
+documented outside,C,16,747,307,654,10,83,48,9.52,9.56,0,,
+documented outside,C same,1,111,53,97,3,11,9,4.36,5.03,0,,
+documented outside,C other,13,515,199,460,6,49,28,12.50,11.60,0,,
+documented outside,C unclear,2,121,63,97,1,23,12,4.82,8.37,0,,
+documented outside,G,9,964,370,860,11,93,43,4.55,5.04,963,46.15,47.46
+documented outside,G matched,2,391,144,372,3,16,8,4.70,5.53,391,46.98,47.16
+documented outside,G none,2,308,117,296,2,10,5,4.80,5.95,308,49.15,47.82
+documented outside,G explicit start,1,106,32,99,1,6,3,3.50,3.88,106,45.74,44.67
+conditional outside,C,29,734,303,642,10,82,47,9.50,9.50,0,,
+conditional outside,C same,1,111,54,97,3,11,9,4.36,4.83,0,,
+conditional outside,C other,19,509,196,455,6,48,27,12.50,11.60,0,,
+conditional outside,C unclear,9,114,60,90,1,23,12,4.61,7.86,0,,
+conditional outside,G,15,958,365,855,11,92,42,4.58,5.04,957,46.15,47.43
+conditional outside,G matched,6,387,141,368,3,16,8,4.70,5.40,387,47.08,46.90
+conditional outside,G none,5,305,115,293,2,10,5,4.70,5.70,305,49.56,47.82
+conditional outside,G explicit start,2,105,32,98,1,6,3,3.39,3.88,105,49.21,45.64
+conditional outside,G direct,2,96,36,84,2,10,5,3.50,3.00,96,38.12,36.81
+conditional outside,F,3,73,23,67,0,6,4,9.00,5.97,0,,
+mixed,C,10,753,308,663,10,80,48,9.75,9.57,0,,
+mixed,C same,6,106,52,92,3,11,9,4.50,5.19,0,,
+mixed,C other,4,524,200,472,6,46,28,12.78,11.60,0,,
+mixed,G,4,969,374,866,11,92,44,4.60,5.07,968,46.28,47.62
+mixed,G matched,1,392,144,373,3,16,8,4.86,5.67,392,47.08,47.46
+mixed,G none,1,309,117,297,2,10,5,5.11,6.15,309,49.56,47.85
+mixed,G explicit start,1,106,32,99,1,6,3,3.67,4.85,106,47.86,45.64
+missing,C,228,535,234,476,6,53,30,9.89,9.57,0,,
+missing,C same,31,81,41,69,3,9,7,3.69,4.63,0,,
+missing,C other,156,372,152,334,3,35,19,12.64,11.27,0,,
+missing,C unclear,41,82,47,73,0,9,5,8.29,9.30,0,,
+missing,G,386,587,242,525,4,58,28,4.55,5.07,586,47.78,50.00
+missing,G matched,170,223,85,212,1,10,5,6.15,5.40,223,43.17,44.91
+missing,G none,137,173,66,163,1,9,4,6.15,6.23,173,47.29,47.84
+missing,G explicit start,38,69,20,62,1,6,3,2.98,2.69,69,42.10,41.16
+missing,G direct,41,57,20,49,1,7,4,2.98,2.99,57,33.00,37.61
+missing,F,29,47,17,41,0,6,4,4.82,4.88,0,,
+missing,Fixed vs reference,8,12,4,7,0,5,3,0.75,0.68,0,,
+missing,Full vs reference,8,12,4,12,0,0,0,3.89,3.44,0,,
+missing,Fixed vs none,4,12,4,7,0,5,3,0.75,0.68,0,,
+missing,Full vs none,4,12,4,12,0,0,0,3.89,3.44,0,,
+require complete,C,282,481,217,426,6,49,28,9.75,9.59,0,,
+require complete,C same,39,73,38,61,3,9,7,4.16,5.05,0,,
+require complete,C other,191,337,143,303,3,31,17,12.50,10.70,0,,
+require complete,C unclear,52,71,42,62,0,9,5,7.62,8.56,0,,
+require complete,G,416,557,225,500,4,53,24,4.55,5.10,556,47.49,50.00
+require complete,G matched,179,214,79,203,1,10,5,6.10,5.20,214,42.37,44.77
+require complete,G none,145,165,61,155,1,9,4,6.04,5.40,165,47.29,47.82
+require complete,G explicit start,42,65,17,58,1,6,3,2.82,2.41,65,42.10,40.58
+require complete,G direct,43,55,19,47,1,7,4,2.82,2.98,55,32.45,37.11
+require complete,F,32,44,16,38,0,6,4,4.85,5.43,0,,
+require complete,Fixed vs reference,8,12,4,7,0,5,3,0.75,0.68,0,,
+require complete,Full vs reference,8,12,4,12,0,0,0,3.89,3.44,0,,
+require complete,Fixed vs none,4,12,4,7,0,5,3,0.75,0.68,0,,
+require complete,Full vs none,4,12,4,12,0,0,0,3.89,3.44,0,,
+require documented,C,445,318,143,277,5,36,20,7.04,8.48,0,,
+require documented,C same,64,48,26,41,2,5,4,3.06,4.85,0,,
+require documented,C other,308,220,95,194,3,23,13,8.33,9.50,0,,
+require documented,C unclear,73,50,26,42,0,8,4,5.61,6.65,0,,
+require documented,G,509,464,172,415,4,45,19,4.82,5.15,463,47.00,47.58
+require documented,G matched,200,193,64,182,1,10,5,6.18,5.30,193,42.20,44.67
+require documented,G none,156,154,52,144,1,9,4,6.17,5.79,154,46.81,47.58
+require documented,G explicit start,43,64,16,57,1,6,3,2.66,2.36,64,41.96,38.84
+require documented,G direct,45,53,17,45,1,7,4,2.70,2.70,53,31.91,36.19
+require documented,F,41,35,12,29,0,6,4,6.02,6.00,0,,
+require documented,Fixed vs reference,8,12,4,7,0,5,3,0.75,0.68,0,,
+require documented,Full vs reference,8,12,4,12,0,0,0,3.89,3.44,0,,
+require documented,Fixed vs none,4,12,4,7,0,5,3,0.75,0.68,0,,
+require documented,Full vs none,4,12,4,12,0,0,0,3.89,3.44,0,,
+identity or bounds,C,104,659,274,568,10,81,46,8.53,9.36,0,,
+identity or bounds,C same,6,106,50,92,3,11,9,4.12,4.37,0,,
+identity or bounds,C other,79,449,178,396,6,47,26,11.61,10.98,0,,
+identity or bounds,C unclear,19,104,53,80,1,23,12,4.61,8.10,0,,
+identity or bounds,G,82,891,326,789,11,91,41,4.49,5.02,890,44.89,46.95
+identity or bounds,G matched,26,367,128,348,3,16,8,4.70,5.67,367,46.98,46.70
+identity or bounds,G none,22,288,103,276,2,10,5,4.69,5.95,288,49.59,47.74
+identity or bounds,G explicit start,4,103,30,96,1,6,3,3.39,3.88,103,49.21,45.64
+identity or bounds,G direct,3,95,35,83,2,10,5,3.60,3.01,95,38.08,36.51
+identity or bounds,F,7,69,22,63,0,6,4,9.06,6.00,0,,
+design or bounds,C,412,351,157,294,8,49,28,6.95,8.37,0,,
+design or bounds,C same,43,69,33,60,2,7,6,4.63,7.72,0,,
+design or bounds,C other,272,256,110,216,6,34,19,7.87,9.03,0,,
+design or bounds,C unclear,97,26,15,18,0,8,3,3.18,8.00,0,,
+design or bounds,G,353,620,230,539,9,72,32,4.23,4.90,619,43.32,46.14
+design or bounds,G matched,128,265,100,249,2,14,7,4.55,5.13,265,43.31,46.97
+design or bounds,G none,91,219,82,207,2,10,5,4.06,5.44,219,46.51,47.46
+design or bounds,G explicit start,30,77,24,70,1,6,3,3.10,4.07,77,39.37,44.67
+design or bounds,G direct,21,77,30,65,2,10,5,2.50,2.84,77,33.79,36.35
+design or bounds,F,28,48,18,44,0,4,2,9.03,5.45,0,,
+design or bounds,Fixed vs reference,5,15,6,8,0,7,4,0.38,0.68,0,,
+design or bounds,Full vs reference,5,15,6,15,0,0,0,4.05,4.47,0,,
+design or bounds,Fixed vs none,2,14,5,7,0,7,4,0.07,0.38,0,,
+design or bounds,Full vs none,2,14,5,14,0,0,0,3.89,3.89,0,,
+all flags,C,605,158,73,136,4,18,13,6.60,8.00,0,,
+all flags,C same,86,26,10,20,1,5,4,2.06,5.61,0,,
+all flags,C other,400,128,60,112,3,13,9,7.14,8.00,0,,
+all flags,C unclear,119,4,3,4,0,0,0,8.00,8.00,0,,
+all flags,G,881,92,44,84,2,6,2,4.13,7.82,92,50.00,48.75
+all flags,G matched,316,77,37,74,2,1,1,6.04,8.63,77,52.94,47.50
+all flags,G none,233,77,37,74,2,1,1,6.04,8.63,77,52.94,47.50
+all flags,G explicit start,84,23,11,22,1,0,0,3.10,8.65,23,46.51,44.57
+all flags,G direct,72,26,11,24,2,0,0,2.35,3.01,26,38.12,38.12
+all flags,F,54,22,10,22,0,0,0,10.16,8.93,0,,
+all flags,Fixed vs reference,13,7,4,3,0,4,3,-0.25,-2.59,0,,
+all flags,Full vs reference,13,7,4,7,0,0,0,7.60,6.84,0,,
+all flags,Fixed vs none,10,6,3,2,0,4,3,-2.91,-5.56,0,,
+all flags,Full vs none,10,6,3,6,0,0,0,6.82,5.05,0,,
+all flags,Fixed vs explicit start,8,1,1,0,0,1,1,-5.56,-5.56,0,,
+all flags,Full vs explicit start,8,1,1,1,0,0,0,4.05,4.05,0,,
+joint,C,605,158,73,136,4,18,13,6.60,8.00,0,,
+joint,C same,86,26,10,20,1,5,4,2.06,5.61,0,,
+joint,C other,400,128,60,112,3,13,9,7.14,8.00,0,,
+joint,C unclear,119,4,3,4,0,0,0,8.00,8.00,0,,
+joint,G,881,92,44,84,2,6,2,4.13,7.82,92,50.00,48.75
+joint,G matched,316,77,37,74,2,1,1,6.04,8.63,77,52.94,47.50
+joint,G none,233,77,37,74,2,1,1,6.04,8.63,77,52.94,47.50
+joint,G explicit start,84,23,11,22,1,0,0,3.10,8.65,23,46.51,44.57
+joint,G direct,72,26,11,24,2,0,0,2.35,3.01,26,38.12,38.12
+joint,F,54,22,10,22,0,0,0,10.16,8.93,0,,
+joint,Fixed vs reference,13,7,4,3,0,4,3,-0.25,-2.59,0,,
+joint,Full vs reference,13,7,4,7,0,0,0,7.60,6.84,0,,
+joint,Fixed vs none,10,6,3,2,0,4,3,-2.91,-5.56,0,,
+joint,Full vs none,10,6,3,6,0,0,0,6.82,5.05,0,,
+joint,Fixed vs explicit start,8,1,1,0,0,1,1,-5.56,-5.56,0,,
+joint,Full vs explicit start,8,1,1,1,0,0,0,4.05,4.05,0,,
+joint complete,C,647,116,59,99,4,13,9,6.84,8.55,0,,
+joint complete,C same,91,21,8,15,1,5,4,2.11,5.61,0,,
+joint complete,C other,436,92,49,81,3,8,5,7.64,8.55,0,,
+joint complete,C unclear,120,3,2,3,0,0,0,9.50,30.25,0,,
+joint complete,G,923,50,26,44,1,5,1,2.45,6.64,50,43.43,46.00
+joint complete,G matched,354,39,21,38,1,0,0,4.01,6.27,39,47.43,44.57
+joint complete,G none,271,39,21,38,1,0,0,4.01,6.27,39,47.43,44.57
+joint complete,G explicit start,91,16,6,15,1,0,0,2.25,2.68,16,38.39,36.79
+joint complete,G direct,81,17,6,16,1,0,0,2.40,2.68,17,38.08,35.56
+joint complete,F,62,14,6,14,0,0,0,12.91,8.93,0,,
+joint complete,Fixed vs reference,16,4,2,2,0,2,2,0.07,-2.59,0,,
+joint complete,Full vs reference,16,4,2,4,0,0,0,7.34,6.34,0,,
+joint complete,Fixed vs none,12,4,2,2,0,2,2,0.07,-2.59,0,,
+joint complete,Full vs none,12,4,2,4,0,0,0,7.34,6.34,0,,
+joint complete,Fixed vs explicit start,8,1,1,0,0,1,1,-5.56,-5.56,0,,
+joint complete,Full vs explicit start,8,1,1,1,0,0,0,4.05,4.05,0,,
+single class,G,6,967,374,862,11,94,44,4.50,5.04,966,45.97,47.42
+single class,G matched,6,387,144,368,3,16,8,4.65,5.53,387,46.65,46.72
+single class,G none,6,304,117,292,2,10,5,4.66,5.95,304,48.62,47.74
+single class,G explicit start,3,104,33,97,1,6,3,3.39,4.65,104,45.74,44.57
+FlowPrint,C,63,700,302,607,10,83,48,8.52,9.50,0,,
+FlowPrint,C other,63,465,191,410,6,49,28,11.49,11.54,0,,
+lower is better,C,6,757,309,666,10,81,47,9.73,9.56,0,,
+lower is better,C other,6,522,199,469,6,47,27,12.78,11.60,0,,
+RF 255,C,4,759,310,666,10,83,48,9.50,9.53,0,,
+RF 255,C other,4,524,200,469,6,49,28,12.41,11.60,0,,
+initial F1,C,2,761,309,668,10,83,48,9.60,9.56,0,,
+initial F1,C other,2,526,199,471,6,49,28,12.64,11.60,0,,
+RF 255 and initial F1,C,6,757,308,664,10,83,48,9.50,9.53,0,,
+RF 255 and initial F1,C other,6,522,198,467,6,49,28,12.41,11.60,0,,
+RF 255 or bounds,C,48,715,297,623,10,82,47,9.36,9.49,0,,
+RF 255 or bounds,C same,2,110,53,96,3,11,9,4.50,5.03,0,,
+RF 255 or bounds,C other,35,493,192,439,6,48,27,12.14,11.44,0,,
+RF 255 or bounds,C unclear,11,112,59,88,1,23,12,4.41,7.62,0,,
+RF 255 or bounds,G,24,949,360,847,11,91,41,4.55,5.04,948,45.75,47.42
+RF 255 or bounds,G matched,8,385,140,366,3,16,8,4.67,5.30,385,46.98,46.72
+RF 255 or bounds,G none,7,303,114,291,2,10,5,4.67,5.69,303,49.21,47.78
+RF 255 or bounds,G explicit start,3,104,31,97,1,6,3,3.39,3.10,104,47.86,44.77
+RF 255 or bounds,G direct,2,96,36,84,2,10,5,3.50,3.00,96,38.12,36.81
+RF 255 or bounds,F,3,73,23,67,0,6,4,9.00,5.97,0,,
+port rule 297,C,1,762,310,669,10,83,48,9.56,9.53,0,,
+port rule 297,C other,1,527,200,472,6,49,28,12.50,11.60,0,,
+early tables,G,6,967,374,862,11,94,44,4.55,5.06,966,46.20,47.46
+early tables,G matched,6,387,144,368,3,16,8,4.67,5.53,387,47.08,47.39
+early tables,G none,5,305,117,293,2,10,5,4.67,5.95,305,49.56,47.85
+early tables,G explicit start,1,106,32,99,1,6,3,3.50,3.88,106,47.86,45.64
+early tables,G direct,2,96,36,84,2,10,5,3.50,3.00,96,39.21,37.61
+one replay per source,G,11,962,375,860,11,91,44,4.53,5.03,961,46.51,47.50
+possible DoH overlap,G,2,971,375,866,11,94,44,4.55,5.04,970,46.23,47.50
+replay and DoH overlap,G,13,960,375,858,11,91,44,4.50,5.03,959,46.51,47.50
+paired display uncertainty,G,6,967,372,862,11,94,44,4.55,5.02,966,46.19,47.46
+paired display uncertainty,G matched,3,390,143,371,3,16,8,4.76,5.40,390,47.08,47.43
+paired display uncertainty,G none,1,309,117,297,2,10,5,4.90,5.95,309,49.21,47.82
+study 299 cross-table pairing,G,4,969,374,864,11,94,44,4.60,5.07,968,46.28,47.62
+study 299 cross-table pairing,G matched,4,389,144,370,3,16,8,4.97,5.67,389,47.08,47.46
+recurring packet scores,G,2,971,373,866,11,94,44,4.55,5.03,970,46.19,47.43
+recurring packet scores,G matched,2,391,143,372,3,16,8,4.70,5.40,391,46.98,46.90
+recurring packet scores,G none,2,308,116,296,2,10,5,4.80,5.82,308,49.15,47.78
+five pooled support checks,C,1,762,310,669,10,83,48,9.67,9.57,0,,
+five pooled support checks,C same,1,111,53,97,3,11,9,4.36,5.03,0,,
+five pooled support checks,G,4,969,374,866,11,92,44,4.65,5.07,968,46.28,47.46
+four fixed encoder studies,G,16,957,371,852,11,94,44,4.44,5.00,956,46.52,47.82
+four fixed encoder studies,G matched,16,377,141,358,3,16,8,4.45,5.20,377,47.43,47.74
+four fixed encoder studies,G none,16,294,114,282,2,10,5,4.49,5.69,294,49.94,48.71
+four fixed encoder studies,G explicit start,13,94,30,87,1,6,3,2.96,3.05,94,49.80,49.10
+four fixed encoder studies,G direct,7,91,35,79,2,10,5,3.00,3.00,91,39.05,38.12
+weekly adaptation,G,13,960,374,855,11,94,44,4.43,5.04,959,47.00,47.62
+weekly adaptation,G matched,13,380,144,361,3,16,8,4.44,5.53,380,47.89,47.46
+trace groups and open world,G,5,968,375,863,11,94,44,4.53,5.04,967,45.78,47.50
+trace groups and open world,G matched,5,388,145,369,3,16,8,4.66,5.66,388,46.81,47.43
+trace groups and open world,G none,5,305,118,293,2,10,5,4.67,6.05,305,49.10,47.84
+long payload,G,1,972,374,868,11,93,43,4.58,5.07,971,46.24,47.62
+long payload,G matched,1,392,144,374,3,15,7,4.86,5.67,392,47.08,47.46
+long payload,G none,1,309,117,298,2,9,4,5.11,6.15,309,49.56,47.85
+long payload,G explicit start,1,106,32,100,1,5,2,3.67,4.85,106,47.86,45.64
+long payload,G direct,1,97,36,86,2,9,4,3.73,3.05,97,39.05,37.61
+repeated ablation,G,1,972,375,867,11,94,44,4.58,5.04,971,46.22,47.50
+repeated ablation,G matched,1,392,145,373,3,16,8,4.86,5.66,392,47.03,47.43
+repeated ablation,G none,1,309,118,297,2,10,5,5.11,6.05,309,49.21,47.84
+clustering text conflict,G,3,970,374,865,11,94,44,4.55,5.04,969,46.24,47.62
+clustering text conflict,G matched,3,390,144,371,3,16,8,4.69,5.53,390,47.08,47.46
+clustering text conflict,G none,3,307,117,295,2,10,5,4.70,5.95,307,49.56,47.85
+graph averages,G,2,971,375,866,11,94,44,4.55,5.04,970,46.23,47.50
+interleaved pretraining,G,3,970,374,868,11,91,43,4.63,5.07,969,46.33,47.62
+interleaved pretraining,G matched,3,390,144,374,3,13,7,4.94,5.67,390,47.19,47.46
+interleaved pretraining,G none,3,307,117,298,2,7,4,5.14,6.15,307,49.63,47.85
+interleaved pretraining,G explicit start,3,104,32,100,1,3,2,3.73,4.85,104,49.80,45.64
+interleaved pretraining,G direct,3,95,36,86,2,7,4,3.73,3.05,95,39.37,37.61
+data declaration,C,4,759,310,666,10,83,48,9.50,9.53,0,,
+data declaration,C other,4,524,200,469,6,49,28,12.41,11.60,0,,
+data declaration,G,6,967,374,862,11,94,44,4.50,5.04,966,46.28,47.62
+data declaration,G matched,6,387,144,368,3,16,8,4.65,5.53,387,47.08,47.46
+data declaration,G none,6,304,117,292,2,10,5,4.66,5.95,304,49.59,47.85
+data declaration,G explicit start,6,101,32,94,1,6,3,3.26,3.88,101,49.21,45.54
+tree panel,C,4,759,310,670,10,79,47,9.74,9.57,0,,
+tree panel,C other,4,524,200,473,6,45,27,12.79,11.61,0,,
+repeated tree,C,1,762,311,670,10,82,48,9.67,9.56,0,,
+repeated tree,C other,1,527,201,473,6,48,28,12.77,11.60,0,,
+automated selection,C,3,760,311,667,10,83,48,9.67,9.56,0,,
+automated selection,C other,3,525,201,470,6,49,28,12.77,11.60,0,,
+implicit non-neural control,C,7,756,309,663,10,83,48,9.51,9.50,0,,
+implicit non-neural control,C other,7,521,199,466,6,49,28,12.49,11.60,0,,
+figure conflict 93,F,4,72,23,66,0,6,4,9.03,5.97,0,,
+F48 to F50,F,3,73,23,67,0,6,4,9.00,5.97,0,,
+C80 and G215,C,1,762,311,669,10,83,48,9.56,9.50,0,,
+C80 and G215,C other,1,527,200,472,6,49,28,12.50,11.60,0,,
+C80 and G215,G,1,972,375,867,11,94,44,4.58,5.04,971,46.22,47.50
+violation rates,C,2,761,310,668,10,83,48,9.52,9.53,0,,
+violation rates,C other,2,526,200,471,6,49,28,12.50,11.60,0,,

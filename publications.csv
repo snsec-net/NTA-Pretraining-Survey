@@ -1,0 +1,851 @@
+study,status,venue_group,link,source_version
+3,workshop,other venues,https://doi.org/10.1109/icdmw.2017.93,"IEEE ICDMW proceedings PDF, November 2017"
+7,conference,selected venues,https://doi.org/10.14722/ndss.2018.23105,Conference paper
+9,conference,other venues,https://arxiv.org/abs/1812.09761v2,"arXiv 1812.09761v2, 2020-05-16 (15 pp.)"
+13,journal,other venues,http://www.ijicic.org/ijicic-160619.pdf,Journal article
+14,workshop,other venues,https://doi.org/10.1109/icnp49622.2020.9259390,"Six-page IEEE ICNP proceedings paper, 2020, HDR-Nets workshop"
+17,journal,other venues,https://doi.org/10.36724/2072-8735-2020-14-11-64-71,"T-Comm issue PDF, 2020, vol. 14 no. 11"
+20,conference,other venues,https://doi.org/10.23919/ituk50268.2020.9303204,"IEEE Xplore proceedings PDF, ITU K 2020, 8 pages"
+23,journal,other venues,https://doi.org/10.3390/s21248231,Sensors article dated 9 December 2021.
+24,conference,selected venues,https://doi.org/10.1145/3485983.3494863,Conference paper
+27,workshop,other venues,https://doi.org/10.1145/3469393.3469394,ACM APNet 2021 workshop proceedings
+28,conference,other venues,https://doi.org/10.1109/ieeeconf51389.2021.9416067,Conference paper
+29,journal,other venues,https://doi.org/10.1155/2021/9486949,Journal article
+32,journal,other venues,https://doi.org/10.1016/j.cose.2021.102262,"Computers & Security 105 (2021), 102262, Fig. 7 and Tables 1–2. The coverage check also uses arXiv 2004.05693v1, Fig. 6."
+33,workshop,other venues,https://doi.org/10.1145/3563766.3564104,"ACM HotNets 2022. C541 comes from the companion ETH Zurich thesis, DOI 10.3929/ethz-b-000569234, Table 4.5."
+34,journal,other venues,https://doi.org/10.1016/j.knosys.2022.110030,"Elsevier journal article 258 (2022) 110030, 11 pp."
+37,conference,other venues,https://doi.org/10.23919/ifipnetworking55013.2022.9829767,Conference paper
+38,conference,other venues,https://doi.org/10.1109/netsoft54395.2022.9844082,Conference paper
+39,conference,other venues,https://doi.org/10.1109/netsoft54395.2022.9844044,Conference paper
+40,conference,selected venues,https://doi.org/10.1145/3485447.3512217,"arXiv 2202.06335v2, 2022-02-19, 11 pp."
+41,conference,other venues,https://doi.org/10.1109/lcn53696.2022.9843450,Conference paper
+42,workshop,other venues,https://doi.org/10.1145/3565477.3569152,"ACM CoNEXT-SW 2022 proceedings PDF, 2 pp."
+44,conference,other venues,https://doi.org/10.1109/cac57257.2022.10055882,Conference paper
+45,conference,other venues,https://doi.org/10.1109/hpcc-dss-smartcity-dependsys57074.2022.00220,Conference paper
+46,preprint,preprints and reports,https://arxiv.org/abs/2209.03147v2,"arXiv 2209.03147v2, 2023-03-31 (9 pp.)"
+47,journal,other venues,https://doi.org/10.1109/access.2022.3177272,"IEEE Access PDF, current version 2022-06-03"
+48,conference,other venues,https://doi.org/10.1109/iccc56324.2022.10065869,"IEEE ICCC 2022 proceedings, pp. 1634–1640"
+49,conference,other venues,https://doi.org/10.1109/ccnc51644.2023.10060745,"IEEE CCNC 2023, pp. 477–480, Table II. The encoder comparison is illustrated in arXiv 2205.04344v1."
+52,journal,other venues,https://doi.org/10.1007/s00500-023-09408-x,"Springer issue PDF, March 2024"
+54,journal,selected venues,https://doi.org/10.1109/tnet.2022.3215507,"IEEE/ACM issue PDF, current version 2023-06-16"
+55,conference,other venues,https://doi.org/10.1109/icct59356.2023.10419521,"IEEE ICCT 2023 proceedings PDF, pp. 1313–1317."
+56,journal,other venues,https://doi.org/10.1007/s12652-022-04449-w,Journal article
+58,journal,other venues,https://doi.org/10.3390/electronics12030516,Journal article
+59,conference,other venues,https://doi.org/10.1109/dsc59305.2023.00037,Conference paper
+60,conference,other venues,https://doi.org/10.1109/cscwd57460.2023.10152785,Conference paper
+62,journal,other venues,https://doi.org/10.3390/s23218701,Journal article
+63,workshop,other venues,https://doi.org/10.1145/3630049.3630175,ACM GNNet 2023 workshop proceedings
+67,conference,other venues,https://doi.org/10.1109/trustcom60117.2023.00039,Conference paper
+68,conference,other venues,https://doi.org/10.1145/3607199.3607206,Conference paper
+69,conference,other venues,https://doi.org/10.1145/3627106.3627193,Conference paper
+70,journal,other venues,https://doi.org/10.1145/3595378,Journal article
+72,journal,other venues,https://doi.org/10.3390/app13169227,Journal article
+74,conference,other venues,https://doi.org/10.1109/secon58729.2023.10287449,IEEE SECON 2023 proceedings PDF
+75,conference,other venues,https://doi.org/10.1109/icetci57876.2023.10176917,Conference paper
+76,journal,other venues,https://doi.org/10.3390/s23167215,"Sensors 23(16), 7215. PDF version of record 2023-08-17."
+78,conference,selected venues,https://doi.org/10.1145/3576915.3616639,"ACM CCS 2023, Tables 2, 3, 5, 6 and 8. Table 14 in arXiv 2309.10147v1, Appendix H."
+79,journal,other venues,https://doi.org/10.1109/access.2024.3363469,"arXiv:2306.14263v2 dated 2024-02-08, 16 pp., with an IEEE Access acceptance note."
+80,conference,selected venues,https://www.usenix.org/conference/usenixsecurity23/presentation/xie,"USENIX Security 2023 proceedings and ACM TURC short paper, 10.1145/3603165.3607437."
+81,journal,other venues,https://doi.org/10.1109/access.2023.3263206,"IEEE Access issue PDF, current 2023-08-30"
+82,journal,selected venues,https://doi.org/10.1109/tifs.2023.3318960,"IEEE TIFS PDF, current version 2023-09-27"
+83,journal,other venues,https://doi.org/10.3390/e25050821,"Entropy updated version of record, 2023-05-19, 15 pp."
+84,conference,selected venues,https://doi.org/10.1609/aaai.v37i4.25674,"AAAI-23 proceedings PDF, 2023"
+85,journal,other venues,https://doi.org/10.1109/tnsm.2023.3332284,"IEEE issue PDF, current version 2024-04-15"
+86,conference,other venues,https://doi.org/10.1109/cscloud62866.2024.00013,"IEEE CSCloud 2024 proceedings PDF, pp. 30–35."
+87,conference,other venues,https://doi.org/10.1109/isqed60706.2024.10528371,Conference paper
+88,conference,other venues,https://doi.org/10.1109/eei63073.2024.10696063,Conference paper
+89,journal,other venues,https://doi.org/10.1016/j.comnet.2024.110747,Journal article
+90,journal,selected venues,https://doi.org/10.1109/tnet.2023.3335253,Journal article
+93,journal,other venues,https://doi.org/10.1016/j.eswa.2024.124965,Journal article
+94,journal,other venues,https://doi.org/10.1016/j.cose.2024.103892,Journal article
+95,conference,other venues,https://doi.org/10.1109/ispa63168.2024.00147,Conference paper
+96,conference,other venues,https://doi.org/10.1109/compsac61105.2024.00151,Conference paper
+98,conference,other venues,https://doi.org/10.1109/cscwd61410.2024.10580714,Conference paper
+99,conference,other venues,https://doi.org/10.1109/msn63567.2024.00109,Conference paper
+100,conference,other venues,https://doi.org/10.1109/igarss53475.2024.10641799,Conference paper
+101,conference,other venues,https://doi.org/10.1109/ijcnn60899.2024.10651222,Conference paper
+102,conference,other venues,https://doi.org/10.1109/globecom52923.2024.10901803,Conference paper
+105,conference,other venues,https://doi.org/10.1109/icmlcn59089.2024.10624758,Conference paper
+107,conference,other venues,https://doi.org/10.1109/smc54092.2024.10831226,"IEEE SMC 2024 proceedings article, pp. 3076–3083."
+108,preprint,preprints and reports,https://arxiv.org/abs/2405.02649v1,"arXiv 2405.02649v1, 2024-05-04, 21 pp."
+109,journal,other venues,https://doi.org/10.1109/tccn.2024.3400825,"IEEE issue PDF, current 2024-12-06"
+110,workshop,other venues,https://doi.org/10.1109/icdcsw63686.2024.00013,"IEEE ICDCSW proceedings PDF, July 2024"
+111,preprint,preprints and reports,https://arxiv.org/abs/2412.20635v1,"arXiv 2412.20635v1, 2024-12-30, 21-page PDF"
+112,conference,other venues,https://doi.org/10.1109/cscwd61410.2024.10580837,"IEEE CSCWD 2024 proceedings, pp. 3011–3016"
+113,conference,other venues,https://doi.org/10.1109/icnp61940.2024.10858569,ICNP 2024 for shared scores and masking. Also compared arXiv 2405.11449v4.
+115,conference,other venues,https://doi.org/10.1109/trustcom63139.2024.00175,IEEE TrustCom 2024 proceedings PDF
+117,journal,other venues,https://doi.org/10.1016/j.cose.2024.103775,"Elsevier issue PDF, Computers & Security 140, May 2024"
+118,conference,other venues,https://doi.org/10.1109/icnp61940.2024.10858503,"IEEE ICNP 2024 proceedings PDF, 12 pp."
+119,conference,selected venues,https://doi.org/10.1145/3637528.3672007,Conference paper
+120,journal,other venues,https://doi.org/10.1109/jiot.2024.3357072,Journal article
+121,journal,other venues,https://doi.org/10.1109/tnsm.2024.3366848,Journal article
+122,conference,other venues,https://doi.org/10.23919/ifipnetworking62109.2024.10619725,Conference paper
+123,journal,other venues,https://doi.org/10.3390/electronics13193933,Journal article
+124,workshop,other venues,https://doi.org/10.1145/3694811.3697817,ACM GNNet 2024 workshop proceedings
+125,conference,other venues,https://doi.org/10.1145/3627673.3679839,Conference paper
+126,preprint,preprints and reports,https://arxiv.org/abs/2403.05822v2,"arXiv 2403.05822v2, 2024-03-18, 12 pp."
+127,conference,other venues,https://doi.org/10.1109/noms59830.2024.10575874,Conference paper
+128,conference,other venues,https://doi.org/10.1109/hpcc64274.2024.00177,Conference paper
+130,conference,other venues,https://doi.org/10.1109/icc51166.2024.10622177,Conference paper
+131,journal,other venues,https://doi.org/10.1109/access.2025.3545278,Journal article
+133,conference,other venues,https://doi.org/10.1109/nof66640.2025.11223333,Conference paper
+135,journal,other venues,https://doi.org/10.1016/j.engappai.2025.111973,Publisher text and XML tables
+136,conference,other venues,https://doi.org/10.1109/ccdc65474.2025.11090802,Conference paper
+137,conference,other venues,https://doi.org/10.1109/aemcse65292.2025.11042861,IEEE AEMCSE 2025 proceedings
+138,conference,other venues,https://doi.org/10.1109/ijcnn64981.2025.11229088,"IEEE IJCNN 2025 proceedings article, 8 pp."
+139,journal,other venues,https://doi.org/10.1038/s41598-025-08568-0,"Scientific Reports article PDF, 2025, 21 pp."
+141,journal,other venues,https://doi.org/10.1016/j.adhoc.2024.103674,Publisher text and XML tables
+143,conference,other venues,https://doi.org/10.1109/icaace65325.2025.11020246,IEEE ICAACE 2025 proceedings PDF
+144,journal,other venues,https://doi.org/10.1109/tnsm.2025.3554824,"IEEE issue PDF, current version 2025-06-09"
+145,conference,other venues,https://doi.org/10.1109/icmlcn64995.2025.11140475,"IEEE ICMLCN 2025 proceedings PDF, 7 pp."
+146,conference,other venues,https://doi.org/10.1109/isaeece66033.2025.11159936,Conference paper
+147,conference,other venues,https://doi.org/10.1109/icnp65844.2025.11192383,Conference paper
+148,workshop,other venues,https://doi.org/10.1109/acsacw69556.2025.00046,"IEEE ACSAC Workshops 2025, pp. 357–365"
+149,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112398,Computer Networks journal text and XML tables. The earlier four-author preprint differs.
+150,conference,other venues,https://doi.org/10.1109/milcom64451.2025.11310640,Conference paper
+151,conference,other venues,https://doi.org/10.1109/csr64739.2025.11129979,Conference paper
+152,conference,other venues,https://doi.org/10.1109/aiiot65859.2025.11105258,Conference paper
+153,journal,other venues,https://doi.org/10.1016/j.comnet.2025.111723,Journal article
+154,journal,other venues,https://doi.org/10.1007/s44443-025-00233-w,Journal article
+156,preprint,preprints and reports,https://arxiv.org/abs/2508.02282v1,"arXiv:2508.02282v1, 2025-08-04"
+157,journal,other venues,https://doi.org/10.1016/j.comnet.2024.110973,Publisher text and XML tables
+158,conference,other venues,https://doi.org/10.1109/icbctis66509.2025.11387286,Conference paper
+159,conference,other venues,https://doi.org/10.1109/wcnc61545.2025.10978781,Conference paper
+160,preprint,preprints and reports,https://arxiv.org/abs/2502.09002v1,"arXiv 2502.09002v1, 2025-02-13, 13 pages"
+162,conference,other venues,https://doi.org/10.1109/cscwd64889.2025.11033479,Conference paper
+163,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00088,Conference paper
+164,conference,other venues,https://doi.org/10.1109/icosec67334.2025.11459570,"IEEE ICOSEC 2025 proceedings, CFP25V90-ART"
+165,conference,other venues,https://doi.org/10.1109/i-smac65734.2025.11597719,"IEEE I-SMAC 2025 proceedings article, pp. 808–815."
+166,journal,other venues,https://doi.org/10.1109/ojcoms.2025.3635689,"IEEE OJ-COMS PDF, current 2025-12-05"
+167,preprint,preprints and reports,https://arxiv.org/abs/2508.19924v1,"arXiv:2508.19924v1 dated 2025-08-27, 16 pp. including appendix."
+168,journal,selected venues,https://doi.org/10.1109/tmc.2026.3651574,IEEE Transactions on Mobile Computing and arXiv 2509.20861v1.
+169,journal,other venues,https://doi.org/10.1109/access.2025.3640294,"IEEE Access PDF, current version 2025-12-12"
+170,conference,other venues,https://doi.org/10.11159/cist25.128,"EECSS 2025 proceedings, CIST paper 128, 3 pp."
+171,journal,selected venues,https://doi.org/10.1109/tifs.2025.3530702,"IEEE TIFS vol. 20 PDF, current version 2025-01-31"
+173,conference,other venues,https://doi.org/10.1109/icus66297.2025.11294779,"IEEE ICUS 2025 proceedings PDF, 7 pages"
+174,journal,other venues,https://doi.org/10.1109/jiot.2025.3613495,"IEEE Internet of Things Journal issue PDF, version dated 2025-11-20."
+175,journal,other venues,https://doi.org/10.1109/tvt.2024.3402366,Journal article
+176,journal,other venues,https://doi.org/10.1109/tii.2025.3582375,Journal article
+177,preprint,preprints and reports,https://arxiv.org/abs/2505.19482v1,arXiv 2505.19482v1
+178,conference,other venues,https://doi.org/10.1109/icc52391.2025.11161683,Conference paper
+179,conference,other venues,https://doi.org/10.1109/dsn64029.2025.00052,Conference paper
+180,conference,other venues,https://doi.org/10.1109/icacrs67045.2025.11324264,Conference paper
+181,conference,other venues,https://doi.org/10.1109/smc58881.2025.11343440,Conference paper
+182,conference,selected venues,https://doi.org/10.1609/aaai.v39i15.33748,AAAI Conference paper
+183,conference,selected venues,https://doi.org/10.1145/3719027.3744804,Conference paper
+184,journal,other venues,https://doi.org/10.3390/bdcc9080216,Journal article
+185,conference,other venues,https://doi.org/10.1109/icc52391.2025.11160923,Conference paper
+186,journal,other venues,https://doi.org/10.3390/fi17080323,Journal article
+187,journal,other venues,https://doi.org/10.1109/access.2025.3559068,Journal article
+188,preprint,preprints and reports,https://arxiv.org/abs/2304.09513v3,arXiv 2304.09513v3
+191,journal,other venues,https://doi.org/10.1109/ojcoms.2025.3625534,"IEEE OJCOMS vol. 6, current version 2025-11-03"
+192,journal,other venues,https://doi.org/10.1016/j.jnca.2025.104270,"Elsevier issue PDF, vol. 242 (2025), article 104270"
+195,conference,other venues,https://doi.org/10.1109/icncis67521.2025.11296104,"IEEE ICNCIS 2025 proceedings article, pp. 123–127."
+196,conference,other venues,https://doi.org/10.1109/asens64990.2025.11011188,"IEEE ASENS 2025 proceedings PDF, 4 pp."
+197,journal,selected venues,https://doi.org/10.1109/ton.2025.3580557,"IEEE Transactions on Networking PDF, current version 2025-12-18"
+198,conference,other venues,https://doi.org/10.1109/gaclm67198.2025.11231874,"IEEE GACLM proceedings, 2025, pp. 142–150"
+200,journal,other venues,https://doi.org/10.3389/frai.2025.1593944,"Frontiers in Artificial Intelligence 8 (2025), 1593944, for the partition and G719 (Table 1). The coverage check also cites arXiv 2503.03747v1, Table I."
+201,journal,other venues,https://doi.org/10.1109/access.2025.3632207,"IEEE Access PDF, current 2025-11-21. No arXiv watermarked copy used."
+202,conference,other venues,https://doi.org/10.1109/icassp49660.2025.10890383,IEEE ICASSP 2025 proceedings PDF
+203,workshop,other venues,https://doi.org/10.1109/eurospw67616.2025.00026,IEEE EuroS&PW 2025 proceedings. The two copies are identical editions.
+204,conference,other venues,https://doi.org/10.1109/caibda65784.2025.11183131,"IEEE CAIBDA 2025 proceedings PDF, 8 pages"
+205,conference,other venues,https://doi.org/10.1109/ipmml68499.2025.11407030,"IPMML 2025 IEEE proceedings PDF, pp. 344–347."
+206,journal,selected venues,https://doi.org/10.1109/tifs.2025.3574971,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp."
+207,journal,other venues,https://doi.org/10.3390/math13050834,Journal article
+208,journal,selected venues,https://doi.org/10.1109/tifs.2025.3560560,Journal article
+209,journal,selected venues,https://doi.org/10.1109/tifs.2025.3613970,Journal article
+210,accepted,preprints and reports,https://arxiv.org/abs/2502.07119v1,arXiv 2502.07119v1
+211,conference,other venues,https://doi.org/10.1109/icceic67916.2025.11308209,Conference paper
+212,journal,selected venues,https://doi.org/10.1109/tdsc.2025.3599321,Journal article
+213,conference,other venues,https://doi.org/10.1109/swc65939.2025.00104,Conference paper
+214,conference,other venues,https://doi.org/10.1109/etcom66606.2025.11436773,Conference paper
+215,journal,other venues,https://doi.org/10.1109/access.2025.3596179,Journal article
+216,conference,other venues,https://doi.org/10.1109/eit67313.2025.11231931,Conference paper
+217,conference,other venues,https://doi.org/10.1109/iconecct67014.2025.11470104,Conference paper
+218,conference,other venues,https://networking.ifip.org/2025/images/Net25_papers/1571127827.pdf,IFIP Networking 2025 and arXiv 2505.08816v1.
+221,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00247,Conference paper
+222,conference,selected venues,https://doi.org/10.1145/3719027.3744795,Conference paper
+223,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00072,IEEE TrustCom 2025 proceedings
+226,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00056,"IEEE TrustCom 2025 proceedings article, pp. 441–448."
+227,conference,other venues,https://doi.org/10.1109/cscwd64889.2025.11033452,"IEEE CSCWD 2025 proceedings PDF, 6 pp."
+228,conference,other venues,https://doi.org/10.1109/hpcc67675.2025.00144,"IEEE HPCC proceedings PDF, August 2025"
+229,conference,other venues,https://doi.org/10.1109/ipccc66453.2025.11304658,"IEEE IPCCC proceedings, 2025, 8 pp."
+230,journal,other venues,https://www.joconline.com.cn/en/article/doi/10.11959/j.issn.1000-436x.2025043/,Journal article
+232,conference,selected venues,https://doi.org/10.1109/sp61157.2025.00102,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review
+233,journal,other venues,https://doi.org/10.1016/j.icte.2025.11.004,Publisher text and XML tables
+234,conference,other venues,https://doi.org/10.1109/iwqos65803.2025.11143462,IEEE/ACM IWQoS 2025 proceedings PDF
+235,conference,selected venues,https://doi.org/10.1145/3719027.3765143,"ACM CCS 2025, pp. 3930–3944. Checked the 19-page author version including Appendix C."
+236,accepted,preprints and reports,https://arxiv.org/abs/2508.02001v3,arXiv 2508.02001v3. NDSS acceptance reported by the authors.
+237,journal,other venues,https://doi.org/10.3390/s26113471,Journal article
+238,conference,other venues,https://doi.org/10.1109/milcom67113.2026.11820272,"IEEE MILCOM 2026 proceedings PDF, 6 pages. Related arXiv 2608.23536v1, 2026-08-24"
+239,conference,other venues,https://doi.org/10.1109/icitcom70739.2026.11714415,Conference paper
+240,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112090,Journal article
+241,journal,other venues,https://doi.org/10.3390/app16073493,Journal article
+242,conference,other venues,https://doi.org/10.1109/iccsc67078.2026.11468378,Conference paper
+243,preprint,preprints and reports,https://arxiv.org/abs/2606.00155v1,arXiv 2606.00155v1
+244,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112062,Journal article
+245,journal,other venues,https://doi.org/10.1109/jiot.2026.3651905,Journal article
+246,journal,other venues,https://doi.org/10.1109/access.2026.3716776,Journal article
+247,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3753610,"IEEE TDSC accepted author version, 2026"
+248,journal,other venues,https://doi.org/10.1109/jiot.2026.3707738,"IEEE Internet of Things Journal accepted author version, 2026"
+249,conference,other venues,https://doi.org/10.1109/peccii70991.2026.11662094,Conference paper
+250,journal,other venues,https://doi.org/10.3390/electronics15091828,Journal article
+251,conference,other venues,https://doi.org/10.1109/icicgr68236.2026.11600393,"IEEE ICICGR 2026 proceedings, 6 pp."
+252,journal,other venues,https://doi.org/10.1007/s44443-026-00773-9,"Springer journal article 38, 367 (2026), 22 pp."
+253,conference,other venues,https://doi.org/10.1109/icassp55912.2026.11464196,"IEEE ICASSP 2026 proceedings PDF, 5 pp."
+254,preprint,preprints and reports,https://arxiv.org/abs/2608.01725v2,arXiv 2608.01725v2 with the earlier transfer experiment in v1.
+255,journal,other venues,https://doi.org/10.3390/electronics15153249,"Electronics PDF, published 2026-07-23"
+256,preprint,preprints and reports,https://arxiv.org/abs/2608.13905v1,arXiv 2608.13905v1
+257,journal,other venues,https://doi.org/10.1109/tnsm.2025.3650038,"IEEE TNSM volume 23, current version 2026-01-13"
+258,conference,other venues,https://doi.org/10.1109/iciccs67901.2026.11503004,IEEE ICICCS 2026 proceedings PDF
+259,journal,other venues,https://doi.org/10.3390/computers15090617,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST"
+260,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3703460,"IEEE TDSC issue PDF, version dated 2026-09-01."
+262,preprint,preprints and reports,https://arxiv.org/abs/2603.11200v1,arXiv 2603.11200v1
+263,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112844,Publisher text and XML tables
+264,journal,selected venues,https://doi.org/10.1109/tifs.2026.3744632,Journal article
+265,conference,other venues,https://doi.org/10.1109/icassp55912.2026.11461226,Conference paper
+266,journal,other venues,https://doi.org/10.1109/access.2026.3710536,Journal article
+267,conference,other venues,https://doi.org/10.1109/icsipc69751.2026.11584182,Conference paper
+268,conference,other venues,https://doi.org/10.1109/icads69450.2026.11545469,Conference paper
+269,journal,selected venues,https://doi.org/10.1109/ton.2026.3737411,Journal article
+270,journal,other venues,https://doi.org/10.1109/tnse.2025.3649259,"IEEE TNSE vol. 13 PDF, current version dated 2026-01-13. The arXiv record is a related edition."
+272,conference,other venues,https://doi.org/10.1109/ccai69603.2026.11642061,Conference paper
+274,journal,other venues,https://doi.org/10.1016/j.asej.2026.104260,Journal article
+275,journal,other venues,https://doi.org/10.3390/s26061918,Journal article
+277,journal,other venues,https://doi.org/10.1109/tnsm.2026.3685756,Journal article
+278,conference,other venues,https://doi.org/10.1109/itnec67763.2026.11750894,Conference paper
+279,conference,other venues,https://doi.org/10.1109/icoco71370.2026.11792734,"IEEE ICOCO 2026 proceedings, 5 pp."
+280,preprint,preprints and reports,https://arxiv.org/abs/2606.17746v4,arXiv 2606.17746v4
+281,conference,other venues,https://doi.org/10.1109/icme66108.2026.11791689,"IEEE ICME 2026 proceedings article, 6 pp."
+282,conference,other venues,https://doi.org/10.1109/eeiss69782.2026.11584598,"IEEE EEISS 2026 proceedings PDF, 6 pp."
+284,conference,other venues,https://doi.org/10.1109/cscwd68734.2026.11581495,"IEEE CSCWD proceedings PDF, May 2026"
+285,preprint,preprints and reports,https://arxiv.org/abs/2601.19315v1,arXiv 2601.19315v1
+286,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3741875,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22"
+287,journal,other venues,https://doi.org/10.15849/ijasca.166,"IJASCA 18(3) issue PDF, November 2026"
+288,journal,other venues,https://doi.org/10.3390/a19050389,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST"
+289,journal,other venues,https://doi.org/10.3390/electronics15102119,"Electronics PDF dated 2026-05-15, 26 pp."
+290,journal,other venues,https://doi.org/10.1016/j.eswa.2025.130502,Publisher text and XML tables
+291,journal,other venues,https://doi.org/10.3390/app162312059,Journal article
+292,conference,other venues,https://doi.org/10.1109/secon68281.2026.11579095,Conference paper
+294,journal,other venues,https://doi.org/10.1109/tnsm.2026.3725912,Journal article
+295,preprint,preprints and reports,https://arxiv.org/abs/2611.29964v1,arXiv 2611.29964v1
+296,journal,other venues,https://doi.org/10.1109/tccn.2026.3695843,Journal article
+297,conference,other venues,https://doi.org/10.1109/icbdml68582.2026.11544268,Conference paper
+298,journal,selected venues,https://doi.org/10.1109/tifs.2026.3757544,Journal article
+299,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3725472,Journal article
+300,journal,other venues,https://doi.org/10.1109/jiot.2026.3740583,Journal article
+301,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3677663,Journal article
+302,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112917,Publisher text and XML tables
+303,journal,selected venues,https://openreview.net/forum?id=cGDwTgnJIR,"arXiv 2402.03646v5, Table 8. Task 7 is from arXiv 2402.03646v4, Table 7."
+304,preprint,preprints and reports,https://arxiv.org/abs/2612.25906v1,"arXiv 2612.25906v1, 2026-12-16 (35 pp.)"
+305,journal,selected venues,https://doi.org/10.1109/tifs.2026.3683528,Journal article
+306,conference,other venues,https://doi.org/10.1109/icnp70509.2026.11782991,"IEEE ICNP 2026 proceedings, 12 pp."
+307,conference,other venues,https://doi.org/10.1145/3779208.3785276,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027."
+308,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3712032,"IEEE TDSC issue PDF, current 2026-09-01"
+309,journal,other venues,https://doi.org/10.1016/j.cose.2025.104785,"Elsevier Computers & Security issue PDF, March 2026"
+310,preprint,preprints and reports,https://arxiv.org/abs/2603.29537v1,"arXiv 2603.29537v1, 2026-03-31 (13 pp.)."
+311,journal,other venues,https://doi.org/10.3390/electronics15051017,"Electronics updated version of record, 2026-03-04, 22 pp."
+312,journal,other venues,https://doi.org/10.1109/jiot.2026.3690042,"IEEE IoT Journal issue PDF, 2026-07-15"
+313,journal,selected venues,https://doi.org/10.1109/ton.2025.3598870,"IEEE volume 34 PDF for 2026, current version 2025-12-30"
+314,journal,other venues,https://doi.org/10.1016/j.rineng.2026.111405,"Elsevier full text plus tables in text form. The publisher XML records the version of record online 2026-06-20, with September cover metadata."
+315,journal,other venues,https://doi.org/10.1186/s44147-026-01118-z,Journal article
+317,preprint,preprints and reports,https://arxiv.org/abs/2310.17025v5,"arXiv 2310.17025v5 for frozen comparisons. The chronological experiment in G314 is from arXiv 2310.17025v1, Table 5. Crossmarkets top-10 accuracy comes from arXiv 2310.17025v4, Table 4."
+318,conference,other venues,https://doi.org/10.1109/icassp55912.2026.11461760,Conference paper
+319,preprint,preprints and reports,https://arxiv.org/abs/2609.37672v1,"arXiv 2609.37672v1, 2026-09-29, 13-page PDF"
+320,journal,selected venues,https://doi.org/10.1109/ton.2026.3734044,"IEEE Transactions on Networking 34 (2026), pp. 7361–7376. Tables IV and VI supply the scores. Also read arXiv 2601.21792v1."
+321,conference,other venues,https://doi.org/10.1109/isi69914.2026.11685837,"IEEE ISI 2026, pp. 42–47. Table II and Section V.D supply the scores. Also read arXiv 2606.01452v2."
+322,journal,other venues,https://doi.org/10.1109/tnsm.2026.3688767,Journal article
+324,conference,other venues,https://doi.org/10.1109/iwqos70441.2026.11661019,Conference paper
+325,journal,other venues,https://doi.org/10.1371/journal.pone.0359792,"PLOS ONE article and S1 file, including Table S1."
+326,conference,other venues,https://doi.org/10.1109/ijcnn69854.2026.11729579,Conference paper
+327,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112169,Journal article
+328,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112307,Journal article
+329,conference,other venues,https://doi.org/10.1145/3799682.3840944,arXiv 2608.15504v1
+330,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112122,Journal article
+332,journal,selected venues,https://doi.org/10.1109/tifs.2026.3657097,Journal article
+333,conference,other venues,https://doi.org/10.1109/icc59461.2026.11587533,Conference paper
+334,preprint,preprints and reports,https://doi.org/10.21203/rs.3.rs-11437739/v1,Preprint
+335,preprint,preprints and reports,https://arxiv.org/abs/2608.21874v1,"arXiv 2608.21874v1, 2026-08-22, 10 pp."
+336,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3720570,Journal article
+337,conference,other venues,https://doi.org/10.1109/cscwd68734.2026.11582672,IEEE CSCWD 2026 proceedings
+338,workshop,other venues,https://doi.org/10.1145/3843199.3857225,"ACM NTC-R 2026 proceedings paper, pp. 13–20."
+339,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112129,Publisher text and XML tables
+340,journal,other venues,https://doi.org/10.1016/j.dcan.2026.05.002,Publisher text and XML tables
+341,journal,other venues,https://doi.org/10.1109/tnsm.2026.3685416,"IEEE TNSM volume 23, current version 2026-05-01"
+342,preprint,preprints and reports,https://arxiv.org/abs/2610.07776v1,"arXiv:2610.07776v1, 2026-10-06"
+343,conference,other venues,https://doi.org/10.1109/icscai68849.2026.11649064,IEEE ICSCAI 2026 proceedings PDF
+344,journal,other venues,https://jowua.com/article/2026.I4.244/232289/,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026."
+345,journal,other venues,https://doi.org/10.58346/jowua.2026.i4.307,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026."
+346,journal,other venues,https://doi.org/10.1016/j.jisa.2026.104433,Publisher text and XML tables
+347,journal,other venues,https://doi.org/10.1186/s13677-026-00847-z,Journal article
+349,journal,other venues,https://doi.org/10.47852/bonviewjcce62027931,Journal article
+350,poster,other venues,https://arxiv.org/abs/2612.25874v1,arXiv 2612.25874v1. Poster in the CSNT 2026 proceedings.
+351,conference,other venues,https://doi.org/10.1109/icosics70095.2026.11746766,Conference paper
+352,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112583,Publisher text and XML tables
+353,journal,other venues,https://doi.org/10.66849/jiads.v1i02.41,Journal article
+354,journal,other venues,https://doi.org/10.1038/s41598-026-60066-z,Journal article
+355,journal,other venues,https://doi.org/10.1109/jiot.2026.3676925,Journal article
+356,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112542,Publisher text and XML tables
+357,preprint,preprints and reports,https://arxiv.org/abs/2611.07550v1,"arXiv:2611.07550v1 dated 2026-11-05, 15 pp."
+358,journal,other venues,https://www.ejournal.org.cn/zh/article/doi/10.12263/DZXB.20250576/,Journal article
+360,conference,selected venues,https://doi.org/10.1145/3830454.3846533,arXiv 2608.30745v2
+361,conference,other venues,https://doi.org/10.1109/icccn69946.2026.11662891,Conference paper
+362,preprint,preprints and reports,https://arxiv.org/abs/2606.17109,Unstamped manuscript associated with arXiv 2606.17109
+363,journal,selected venues,https://doi.org/10.1109/ton.2025.3643832,Journal article
+364,conference,other venues,https://doi.org/10.1109/comsnets67989.2026.11418160,Conference paper
+365,journal,other venues,https://doi.org/10.3390/s26216861,"Sensors 26(21), 6861. PDF version of record 2026-10-30."
+366,preprint,preprints and reports,https://arxiv.org/abs/2606.29909v2,arXiv 2606.29909v2
+367,conference,other venues,https://doi.org/10.1109/ijcnn69854.2026.11729768,"IEEE IJCNN 2026 proceedings article, 6 pp."
+368,journal,other venues,https://www.ejournal.org.cn/en/article/doi/10.12263/DZXB.20251026/,Acta Electronica Sinica and arXiv 2601.00357v2. The latter alone supplies the seventh ablation and the temporal comparison.
+369,conference,other venues,https://doi.org/10.1109/noms69089.2026.11668394,"IEEE NOMS 2026 proceedings PDF, 8 pp."
+370,preprint,preprints and reports,https://arxiv.org/abs/2611.07452v1,arXiv 2611.07452v1
+371,conference,other venues,https://doi.org/10.1109/case69030.2026.11704189,"IEEE CASE proceedings PDF, August 2026"
+372,journal,other venues,https://doi.org/10.1109/tnsm.2025.3642984,Journal article
+373,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112477,"Elsevier full text, Computer Networks 286, 112477 (August 2026), checked against publisher XML and extracted tables"
+374,journal,other venues,https://doi.org/10.1016/j.comnet.2026.113017,"Computer Networks 293, 113017, publisher XML for Tables 4–5 (C486–C489) and 8 (G536–G539). The coverage check also cites arXiv 2611.12442v1, p. 13."
+375,journal,selected venues,https://doi.org/10.1109/ton.2026.3674624,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01"
+376,preprint,preprints and reports,https://arxiv.org/abs/2603.10051v3,arXiv 2603.10051v3
+377,journal,other venues,https://doi.org/10.1016/j.aej.2025.12.065,"Elsevier issue PDF, Alexandria Engineering Journal 136 (2026)"
+378,conference,other venues,https://doi.org/10.1109/i3ctcon68242.2026.11507925,"IEEE I3CTCON 2026 proceedings PDF, pp. 1–6."
+379,journal,other venues,https://doi.org/10.1016/j.jnca.2026.104602,Publisher text and XML tables
+380,journal,other venues,https://doi.org/10.1016/j.future.2026.108897,Publisher text and XML tables
+397,conference,other venues,https://arxiv.org/abs/2004.14477v1,arXiv 2004.14477v1
+398,journal,selected venues,https://doi.org/10.1109/tifs.2023.3300521,IEEE TIFS 2023 and arXiv 2307.09002v1.
+399,journal,other venues,https://doi.org/10.1155/2022/1746373,Journal article
+400,conference,other venues,https://doi.org/10.1088/1742-6596/2504/1/012061,"ICCBDAI-2022 proceedings, Journal of Physics: Conference Series 2504 (2023), 012061"
+401,journal,other venues,https://doi.org/10.3390/s24103078,Journal article
+402,journal,other venues,https://doi.org/10.3390/math12111624,Journal article
+403,journal,other venues,https://doi.org/10.14569/ijacsa.2024.01504110,Journal article
+404,conference,selected venues,https://proceedings.neurips.cc/paper_files/paper/2024/hash/f1a92c4df8cd7dc1cab2613fb999d5e7-Abstract-Conference.html,Conference paper
+405,journal,other venues,https://doi.org/10.24507/ijicic.21.02.359,"IJICIC April 2025 issue, 21(2)"
+406,journal,other venues,https://doi.org/10.3390/computers15110847,Journal article
+407,conference,selected venues,https://doi.org/10.1145/3774904.3792288,Conference paper
+408,conference,selected venues,https://doi.org/10.1145/3517745.3561436,Conference paper
+409,conference,other venues,https://doi.org/10.1109/icc45041.2023.10279335,"ICC proceedings, Tables VI and VII. Also read arXiv 2310.17127v1."
+410,journal,other venues,https://doi.org/10.7717/peerj-cs.3126,Journal article
+411,journal,other venues,https://doi.org/10.1109/ojcoms.2026.3724237,"IEEE OJCOMS vol. 7, current version 2026-08-27"
+420,conference,other venues,https://doi.org/10.1007/978-3-030-58951-6_5,arXiv 2003.02575v1
+421,conference,other venues,https://doi.org/10.1109/mascots56607.2022.00012,"IEEE MASCOTS 2022 proceedings, Table III, for G350–G353. The coverage check also cites Table III of arXiv 2206.10472v1."
+422,journal,other venues,https://doi.org/10.1109/tnsm.2023.3329442,"IEEE accepted author version with © 2023, 13 pp., before final editing."
+424,conference,selected venues,https://doi.org/10.1109/infocom59046.2026.11571637,"INFOCOM 2026 proceedings, Table III. Also read arXiv 2512.17667v1."
+426,conference,other venues,https://doi.org/10.1007/978-3-030-93420-0_22,"Springer CIARP 2021 chapter, LNCS 12702, pp. 227–236"
+427,journal,other venues,https://doi.org/10.1007/s11704-025-41273-9,"Springer and Higher Education Press issue PDF, April 2026"
+428,journal,other venues,https://doi.org/10.58346/jowua.2026.i3.184,"JoWUA 17(3), September 2026, pp. 3168–3186"
+429,journal,other venues,https://doi.org/10.3390/s26196326,"Sensors issue PDF, modified 2026-10-13 at 09:41 CEST (PDF ModDate)"
+430,journal,other venues,https://doi.org/10.65204/djes.v3i3.845,"DJES August 2026 issue PDF, 3(3), 246-259"
+431,journal,other venues,https://doi.org/10.31854/1813-324x-2026-12-2-74-91,"Bilingual journal issue PDF, 2026, vol. 12 no. 2, pp. 74–91."
+432,conference,other venues,https://doi.org/10.1109/telfor67910.2025.11314363,"IEEE TELFOR 2025, Table I. Also read arXiv 2604.09849v1."
+433,poster,other venues,https://doi.org/10.65286/icic.v21i4.91803,Poster paper
+434,journal,other venues,https://doi.org/10.3390/fi14100289,Journal article
+435,conference,selected venues,https://doi.org/10.1145/3842721.3849666,Conference paper
+437,conference,selected venues,https://proceedings.neurips.cc/paper_files/paper/2025/hash/ba1d33849b963efc6b5d3082ad68f480-Abstract-Conference.html,Conference paper
+438,journal,other venues,https://doi.org/10.1109/tccn.2025.3585170,"IEEE TCCN 12 (2026), pp. 2424–2438, Table VIII. Also read arXiv 2503.04174v2."
+439,workshop,other venues,https://doi.org/10.1145/3733812.3765535,ACM CCSW 2025 workshop proceedings
+440,preprint,preprints and reports,https://arxiv.org/abs/2605.05887v1,"arXiv 2605.05887v1, 2026-05-07 (14 pp.)."
+441,journal,other venues,https://doi.org/10.32604/cmes.2026.084041,Journal article
+442,journal,other venues,https://doi.org/10.21917/ijct.2026.0569,Journal article
+443,conference,other venues,https://doi.org/10.1145/3799682.3840933,Conference paper
+445,workshop,other venues,https://doi.org/10.1145/3806008.3811704,"ACM SaT-CPS 2026 proceedings PDF, 10 pp. No arXiv stamp."
+446,journal,other venues,https://zenodo.org/records/20253558,"Journal, vol. 104(9), 15 May 2026. Version deposit on Zenodo."
+447,journal,other venues,https://doi.org/10.3389/fmars.2026.1759694,Journal article
+449,workshop,other venues,https://doi.org/10.1109/eurospw61312.2024.00037,"arXiv 2405.10545v2, 2025-02-10. IEEE 2024 proceedings PDF checked separately."
+450,workshop,other venues,https://doi.org/10.1007/978-981-97-7737-2_15,"Author version on arXiv 2501.16964v1, 2025-01-28, 18 pp."
+451,conference,selected venues,https://doi.org/10.1145/3711896.3737272,arXiv 2410.15322v4
+452,preprint,preprints and reports,https://arxiv.org/abs/2603.13647v1,"arXiv:2603.13647v1, 2026-03-13"
+453,preprint,preprints and reports,https://arxiv.org/abs/2606.04733v1,"arXiv 2606.04733v1, 2026-06-03, 12 pages"
+454,journal,other venues,https://doi.org/10.3390/electronics15245859,Journal article
+456,journal,other venues,https://doi.org/10.38124/ijisrt/26may248,Journal article
+458,journal,other venues,https://doi.org/10.3390/math13060973,"Mathematics 13(6), 973. Updated version of record 2025-03-17."
+459,journal,other venues,https://doi.org/10.3390/info16040314,"MDPI journal article 314, 2025-04-16 (15 pp.)."
+460,journal,other venues,https://doi.org/10.3390/fi17050208,"MDPI Future Internet PDF, version of record 2025-05-05, 20 pp."
+462,workshop,other venues,https://doi.org/10.1145/3722041.3723098,ACM EuroSec 2025 proceedings PDF with Chalmers repository cover
+464,conference,other venues,https://doi.org/10.1007/978-3-662-72243-5_25,"HAL hal-05219367v1, submitted 2025-08-22, cover plus 18 manuscript pages"
+465,conference,other venues,https://doi.org/10.5220/0012759100003767,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF"
+466,conference,selected venues,https://doi.org/10.1145/3646547.3688422,"arXiv:2411.07345v1 dated 2024-11-11, 15 pp., with ACM IMC citation block."
+468,journal,other venues,https://doi.org/10.3390/electronics12204253,"MDPI updated version of record, PDF modified 2023-10-16 08:22 CEST"
+469,journal,other venues,https://doi.org/10.3390/electronics11050679,"Electronics PDF dated 2022-02-23, 13 pp."
+470,conference,selected venues,https://doi.org/10.14722/ndss.2026.230916,"NDSS 2026 proceedings for the DOI and G689–G696 (Table VI). The coverage check also cites arXiv 2510.14906v1, pp. 17–18."
+472,journal,other venues,https://doi.org/10.3389/frai.2026.1865639,Journal article
+473,report,preprints and reports,https://zenodo.org/records/20195910,"Zenodo report, record 20195910."
+474,preprint,preprints and reports,https://arxiv.org/abs/2601.05988v1,arXiv 2601.05988v1
+475,conference,other venues,https://doi.org/10.1088/1742-6596/3328/1/012025,"P3E-2026 proceedings, Journal of Physics: Conference Series 3328 (2026), 012025"
+478,journal,selected venues,https://doi.org/10.1145/3786289,arXiv 2503.22663v3
+479,preprint,preprints and reports,https://arxiv.org/abs/2604.04271v1,arXiv 2604.04271v1
+480,preprint,preprints and reports,https://arxiv.org/abs/2509.03744,Unstamped manuscript associated with arXiv 2509.03744
+481,preprint,preprints and reports,https://arxiv.org/abs/2507.10808v4,arXiv 2507.10808v4
+482,workshop,other venues,https://doi.org/10.1145/3748496.3748992,ACM NGNO 2025 workshop proceedings
+484,journal,other venues,https://doi.org/10.12732/ijam.v38i4s.1530,Journal article
+485,conference,other venues,https://doi.org/10.1007/978-3-032-10486-1_19,arXiv 2509.24446v1
+486,journal,other venues,https://doi.org/10.52783/jisem.v10i9s.1244,Journal article
+488,conference,other venues,https://doi.org/10.1145/3658549.3658552,Conference paper
+489,conference,other venues,https://doi.org/10.1145/3632410.3632470,"ACM CODS-COMAD 2024 proceedings, pp. 359–367. The printed title is Domain2Vec: Identifying User Interest using Domain Embeddings."
+490,conference,other venues,https://doi.org/10.1145/3555776.3577663,Conference paper
+491,workshop,other venues,https://doi.org/10.1145/3563766.3564108,ACM HotNets 2022 workshop proceedings
+492,preprint,preprints and reports,https://arxiv.org/abs/2606.11553v1,arXiv 2606.11553v1
+493,journal,other venues,https://doi.org/10.1145/3857944,arXiv 2605.01616v3
+494,preprint,preprints and reports,https://zenodo.org/records/18231967,"Zenodo preprint, record 18231967."
+495,preprint,preprints and reports,https://doi.org/10.21203/rs.3.rs-10802265/v1,Preprint
+496,journal,other venues,https://doi.org/10.12720/jcm.21.3.468-480,"Journal of Communications, Table II, with Research Square preprint v1."
+497,journal,other venues,https://cjournal.hep.com.cn/1671-0673/CN/1160183222425542763,"Journal issue 26(3), June 2025, pp. 352–358."
+499,conference,other venues,https://doi.org/10.1007/978-3-031-70819-0_7,arXiv 2406.02636v1
+501,conference,other venues,https://doi.org/10.1145/3673277.3673315,Conference paper
+502,preprint,preprints and reports,https://arxiv.org/abs/2404.00056v1,arXiv 2404.00056v1
+503,conference,other venues,https://doi.org/10.4230/oasics.nines.2026.24,arXiv 2410.06112v2
+504,conference,other venues,https://doi.org/10.1145/3656766.3656843,"ACM ICBAR 2023 proceedings, 2023 imprint, online 2024-06-01"
+506,journal,other venues,https://doi.org/10.1109/tii.2025.3534443,arXiv 2202.12997v1
+510,preprint,preprints and reports,https://arxiv.org/abs/2610.17584v3,arXiv 2610.17584v3
+511,journal,other venues,https://doi.org/10.1109/jstsp.2026.3749769,arXiv 2507.05938v2. Publication details from the journal.
+512,journal,other venues,https://doi.org/10.48084/etasr.12242,"ETASR 15(5), 2025, pp. 26783–26791."
+513,journal,other venues,https://doi.org/10.3390/jcp5030047,"MDPI J. Cybersecur. Priv. PDF, version of record 2025-07-17, 24 pp."
+514,journal,other venues,https://doi.org/10.11591/eei.v14i2.8834,"Bulletin of Electrical Engineering and Informatics issue PDF, April 2025"
+517,conference,selected venues,https://www.usenix.org/conference/nsdi26/presentation/he,NSDI 2026 proceedings and arXiv 2506.23964.
+518,journal,other venues,https://doi.org/10.1016/j.engappai.2025.110546,arXiv 2404.10800v3. Publication details from the journal.
+519,preprint,preprints and reports,https://arxiv.org/abs/2411.07089v1,"arXiv v1, 2024-11-11, 5 pp."
+520,conference,other venues,https://doi.org/10.1109/globecom52923.2024.10901770,arXiv 2501.01664v1
+521,conference,other venues,https://doi.org/10.1109/dcoss-iot61029.2024.00026,arXiv 2408.14045v1
+522,conference,other venues,https://doi.org/10.1109/pimrc59610.2024.10817182,"arXiv 2405.08843v1, 2024-05-14. IEEE PIMRC 2024 proceedings PDF checked separately."
+523,journal,other venues,https://doi.org/10.1002/nem.2222,"Peng, He and Wang, arXiv 2107.03933v1. The journal issue lists Jin and five coauthors."
+524,conference,other venues,https://doi.org/10.1145/3564625.3567992,"ACM ACSAC 2022 proceedings, pp. 785–798"
+525,preprint,preprints and reports,https://arxiv.org/abs/2603.20181v1,"arXiv:2603.20181v1, 2026-03-20"
+527,journal,other venues,https://doi.org/10.1109/access.2026.3656522,"IEEE Access vol. 14 PDF, current version 2026-01-30"
+528,preprint,preprints and reports,https://arxiv.org/abs/2609.03505v1,arXiv 2609.03505v1
+529,preprint,preprints and reports,https://arxiv.org/abs/2510.22397v2,"arXiv 2510.22397v2, 2026-06-10, 21 pages"
+530,preprint,preprints and reports,https://arxiv.org/abs/2506.08918v1,"arXiv:2506.08918v1 dated 2025-06-10, 20 pp."
+532,conference,other venues,https://doi.org/10.1145/3674213.3674217,Conference paper
+535,conference,other venues,https://doi.org/10.1145/3545948.3545983,"ACM RAID 2022 proceedings PDF, 495-509"
+536,journal,other venues,https://doi.org/10.3390/s22155883,Sensors article dated 6 August 2022.
+537,conference,other venues,https://doi.org/10.1109/iscc50000.2020.9219664,"IEEE ISCC 2020, Tables III and IV. Also read arXiv 2009.09959v1."
+539,conference,selected venues,https://www.usenix.org/conference/usenixsecurity26/presentation/qu,USENIX Security 2026 proceedings. Checked the author version.
+541,preprint,preprints and reports,https://arxiv.org/abs/2609.26860v1,arXiv 2609.26860v1
+542,preprint,preprints and reports,https://arxiv.org/abs/2603.29520v1,arXiv 2603.29520v1
+545,preprint,preprints and reports,https://doi.org/10.21203/rs.3.rs-8272325/v1,Preprint
+546,conference,other venues,https://doi.org/10.1109/noms59830.2024.10575713,arXiv 2407.03019v1
+547,journal,other venues,https://doi.org/10.1109/access.2021.3139835,Journal article
+548,journal,other venues,https://doi.org/10.1016/j.array.2021.100081,LLNL-JRNL-819535 manuscript.
+549,journal,other venues,https://doi.org/10.1109/access.2020.3013849,Journal article
+550,journal,other venues,https://doi.org/10.3390/app9204473,Journal article
+551,preprint,preprints and reports,https://arxiv.org/abs/2609.29330v1,arXiv 2609.29330v1
+552,preprint,preprints and reports,https://arxiv.org/abs/2605.17575v1,arXiv 2605.17575v1
+554,journal,other venues,https://doi.org/10.46481/jnsps.2025.2689,Journal article
+557,journal,other venues,https://doi.org/10.1109/access.2025.3561521,IEEE Access 2025 and arXiv 2404.15068v1.
+558,preprint,preprints and reports,https://arxiv.org/abs/2409.01265,Unstamped manuscript associated with arXiv 2409.01265
+559,journal,other venues,https://doi.org/10.3390/electronics11223793,Journal article
+560,journal,other venues,https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002618311,"JKIISC vol. 30 no. 4, August 2020, Korean PDF with bilingual front matter"
+561,journal,other venues,https://doi.org/10.1108/ijicc-06-2026-0590,Journal article
+564,journal,other venues,https://doi.org/10.23919/icn.2025.0005,Journal article
+565,thesis,preprints and reports,https://doi.org/10.70675/60df5ddazbff3z4f32zb20fzd66e32097226,HAL tel-05052059v1
+566,journal,other venues,https://doi.org/10.1109/access.2024.3518483,arXiv 2310.14456v2
+567,conference,selected venues,https://doi.org/10.1145/3485983.3494859,Conference paper
+569,journal,other venues,https://doi.org/10.2197/ipsjjip.27.711,Journal article
+570,journal,other venues,https://www.jics.or.kr/digital-library/23156,"JICS bilingual issue PDF, December 2019"
+571,conference,other venues,https://doi.org/10.1145/3171592.3171594,"ACM ICNCC 2017 proceedings, 2017-12-08"
+572,workshop,other venues,https://doi.org/10.1145/3098593.3098596,arXiv 1705.03881v1
+575,conference,other venues,https://doi.org/10.1109/icc52391.2025.11161334,arXiv 2501.15365v1
+577,journal,selected venues,https://doi.org/10.1109/tnet.2024.3398778,IEEE/ACM Transactions on Networking article and arXiv 2404.12738v1.
+578,conference,other venues,https://doi.org/10.1007/978-3-030-86514-6_4,"arXiv 2106.12328v1, Table 5. Compared with the ECML PKDD conference preprint."
+579,journal,other venues,https://doi.org/10.1016/j.cose.2018.12.012,"Computers & Security 82 (2019), publisher XML, Tables 3, 5–6 and Figs. 5–7. The coverage check also uses arXiv 1810.07795v1, Tables 2–4 and Figs. 7–8."
+580,conference,other venues,https://doi.org/10.1145/3838938.3838956,"ACM SDDT 2026 proceedings PDF, 6 pp."
+581,journal,other venues,https://doi.org/10.3390/jcp6010026,"MDPI version-of-record PDF, 2026-02-05"
+583,journal,other venues,https://doi.org/10.70917/ijcisim-2026-2145,"IJCISIM 18(2), 2026, pp. 11–25"
+584,conference,other venues,https://doi.org/10.1088/1742-6596/3334/1/012087,"IOP conference series PDF, 3334 (2026), 012087"
+586,journal,other venues,https://doi.org/10.52783/jisem.v10i26s.4260,"JISEM research article PDF, 10(26s), 2025, 8 pages"
+587,journal,other venues,https://doi.org/10.14569/ijacsa.2025.0161014,"IJACSA 16(10) issue PDF, 2025, pp. 140–150."
+589,journal,other venues,https://doi.org/10.1016/j.comcom.2025.108280,Publisher text and XML tables
+590,journal,other venues,https://doi.org/10.26555/ijain.v9i1.942,Journal article
+591,journal,other venues,https://doi.org/10.3390/electronics12183911,Journal article
+593,preprint,preprints and reports,https://arxiv.org/abs/2108.01763v1,arXiv 2108.01763v1
+594,journal,other venues,https://doi.org/10.17654/ms128020141,"FJMS 128(2), 2021, Tables XVI and XXI. The same results occur in the thesis, HAL tel-03277329v1."
+595,preprint,preprints and reports,https://arxiv.org/abs/2105.14149v1,arXiv 2105.14149v1
+596,conference,other venues,https://doi.org/10.1145/3433210.3453101,"arXiv 2106.00541v1, 2021-06-01 (12 pp.), author copy with acceptance notice"
+597,conference,other venues,https://doi.org/10.1145/3443467.3443804,Conference paper
+598,conference,other venues,https://doi.org/10.1145/3361758.3361762,Conference paper
+599,conference,other venues,https://doi.org/10.1007/978-3-030-81242-3_1,HAL hal-03677032v1
+600,chapter,other venues,https://doi.org/10.1007/978-3-030-45778-5_8,HAL hal-03266453v1
+601,conference,other venues,https://doi.org/10.1145/3368926.3369715,Conference paper
+604,preprint,preprints and reports,https://arxiv.org/abs/2612.19092v2,arXiv 2612.19092v2
+607,preprint,preprints and reports,https://arxiv.org/abs/2104.10742v1,"arXiv 2104.10742v1, 2021-04-21 (6 pp.)."
+608,journal,other venues,https://doi.org/10.55248/gengpi.6.0625.2338,Journal article
+609,journal,other venues,https://doi.org/10.3390/s24134152,Journal article
+610,conference,other venues,https://doi.org/10.1109/csci58124.2022.00196,Author manuscript
+611,journal,other venues,https://www.injoit.org/index.php/j1/article/view/2596,"Journal issue PDF, vol. 14, no. 10 (2026), pp. 27–41, obtained via CyberLeninka"
+612,journal,other venues,https://doi.org/10.1186/s13677-026-00966-7,Journal article
+613,journal,other venues,https://doi.org/10.22266/ijies2026.0930.54,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124"
+614,journal,other venues,https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.TXXB260305/,"Journal on Communications issue PDF, November 2026"
+616,journal,other venues,https://doi.org/10.32604/cmc.2026.080874,Journal article
+617,journal,other venues,https://www.jas.shu.edu.cn/EN/10.3969/j.issn.0255-8297.2025.03.006,"Chinese issue PDF, May 2025, 43(3), 437-450"
+618,journal,other venues,https://www.cjnis.com.cn/cn/article/doi/10.11959/j.issn.2096-109x.2025070,"Chinese Journal of Network and Information Security issue PDF, Dec 2025, 11(6), pp. 131–143."
+619,conference,other venues,https://doi.org/10.32473/flairs.38.1.138952,"FSProtoTransfer proceedings copy, © 2025, 8 pp."
+621,journal,other venues,https://doi.org/10.32604/cmc.2024.047918,"Tech Science Press CMC issue PDF, published 2024-03-26"
+622,journal,selected venues,https://doi.org/10.1145/3588771,"ACM TOPS article 35, June 2023 PDF, 36 pp."
+623,journal,other venues,https://onlinelibrary.wiley.com/doi/abs/10.1155/2022/9509417,"Hindawi research article, Security and Communication Networks, 2022, 9 pp."
+624,conference,other venues,https://koreascience.or.kr/article/CFKO202233649207314.pdf,Conference paper
+625,poster,other venues,https://doi.org/10.65286/icic.v22i2.34322,"ICIC 2026 paper, 12-page poster proceedings copy"
+626,journal,other venues,https://doi.org/10.1109/access.2026.3738895,"IEEE Access volume 14 PDF, current version 2026-10-07"
+629,conference,other venues,https://doi.org/10.1109/csnet59123.2023.10339697,HAL hal-04186579v1 and the corresponding thesis experiment in Section 3.3 only.
+632,journal,other venues,https://doi.org/10.1038/s41598-026-47389-7,"Scientific Reports article PDF, 26 pp., published online 2026-04-20."
+633,journal,other venues,https://doi.org/10.1038/s41598-026-51074-0,Journal article
+636,journal,other venues,https://doi.org/10.1155/2024/8725832,Journal article
+637,conference,other venues,https://doi.org/10.14428/esann/2024.es2024-19,"ESANN 2024 proceedings PDF, pp. 387–392"
+639,thesis,preprints and reports,https://doi.org/10.34726/hss.2022.91662,Thesis
+648,journal,other venues,https://doi.org/10.1109/access.2024.3445533,Journal article
+649,conference,selected venues,https://doi.org/10.1145/3637528.3671730,Conference paper
+651,conference,other venues,https://doi.org/10.1007/978-3-030-50423-6_12,Conference paper
+652,conference,other venues,https://doi.org/10.1109/iccnc.2019.8685364,Author manuscript
+653,journal,other venues,https://doi.org/10.1145/3828665,Journal article
+654,journal,other venues,https://doi.org/10.3390/electronics15215013,Journal article
+655,journal,other venues,https://doi.org/10.1109/access.2020.3025210,Journal article
+656,journal,other venues,https://doi.org/10.1155/2018/4943509,Journal article
+657,journal,other venues,https://doi.org/10.1038/s41598-026-66185-x,Journal article
+658,journal,other venues,https://doi.org/10.1109/access.2022.3167814,Journal article
+660,journal,other venues,https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2021181/,Journal article
+661,conference,other venues,https://www.usenix.org/conference/raid2020/presentation/bowman,Conference paper
+663,journal,other venues,https://doi.org/10.1016/j.cose.2018.07.003,"Undated 16-page manuscript from the University of Alcalá repository, handle 10017/61075"
+664,journal,other venues,https://www.joconline.com.cn/zh/article/doi/10.11959/j.issn.1000-436x.2016064/,Journal article
+665,journal,other venues,https://doi.org/10.1109/access.2022.3199372,"IEEE Access research article, vol. 10 (2022), pp. 86181–86190."
+666,conference,other venues,https://doi.org/10.1145/3340531.3416022,"ACM CIKM 2020 Applied Research Track PDF, 8 pp."
+667,journal,selected venues,https://doi.org/10.1109/jsac.2019.2904363,"IEEE JSAC issue PDF, current version 2019-05-15"
+668,report,preprints and reports,https://www.usenix.org/conference/scainet19/presentation/arora,USENIX slides and the five-page author paper on Dns2Vec.
+669,journal,other venues,https://doi.org/10.1109/access.2026.3720760,"IEEE Access volume 14, current version 2026-08-12"
+670,journal,other venues,https://doi.org/10.30919/es2417,"Engineered Science vol. 42 PDF, 2026, article 2417"
+671,journal,other venues,https://www.telecomsci.com/zh/article/doi/10.11959/j.issn.1000-0801.2025002/,Journal article
+672,journal,selected venues,https://doi.org/10.1145/3676870,"ACM journal PDF, volume 2, issue CoNEXT3, September 2024"
+673,journal,other venues,https://www.ecice06.com/EN/10.19678/j.issn.1000-3428.0064386,Journal article
+676,workshop,other venues,https://doi.org/10.1109/spw.2018.00017,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62."
+678,journal,other venues,https://doi.org/10.70917/ijcisim-2026-2237,Journal article
+681,journal,other venues,https://doi.org/10.1109/ojcoms.2025.3638985,Journal article
+682,journal,other venues,https://doi.org/10.1109/access.2024.3451726,Journal article
+683,journal,other venues,https://doi.org/10.1038/s41598-024-77554-9,Journal article
+685,conference,selected venues,https://doi.org/10.1145/3576915.3623123,"CCS 2023 proceedings, Table 7. Also read arXiv 2309.03660v1."
+686,conference,selected venues,https://www.usenix.org/conference/nsdi25/presentation/wang-xizheng-resolving,Conference paper
+687,journal,selected venues,https://doi.org/10.1109/tifs.2026.3655514,Journal article
+688,journal,other venues,https://doi.org/10.1109/tnsm.2025.3563089,Journal article
+689,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3723526,Journal article
+690,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3763747,"IEEE TDSC accepted author version, 2026"
+691,conference,other venues,https://doi.org/10.1109/icnp70509.2026.11782955,Conference paper
+692,preprint,preprints and reports,https://arxiv.org/abs/2602.08331v2,arXiv 2602.08331v2
+693,poster,other venues,https://doi.org/10.1145/3658644.3691401,Poster paper
+694,journal,other venues,https://doi.org/10.1109/jiot.2026.3652996,Journal article
+695,journal,other venues,https://doi.org/10.1109/tsc.2024.3517331,Journal article
+696,journal,other venues,https://doi.org/10.1016/j.ins.2023.119835,Journal article
+697,conference,other venues,https://doi.org/10.1109/iemcon67450.2025.11381151,Conference paper
+698,journal,other venues,https://doi.org/10.3390/sym18050855,Journal article
+699,journal,selected venues,https://doi.org/10.1109/ton.2025.3625606,Journal article
+700,journal,other venues,https://doi.org/10.1016/j.knosys.2023.110966,Publisher text and XML tables
+701,conference,other venues,https://doi.org/10.1109/cisat66811.2025.11181896,Conference paper
+702,journal,other venues,https://www.jos.org.cn/html/2024/10/6964.htm,Journal article
+703,journal,other venues,https://gthjjs.spacejournal.cn/en/article/pdf/preview/10.12347/j.ycyk.20231130001.pdf,Journal article
+704,journal,other venues,https://www.ejournal.org.cn/cn/article/doi/10.12263/DZXB.20250731,Journal article
+705,journal,other venues,https://www.ecice06.com/CN/10.19678/j.issn.1000-3428.0069150,Journal article
+706,conference,other venues,https://doi.org/10.1109/eeps68057.2025.11351537,Conference paper
+707,conference,other venues,https://doi.org/10.1109/iscc50000.2020.9219544,Conference paper
+708,journal,other venues,https://doi.org/10.1109/mcom.001.2500414,Journal article
+709,journal,other venues,https://doi.org/10.1109/tnsm.2026.3748922,Journal article
+710,journal,other venues,https://doi.org/10.56553/popets-2026-0085,Journal article
+711,conference,other venues,https://doi.org/10.1109/iwqos70441.2026.11661209,"IWQoS 2026, Table III for scores. The longer arXiv 2601.10180v1 also describes the partition."
+712,journal,other venues,https://doi.org/10.1145/3857375,Journal article
+713,journal,selected venues,https://doi.org/10.1109/tifs.2025.3541890,Journal article
+714,conference,selected venues,https://doi.org/10.1109/infocom59046.2026.11571176,Conference paper
+715,conference,selected venues,https://doi.org/10.1145/3830454.3846642,"ACM CCS 2026, Table 2 for C521–C524 and G621–G624, Table 3 for G625–G626. The coverage check also cites arXiv 2609.07156v1, Appendix C."
+716,conference,selected venues,https://doi.org/10.1145/3830454.3846576,Conference paper
+717,preprint,preprints and reports,https://arxiv.org/abs/2611.03319v1,arXiv 2611.03319v1
+718,journal,other venues,https://doi.org/10.3390/jcp6060228,Journal article
+719,preprint,preprints and reports,https://arxiv.org/abs/2612.00810v1,arXiv 2612.00810v1
+720,journal,other venues,https://doi.org/10.1109/access.2026.3731628,Journal article
+721,conference,other venues,https://doi.org/10.23919/tma58422.2023.10198965,arXiv 2305.12432v2
+722,conference,selected venues,https://doi.org/10.1145/3658644.3670272,arXiv 2407.00918v1
+723,journal,other venues,https://doi.org/10.1109/tnsm.2026.3714549,arXiv 2503.16847v1
+724,preprint,preprints and reports,https://arxiv.org/abs/2610.07386v1,arXiv 2610.07386v1
+725,journal,selected venues,https://doi.org/10.1145/3769682,"ACM TOPS article 5, Table 7. Also read arXiv 2503.20798v1."
+726,conference,selected venues,https://doi.org/10.14722/ndss.2026.230059,Conference paper
+727,journal,other venues,https://doi.org/10.1016/j.neunet.2026.109398,Journal article
+728,conference,other venues,https://doi.org/10.1109/iwqos70441.2026.11661113,Conference paper
+729,journal,selected venues,https://doi.org/10.1109/tdsc.2026.3765236,Author manuscript
+730,journal,other venues,https://doi.org/10.1016/j.csi.2026.104156,Journal article
+731,conference,other venues,https://doi.org/10.1109/aetcse69203.2026.11504401,Conference paper
+732,workshop,other venues,https://doi.org/10.1109/wimob70978.2026.11778032,Workshop paper
+733,journal,other venues,https://doi.org/10.1007/s44196-026-01509-3,Journal article
+734,conference,other venues,https://doi.org/10.1109/compsac65507.2025.00042,Conference paper
+735,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00213,Conference paper
+736,journal,selected venues,https://doi.org/10.1109/tifs.2025.3581092,Journal article
+737,workshop,other venues,https://doi.org/10.1109/eurospw61312.2024.00035,Workshop paper
+738,conference,other venues,https://doi.org/10.1007/978-3-032-31995-1_18,Conference paper
+739,conference,other venues,https://doi.org/10.1007/978-981-92-6843-6_29,Conference paper
+740,conference,other venues,https://doi.org/10.1109/icimia69818.2026.11744753,Conference paper
+741,journal,other venues,https://doi.org/10.12263/dzxb.20260269,Journal article
+742,conference,other venues,https://doi.org/10.1007/978-981-95-3477-7_15,Conference paper
+743,preprint,preprints and reports,https://doi.org/10.36227/techrxiv.176799838.84112051/v1,TechRxiv v1
+744,conference,other venues,https://doi.org/10.1109/noms69089.2026.11668415,Conference paper
+745,conference,other venues,https://doi.org/10.1007/978-981-92-3423-3_21,Conference paper
+746,conference,other venues,https://doi.org/10.1007/978-981-92-6857-3_6,Conference paper
+747,conference,other venues,https://doi.org/10.1109/icfact66887.2026.11518255,Conference paper
+748,conference,other venues,https://doi.org/10.1007/978-981-92-3018-1_9,Conference paper
+749,conference,other venues,https://doi.org/10.1109/icassp55912.2026.11461917,Conference paper
+750,conference,other venues,https://doi.org/10.1109/ickecs70176.2026.11527808,Conference paper
+751,journal,other venues,https://doi.org/10.1109/tnsm.2026.3738728,Journal article
+752,conference,other venues,https://doi.org/10.1109/icc59461.2026.11587028,Conference paper
+753,conference,other venues,https://doi.org/10.1007/978-3-032-23450-6_21,Conference paper
+754,journal,other venues,https://doi.org/10.1109/tii.2026.3724150,"IEEE early access, issue not assigned"
+755,conference,other venues,https://doi.org/10.1109/icassp55912.2026.11462515,Conference paper
+756,conference,other venues,https://doi.org/10.1007/978-981-92-6857-3_21,Conference paper
+757,journal,other venues,https://doi.org/10.1109/jiot.2026.3710049,Journal article
+758,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112646,Journal article
+759,conference,other venues,https://doi.org/10.1109/eeiss69782.2026.11584583,Conference paper
+760,conference,other venues,https://doi.org/10.1109/icvadv67766.2026.11470526,Conference paper
+761,journal,other venues,https://doi.org/10.4018/joeuc.412544,Journal article
+762,conference,other venues,https://doi.org/10.5753/errc.2026.36285,Conference paper
+763,conference,other venues,https://doi.org/10.1007/978-981-92-8104-6_18,Conference paper
+764,journal,other venues,https://doi.org/10.1007/s10586-026-06538-3,Journal article
+765,conference,other venues,https://doi.org/10.1007/978-981-92-8233-3_18,Conference paper
+766,conference,other venues,https://doi.org/10.1007/978-3-032-29322-0_15,Conference paper
+767,conference,other venues,https://doi.org/10.23919/acegrscps00016.2026.00014,Conference paper
+768,journal,other venues,https://doi.org/10.1155/je/9297653,Journal article
+769,conference,other venues,https://doi.org/10.1007/978-981-92-2859-1_42,Conference paper
+770,conference,other venues,https://doi.org/10.1007/978-981-92-3400-4_15,Conference paper
+771,journal,other venues,https://doi.org/10.9708/jksci.2026.31.03.021,Journal article
+772,conference,other venues,https://doi.org/10.23919/ifipnetworking70592.2026.11578975,Conference paper
+773,journal,other venues,https://doi.org/10.1007/s11227-026-08679-z,Journal article
+774,journal,other venues,https://doi.org/10.1007/s10586-026-06350-z,Journal article
+775,journal,other venues,https://doi.org/10.4018/ijisp.424312,Journal article
+776,journal,selected venues,https://doi.org/10.1109/jsac.2025.3642851,Journal article
+777,conference,other venues,https://doi.org/10.1007/978-3-031-89360-5_8,Conference paper
+778,journal,other venues,https://doi.org/10.3969/j.issn.1671-1122.2025.01.013,Journal article
+779,conference,other venues,https://doi.org/10.1007/978-981-96-9812-7_26,Conference paper
+780,conference,other venues,https://doi.org/10.1007/978-981-95-3537-8_26,Conference paper
+781,journal,other venues,https://internationalpubls.com/index.php/cana/article/view/4842,Journal article
+782,journal,other venues,https://doi.org/10.1007/s11227-025-07104-1,Journal article
+783,journal,other venues,https://doi.org/10.1016/j.compeleceng.2025.110753,Journal article
+784,conference,other venues,https://doi.org/10.1109/isdfs65363.2025.11011943,Conference paper
+785,journal,other venues,https://doi.org/10.1109/tkde.2024.3512793,Journal article
+786,conference,other venues,https://doi.org/10.1109/ipccc66453.2025.11304646,Conference paper
+787,journal,other venues,https://doi.org/10.1080/21642583.2025.2518963,Journal article
+788,conference,other venues,https://doi.org/10.1109/dsc65356.2025.11260888,Conference paper
+789,conference,other venues,https://doi.org/10.1109/acit68900.2025.11510639,Conference paper
+790,journal,selected venues,https://doi.org/10.1109/tdsc.2025.3649110,Journal article
+791,conference,other venues,https://doi.org/10.1109/cyberscitech68397.2025.00021,Conference paper
+792,conference,other venues,https://doi.org/10.1007/978-981-96-9911-7_2,Conference paper
+793,journal,other venues,https://doi.org/10.7840/kics.2025.50.10.1631,Journal article
+794,journal,other venues,https://doi.org/10.1109/tkde.2024.3520798,Journal article
+795,conference,other venues,https://doi.org/10.1007/978-3-032-08124-7_4,Conference paper
+796,conference,other venues,https://doi.org/10.1109/miccis66057.2025.00072,Conference paper
+797,conference,other venues,https://doi.org/10.1109/iccit68739.2025.11490483,Conference paper
+798,conference,other venues,https://doi.org/10.1007/978-3-031-71464-1_7,Conference paper
+799,conference,other venues,https://doi.org/10.1007/978-981-97-4522-7_27,Conference paper
+800,journal,other venues,https://doi.org/10.1016/j.array.2024.100338,Journal article
+801,conference,other venues,https://doi.org/10.1109/ngdn61651.2024.10744121,Conference paper
+802,journal,other venues,https://doi.org/10.5573/ieie.2024.61.11.49,Journal article
+803,journal,other venues,https://doi.org/10.1109/tnsm.2024.3454777,Journal article
+804,conference,other venues,https://doi.org/10.1007/978-3-031-44213-1_6,Conference paper
+805,journal,other venues,https://doi.org/10.23919/jcc.fa.2022-0783.202304,Journal article
+806,conference,other venues,https://doi.org/10.1109/ispa-bdcloud-socialcom-sustaincom59178.2023.00052,Conference paper
+807,conference,other venues,https://doi.org/10.1007/978-3-031-19208-1_42,Conference paper
+808,conference,other venues,https://doi.org/10.1007/978-981-19-8285-9_5,Conference paper
+809,conference,other venues,https://doi.org/10.1007/978-3-031-15777-6_23,Conference paper
+810,conference,other venues,https://doi.org/10.1109/iccc56324.2022.10065635,Conference paper
+811,conference,other venues,https://doi.org/10.1007/978-981-92-7043-9_22,Conference paper
+812,conference,other venues,https://doi.org/10.1109/i-smac70384.2026.11747234,Conference paper
+813,conference,other venues,https://doi.org/10.1007/978-981-95-3001-4_26,Conference paper
+814,conference,other venues,https://doi.org/10.1109/icimia69818.2026.11745100,Conference paper
+815,conference,other venues,https://doi.org/10.1109/tqcebt67648.2026.11681196,Conference paper
+816,journal,other venues,https://doi.org/10.1109/lnet.2026.3761088,Author manuscript
+817,conference,other venues,https://doi.org/10.1109/aimla67915.2026.11522500,Conference paper
+818,conference,other venues,https://doi.org/10.1007/978-3-032-21177-4_4,Conference paper
+819,conference,other venues,https://doi.org/10.1109/icears67481.2026.11416590,Conference paper
+820,journal,other venues,https://doi.org/10.1080/03772063.2026.2634221,Journal article
+821,conference,other venues,https://doi.org/10.1109/icimia69818.2026.11744948,Conference paper
+822,conference,other venues,https://doi.org/10.1109/icbdml68582.2026.11545018,Conference paper
+823,journal,other venues,https://doi.org/10.1109/jiot.2026.3671717,Journal article
+824,conference,other venues,https://doi.org/10.1109/hpcc67675.2025.00126,Conference paper
+825,journal,other venues,https://doi.org/10.1016/j.asoc.2025.113498,Journal article
+826,conference,other venues,https://doi.org/10.1109/iceace67491.2025.11439112,Conference paper
+827,conference,other venues,https://doi.org/10.1109/smartgridcomm65349.2025.11204562,Conference paper
+828,conference,other venues,https://doi.org/10.1109/iscs69371.2025.11385874,Conference paper
+829,conference,other venues,https://doi.org/10.1109/icftic68075.2025.11324484,Conference paper
+830,journal,selected venues,https://doi.org/10.1109/tifs.2025.3613971,Journal article
+831,conference,other venues,https://doi.org/10.1109/icme59968.2025.11209310,Conference paper
+832,conference,other venues,https://doi.org/10.1109/icinvents64613.2025.11401405,Conference paper
+833,journal,other venues,https://doi.org/10.1016/j.cose.2025.104681,Journal article
+834,journal,other venues,https://doi.org/10.3778/j.issn.1673-9418.2407095,Journal article
+835,conference,other venues,https://doi.org/10.1007/978-981-97-0855-0_56,Conference paper
+836,journal,other venues,https://doi.org/10.1109/tnsm.2024.3414267,Journal article
+837,journal,other venues,https://doi.org/10.5391/jkiis.2024.34.5.401,Journal article
+838,conference,other venues,https://doi.org/10.1109/trustcom63139.2024.00253,Conference paper
+839,journal,other venues,https://doi.org/10.1016/j.cose.2023.103202,Journal article
+840,conference,other venues,https://doi.org/10.1109/redundancy59964.2023.10330184,Conference paper
+841,conference,other venues,https://doi.org/10.1109/icc45041.2023.10279209,Conference paper
+842,conference,other venues,https://doi.org/10.1109/dsc55868.2022.00076,Conference paper
+843,conference,other venues,https://doi.org/10.1109/noms54207.2022.9789921,Conference paper
+844,preprint,preprints and reports,https://doi.org/10.2139/ssrn.7242909,"SSRN preprint, not peer reviewed"
+845,preprint,preprints and reports,https://openreview.net/forum?id=AKNWGme3EJ,Anonymous submission under double-blind review
+846,thesis,preprints and reports,http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-593392,Thesis
+847,conference,other venues,https://doi.org/10.1109/icirca69024.2026.11570537,Conference paper
+849,conference,other venues,https://doi.org/10.1109/icirca69024.2026.11570377,Conference paper
+850,journal,other venues,https://doi.org/10.1109/jiot.2026.3730008,Journal article
+851,journal,other venues,https://doi.org/10.1016/j.eij.2026.101032,Journal article
+852,journal,other venues,https://doi.org/10.1109/tvt.2026.3738280,Author's accepted version
+853,preprint,preprints and reports,https://doi.org/10.36227/techrxiv.173603362.21995515/v1,TechRxiv v1
+854,preprint,preprints and reports,https://openreview.net/forum?id=Qqy4pCHxQN,Anonymous submission under double-blind review
+855,preprint,preprints and reports,https://doi.org/10.2139/ssrn.5653452,"SSRN preprint 5653452 of October 2, 2025"
+856,journal,other venues,https://doi.org/10.1016/j.cose.2025.104680,Journal article
+857,journal,other venues,https://doi.org/10.17977/10.17977/2615-2495/00780,Journal article
+858,conference,other venues,https://doi.org/10.1109/satc65530.2025.11137235,Conference paper
+859,conference,other venues,https://doi.org/10.1109/iwqos65803.2025.11506401,Conference paper
+860,conference,other venues,https://doi.org/10.1109/ijcnn64981.2025.11228806,Conference paper
+861,conference,other venues,https://doi.org/10.23919/cnsm67658.2025.11297543,Conference paper
+862,conference,other venues,https://doi.org/10.1007/978-3-032-10459-5_32,Conference paper
+863,conference,other venues,https://doi.org/10.1007/978-981-97-8801-9_1,Conference paper
+864,journal,other venues,https://doi.org/10.21271/zjpas.36.6.14,Journal article
+865,conference,other venues,https://doi.org/10.1007/978-3-031-75596-5_31,Conference paper
+866,journal,other venues,https://doi.org/10.1109/tsc.2024.3463496,Journal article
+867,conference,other venues,https://doi.org/10.1109/iscc58397.2023.10218088,Conference paper
+868,preprint,preprints and reports,https://openreview.net/forum?id=rTdbRWWdR5,Anonymous submission under double-blind review
+869,conference,other venues,https://doi.org/10.1109/concapanxli59599.2023.10517554,Conference paper
+870,journal,other venues,https://doi.org/10.1109/tii.2022.3227640,Journal article
+871,conference,other venues,https://doi.org/10.1109/hpcc-dss-smartcity-dependsys60770.2023.00026,Conference paper
+872,conference,other venues,https://doi.org/10.1109/icnisc60562.2023.00112,Conference paper
+873,conference,other venues,https://doi.org/10.1109/ictc58733.2023.10393857,Conference paper
+874,conference,other venues,https://doi.org/10.1109/dasc/picom/cbdcom/cy59711.2023.10361291,Conference paper
+875,journal,other venues,https://doi.org/10.12677/csa.2022.125142,Journal article
+876,conference,other venues,https://doi.org/10.1109/eurosp53844.2022.00020,Conference paper
+877,journal,other venues,https://doi.org/10.1007/s00521-021-06708-x,Journal article
+878,journal,other venues,https://doi.org/10.1016/j.asoc.2026.116376,Journal article
+879,journal,other venues,https://doi.org/10.1016/j.eswa.2026.134127,Journal article
+880,journal,other venues,https://doi.org/10.1016/j.ins.2026.123851,Journal article
+881,journal,other venues,https://doi.org/10.1016/j.eswa.2026.132993,Journal article
+882,journal,other venues,https://doi.org/10.1002/cpe.70999,Journal article
+883,conference,other venues,https://doi.org/10.1007/978-3-032-32578-5_9,Conference paper
+884,conference,other venues,https://doi.org/10.1007/978-3-032-28379-5_23,Conference paper
+885,journal,other venues,https://doi.org/10.1016/j.engappai.2026.116547,Journal article
+886,conference,other venues,https://doi.org/10.1109/ccpqt71140.2026.11780399,Conference paper
+887,conference,other venues,https://doi.org/10.23919/indiacom70271.2026.11526480,Conference paper
+888,conference,other venues,https://doi.org/10.1109/gaiss66401.2026.11779585,Conference paper
+889,conference,other venues,https://doi.org/10.1109/icecst70429.2026.11781485,Conference paper
+890,journal,other venues,https://doi.org/10.1109/jiot.2026.3698058,Journal article
+891,preprint,preprints and reports,https://doi.org/10.2139/ssrn.6935119,Preprint
+892,preprint,preprints and reports,https://doi.org/10.2139/ssrn.5995513,SSRN preprint 5995513
+893,preprint,preprints and reports,https://doi.org/10.2139/ssrn.5278779,"SSRN preprint of May 28, 2025"
+894,conference,other venues,https://doi.org/10.1007/978-981-96-4731-6_12,Conference paper
+895,conference,other venues,https://doi.org/10.1109/spcnc68200.2025.11406423,Conference paper
+896,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00302,Conference paper
+897,conference,other venues,https://doi.org/10.1109/ropec68163.2025.11353969,Conference paper
+898,journal,other venues,https://doi.org/10.19678/j.issn.1000-3428.0070231,Journal article
+899,conference,other venues,https://doi.org/10.1109/icassp48485.2024.10447814,Conference paper
+900,journal,other venues,https://doi.org/10.1016/j.comnet.2024.110185,Journal article
+901,conference,other venues,https://doi.org/10.1007/978-3-031-56249-5_6,Conference paper
+902,journal,other venues,https://doi.org/10.1007/s11227-024-06471-5,Journal article
+903,conference,other venues,https://doi.org/10.1109/aihcir61661.2023.00072,Conference paper
+904,journal,other venues,https://www.semanticscholar.org/paper/e50d23eb85a6a2fd701e59d247eeb7a3315d8d57,Journal article
+905,conference,other venues,https://doi.org/10.1007/978-3-030-63833-7_50,Conference paper
+906,conference,other venues,https://doi.org/10.1007/978-981-92-3541-4_22,Conference paper
+907,conference,other venues,https://doi.org/10.1007/978-3-032-22545-0_1,Conference paper
+908,conference,other venues,https://doi.org/10.1007/978-981-95-6203-9_24,Conference paper
+909,journal,other venues,https://doi.org/10.1109/tnsm.2026.3741111,Journal article
+910,conference,other venues,https://doi.org/10.1007/978-981-96-8725-1_10,Conference paper
+911,journal,other venues,https://doi.org/10.1109/jiot.2025.3554008,Journal article
+912,conference,other venues,https://doi.org/10.1109/caibda65784.2025.11183342,Conference paper
+913,conference,other venues,https://doi.org/10.1007/978-981-96-4506-0_27,Conference paper
+914,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00389,Conference paper
+915,conference,other venues,https://doi.org/10.1007/978-3-031-94448-2_3,Conference paper
+916,conference,other venues,https://doi.org/10.1109/globecom52923.2024.10901307,Conference paper
+917,conference,other venues,https://doi.org/10.1109/bigdata62323.2024.10825261,Conference paper
+918,journal,other venues,https://doi.org/10.1016/j.comnet.2021.108357,Journal article
+919,journal,other venues,https://doi.org/10.1016/j.knosys.2021.106887,Journal article
+920,conference,other venues,https://doi.org/10.1109/icbda.2018.8367683,Conference paper
+921,journal,other venues,https://doi.org/10.1016/j.inffus.2026.104611,Journal article
+922,thesis,preprints and reports,https://scholarworks.utrgv.edu/etd/2063,Thesis
+923,conference,other venues,https://doi.org/10.1007/978-981-92-0229-4_19,Conference paper
+924,conference,other venues,https://doi.org/10.1109/trustcom66490.2025.00043,Conference paper
+925,preprint,preprints and reports,https://doi.org/10.2139/ssrn.5336687,SSRN preprint 5336687
+926,journal,other venues,https://doi.org/10.1109/jiot.2023.3320046,Journal article
+927,conference,other venues,https://doi.org/10.1109/usbereit58508.2023.10158858,Conference paper
+928,conference,other venues,https://doi.org/10.1007/978-3-031-21280-2_19,Conference paper
+929,conference,other venues,https://doi.org/10.1109/globecom46510.2021.9685712,Conference paper
+930,conference,other venues,https://doi.org/10.1109/globecom46510.2021.9685965,Conference paper
+931,conference,other venues,https://doi.org/10.1109/iscc53001.2021.9631496,Conference paper
+932,conference,other venues,https://doi.org/10.1109/icaml54311.2021.00048,Conference paper
+933,conference,other venues,https://doi.org/10.1109/iscc53001.2021.9631421,Conference paper
+934,journal,other venues,https://doi.org/10.1016/j.cose.2020.101917,Journal article
+935,conference,other venues,https://doi.org/10.1007/978-3-030-41579-2_11,Conference paper
+936,journal,other venues,https://doi.org/10.1016/j.engappai.2020.103823,Journal article
+937,conference,other venues,https://doi.org/10.1109/lcnsymposium50271.2020.9363263,Conference paper
+938,conference,other venues,https://doi.org/10.1109/itnec48623.2020.9085028,Conference paper
+939,conference,other venues,https://doi.org/10.1007/978-3-030-12981-1_34,Conference paper
+940,conference,other venues,https://doi.org/10.1109/icdcs.2019.00066,Conference paper
+941,conference,other venues,https://doi.org/10.1109/ipccc47392.2019.8958718,Conference paper
+942,conference,other venues,https://doi.org/10.1109/ispa-bdcloud-sustaincom-socialcom48970.2019.00094,Conference paper
+943,journal,other venues,https://doi.org/10.7544/issn1000-1239.2019.20180481,Reflowed text of the article without the page numbers of the journal
+944,conference,other venues,https://doi.org/10.1109/bigdata.2017.8258516,Conference paper
+945,conference,other venues,https://doi.org/10.1109/candar.2017.109,Conference paper
+946,conference,other venues,https://doi.org/10.1109/smartcomp.2016.7501703,Conference paper
+947,conference,other venues,https://doi.org/10.1109/ssci.2015.19,Conference paper
+948,conference,other venues,https://doi.org/10.1109/icauc68182.2026.11440974,Conference paper
+949,workshop,other venues,https://doi.org/10.1109/infocom59046.2026.11571619,Workshop paper
+950,conference,other venues,https://doi.org/10.1109/icdm65498.2025.00174,Conference paper
+951,journal,other venues,https://doi.org/10.1109/jsyst.2025.3569445,Journal article
+952,conference,other venues,https://doi.org/10.1109/globecom54140.2023.10437897,Conference paper
+953,conference,other venues,https://doi.org/10.1109/ccdc55256.2022.10033829,Conference paper
+954,conference,other venues,https://doi.org/10.1109/ictc55196.2022.9952575,Conference paper
+955,conference,other venues,https://doi.org/10.1109/bdacs53596.2021.00025,Conference paper
+956,journal,other venues,https://doi.org/10.1016/j.neucom.2021.12.026,Journal article
+957,conference,other venues,https://doi.org/10.1109/cscwd49262.2021.9437624,Conference paper
+958,conference,other venues,https://doi.org/10.1109/compsac48688.2020.00-42,Conference paper
+959,conference,other venues,https://doi.org/10.1109/hpcc/smartcity/dss.2019.00133,Conference paper
+960,conference,other venues,https://doi.org/10.1109/infoct.2019.8711412,Conference paper
+961,thesis,preprints and reports,https://openalex.org/W3040722536,Thesis
+962,conference,other venues,https://doi.org/10.1007/978-3-030-00202-2_23,Conference paper
+963,conference,other venues,https://doi.org/10.1109/bdcloud.2018.00107,Conference paper
+964,conference,other venues,https://doi.org/10.1007/978-3-319-71246-8_5,Conference paper
+965,workshop,other venues,https://doi.org/10.1109/spw.2017.8,Workshop paper
+966,conference,other venues,https://doi.org/10.1007/978-3-319-72598-7_9,Conference paper
+967,journal,other venues,https://doi.org/10.1007/s10586-026-06065-1,Journal article
+968,conference,other venues,https://doi.org/10.1109/icoei68323.2026.11541716,Conference paper
+969,conference,other venues,https://doi.org/10.1109/ccic68129.2026.11485968,Conference paper
+970,conference,other venues,https://doi.org/10.1109/iccpct70290.2026.11654958,Conference paper
+971,journal,other venues,https://doi.org/10.1080/19393555.2026.2652335,Journal article
+972,conference,other venues,https://doi.org/10.1109/datascimi67380.2026.11523882,Conference paper
+973,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112940,Journal article
+974,preprint,preprints and reports,https://openreview.net/forum?id=xTZ8jTyFrT,Anonymous submission under double-blind review
+975,journal,other venues,https://doi.org/10.1016/j.hspr.2025.04.001,Journal article
+976,journal,other venues,https://doi.org/10.3969/j.issn.1671-1122.2025.06.002,Journal article
+977,conference,other venues,https://doi.org/10.1109/miccis66057.2025.00028,Conference paper
+978,conference,other venues,https://doi.org/10.1109/globecom59602.2025.11431867,Conference paper
+979,conference,other venues,https://doi.org/10.1109/ccpqt66408.2025.11382601,Conference paper
+980,journal,other venues,https://doi.org/10.1109/tnnls.2025.3573200,Journal article
+981,conference,other venues,https://doi.org/10.1007/978-981-97-5606-3_40,Conference paper
+982,conference,other venues,https://doi.org/10.1109/iccds60734.2024.10560411,Conference paper
+983,conference,other venues,https://doi.org/10.1109/iccsp60870.2024.10543519,Conference paper
+984,journal,other venues,https://doi.org/10.1016/j.comcom.2022.07.027,Journal article
+985,journal,other venues,https://doi.org/10.3969/j.issn.1671-1122.2022.10.002,Journal article
+986,conference,other venues,https://doi.org/10.1109/ieeeconf52377.2022.10013343,Conference paper
+987,conference,other venues,https://doi.org/10.1109/icoiact55506.2022.9972069,Conference paper
+988,conference,other venues,https://doi.org/10.1109/icicn56848.2022.10006598,Conference paper
+989,journal,selected venues,https://doi.org/10.1109/tnet.2021.3136707,Journal article
+990,conference,other venues,https://doi.org/10.1109/bmsb53066.2021.9547087,Conference paper
+991,conference,other venues,https://doi.org/10.1109/bmsb49480.2020.9379595,Conference paper
+992,conference,other venues,https://doi.org/10.1109/itca52113.2020.00048,Conference paper
+993,journal,other venues,https://doi.org/10.1002/cpe.5799,Journal article
+994,conference,other venues,https://doi.org/10.1109/icicta49267.2019.00064,Conference paper
+995,conference,other venues,https://doi.org/10.1109/iccc47050.2019.9064205,Conference paper
+996,conference,other venues,https://doi.org/10.1109/ickii46306.2019.9042645,Conference paper
+997,conference,other venues,https://doi.org/10.1109/noms.2018.8406252,Conference paper
+998,conference,other venues,https://doi.org/10.1109/icpr.2018.8546162,Conference paper
+999,conference,other venues,https://www.semanticscholar.org/paper/ce0b9b0a196e56c7af50e1e72ea3bc0b491ba219,Conference paper
+1000,conference,other venues,https://doi.org/10.1109/aiei69164.2026.11497184,Conference paper
+1001,journal,other venues,https://doi.org/10.1016/j.comnet.2026.112937,Journal article
+1002,conference,other venues,https://doi.org/10.1007/978-3-031-87775-9_3,Conference paper
+1003,journal,other venues,https://doi.org/10.1109/jiot.2024.3468209,Journal article
+1004,journal,other venues,https://doi.org/10.1016/j.eswa.2025.129484,Journal article
+1005,journal,other venues,https://doi.org/10.1016/j.engappai.2025.111992,Journal article
+1006,conference,other venues,https://doi.org/10.1109/iiceta57613.2023.10351424,Conference paper
+1007,journal,other venues,https://doi.org/10.3969/j.issn.1671-1122.2022.12.002,Journal article
+1008,conference,other venues,https://doi.org/10.1007/978-981-16-2422-3_23,Conference paper
+1009,journal,other venues,https://doi.org/10.1007/s11277-020-08045-z,Journal article
+1010,journal,other venues,https://doi.org/10.3778/j.issn.1002-8331.1811-0013,Journal article
+1011,journal,other venues,https://doi.org/10.1007/s10207-019-00482-7,Journal article
+1012,report,preprints and reports,https://www.utupub.fi/handle/11111/44986,Repository copy without a printed venue
+1013,thesis,preprints and reports,http://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-393285,Thesis
+1014,conference,other venues,https://doi.org/10.1007/978-3-032-43170-7_14,Conference paper
+1015,conference,other venues,https://doi.org/10.1007/978-981-97-8798-2_11,Conference paper
+1016,journal,other venues,https://doi.org/10.18280/ijsse.150803,Journal article
+1017,journal,other venues,https://doi.org/10.1109/tvt.2023.3341442,Journal article
+1018,conference,other venues,https://doi.org/10.1109/lcn53696.2022.9843203,Conference paper
+1019,conference,other venues,https://doi.org/10.1109/icac54203.2021.9671203,Conference paper

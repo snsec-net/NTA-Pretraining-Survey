@@ -1,0 +1,974 @@
+study,metric,with_pretraining,from_scratch,same_training,note,key,dataset,task,table,page,edition,page_basis,pretrained_model,benchmark,mixture,task_group
+9,accuracy,81.5,74.51,unclear,,G1,QUIC,application classification,Table 3,11,arXiv 1812.09761v2,PDF,Yes,-,-,application or service
+9,accuracy,81.66,53.37,unclear,,G2,Ariel (OS labels),operating system classification,Table 4,12,arXiv 1812.09761v2,PDF,W+A,-,-,other
+29,F1-score,92.41,95.32,no,,G3,UNSW-NB15,intrusion detection,Table 8,16,Journal article,PDF,Linear evaluation,-,-,attack or malware
+29,F1-score,92.27,99.34,unclear,,G4,NSL-KDD,intrusion detection,Table 15,19,Journal article,PDF,Our model,-,-,attack or malware
+29,F1-score,95.50,98.44,unclear,,G5,CIC IDS2017 (Wednesday-workingHours.csv),intrusion detection,Table 16,19,Journal article,PDF,Our model,-,-,attack or malware
+29,F1-score,99.53,99.94,unclear,,G6,KDD CUP99,intrusion detection,Table 13,18,Journal article,PDF,Our model,-,-,attack or malware
+29,F1-score,98.46,99.87,unclear,,G7,CIDDS_001,intrusion detection,Table 14,19,Journal article,PDF,Our model,-,-,attack or malware
+40,F1-score,93.95,56.38,yes,,G8,ISCX-VPN-App,application classification,Table 4,7,arXiv 2202.06335v2,PDF,ET-BERT(packet)(full model),ISCX-VPN,no,application or service
+44,F1-score,79.36,77.07,yes,,G9,UNSW-NB15 (1%),IoT intrusion detection,Table II,4,Conference paper,PDF,GRU+Pretraining,-,-,attack or malware
+44,F1-score,97.74,96.4,yes,,G10,CICIDS-2017 (0.1%),IoT intrusion detection,Table II,4,Conference paper,PDF,GRU+Pretraining,-,-,attack or malware
+44,F1-score,98.28,97.77,yes,,G11,TON-IoT (0.1%),IoT intrusion detection,Table II,4,Conference paper,PDF,GRU+Pretraining,-,-,attack or malware
+45,F1-score,94.09,77.88,unclear,,G12,CSTNET-300,mobile application classification,Table III,7,Conference paper,PDF,METC-MVAE(full model),-,-,application or service
+49,100 - MAPE,84.36,86.42,yes,,G13,Dataset B,traffic volume prediction,Table II,480,IEEE CCNC 2023,printed,Transfer Learning,-,-,other
+49,100 - MAPE,77,77.47,yes,,G14,Dataset C,traffic volume prediction,Table II,480,IEEE CCNC 2023,printed,Transfer Learning,-,-,other
+49,100 - MAPE,82.91,79.42,yes,,G15,Dataset D,traffic volume prediction,Table II,480,IEEE CCNC 2023,printed,Transfer Learning,-,-,other
+49,100 - MAPE,84.43,84.58,yes,,G16,Dataset E,traffic volume prediction,Table II,480,IEEE CCNC 2023,printed,Transfer Learning,-,-,other
+68,F1-score,99.958,99.833,yes,,G17,CIC-IDS-2018,intrusion type classification,Table 6,17,Conference paper,PDF,Flow-MAE (full),-,-,attack or malware
+68,F1-score,99.86,98.756,yes,,G18,USTC-TFC-2016,malware and benign application classification,Table 6,17,Conference paper,PDF,Flow-MAE (full),USTC-TFC,no,attack or malware
+68,F1-score,99.90,98.78,yes,,G19,ISCX-VPN-App,application classification,Table 6,17,Conference paper,PDF,Flow-MAE (full),ISCX-VPN,no,application or service
+68,F1-score,99.17,97.62,yes,,G20,ISCX-VPN-Service,service classification,Table 7,17,Conference paper,PDF,Flow-MAE (full),ISCX-VPN,no,application or service
+68,F1-score,99.45,17.218,yes,,G21,ISCX-Tor-2016,Tor traffic classification,Table 7,17,Conference paper,PDF,Flow-MAE (full),-,-,application or service
+68,F1-score,99.21,96.439,yes,,G22,Cross-Platform (Android),application classification,Table 7,17,Conference paper,PDF,Flow-MAE (full),-,-,application or service
+72,F1-score,96,93,unclear,,G23,Natural gas pipeline (Mississippi State University),intrusion detection,Table 4,16,Journal article,PDF,Our Model,-,-,attack or malware
+74,F1-score,93.73,92.01,yes,,G24,C-P215,application classification,Table IV,7,IEEE SECON 2023 proceedings PDF,PDF,w/o PLI,-,-,application or service
+74,F1-score,83.09,78.54,yes,,G25,ISCX-17,encrypted traffic classification,Table VI,8,IEEE SECON 2023 proceedings PDF,PDF,PLI+CPT,ISCX-VPN,no,application or service
+74,F1-score,93.62,92.4,yes,,G26,C-TLS1.3,encrypted traffic classification,Table IV,7,IEEE SECON 2023 proceedings PDF,PDF,w/o PLI,-,-,application or service
+74,F1-score,93.19,91.24,yes,,G27,CIC2019,malware classification,Table VI,8,IEEE SECON 2023 proceedings PDF,PDF,PLI+CPT,-,-,attack or malware
+76,F1-score,99.46,88.68,yes,,G28,Bot-IoT,malicious traffic identification,Table 4,13,"Sensors 23(16), 7215. PDF version of record 2023-08-17",PDF,With pretraining (ours),-,-,attack or malware
+78,accuracy,89.7,60.9,yes,,G29,AWF1 (5 labeled traces per site),website fingerprinting,Table 2,11,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+81,F1-score,79,80,no,,G30,Darknet probing flows (French and Japanese darknets),abuse category classification,Table 4,12,"IEEE Access issue PDF, current 2023-08-30",PDF,VGAE,-,-,attack or malware
+84,F1-score,98.04,87.22,yes,,G31,ISCXVPN2016,traffic classification,Table 2,7,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC),ISCX-VPN,no,application or service
+84,F1-score,99.72,91.9,yes,,G32,ISCXTor2016,traffic classification,Table 2,7,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC),-,-,application or service
+84,F1-score,97.86,95.25,yes,,G33,USTC-TFC2016,malware traffic classification,Table 2,7,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC),USTC-TFC,no,attack or malware
+84,F1-score,96.58,92.65,yes,,G34,CICIoT2022,IoT traffic classification,Table 2,7,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC),-,-,other
+84,F1-score,82.35,69.93,yes,,G35,Cross-Platform,application classification,Figure 5 and text,7,"AAAI-23 proceedings PDF, 2023",PDF,with pre-training,-,-,application or service
+88,F1-score,89.36,88.76,yes,,G36,CICInvesAndMal2019,malicious traffic classification,Table II,4,Conference paper,PDF,PMETC,-,-,attack or malware
+88,F1-score,99.51,94.37,yes,,G37,USTC-TFC,malicious traffic classification,Table II,4,Conference paper,PDF,PMETC,USTC-TFC,no,attack or malware
+90,F1-score,91.95,73.77,yes,,G38,NordVPN,VPN traffic classification,Table IV,10,Journal article,PDF,YaTC (Ours),-,-,application or service
+90,F1-score,96.45,85.61,yes,,G39,TurboVPN,VPN traffic classification,Table IV,10,Journal article,PDF,YaTC (Ours),-,-,application or service
+90,F1-score,98.32,77.58,yes,,G40,SuperVPN,VPN traffic classification,Table IV,10,Journal article,PDF,YaTC (Ours),-,-,application or service
+94,F1-score,94.33,91.67,yes,,G46,CP-iOS,application classification,Table 5,8,Journal article,PDF,w/o PLI,-,-,application or service
+94,F1-score,90.94,89.31,unclear,,G47,CIC-2019 (CICInvesAndMal2019),malware classification,Table 5,8,Journal article,PDF,w/o PLI,-,-,attack or malware
+94,F1-score,94.54,92.4,unclear,,G49,C-TLS1.3 (CSTNET-TLS 1.3),TLS 1.3 service classification,Table 5,8,Journal article,PDF,w/o PLI,-,-,application or service
+95,F1-score,95.36,85.74,yes,,G50,ISCXVPN2016,encrypted traffic classification,Table II,7,Conference paper,PDF,CMAE-MTC(ours),ISCX-VPN,no,application or service
+95,F1-score,96.48,89.03,yes,,G51,ISCXTor2016,encrypted traffic classification,Table II,7,Conference paper,PDF,CMAE-MTC(ours),-,-,application or service
+95,F1-score,97.95,95.35,yes,,G52,USTC-TFC2016,malware traffic classification,Table II,7,Conference paper,PDF,CMAE-MTC(ours),USTC-TFC,no,attack or malware
+95,F1-score,96.80,92.90,yes,,G53,CICIoT2022,IoT traffic classification,Table II,7,Conference paper,PDF,CMAE-MTC(ours),-,-,other
+101,F1-score,89.67,80.35,yes,,G54,ISCX-VPN App (TLS),application classification,Table IV,8,Conference paper,PDF,Ours (SAFE),ISCX-VPN,no,application or service
+101,F1-score,92.45,86.41,yes,,G55,ISCX-VPN Service (TLS),service classification,Table IV,8,Conference paper,PDF,Ours (SAFE),ISCX-VPN,no,application or service
+101,F1-score,91.24,82.61,yes,,G56,CIC-AAGM2017 (TLS),Android malware classification,Table IV,8,Conference paper,PDF,Ours (SAFE),-,-,attack or malware
+105,AUC,98.99,97.53,yes,,G57,Kyoto2006+ (IID split),intrusion detection,Table III,6,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix,-,-,attack or malware
+105,AUC,98.12,95.14,yes,,G58,Kyoto2006+ (NEAR split),intrusion detection,Table III,6,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix,-,-,attack or malware
+105,AUC,70.99,64.78,yes,,G59,Kyoto2006+ (FAR split),intrusion detection,Table III,6,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix,-,-,attack or malware
+109,F1-score,98.80,61.06,yes,,G60,ToN-IoT,attack detection,Table IX,13,"IEEE issue PDF, current 2024-12-06",PDF,full model,-,-,attack or malware
+111,F1-score,96,88,unclear,,G61,EarlyDetect (all attack types),DDoS attack detection,Table 5,11,arXiv 2412.20635v1,PDF,NetFlowGen,-,-,attack or malware
+112,F1-score,94.9,91.2,yes,,G62,CSTNET-TLS 1.3,TLS application classification,Table IV,6,"IEEE CSCWD 2024 proceedings, pp. 3011–3016",PDF,"Proposed, β=0.5",-,-,application or service
+113,weighted F1-score,98.69,98.10,yes,,G63,CrossPlatform(Android),application classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),-,-,application or service
+113,weighted F1-score,98.81,97.61,yes,,G64,CrossPlatform(iOS),application classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),-,-,application or service
+113,weighted F1-score,99.85,99.49,yes,,G65,CICIoT2022,attack traffic classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),-,-,attack or malware
+113,weighted F1-score,99.93,99.59,yes,,G66,ISCXTor2016,Tor traffic classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),-,-,application or service
+113,weighted F1-score,98.99,97.97,yes,,G67,ISCXVPN2016,VPN traffic classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),ISCX-VPN,no,application or service
+113,weighted F1-score,99.90,99.84,yes,,G68,USTC-TFC2016,malware traffic classification,Table VI,10,IEEE ICNP 2024,PDF,NetMamba (default),USTC-TFC,no,attack or malware
+117,F1-score,94.47,83.58,unclear,,G69,ISCX-2014,P2P botnet detection,Table 4 / Table 7,10,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG,-,-,attack or malware
+117,F1-score,82.07,76.68,unclear,,G70,CTU-13-12,P2P botnet detection,Table 4 / Table 7,10,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG,-,-,attack or malware
+117,F1-score,90.46,83.70,unclear,,G71,ISOT,P2P botnet detection,Table 4 / Table 7,10,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG,-,-,attack or malware
+118,F1-score,99.45,91.36,yes,,G72,CSTNET-TLS-1.3,encrypted application classification,Table V,8,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model),-,-,application or service
+118,F1-score,99.42,98.14,yes,,G73,CIC-IoT-2022,network attack identification,Table V,8,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model),-,-,attack or malware
+118,F1-score,92.73,84.95,yes,,G74,CC-YouTube-QoE-2018 (CC-Buffer),buffer level classification,Table V,8,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model),-,-,other
+118,F1-score,85.93,78.75,yes,,G75,CC-YouTube-QoE-2018 (CC-State),video state classification,Table V,8,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model),-,-,other
+118,F1-score,94.96,91.23,yes,,G76,CC-YouTube-QoE-2018 (CC-Resolution),video resolution classification,Table V,8,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model),-,-,other
+119,F1-score,86.9,71.6,yes,,G77,UNSW-NB15,intrusion detection under drift,Table 6,8,Conference paper,PDF,"ReCDA w/o IS, CT",-,-,attack or malware
+119,F1-score,84.8,74.7,yes,,G78,CICIDS-2017,intrusion detection under drift,Table 6,8,Conference paper,PDF,"ReCDA w/o IS, CT",-,-,attack or malware
+125,F1-score,86.18,77.65,yes,,G79,RAT-PN,encrypted malicious traffic detection,Table 3,9,Conference paper,PDF,TrafCL,-,-,attack or malware
+125,F1-score,93.48,89.47,yes,,G80,USTC-VPN,encrypted malicious traffic detection,Table 3,9,Conference paper,PDF,TrafCL,ISCX-VPN; USTC-TFC,yes,attack or malware
+127,accuracy,92.32,81.96,no,,G81,AWF100 (20-shot),website fingerprinting,Table III / Table II,5,Conference paper,PDF,TrafficSiam,-,-,application or service
+128,F1-score,98.92,87.69,yes,,G82,ISCX-VPN,tunnel user behavior identification,Table V,7,Conference paper,PDF,TF-Net (full model),ISCX-VPN,no,application or service
+131,F1-score,97.71,90.15,no,,G83,ToN-IoT,intrusion detection,Table 4,8,Journal article,PDF,our,-,-,attack or malware
+137,F1-score,96.28,94.52,yes,,G84,DataCon2020,malicious traffic detection,Table 2,5,IEEE AEMCSE 2025 proceedings,PDF,Ours,-,-,attack or malware
+147,F1-score,93.85,81.58,yes,,G85,ISCXVPN2016,VPN traffic classification,Table I / Table II,8,Conference paper,PDF,BTRFormer (Our),ISCX-VPN,no,application or service
+147,F1-score,100,82.09,yes,,G86,ISCXTor2016,Tor traffic classification,Table I / Table II,8,Conference paper,PDF,BTRFormer (Our),-,-,application or service
+147,F1-score,98.4,96.85,yes,,G87,USTC-TFC2016,malware traffic classification,Table I / Table II,8,Conference paper,PDF,BTRFormer (Our),USTC-TFC,no,attack or malware
+147,F1-score,99.13,97.06,yes,,G88,CICIoT2022,IoT traffic classification,Table I / Table II,8,Conference paper,PDF,BTRFormer (Our),-,-,other
+150,F1-score,80.73,50.55,unclear,,G89,ACI IoT,intrusion detection,Table I,5,Conference paper,PDF,ClusterFed,-,-,attack or malware
+150,F1-score,33,28.73,unclear,,G90,UNSW-NB15,intrusion detection,Table I,5,Conference paper,PDF,ClusterFed,-,-,attack or malware
+153,F1-score,99.8,99.18,no,,G91,CIC-IDS2017,intrusion detection,Table 4,9,Journal article,PDF,Our model,-,-,attack or malware
+153,F1-score,99.62,99.51,no,,G92,ToN_IoT,intrusion detection,Table 4,9,Journal article,PDF,Our model,-,-,attack or malware
+154,F1-score,85.97,0.19,yes,single class,G93,CSTNET-TLS 1.3,website fingerprinting,Table 12,16,Journal article,PDF,w SSL,-,-,application or service
+154,F1-score,89.24,2.86,yes,single class,G94,ISCX-VPN,application fingerprinting,Table 12,16,Journal article,PDF,w SSL,ISCX-VPN,no,application or service
+162,F1-score,99.18,61.81,yes,,G95,ISCX-VPN (App or Service not stated),VPN traffic classification,Table IV,5,Conference paper,PDF,ET-Former(full model),ISCX-VPN,no,application or service
+167,F1-score,93.64,39.49,yes,,G96,ISCX-VPN (Service),service type identification,Table 12,15,arXiv 2508.19924v1,PDF,FlowletFormer,ISCX-VPN,no,application or service
+167,F1-score,77.12,23.65,yes,,G97,ISCX-VPN (App),application classification,Table 12,15,arXiv 2508.19924v1,PDF,FlowletFormer,ISCX-VPN,no,application or service
+167,F1-score,84.73,73.58,yes,,G98,CSTNET-TLS 1.3,website fingerprinting,Table 12,15,arXiv 2508.19924v1,PDF,FlowletFormer,-,-,application or service
+167,F1-score,66.84,13.87,yes,,G99,Browser,browser classification,Table 13,15,arXiv 2508.19924v1,PDF,FlowletFormer,-,-,application or service
+167,F1-score,88.59,80.89,yes,,G100,CIC-IoT2022,IoT classification,Table 13,15,arXiv 2508.19924v1,PDF,FlowletFormer,-,-,other
+167,F1-score,96.75,95.71,yes,,G101,USTC-TFC,malware classification,Table 13,15,arXiv 2508.19924v1,PDF,FlowletFormer,USTC-TFC,no,attack or malware
+167,F1-score,91.16,3.64,yes,single class,G102,ISCX-Tor2016,service type identification,Table 12,15,arXiv 2508.19924v1,PDF,FlowletFormer,-,-,application or service
+176,F1-score,97.95,89.65,yes,,G103,Edge-IIoTset,intrusion detection,Table V,8,Journal article,PDF,Student,-,-,attack or malware
+178,accuracy of YaTC on the output,94.6,82.1,yes,,G104,ISCXVPN2016,traffic desensitization,Table II,5,Conference paper,PDF,Ours (MADE),ISCX-VPN,no,other
+178,accuracy of YaTC on the output,94.8,93.7,yes,,G105,CICIoT2022,traffic desensitization,Table II,5,Conference paper,PDF,Ours (MADE),-,-,other
+178,accuracy of YaTC on the output,99.7,84.6,yes,,G106,ISCXTor2016,traffic desensitization,Table II,5,Conference paper,PDF,Ours (MADE),-,-,other
+178,accuracy of YaTC on the output,97.5,94,yes,,G107,USTC-TFC2016,traffic desensitization,Table II,5,Conference paper,PDF,Ours (MADE),USTC-TFC,no,other
+178,accuracy of YaTC on the output,99.9,97.9,yes,,G108,CAMPUS2024,traffic desensitization,Table II,5,Conference paper,PDF,Ours (MADE),-,-,other
+182,F1-score,82.36,73.62,yes,,G109,CrossPlatform (Android),application classification,Table 3,7,AAAI Conference paper,PDF,Ours,-,-,application or service
+182,F1-score,75.03,63.43,yes,,G110,CrossPlatform (iOS),application classification,Table 3,7,AAAI Conference paper,PDF,Ours,-,-,application or service
+183,F1-score,97.24,94.16,yes,,G111,DataCon2020,encrypted malware detection,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,attack or malware
+183,F1-score,96.76,96.10,yes,,G112,DataCon2021-p1,encrypted proxy classification,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,application or service
+183,F1-score,89.76,86.50,yes,,G113,DataCon2021-p2,website identification behind proxy,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,application or service
+183,F1-score,91.10,76.07,yes,,G114,NUDT_MobileTraffic,mobile application identification,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,application or service
+183,F1-score,99.26,97.76,yes,,G115,Browser,browser classification,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,application or service
+183,F1-score,98.17,95.24,yes,,G116,CSTNET-TLS1.3,TLS 1.3 website identification,Table 3,12,Conference paper,PDF,MM4flow SFT,-,-,application or service
+184,F1-score,99.34,95.1,yes,,G117,Cross-Platform (iOS),mobile application classification,Table 4,16,Journal article,PDF,MS-PreTE,-,-,application or service
+184,F1-score,98.61,95.49,yes,,G118,Cross-Platform (Android),mobile application classification,Table 4,16,Journal article,PDF,MS-PreTE,-,-,application or service
+184,F1-score,87.7,83.15,yes,,G119,NUDT-Mobile-Traffic,mobile application classification,Table 4,16,Journal article,PDF,MS-PreTE,-,-,application or service
+184,F1-score,99.29,84.62,yes,,G120,ISCXTor2016,Tor traffic classification,Fig. 8,18,Journal article,PDF,MS-PreTE with pre-training,-,-,application or service
+191,F1-score,96.43,85.7,unclear,,G121,self-generated + ISCX VPN-nonVPN,application classification,Table 10,16,"IEEE OJCOMS vol. 6, current version 2025-11-03",PDF,SSL + CL (ours),-,-,application or service
+191,F1-score,98.85,93.00,unclear,,G122,UCDavis-QUIC,QUIC service classification,Table 15,18,"IEEE OJCOMS vol. 6, current version 2025-11-03",PDF,SSL + CL (ours),-,-,application or service
+195,detection rate,94.3,90.1,yes,,G123,UNSW-NB15,intrusion detection,Table II,3,"IEEE ICNCIS 2025 proceedings article, pp. 123–127",PDF,Full TTN-GAH,-,-,attack or malware
+207,F1-score,79.2,77.8,yes,,G124,"LSQE, ONU layer",live stream QoE prediction,Table 5,11,Journal article,PDF,MT w/ DMP,-,-,other
+207,F1-score,73.2,72.5,yes,,G125,"LSQE, OLT layer",live stream QoE prediction,Table 5,11,Journal article,PDF,MT w/ DMP,-,-,other
+207,F1-score,82.2,79.8,yes,,G126,"LSQE, BRAS layer",live stream QoE prediction,Table 5,11,Journal article,PDF,MT w/ DMP,-,-,other
+209,F1-score,94.72,93.92,yes,,G127,DataCon2020,encrypted malware detection,Table III,9,Journal article,PDF,SFT,-,-,attack or malware
+209,F1-score,96.42,94.95,yes,,G128,DataCon2021-p1,encrypted proxy classification,Table III,9,Journal article,PDF,SFT,-,-,application or service
+209,F1-score,89.93,87.09,yes,,G129,DataCon2021-p2,website identification behind proxy,Table III,9,Journal article,PDF,SFT,-,-,application or service
+209,F1-score,91.15,88.69,yes,,G130,EBSNN-dataset,application and website classification,Table III,9,Journal article,PDF,SFT,-,-,application or service
+209,F1-score,97.31,95.73,yes,,G131,CSTNET-TLS1.3,TLS 1.3 application classification,Table III,9,Journal article,PDF,SFT,-,-,application or service
+211,F1-score,88.62,78.19,yes,,G132,ISCX-Tor,Tor traffic classification,Table III,5,Conference paper,PDF,SEAM(full model),-,-,application or service
+218,AUC,99.4,96.9,yes,,G133,CICIDS,few-shot intrusion detection,Table V,336,IFIP Networking 2025,printed,Pretrained,-,-,attack or malware
+218,AUC,99.2,98.3,yes,,G134,UNSW-NB,few-shot intrusion detection,Table V,336,IFIP Networking 2025,printed,Pretrained,-,-,attack or malware
+218,AUC,96.3,94.2,yes,,G135,CTU,few-shot intrusion detection,Table V,336,IFIP Networking 2025,printed,Pretrained,-,-,attack or malware
+218,AUC,93.4,91,yes,,G136,CICDDOS,few-shot intrusion detection,Table V,336,IFIP Networking 2025,printed,Pretrained,-,-,attack or malware
+232,F1-score,92.05,6.88,yes,single class,G137,ISCX-VPN(Service),service classification,Table 6 / Table 10,9,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,ISCX-VPN,no,application or service
+232,F1-score,69.59,3.54,yes,single class,G138,ISCX-VPN(App),application classification,Table 6 / Table 10,9,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,ISCX-VPN,no,application or service
+232,F1-score,56.44,21.84,yes,,G139,Cross-Platform(Android),application classification,Table 5 / Table 10,9,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,-,-,application or service
+232,F1-score,80.14,65.86,yes,,G140,CSTNET-TLS 1.3,website fingerprinting,Table 5 / Table 10,9,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,-,-,application or service
+232,F1-score,97.84,91.09,yes,,G141,USTC-TFC,malware detection,Table 7 / Table 10,10,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,USTC-TFC,no,attack or malware
+232,F1-score,36.99,0.03,yes,single class,G142,Cross-Platform(iOS),application classification,Table 5 / Table 10,9,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer,-,-,application or service
+237,F1-score,99.33,49.99,yes,,G143,CIC-ISCX2016 (VPN),application classification,Table 6,15,Journal article,PDF,full CDTF,ISCX-VPN,no,application or service
+241,F1-score,83.57,71.92,yes,,G144,"Cross-Platform (Android, 215 apps)",application classification,Table 3,22,Journal article,PDF,with pre-training,-,-,application or service
+248,F1-score,84.2,81.2,yes,,G145,CICIDS2017,semi-supervised intrusion detection,Table III,10,"IEEE Internet of Things Journal accepted author version, 2026",PDF,Full AURORA-IDS,-,-,attack or malware
+249,F1-score,97.8,89.6,unclear,,G146,IoTID20,intrusion detection,Table V,5,Conference paper,PDF,BASFL-IDS (Full),-,-,attack or malware
+249,F1-score,95.9,93.2,unclear,,G147,TON-IoT,intrusion detection,Table V,5,Conference paper,PDF,BASFL-IDS (Full),-,-,attack or malware
+250,accuracy,90,89.5,yes,,G148,ISCX VPN 2016,application classification,Table 7,16,Journal article,PDF,F + L + P (Proposed),ISCX-VPN,no,application or service
+250,accuracy,95,94.4,yes,,G149,CSTNET-TLS 1.3,application classification,Table 7,16,Journal article,PDF,F + L + P (Proposed),-,-,application or service
+250,accuracy,79.2,52,yes,,G150,Private-3,application classification,Table 7,16,Journal article,PDF,F + L + P (Proposed),-,-,application or service
+252,accuracy,91.2,62.1,yes,,G151,"DF dataset, undefended",website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+252,accuracy,68.5,45.6,yes,,G152,"DF dataset, WTF-PAD defense",website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+252,accuracy,64.2,41.8,yes,,G153,"DF dataset, Front defense",website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+255,F1-score,95.52,87.14,unclear,,G154,CSTNET-TLS1.3,website classification,Table 11,20,"Electronics PDF, published 2026-07-23",PDF,CGF-Net,-,-,application or service
+255,F1-score,96.10,85.15,unclear,,G155,ISCXVPN2016,traffic category classification,Table 11,20,"Electronics PDF, published 2026-07-23",PDF,CGF-Net,ISCX-VPN,no,application or service
+255,F1-score,95.37,89.24,unclear,,G156,ISCXTor2016,traffic category classification,Table 11,20,"Electronics PDF, published 2026-07-23",PDF,CGF-Net,-,-,application or service
+259,F1-score,95.18,92.79,yes,,G157,DoH-DGA-Malware-Traffic-HKD,malware family classification,Table 6,10,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,CL + BiGRU,-,-,attack or malware
+263,F1-score,93.1,83.11,yes,,G158,CSTNET-TLS 1.3,application classification,Table 7,XML,Publisher XML,XML,Full Model,-,-,application or service
+263,F1-score,98.87,91.9,yes,,G159,USTC-TFC 2016,malware traffic classification,Table 7,XML,Publisher XML,XML,Full Model,USTC-TFC,no,attack or malware
+263,F1-score,97.92,93.6,yes,,G160,ISCX-VPN-App,application classification,Table 8,XML,Publisher XML,XML,Full Model,ISCX-VPN,no,application or service
+263,F1-score,95.65,91.23,yes,,G161,ISCX-VPN-Service,service classification,Table 8,XML,Publisher XML,XML,Full Model,ISCX-VPN,no,application or service
+266,F1-score,42.6,39.6,yes,,G162,NF-ToN-IoT-v3,federated multiclass intrusion detection,Table 6,17,Journal article,PDF,E-FGAD,-,-,attack or malware
+268,F1-score,95.62,92.83,unclear,,G163,ToN-IoT,intrusion detection,Table I,6,Conference paper,PDF,D-SSL (Proposed),-,-,attack or malware
+268,F1-score,96.05,93.22,unclear,,G164,NF-UQ-NIDS-V2,intrusion detection,Table I,6,Conference paper,PDF,D-SSL (Proposed),-,-,attack or malware
+269,F1-score,97.87,96.69,no,,G165,QUIC,application classification,Table V,12,Journal article,PDF,CSSL (Ours),-,-,application or service
+269,F1-score,81.39,79.00,no,,G166,Orange'20,service classification,Table V,12,Journal article,PDF,CSSL (Ours),-,-,application or service
+269,F1-score,84.52,84.86,no,,G167,ISCX,traffic category classification,Table V,12,Journal article,PDF,CSSL (Ours),ISCX-VPN,no,application or service
+269,F1-score,67.17,66.57,no,,G168,AppClassNet,application classification,Table V,12,Journal article,PDF,CSSL (Ours),-,-,application or service
+272,F1-score,98.23,93.56,yes,,G169,CICIoT2022-Active,IoT device classification,Table V,6,Conference paper,PDF,Full Model,-,-,other
+272,F1-score,97.28,91.87,yes,,G170,CICIoT2022-Idle,IoT device classification,Table V,6,Conference paper,PDF,Full Model,-,-,other
+279,F1-score,92.86,80.64,yes,,G172,average over IoT datasets and tasks,IoT traffic classification (multi-task),Table III,4,"IEEE ICOCO 2026 proceedings, 5 pp",PDF,Flow2Token + pretraining (full),-,-,other
+280,F1-score,44.85,51.02,no,,G173,CESNET-QUIC22 (Week 2),domain name classification,Table IV,6,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head,-,-,application or service
+280,F1-score,82.09,70.61,no,,G174,UC Davis (human-triggered),application classification,Table V,6,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head,-,-,application or service
+280,F1-score,91.89,94.87,no,,G175,UC Davis (script-triggered),application classification,Table V,6,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head,-,-,application or service
+284,accuracy,78.61,59.91,yes,,G176,DF95 (10 samples per class),website fingerprinting,Table V,6,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓",-,-,application or service
+284,accuracy,81.36,62.81,yes,,G177,Wang100 (10 samples per class),website fingerprinting,Table V,6,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓",-,-,application or service
+284,accuracy,83.4,71.22,yes,,G178,D100 (10 samples per class),website fingerprinting,Table V,6,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓",-,-,application or service
+284,accuracy,75.05,56.1,yes,,G179,SJTU50 (10 samples per class),website fingerprinting,Table V,6,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓",-,-,application or service
+286,F1-score,82.6,74.24,yes,,G180,CIC-AndMal,malware classification,Table V / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),-,-,attack or malware
+286,F1-score,93.41,86.55,yes,,G181,CIC-IoT2023,IoT attack classification,Table V / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),-,-,attack or malware
+286,F1-score,94.78,91.39,yes,,G182,ISCX-VPN (App),application classification,Table IV / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),ISCX-VPN,no,application or service
+286,F1-score,99.27,98.25,yes,,G183,ISCX-VPN (Service),service classification,Table IV / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),ISCX-VPN,no,application or service
+286,F1-score,95.91,94.49,yes,,G184,CSTNET-TLS 1.3,website classification,Table V / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),-,-,application or service
+286,F1-score,98.66,98,yes,,G185,ISCX-Tor,Tor traffic classification,Table IV / Table VII,9,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours),-,-,application or service
+291,F1-score,63.55,52.42,yes,,G186,CSTNET-TLS 1.3 (10% of labels),application classification,Sec. 4.3,14,Journal article,PDF,HF with pretraining,-,-,application or service
+292,accuracy,95.77,89.62,yes,,G187,Cross-Platform (IOS),application classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),-,-,application or service
+292,accuracy,99.26,97.43,yes,,G188,CICMalAnal2017,malware classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),-,-,attack or malware
+292,accuracy,99.19,97.84,yes,,G189,ISCX-VPN-Service,service classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),ISCX-VPN,no,application or service
+292,accuracy,99.98,99.91,yes,,G190,USTC-TFC2016,malware traffic classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),USTC-TFC,no,attack or malware
+292,accuracy,99.95,99.89,yes,,G191,CICIoT2022,IoT traffic classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),-,-,other
+292,accuracy,98.52,96.65,yes,,G192,ISCX-VPN-App,application classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),ISCX-VPN,no,application or service
+292,accuracy,99.04,98.02,yes,,G193,Cross-Platform (Android),application classification,Table V,8,Conference paper,PDF,HiLo-MAE (Full Model),-,-,application or service
+294,macro F1-score,97.82,65.15,yes,,G194,MedBIoT (300 samples per class),IoT botnet traffic classification,Table X,14,Journal article,PDF,HyTMTC,-,-,attack or malware
+294,macro F1-score,92.60,73.19,yes,,G195,CICIoMT2024 (300 samples per class),IoMT attack classification,Table X,14,Journal article,PDF,HyTMTC,-,-,attack or malware
+294,macro F1-score,99.23,95.98,yes,,G196,USTC-TFC (300 samples per class),application classification,Table X,14,Journal article,PDF,HyTMTC,USTC-TFC,no,attack or malware
+294,macro F1-score,98.00,94.95,yes,,G197,ISCX-VPN-service (300 samples per class),service classification,Table X,14,Journal article,PDF,HyTMTC,ISCX-VPN,no,application or service
+294,macro F1-score,87.33,70.49,yes,,G198,ISCX-VPN-application (300 samples per class),application classification,Table X,14,Journal article,PDF,HyTMTC,ISCX-VPN,no,application or service
+298,F1-score,91.41,66.10,yes,,G199,D2,IPv6 address correlation,Table VII,12,Journal article,PDF,6Falcon (Full Model),-,-,other
+298,F1-score,91.66,67.86,yes,,G200,D3,IPv6 address correlation,Table VII,12,Journal article,PDF,6Falcon (Full Model),-,-,other
+298,F1-score,89.57,64.77,yes,,G201,D4,IPv6 address correlation,Table VII,12,Journal article,PDF,6Falcon (Full Model),-,-,other
+298,F1-score,92.01,64.29,yes,,G202,D5,IPv6 address correlation,Table VII,12,Journal article,PDF,6Falcon (Full Model),-,-,other
+300,F1-score,96.87,73.29,yes,,G203,CIC-IoT-2022,IoT intrusion detection,Table V,15,Journal article,PDF,Janus,-,-,attack or malware
+301,F1-score,94.46,81.52,yes,,G204,ISCXVPN2016,VPN service classification,Table VI,12,Journal article,PDF,TaCo,ISCX-VPN,no,application or service
+301,F1-score,96.24,70.75,yes,,G205,CrossPlat2020 (iOS),application classification,Table VI,12,Journal article,PDF,TaCo,-,-,application or service
+301,F1-score,86.41,52.21,yes,,G206,CrossNet2022,classification under abnormal network,Table VI,12,Journal article,PDF,TaCo,-,-,other
+301,F1-score,88.13,68.37,yes,,G207,CICEVSE2024,malicious traffic classification,Table VI,12,Journal article,PDF,TaCo,-,-,attack or malware
+302,F1-score,92.99,79.1,yes,,G208,CSTNET-TLS 1.3,application classification,"Table 6, rows 8 and 1",XML,Publisher XML,XML,LORENT-S,-,-,application or service
+302,F1-score,89.78,74.22,yes,,G209,NUDT_MobileTraffic,application classification,"Table 6, rows 8 and 1",XML,Publisher XML,XML,LORENT-S,-,-,application or service
+302,F1-score,96.29,67.72,yes,,G210,MApps,application classification,"Table 6, rows 8 and 1",XML,Publisher XML,XML,LORENT-S,-,-,application or service
+303,F1-score,81.2,76.21,yes,,G211,ISCX-Tor and USTC-TFC-2016,Tor service detection,Table 8,11,arXiv 2402.03646v5,PDF,Lens (Full model),USTC-TFC,yes,application or service
+303,F1-score,81.37,76.22,yes,,G212,ISCX-VPN,VPN application classification,Table 8,11,arXiv 2402.03646v5,PDF,Lens (Full model),ISCX-VPN,no,application or service
+305,F1-score,98.32,94.78,unclear,,G213,USTC-TFC2016,malware traffic classification,Table V,11,Journal article,PDF,LitCVit ( PT + WA),USTC-TFC,no,attack or malware
+305,F1-score,99.11,95.57,unclear,,G214,CICIOT-2022,IoT attack classification,Table V,11,Journal article,PDF,LitCVit ( PT + WA),-,-,attack or malware
+305,F1-score,98.23,95.58,unclear,,G215,5GAD,malicious traffic detection,Table V,11,Journal article,PDF,LitCVit ( PT + WA),-,-,attack or malware
+305,F1-score,97.65,91.04,unclear,,G216,MCFP,malicious traffic detection,Table V,11,Journal article,PDF,LitCVit ( PT + WA),-,-,attack or malware
+305,F1-score,98.11,92.83,unclear,,G217,IOT-23,malicious traffic detection,Table V,11,Journal article,PDF,LitCVit ( PT + WA),-,-,attack or malware
+305,F1-score,98.05,94.81,unclear,,G218,TII-SSRC-23,malicious traffic detection,Table V,11,Journal article,PDF,LitCVit ( PT + WA),-,-,attack or malware
+306,F1-score,98.73,94.08,yes,,G219,CipherSpectrum,website classification,Table V,9,"IEEE ICNP 2026 proceedings, 12 pp",PDF,LongFlowFormer(4096),-,-,application or service
+307,clustering accuracy,88.2,74.21,yes,,G220,IoT-23,novel botnet class discovery,Table 5,11,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train,-,-,attack or malware
+307,clustering accuracy,82.55,72.18,yes,,G221,ISCX-2014,novel botnet class discovery,Table 5,11,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train,-,-,attack or malware
+307,clustering accuracy,80.05,68.34,yes,,G222,CTU-13,novel botnet class discovery,Table 5,11,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train,-,-,attack or malware
+311,F1-score,98.34,94.12,unclear,,G223,Edge-IIoTset,malicious traffic detection,Table 4,16,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,MeeDet (Ours),-,-,attack or malware
+319,F1-score,86.4,74.3,yes,,G224,CSTNET,web application fingerprinting,Figure 5,7,arXiv 2609.37672v1,PDF,Full Model,-,-,application or service
+319,F1-score,90,80.8,yes,,G225,CipherSpectrum,web application fingerprinting,Figure 5,7,arXiv 2609.37672v1,PDF,Full Model,-,-,application or service
+320,weighted F1-score,87.83,85.20,yes,,G226,CipherSpectrum,application classification,Table VI,7372,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default),-,-,application or service
+320,weighted F1-score,77.28,70.51,yes,,G227,CSTNET-TLS1.3,application classification,Table VI,7372,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default),-,-,application or service
+320,weighted F1-score,97.79,95.48,yes,,G228,CICIoT2022,attack traffic classification,Table VI,7372,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default),-,-,attack or malware
+320,weighted F1-score,94.01,88.68,yes,,G229,ISCXVPN2016,VPN traffic classification,Table VI,7372,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default),ISCX-VPN,no,application or service
+320,weighted F1-score,97.40,97.71,yes,,G230,USTC-TFC2016,malware traffic classification,Table VI,7372,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default),USTC-TFC,no,attack or malware
+321,macro F1-score,95.9,19,no,,G231,ToN-IoT,unsupervised intrusion detection,"Table II / Section V.D, RQ2",45,IEEE ISI 2026,printed,NetVAD,-,-,attack or malware
+321,macro F1-score,47.6,16.7,no,,G232,IoT-23,unsupervised intrusion detection,"Table II / Section V.D, RQ2",45,IEEE ISI 2026,printed,NetVAD,-,-,attack or malware
+324,F1-score,90.05,81.4,yes,,G233,APP53-Time (Cross-Time),application classification under time shift,Table III,8,Conference paper,PDF,Full model,-,-,application or service
+325,F1-score,93.4,89.9,unclear,,G234,CICIDS2017,known-class attack classification,Table 7,18,PLOS ONE article,PDF,Complete model,-,-,attack or malware
+328,accuracy,92.58,88.85,yes,,G235,CrossPlatform (Android),encrypted application classification,Table 7,11,Journal article,PDF,PaTᵃ,-,-,application or service
+328,accuracy,98.69,94.64,yes,,G236,ISCXVPN2016,encrypted application classification,Table 7,11,Journal article,PDF,PaTᵃ,ISCX-VPN,no,application or service
+328,accuracy,99.93,99.93,yes,,G237,ISCXTor2016,encrypted application classification,Table 7,11,Journal article,PDF,PaTᵃ,-,-,application or service
+328,accuracy,96.50,91.60,yes,,G238,CrossPlatform (iOS),encrypted application classification,Table 7,11,Journal article,PDF,PaTᵃ,-,-,application or service
+328,accuracy,99.95,99.07,yes,,G239,CICIoT2022,attack traffic classification,Table 7,11,Journal article,PDF,PaTᵃ,-,-,attack or malware
+328,accuracy,99.87,99.50,yes,,G240,USTC-TFC2016,malware traffic classification,Table 7,11,Journal article,PDF,PaTᵃ,USTC-TFC,no,attack or malware
+335,F1-score,95.19,94.15,yes,,G241,CSTNET-TLS1.3,domain classification,Table II,8,arXiv 2608.21874v1,PDF,D3,-,-,application or service
+335,F1-score,94.16,94.02,yes,,G242,CipherSpectrum,domain classification,Table II,8,arXiv 2608.21874v1,PDF,D3,-,-,application or service
+342,top-3 accuracy,79.25,65.08,yes,,G243,GTT23,website fingerprinting,Table V(b),12,arXiv 2610.07776v1,PDF,"Contrastive learning ✓, temporal scaling ✓, multi-scale ensemble ✓",-,-,application or service
+342,F1-score,92.21,88.82,yes,,G244,Swallow,website fingerprinting,Table V(b),12,arXiv 2610.07776v1,PDF,"Contrastive learning ✓, temporal scaling ✓, multi-scale ensemble ✓",-,-,application or service
+344,F1-score,98.84,95.01,yes,,G245,CICIDS2017,intrusion detection,Table 2,9,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,Complete Proposed SSCL-NID,-,-,attack or malware
+345,F1-score,69.31,61.47,yes,,G246,CIC-IDS2017 (1% labels),intrusion detection,Table 4,12,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,Contrastive Pretrained Encoder,-,-,attack or malware
+349,F1-score,87.67,82.82,no,,G247,NSL-KDD,binary intrusion detection,Table 3,6,Journal article,PDF,Proposed,-,-,attack or malware
+351,F1-score,98.99,96.75,yes,,G248,"not stated for the table (paper uses CICIDS2017, CICIDS2018, TON_IoT)",intrusion detection,Table VII,6,Conference paper,PDF,Full SSRL,-,-,attack or malware
+366,F1-score,96.01,93.99,yes,,G252,CipherSpectrum (AES128),encrypted traffic classification,"Table 4, full model / Table 4, row 7",7,arXiv 2606.29909v2,PDF,Traffic-CBM (full model),-,-,application or service
+366,F1-score,72.2,68.21,yes,,G253,CSTNET-TLS 1.3,encrypted traffic classification,"Table 4, full model / Table 4, row 7",7,arXiv 2606.29909v2,PDF,Traffic-CBM (full model),-,-,application or service
+368,F1-score,89,74.81,yes,,G254,ISCXTor2016 (NonTor),service classification,Table III,10,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),-,-,application or service
+368,F1-score,83.32,68.54,yes,,G255,ISCXVPN2016 (Mixed),service classification,Table III,10,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),ISCX-VPN,no,application or service
+368,F1-score,88.39,81.54,yes,,G256,CICIoMT2024,IoMT attack detection,Table III,10,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),-,-,attack or malware
+368,F1-score,93.07,66.35,yes,,G257,CipherSpectrum,modern encrypted service classification,Table III,10,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),-,-,application or service
+368,F1-score,80.72,63.11,yes,,G258,ISCXTor2016 (Tor),service classification,Table VI,16,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),-,-,application or service
+368,F1-score,80.05,61.53,yes,,G259,ISCXVPN2016 (NonVPN),service classification,Table VI,16,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),ISCX-VPN,no,application or service
+368,F1-score,78.24,66.4,yes,,G260,CICIoT2023,IoT attack detection,Table VI,16,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours),-,-,attack or malware
+372,accuracy,77.44,75.71,yes,,G261,ISCXVPN2016 (application),application classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,ISCX-VPN,no,application or service
+372,accuracy,80.19,78.35,yes,,G262,ISCXVPN2016 (traffic type),traffic type classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,ISCX-VPN,no,application or service
+372,accuracy,94.37,93.96,yes,,G263,ISCXVPN2016 (encapsulation),VPN detection,Table VI,13,Journal article,PDF,Fine-Tuned Model,ISCX-VPN,no,application or service
+372,accuracy,85.31,82.49,yes,,G264,MIRAGE19,mobile application classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,98.67,98.48,yes,,G265,MIRAGE22,mobile application classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,88.9,85.3,yes,,G266,UTMOBILENET21,mobile application classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,98.13,98.73,yes,,G267,UCDAVIS19 (script test),QUIC service classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,89.64,78.07,yes,,G268,UCDAVIS19 (human test),QUIC service classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,98.25,98.03,yes,,G269,CESNET-TLS22,TLS service classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+372,accuracy,92.11,92.42,yes,,G270,AppClassNet,application classification,Table VI,13,Journal article,PDF,Fine-Tuned Model,-,-,application or service
+376,F1-score,89.3,81.7,yes,,G271,CipherSpectrum,website classification,Table II,7,arXiv 2603.10051v3,PDF,ProtoTab,-,-,application or service
+376,F1-score,83.8,79.1,yes,,G272,TLS-120,website classification,Table II,7,arXiv 2603.10051v3,PDF,ProtoTab,-,-,application or service
+376,F1-score,68.5,54.6,yes,,G273,ISCX-VPN,application classification,Table II,7,arXiv 2603.10051v3,PDF,ProtoTab,ISCX-VPN,no,application or service
+376,F1-score,98.4,95.9,yes,,G274,USTC-TFC,application classification (including 10 malware families),Table II,7,arXiv 2603.10051v3,PDF,ProtoTab,USTC-TFC,no,attack or malware
+400,F1-score,99.89,97.94,yes,,G275,BoT-IoT,intrusion detection,Table 1,6,"ICCBDAI-2022 proceedings, Journal of Physics: Conference Series 2504 (2023), 012061",PDF,our model,-,-,attack or malware
+406,F1-score,92.5,86.5,yes,,G276,ISCX-VPN,traffic category classification,Table 3,12,Journal article,PDF,PGCL-CG,ISCX-VPN,no,application or service
+406,F1-score,87.2,79,yes,,G277,ISCX-nonVPN,traffic category classification,Table 3,12,Journal article,PDF,PGCL-CG,ISCX-VPN,no,application or service
+430,F1-score,98.07,95.88,unclear,,G278,CSE-CIC-IDS2018 + UNSW-NB15 (merged),intrusion detection,Table 7,10,"DJES August 2026 issue PDF, 3(3), 246-259",PDF,Full EXSCAD (all components),-,-,attack or malware
+431,F1-score,99.3,96.3,yes,,G279,Malware in Smart Factory,attack detection in industrial sessions,Table 1,14,"Bilingual journal issue PDF, 2026, vol. 12 no. 2, pp. 74–91",PDF,Трансформер (предобучение),-,-,attack or malware
+432,normalized pAUC at 0.1% FPR,98.3,97.9,yes,,G280,DNS log of a Serbian ISP,DNS exfiltration detection,Table I,3,IEEE TELFOR 2025,PDF,PT-37.5k,-,-,attack or malware
+443,Hits@1,70.23,52.58,no,,G281,CSTNET (address linkage),address linkage,Table 5,9,Conference paper,PDF,SLATE (base),-,-,other
+443,Hits@1,74.84,62.75,no,,G282,P-SERVICE,address linkage,Table 5,9,Conference paper,PDF,SLATE (base),-,-,other
+472,F1-score,99.45,97.4,yes,,G283,CICIoT2023 (ablation subset),binary Mirai botnet detection,Table 16,23,Journal article,PDF,Full model,-,-,attack or malware
+481,F1-score,93.66,86.78,no,,G284,UNSW-NB15,intrusion detection,Table 7,15,arXiv 2507.10808v4,PDF,KAN (contrastive),-,-,attack or malware
+481,F1-score,93.11,90.01,no,,G285,BoT-IoT,intrusion detection,Table 8,15,arXiv 2507.10808v4,PDF,KAN (contrastive),-,-,attack or malware
+481,F1-score,86.7,83.23,no,,G286,Gas Pipeline,intrusion detection,Table 9,15,arXiv 2507.10808v4,PDF,KAN (contrastive),-,-,attack or malware
+482,F1-score,85.96,73.74,yes,,G287,FinApps,application classification,Table 2,6,ACM NGNO 2025 workshop proceedings,PDF,TARDIS (default),-,-,application or service
+542,F1 (weighted),97.65,73.25,yes,,G288,not stated (Table V),traffic classification (label set not stated),Table V,11,arXiv 2603.29520v1,PDF,TrafficMoE,-,-,other
+565,F1-score,82.07,76.12,yes,,G289,"private (phone traffic, 5 application classes)",application type classification (five service groups),Table 7.1,147,HAL tel-05052059v1,PDF,C-SSL,-,-,application or service
+578,accuracy,77.6,76.9,yes,,G290,own network events (threat ID),threat classification,Table 5,12,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.,-,-,attack or malware
+578,accuracy,80.2,77.1,yes,,G291,own network events (malware category),malware category classification,Table 5,12,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.,-,-,attack or malware
+578,accuracy,99.2,95.4,yes,,G292,own network events (malware family),malware family classification,Table 5,12,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.,-,-,attack or malware
+613,accuracy,99.8265,99.2145,no,,G293,Edge-IIoTset,IoT intrusion detection (15 classes),Table 3,14,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,Full Model,-,-,attack or malware
+613,accuracy,99.8904,99.3218,no,,G294,CICIoT2023,IoT intrusion detection (benign vs DDoS),Table 3,14,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,Full Model,-,-,attack or malware
+618,F1-score,98.56,96.26,yes,,G295,ISCX-Tor,Tor traffic classification,Table 6,11,"Chinese Journal of Network and Information Security issue PDF, Dec 2025, 11(6), pp. 131–143",PDF,本文方法,-,-,application or service
+618,F1-score,92.49,77.83,yes,,G296,Obfs4,Tor traffic classification,Table 7,12,"Chinese Journal of Network and Information Security issue PDF, Dec 2025, 11(6), pp. 131–143",PDF,本文方法（完整模型）,-,-,application or service
+655,R2,86.77,82.53,yes,,G299,Milan SMS,traffic volume prediction,Table 2,9,Journal article,PDF,Fusion-transfer,-,-,other
+655,R2,91.74,89.04,yes,,G300,Milan call,traffic volume prediction,Table 2,9,Journal article,PDF,Fusion-transfer,-,-,other
+655,R2,95.1,94.85,yes,,G301,Milan Internet,traffic volume prediction,Table 2,9,Journal article,PDF,Fusion-transfer,-,-,other
+685,F1-score,91.300,75.800,no,,G302,OV,web attack detection,Table 7,1029,ACM CCS 2023,printed,Ours,-,-,attack or malware
+685,F1-score,77.00,45.200,no,,G303,SNS,web attack detection,Table 7,1029,ACM CCS 2023,printed,Ours,-,-,attack or malware
+685,F1-score,80.200,63.700,no,,G304,SF,web attack detection,Table 7,1029,ACM CCS 2023,printed,Ours,-,-,attack or malware
+685,F1-score,92.900,89.100,no,,G305,IdM,web attack detection,Table 7,1029,ACM CCS 2023,printed,Ours,-,-,attack or malware
+111,F1-score,99,93,unclear,,G306,EarlyDetect (DNS),DNS attack detection,Table 6,13,arXiv 2412.20635v1,PDF,NetFlowGen,-,-,attack or malware
+111,F1-score,80,79,unclear,,G307,EarlyDetect (UDP),UDP attack detection,Table 6,13,arXiv 2412.20635v1,PDF,NetFlowGen,-,-,attack or malware
+111,F1-score,95,98,unclear,,G308,EarlyDetect (NTP),NTP attack detection,Table 6,13,arXiv 2412.20635v1,PDF,NetFlowGen,-,-,attack or malware
+373,F1-score,99.03,89.39,yes,,G309,Datacon-2020,malicious encrypted traffic detection,Table 8,XML,Publisher XML,XML,BLOCK-BERT (Complete Model),-,-,attack or malware
+233,F1-score,99.76,88.15,yes,,G310,ISCX-VPN-App,application classification,Table 3,XML,Publisher XML,XML,TrafficMAE,ISCX-VPN,no,application or service
+691,F1-score,90.9,96.0,no,,G311,LLM-Services 1,Open-set classification (Low),Table V,8,Conference paper,PDF,Staged (independent),-,-,application or service
+703,accuracy,97.28,95.32,yes,,G312,CSTNET-TLS1.3,TLS 1.3 application classification (120 classes),"Fig. 5, round 5",49,Journal article,printed,PTNet,-,-,application or service
+705,F1-score,94.56,56.87,yes,,G313,ISCX-VPN-App,17 applications (packet),Table 4,199,Journal article,printed,实验 1,ISCX-VPN,no,application or service
+317,F1-score,88.33,83.09,yes,,G314,"Campus, 11 services",Traffic classification,Table 5,13,arXiv 2310.17025v1,PDF,Full netFound,-,-,application or service
+356,F1-score,98.45,87.74,unclear,,G315,ISCXVPN2016,traffic classification,Table 3,XML,Publisher XML,XML,SepCo-R (Ours),ISCX-VPN,no,application or service
+356,F1-score,96.42,79.25,unclear,,G316,ISCXTor2016,traffic classification,Table 3,XML,Publisher XML,XML,SepCo-R (Ours),-,-,application or service
+356,F1-score,98.99,91.15,unclear,,G317,USTC-TFC2016,malware traffic classification,Table 3,XML,Publisher XML,XML,SepCo-R (Ours),USTC-TFC,no,attack or malware
+356,F1-score,98.18,92.78,unclear,,G318,CICIoT2022,IoT traffic classification,Table 3,XML,Publisher XML,XML,SepCo-R (Ours),-,-,other
+356,F1-score,93.51,88.03,unclear,,G319,MTA,malware family classification (7),Table 4 / Table 5,XML,Publisher XML,XML,SepCo-R (Ours),-,-,attack or malware
+356,F1-score,95.12,83.42,unclear,,G320,MCFP,malware family classification (11),Table 4 / Table 5,XML,Publisher XML,XML,SepCo-R (Ours),-,-,attack or malware
+356,F1-score,95.24,86.06,unclear,,G321,CICIoT2023,IoT attack classification (7 categories),Table 4 / Table 5,XML,Publisher XML,XML,SepCo-R (Ours),-,-,attack or malware
+141,accuracy,94.4,84.69,yes,,G322,CIC-IDS2017,"eight-class attack classification, N=200","Table 4, row 200",XML,Publisher XML,XML,FL SSL (DINO CNN),-,-,attack or malware
+141,accuracy,94.19,87.97,yes,,G323,CIC-IDS2017,"binary intrusion detection, N=200","Table 5, row 200",XML,Publisher XML,XML,FL SSL (DINO CNN),-,-,attack or malware
+325,AUROC,93.8,90.3,unclear,,G324,CICIDS2017,open-set attack rejection,Table 7,18,PLOS ONE article,PDF,Complete model,-,-,attack or malware
+479,adjusted F1,93,83,unclear,,G325,AERPAW 18,anomaly detection,Table 2,8,arXiv 2604.04271v1,PDF,TimeRANLP,-,-,other
+479,adjusted F1,99,98,unclear,,G326,AERPAW 23,anomaly detection,Table 2,8,arXiv 2604.04271v1,PDF,TimeRANLP,-,-,other
+479,F1-score,99,98,unclear,,G327,TelecomTS,congestion,Table 3,8,arXiv 2604.04271v1,PDF,TimeRANFF,-,-,other
+479,F1-score,97,98,unclear,,G328,Tractor,services,Table 3,8,arXiv 2604.04271v1,PDF,TimeRANFF,-,-,application or service
+479,F1-score,99,98,unclear,,G329,Tractor,slice type,Table 3,8,arXiv 2604.04271v1,PDF,TimeRANFF,-,-,other
+78,accuracy,56.2,25.2,yes,,G330,"Drift90 (lower throughput, 5 labeled traces per site)",website fingerprinting,Table 5,12,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+78,accuracy,84.4,40.4,yes,,G331,"Drift90 (higher throughput, 5 labeled traces per site)",website fingerprinting,Table 5,12,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+78,accuracy,71.5,43.5,yes,,G332,"Drift-guard (same guards, 5 labeled traces per site)",website fingerprinting,Table 6,12,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+78,accuracy,61.3,36.9,yes,,G333,"Drift-guard (different guards, 5 labeled traces per site)",website fingerprinting,Table 6,12,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+614,macro F1-score,99.89,98.94,yes,,G334,CIC-IDS2017,six-class intrusion detection,Table 7,132,"Journal on Communications issue PDF, November 2026",printed,LSADA,-,-,attack or malware
+614,macro F1-score,99.51,99.06,yes,,G335,CSE-CIC-IDS2018,six-class intrusion detection,Table 9,132,"Journal on Communications issue PDF, November 2026",printed,LSADA,-,-,attack or malware
+252,TPR at 1% FPR,86.9,72.5,yes,,G336,"DF dataset, undefended",open-world website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+252,TPR at 1% FPR,74.8,54.2,yes,,G337,"DF dataset, WTF-PAD defense",open-world website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+252,TPR at 1% FPR,71.5,48.6,yes,,G338,"DF dataset, Front defense",open-world website fingerprinting,Table 5,17,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours),-,-,application or service
+718,ROC-AUC,84.75,86.69,yes,,G339,Edge-IIoTset,"binary intrusion detection (20% labels, every round)",Table 7,14,Journal article,PDF,"Contrastive + DP, every round",-,-,attack or malware
+718,ROC-AUC,95.52,96.84,yes,,G340,TON-IoT,"binary intrusion detection (20% labels, every round)",Table 7,14,Journal article,PDF,"Contrastive + DP, every round",-,-,attack or malware
+718,ROC-AUC,97.44,98.78,yes,,G341,Bot-IoT,"binary intrusion detection (20% labels, every round)",Table 7,14,Journal article,PDF,"Contrastive + DP, every round",-,-,attack or malware
+303,macro F1-score,99.37,97.98,yes,,G342,USTC-TFC-2016,"application classification (20 classes, flow)",Table 7,10,arXiv 2402.03646v4,PDF,Lens (Full model),USTC-TFC,no,attack or malware
+637,average precision,11.6,2.2,yes,,G343,LANL,remote link anomaly detection (basic),Table 1,390,"ESANN 2024 proceedings PDF, pp. 387–392",printed,Ultra3g fine-tuned on LANL,-,-,attack or malware
+637,average precision,10.9,10.4,yes,,G344,OpTC,flow anomaly detection (basic),Table 2,391,"ESANN 2024 proceedings PDF, pp. 387–392",printed,Ultra3g fine-tuned on OpTC,-,-,attack or malware
+725,macro F1-score,98.8068,99.2082,yes,,G345,CIC-IDS2017,packet classification (full payload),Table 7,5:20,ACM TOPS article 5,printed,CMAE [42],-,-,attack or malware
+244,H-score,27.22,21.56,yes,,G346,"ISCX-VPN, V-b (25% unknown classes)",open-world flow classification,Table 5,11,"Computer Networks 277 (2026), 112062",PDF,"UT-PAB (2), MixTMM only",ISCX-VPN,no,application or service
+107,F1,81.02,65.04,no,,G347,"ISCX-VPN, replay ID19",encrypted flow classification,Table II,7,IEEE SMC 2024,PDF,"Fractal + CNN, all three augmentations with FSD",ISCX-VPN,no,application or service
+656,accuracy,99.13,97.21,no,,G348,ISCX2012,intrusion detection by flow,Table 5,7,"Security and Communication Networks (2018), 4943509",PDF,TR-IDS,-,-,attack or malware
+223,F1,69.83,61.45,no,,G349,"ISCX-VPN2016, Wi-Fi replay",application classification by flow,Table IV / Table III,8,IEEE TrustCom 2025,PDF,"LSTM with TIE, Wi-Fi",ISCX-VPN,no,application or service
+421,F1,99.8,99.7,no,,G350,Smart Lab - Private,IoT device type classification from DNS sequences,Table III,5,IEEE MASCOTS 2022,PDF,"Device Type, NorBERT, Testing Subset",-,-,other
+421,F1,96.5,59.2,no,,G351,Smart Lab - UNSW,IoT device type classification from DNS sequences,Table III,5,IEEE MASCOTS 2022,PDF,"Device Type, NorBERT, Independent Validation Dataset",-,-,other
+421,F1,98.1,99.6,no,,G352,Smart Lab - Private,IoT manufacturer classification from DNS sequences,Table III,5,IEEE MASCOTS 2022,PDF,"Manufacturer, NorBERT, Testing Subset",-,-,other
+421,F1,90.6,58.8,no,,G353,Smart Lab - UNSW,IoT manufacturer classification from DNS sequences,Table III,5,IEEE MASCOTS 2022,PDF,"Manufacturer, NorBERT, Independent Validation Dataset",-,-,other
+215,accuracy,83.51,78.96,no,,G354,UNSW-NB15,binary intrusion detection by bidirectional flow,Table 5,10,IEEE Access 13 (2025),PDF,"Our SSL-AE ↑, 100 benign and 10 malicious",-,-,attack or malware
+215,accuracy,87.43,82.35,no,,G355,CSE-CIC-IDS2018,binary intrusion detection by bidirectional flow,Table 5,10,IEEE Access 13 (2025),PDF,"Our SSL-AE ↑, 100 benign and 10 malicious",-,-,attack or malware
+612,F1,99.92,99.79,unclear,,G356,China Electric Power Research Institute cloud platform,binary malicious encrypted flow detection,Table 4,13,"Journal of Cloud Computing 15 (2026), 135",PDF,HMM-CSCD,-,-,attack or malware
+313,F1,97.31,95.66,no,,G357,IoTDeviceTrace-I (UNSW),IoT device identification by flow,Table VI(b),11,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model),-,-,other
+313,F1,96.61,91.04,no,,G358,IoTDeviceTrace-II (CIC),IoT device identification by flow,Table VI(b),11,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model),-,-,other
+313,F1,93.31,92.41,no,,G359,IoTDeviceTrace-III (Mon(IoT)r),IoT device identification by flow,Table VI(b),11,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model),-,-,other
+60,accuracy,90.37,67.51,no,,G360,"NICT darknet sensor G, October 2018",three-class scanning behavior classification,Table IV / Table V,5,IEEE CSCWD 2023 proceedings,PDF,DarkFT,-,-,attack or malware
+450,F1,94.46,96.02,no,,G361,NF-CSE-CIC-IDS2018-v2,binary flow attack detection,Table 2,14,"IWSEC author version, arXiv 2501.16964v1",PDF,Anomal-E (IF),-,-,attack or malware
+450,F1,91.14,95.35,no,,G362,NF-UNSW-NB15-v2,binary flow attack detection,Table 2,14,"IWSEC author version, arXiv 2501.16964v1",PDF,Anomal-E (IF),-,-,attack or malware
+333,F1,99,95,no,,G363,"ECU-IoFT, noise multiplier 0.5, SMOTE",four-class intrusion detection,Table II,6,IEEE ICC 2026 proceedings,PDF,PrivFly (SMOTE+VIME),-,-,attack or malware
+469,F1,99.7,96.6,no,,G364,"CTU-Malware-Capture and Stroschein samples, one payload",binary malicious TLS session detection,Fig. 3,7,"Electronics 11 (2022), 679",PDF,CBOW-LSTM,-,-,attack or malware
+491,median precision,100,75,no,,G365,"Alexa multisessions, 100 unseen pages",core-domain detection in web traffic,Table 1,5,ACM HotNets 2022 proceedings,PDF,Word + Char emb.,-,-,other
+484,F1,90.5,87.4,unclear,,G366,"GraphSecNet component experiment, reported average",network anomaly detection,Table 5,9,"International Journal of Applied Mathematics 38(4s), 2025",PDF,Full GraphSecNet,-,-,attack or malware
+690,F1,69.15,18.18,no,,G367,"Sepolia, chronological final fifth, positive-to-negative ratio 1:10",binary flow and transaction matching,Fig. 10,12,"IEEE TDSC accepted author version, 2026",PDF,Full model,-,-,other
+561,F1,99.01,99.60,no,,G368,Edge-IIoTset (clean),15-class intrusion classification,Table 3,18,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), Clean",-,-,attack or malware
+363,F1,96.7,79.5,yes,,G369,CrossPlatform-Android,Android application identification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),-,-,application or service
+363,F1,97.5,79,yes,,G370,CrossPlatform-IOS,iOS application identification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),-,-,application or service
+363,F1,99.5,78.1,yes,,G371,CICIoT2022,intrusion classification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),-,-,attack or malware
+363,F1,99.9,77.5,yes,,G372,USTCTFC2016,intrusion classification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),USTC-TFC,no,attack or malware
+363,F1,99.9,52.4,yes,,G373,ISCXTor2016,encrypted Tor traffic classification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),-,-,application or service
+363,F1,98.7,66.5,yes,,G374,ISCXVPN2016,encrypted VPN traffic classification,Fig. 10(c),13,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G),ISCX-VPN,no,application or service
+54,F1,98.63,97.36,no,,G375,Private TLS application flows (complete handshake with SNI),application classification,Table VII,13,"IEEE/ACM issue PDF, current version 2023-06-16",PDF,PEAN,-,-,application or service
+99,F1,97.95,60.38,yes,,G376,ISCX VPN-nonVPN (ISX-VPN-APP in Table 4),application recognition with multitask fitting,Table 4,784,"IEEE MSN 2024 proceedings, pp. 778–785",printed,ELEMTC(full model),ISCX-VPN,no,application or service
+428,F1,97.853,97.934,unclear,,G377,ISCX VPN-nonVPN (Service lockbox),service classification,Table 8,3182,"JoWUA 17(3), September 2026, pp. 3168–3186",printed,A4 EAPT-style,ISCX-VPN,no,application or service
+428,F1,98.605,98.225,unclear,,G378,ISCX VPN-nonVPN (Application lockbox),application classification,Table 8,3182,"JoWUA 17(3), September 2026, pp. 3168–3186",printed,A4 EAPT-style,ISCX-VPN,no,application or service
+709,F1,81.1,80.1,yes,,G379,"NF-UNSW-NB15, NF-ToN-IoT, NF-BoT-IoT and NF-CSE-CIC-IDS2018 (Joint aggregate)",binary flow anomaly detection,Table IV,183,"IEEE TNSM 24 (2027), pp. 177–191",printed,"SimCLR (unsupervised), Joint",-,-,attack or malware
+148,byte accuracy,59.24,1.78,no,,G380,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",masked-byte prediction in flows,Table III / Table II,361,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), BMLM",ISCX-VPN; USTC-TFC,yes,other
+148,byte accuracy,58.29,12.30,no,,G381,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",next-byte prediction in packets,Table III / Table II,361,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Next-byte",ISCX-VPN; USTC-TFC,yes,other
+148,JSON accuracy,81.25,75.95,no,,G382,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",packet parsing,Table III / Table II,361,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Parse",ISCX-VPN; USTC-TFC,yes,other
+148,F1,48.00,22.66,no,,G383,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",question answering on packets,Table III / Table II,361,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), QA",ISCX-VPN; USTC-TFC,yes,other
+148,exact match,47.00,0.00,no,,G384,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",field finding in a packet sequence,Table III / Table II,361,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Find-byte",ISCX-VPN; USTC-TFC,yes,other
+571,accuracy,98.42,85.15,no,,G385,CSIC 2010 (trimmed GET URLs),binary URL anomaly detection,Table 3,84,"ACM ICNCC 2017, pp. 80–85",printed,Our model with LSTM,-,-,attack or malware
+571,accuracy,98.56,94.75,no,,G386,WAF logs (URLs),binary URL anomaly detection,Table 4,84,"ACM ICNCC 2017, pp. 80–85",printed,Our model with GRU,-,-,attack or malware
+652,single-title clusters (%),72,1,no,,G387,"YouTube (100 clusters, in sample)",video title clustering,Section 5 and Figs. 4 and 8,4–5,Author manuscript,PDF,Word2vec with K-means (window size 82),-,-,other
+145,F1,97,98,no,,G388,ACI IoT 2023,IoT flow attack classification,Table II,5,"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,CatBoost (SSL),-,-,attack or malware
+145,F1,82,98,no,,G389,CICIoT 2023,IoT flow attack classification,Table III,5,"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,CatBoost (SSL),-,-,attack or malware
+488,AUC,97.14,95.32,no,,G390,ENTN1_subset (HTTP logs of an enterprise),malware-control domain classification,Table 8,7,Conference paper,PDF,"Node representation learning with Deep Graph Infomax (DNN, SrcIP + UserAgent + DstPort)",-,-,attack or malware
+375,F1,97.4,74.4,no,,G391,"USTC-TFC (EMC, closed world)",closed-world encrypted malware classification,Table VII,4491,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,"Ours (EMC, closed world)",USTC-TFC,no,attack or malware
+375,F1,92.1,72.5,no,,G392,"USTC-TFC (EMC, open world)",open-world encrypted malware classification,Table VII,4491,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,"Ours (EMC, open world)",USTC-TFC,no,attack or malware
+208,F1,95.77,63.95,no,,G393,"CIC-IDS-2017 (D1, three labels per type)",malicious encrypted flow detection,Table VIII,4239,IEEE TIFS 20 (2025),printed,SmartDetector (N = 3),-,-,attack or malware
+591,F1,71.49,61.75,no,,G394,NSL-KDD (KDDTest+),multiclass intrusion detection,"Table 11, Proposed method / Table 11, row (3)",21,Journal article,PDF,Proposed method (KGMS-IDS),-,-,attack or malware
+591,F1,99.92,99.60,no,,G395,N-BaIoT (Provision PT-737E),multiclass intrusion detection,"Table 12, Proposed method / Table 12, row (3)",22,Journal article,PDF,Proposed method (KGMS-IDS),-,-,attack or malware
+34,F1,88.45,71.34,no,,G396,NF-UNSW-NB15-v2 (0% contamination),flow anomaly detection,Table 3,8,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,"Anomal-E-HBOS (Ours, embeddings)",-,-,attack or malware
+34,F1,95.39,81.77,no,,G397,NF-CSE-CIC-IDS2018-v2 (0% contamination),flow anomaly detection,Table 5,8,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,"Anomal-E-IF (Ours, embeddings)",-,-,attack or malware
+48,F1,91.71,82.78,no,,G398,MTA (MAT in Fig. 7),encrypted malicious traffic classification,"Section IV.E, text for Fig. 7",1638,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal,-,-,attack or malware
+48,F1,95.56,85.86,no,,G399,STRA,encrypted malicious traffic classification,"Section IV.E, text for Fig. 8",1639,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal,-,-,attack or malware
+48,F1,91.92,80.09,no,,G400,USTC,encrypted malicious traffic classification,"Section IV.E, text for Fig. 9",1639,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal,USTC-TFC,no,attack or malware
+580,F1,99.4,99.2,no,,G401,BoT-IoT (Mirai and benign flows),Mirai traffic detection,Table 3,5,"ACM SDDT 2026 proceedings PDF, 6 pp",PDF,DAE Dimensionality Reduction (LightGBM),-,-,attack or malware
+365,accuracy,88.85,75.71,yes,,G402,CIC-IDS2017 (five-shot),five-way intrusion classification,Table 4,10,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet,-,-,attack or malware
+365,accuracy,69.18,61.42,yes,,G403,USTC-TFC2016 (five-shot),five-way malware and application classification,Table 4,10,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet,USTC-TFC,no,attack or malware
+365,accuracy,69.21,65.10,yes,,G404,ISCX-VPN2016 (five-shot),VPN classification,Table 4,10,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet,ISCX-VPN,no,application or service
+365,accuracy,83.80,55.14,yes,,G405,DoHBrw-2020 (encrypted only) (five-shot),malicious DoH detection,Table 6,13,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,TP-Net (SimCLR ProtoNet),-,-,attack or malware
+624,F1,92.3,89.4,unclear,,G406,ECML/PKDD 2007 (PKDD 07),binary HTTP request anomaly detection,Table 4,230,"ACK 2022 proceedings, vol. 29, no. 2",printed,Variable Selected + Numeric,-,-,attack or malware
+624,F1,97.9,87.6,unclear,,G407,"Private web traffic, June 2022",binary HTTP request anomaly detection,Table 4,230,"ACK 2022 proceedings, vol. 29, no. 2",printed,Variable Selected + Numeric,-,-,attack or malware
+489,ROC-AUC,54.5,53.3,no,,G408,"Airtel, life insurance clicks",life insurance promotion click prediction,Table 5,7,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings,-,-,other
+489,ROC-AUC,56.9,55.9,no,,G409,"Airtel, banking clicks",banking promotion click prediction,Table 5,7,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings,-,-,other
+489,ROC-AUC,62.3,55.9,no,,G410,"Airtel, gaming clicks",gaming promotion click prediction,Table 5,7,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings,-,-,other
+489,ROC-AUC,88.5,86.5,no,,G411,"Airtel, age under 25",age below 25 versus all other ages,Table 6,8,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings,-,-,other
+489,ROC-AUC,88.7,87.1,no,,G412,"Airtel, gender",gender prediction,Table 6,8,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings,-,-,other
+700,F1,94.40,78.22,no,,G413,NF-BoT-IoT (binary),binary flow intrusion detection,Table 4,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+700,F1,85.31,96.56,no,,G414,NF-ToN-IoT (binary),binary flow intrusion detection,Table 4,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+700,F1,99.50,99.54,no,,G415,NF-UNSW-NB15-v2 (binary),binary flow intrusion detection,Table 4,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+700,F1,78.47,80.74,no,,G416,NF-BoT-IoT (5 classes),multiclass flow intrusion classification,Table 5,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+700,F1,33.78,23.89,no,,G417,NF-ToN-IoT (10 classes),multiclass flow intrusion classification,Table 5,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+700,F1,98.14,98.27,no,,G418,NF-UNSW-NB15-v2 (10 classes),multiclass flow intrusion classification,Table 5,XML,Publisher XML,XML,AnomalE (XGBoost on graph embeddings),-,-,attack or malware
+670,F1,83.49,72.56,no,,G419,NSL-KDD (KDDTest+),five-class intrusion classification,Table 5,15,"Engineered Science vol. 42 PDF, 2026, article 2417",PDF,RF with CTGAN-DAE (1000 epochs),-,-,attack or malware
+330,F1,89.17,71.64,no,,G420,UAV,user behavior identification,Table 12,12,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)",-,-,other
+330,F1,97.31,61.85,no,,G421,USTC-TFC,malware and benign traffic classification,Table 12,12,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)",USTC-TFC,no,attack or malware
+330,F1,52.04,15.38,no,,G422,ISCX-Tor,Tor application fingerprinting,Table 12,12,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)",-,-,application or service
+288,F1,97.64,99.69,no,,G423,CICIDS2017 (binary),normal vs attack flow classification (y),Table 4,9,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,99.32,62.02,no,,G424,UNSW-NB15 (binary),normal vs attack flow classification (y),Table 4,9,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,93.75,85.87,no,,G425,DoH-Combined L1 (binary),normal vs attack flow classification (y),Table 4,9,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,85.82,47.92,no,,G426,DoH-Combined L2 (binary),normal vs attack flow classification (y),Table 4,9,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,94.11,97.82,no,,G427,"CICIDS2017 (y_multi, 5 observed classes)","flow category classification (y_multi, 5 observed classes)",Table 5,11,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,29.40,25.58,no,,G428,"UNSW-NB15 (y_multi, 4 observed classes)","flow category classification (y_multi, 4 observed classes)",Table 5,11,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,93.82,88.98,no,,G429,"DoH-Combined L1 (y_multi, 2 observed classes)","flow category classification (y_multi, 2 observed classes)",Table 5,11,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,86.68,47.92,no,,G430,"DoH-Combined L2 (y_multi, 2 observed classes)","flow category classification (y_multi, 2 observed classes)",Table 5,11,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+288,F1,81.30,68.91,no,,G431,"DoH-Combined L3 (y_multi, 6 observed classes)","flow category classification (y_multi, 6 observed classes)",Table 5,11,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours),-,-,attack or malware
+608,accuracy,94.6,89.2,unclear,,G432,Unspecified evaluation in §5.4,"intrusion classification, label set unspecified",Section 5.4,14,"International Journal of Advance Research Publication and Reviews 2(6), June 2025",PDF,SSL-only variant,-,-,attack or malware
+548,F1,97.4,0,no,,G433,"Site A, within-site flows",ICS vs non-ICS flow classification,Table 4,10,LLNL-JRNL-819535 manuscript,PDF,"Site A (IP2Vec), SVM",-,-,other
+548,F1,91,18,no,,G434,"Site B, within-site flows",ICS vs non-ICS flow classification,Table 4,10,LLNL-JRNL-819535 manuscript,PDF,"Site B (IP2Vec), SVM",-,-,other
+548,accuracy,100,77,no,,G435,"Site B, ICS devices",device type classification,"Sec. 7.3, Fig. 14",13,LLNL-JRNL-819535 manuscript,PDF,"DNP2Vec, linear SVM",-,-,other
+548,accuracy,100,70,no,,G436,"Site A, ICS devices",device type classification,"Sec. 7.3, Fig. 15",13–14,LLNL-JRNL-819535 manuscript,PDF,"DNP2Vec, linear SVM",-,-,other
+411,F1,74.4,70.8,no,,G437,ACI IoT 2023,"11-class IoT traffic classification, macro F1",Table 5,7,"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,"AdaBoost (AE-SSL, 100 epochs)",-,-,attack or malware
+411,F1,80.4,70.7,no,,G438,CICIoT 2023,"32-class IoT traffic classification, macro F1",Table 7,13,"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,"AdaBoost (AE-SSL, 100 epochs)",-,-,attack or malware
+309,F1,88,81,yes,,G439,"BM50, test proportion 0.9",malicious domain detection,Table 7,10,"Elsevier Computers & Security issue PDF, March 2026",PDF,MDDB-AETB (Full),-,-,attack or malware
+465,F1,79.1,65.3,no,,G440,"CTU-13, seven known scenarios","seven-class campaign attribution, macro F1",Table 2 / Table 1,12,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,"DYNAMO, GB on GraphSAGE features, NB 5000",-,-,attack or malware
+465,F1,100.0,89.3,no,,G441,"CTU-13, seven known and six unseen scenarios","known vs unseen campaign detection, macro F1",Table 4 / Table 3,12,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,"DYNAMO, PU on GraphSAGE features, NB 5000",-,-,attack or malware
+197,F1,98.15,70.48,no,,G442,"CIRA-CIC-DoHBrw-2020, d2 replay, 10% packet loss",website DoH traffic classification,Table IV / Table II,3077,"IEEE Transactions on Networking PDF, current version 2025-12-18",printed,"CNN+TFI, Imputed Loss 10%",-,-,attack or malware
+197,F1,91.61,56.29,no,,G443,"CIC-AndAdw-2017, d1 mobile UDP, 10% packet loss",mobile traffic classification across six classifiers,Fig. 14,3084,"IEEE Transactions on Networking PDF, current version 2025-12-18",printed,"Imputed Loss with TFI, six-model UDP average at 10%",-,-,attack or malware
+135,F1,94.67,87.39,no,,G444,NF-CSE-CIC-IDS2018-v2 (without contamination),binary flow anomaly detection,Table 4,XML,Publisher XML,XML,SSTD embeddings + CBLOF,-,-,attack or malware
+135,F1,92.64,71.12,no,,G445,NF-UNSW-NB15-v2 (without contamination),binary flow anomaly detection,Table 6,XML,Publisher XML,XML,SSTD embeddings + HBOS,-,-,attack or malware
+667,R2,87.14,85.93,yes,,G446,Milan SMS (last week),hourly traffic volume prediction,Table III,1398,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with Call",-,-,other
+667,R2,92.40,91.63,yes,,G447,Milan Call (last week),hourly traffic volume prediction,Table III,1398,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with SMS",-,-,other
+667,R2,95.11,94.11,yes,,G448,Milan Internet (last week),hourly traffic volume prediction,Table III,1398,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with SMS",-,-,other
+713,F1,89.54,90.94,no,,G449,NF-BoT-IoT-v2 (binary),binary flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+713,F1,73.74,76.01,no,,G450,NF-BoT-IoT-v2 (multiclass),five-class flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+713,F1,95.36,95.12,no,,G451,NF-ToN-IoT-v2 (binary),binary flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+713,F1,62.12,65.94,no,,G452,NF-ToN-IoT-v2 (multiclass),ten-class flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+713,F1,76.17,98.31,no,,G453,NF-CSE-CIC-IDS2018-v2 (binary),binary flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+713,F1,73.74,74.75,no,,G454,NF-CSE-CIC-IDS2018-v2 (multiclass),seven-class flow intrusion classification,Table III,2275,Journal article,printed,Anomal-E [11] with XGBoost,-,-,attack or malware
+583,F1,98.8,97.3,no,,G455,CICIDS2017,binary flow intrusion detection,Table 2,12,"IJCISIM 18(2), 2026, pp. 11–25",PDF,HAEnRF (Proposed),-,-,attack or malware
+407,top-3 accuracy,69.4,52.1,yes,,G456,GTT23 closed world (week 1),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,61.2,42.4,yes,,G457,GTT23 closed world (week 2),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,62.5,44.4,yes,,G458,GTT23 closed world (week 3),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,60.2,42.4,yes,,G459,GTT23 closed world (week 4),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,58.8,40.8,yes,,G460,GTT23 closed world (week 5),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,51.3,34.5,yes,,G461,GTT23 closed world (week 6),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,58.3,41.6,yes,,G462,GTT23 closed world (week 7),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,60.9,43.1,yes,,G463,GTT23 closed world (week 8),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,60.8,42.9,yes,,G464,GTT23 closed world (week 9),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,57.7,40.5,yes,,G465,GTT23 closed world (week 10),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,55.3,38.6,yes,,G466,GTT23 closed world (week 11),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,51.7,35.3,yes,,G467,GTT23 closed world (week 12),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+407,top-3 accuracy,57.0,41.5,yes,,G468,GTT23 closed world (week 13),website identification,Table 3,2807,ACM Web Conference 2026,printed,Full TraVerse,-,-,application or service
+160,accuracy,95.68,93.86,no,,G469,ReCon,binary personal information detection,Table V,10,arXiv 2502.09002v1,PDF,"KL HM⁶, all embeddings, PCA and K-fold",-,-,other
+160,accuracy,96.90,94.83,no,,G470,AntShield,binary personal information detection,Table V,10,arXiv 2502.09002v1,PDF,"KL SM⁶, all embeddings, PCA and K-fold",-,-,other
+80,F1,94.39,98.41,no,,G471,CIRA-CIC-DoHBrw-2020 (replay θ1),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,86.63,34.75,no,,G472,CIRA-CIC-DoHBrw-2020 (replay θ2),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,85.83,36.72,no,,G473,CIRA-CIC-DoHBrw-2020 (replay θ3),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,86.53,87.57,no,,G474,CIRA-CIC-DoHBrw-2020 (replay θ4),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,81.31,72.17,no,,G475,CIRA-CIC-DoHBrw-2020 (replay θ5),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,82.57,35.00,no,,G476,CIRA-CIC-DoHBrw-2020 (replay θ6),malicious TLS flow detection,Table 6 / Table 2,633,USENIX Security 2023,printed,DF + Rosetta,-,-,attack or malware
+80,F1,90.10,91.15,no,,G477,Real website TLS (τ1),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,81.00,80.58,no,,G478,Real website TLS (τ2),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,90.14,83.50,no,,G479,Real website TLS (τ3),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,81.67,75.00,no,,G480,Real website TLS (τ4),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,80.48,66.91,no,,G481,Real website TLS (τ5),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,76.10,70.17,no,,G482,Real website TLS (τ6),website identification,Table 7 / Table 4,634,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,95.06,98.06,no,,G483,Real application TLS (τ1),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,79.76,79.30,no,,G484,Real application TLS (τ2),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,79.04,69.90,no,,G485,Real application TLS (τ3),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,94.21,92.74,no,,G486,Real application TLS (τ4),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,95.43,98.60,no,,G487,Real application TLS (τ5),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,92.35,98.91,no,,G488,Real application TLS (τ6),application identification,Table 8 / Table 5,635,USENIX Security 2023,printed,DF + Rosetta,-,-,application or service
+80,F1,95.14,99.84,no,,G489,CIRA-CIC-DoHBrw-2020 (replay θ0),malicious TLS flow detection,Table 9 / Table 2,637,USENIX Security 2023,printed,Ours (DF + Rosetta),-,-,attack or malware
+80,F1,77.78,72.35,no,,G490,ISCX-VPN (replay θ1),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+80,F1,74.83,63.89,no,,G491,ISCX-VPN (replay θ2),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+80,F1,77.07,64.73,no,,G492,ISCX-VPN (replay θ3),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+80,F1,76.00,61.31,no,,G493,ISCX-VPN (replay θ4),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+80,F1,72.85,59.03,no,,G494,ISCX-VPN (replay θ5),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+80,F1,77.84,57.61,no,,G495,ISCX-VPN (replay θ6),VPN traffic classification,Table 13 / Table 12,642,USENIX Security 2023,printed,DF + Rosetta,ISCX-VPN,no,application or service
+82,F1,99.51,99.01,no,,G498,CICIDS2017,multiclass flow intrusion detection,Table V,10,"IEEE TIFS PDF, current version 2023-09-27",PDF,Graph2vec+RF,-,-,attack or malware
+82,F1,97.53,97.55,no,,G499,CICIDS2018,multiclass flow intrusion detection,Table VI,11,"IEEE TIFS PDF, current version 2023-09-27",PDF,Graph2vec+RF,-,-,attack or malware
+206,F1,93.19,86.95,no,,G500,APP53-TIME (same period),flow application classification,Table VI,13,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model),-,-,application or service
+206,F1,92.11,85.72,no,,G501,APP53-VERSION (same version),flow application classification,Table VI,13,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model),-,-,application or service
+206,F1,74.88,54.79,no,,G502,APP53 to TIME (one-month shift),flow application classification,Table VI,13,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model),-,-,application or service
+206,F1,72.13,51.96,no,,G503,APP53 to VERSION (version shift),flow application classification,Table VI,13,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model),-,-,application or service
+206,F1,95.03,83.69,no,,G504,ISCX-Botnet (binary type shift),binary malicious flow detection,Table VI,13,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model),-,-,attack or malware
+334,F1,61.29,47.00,yes,,G505,ISCX-VPN-app,application classification,Table 5,11,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)",ISCX-VPN,no,application or service
+334,F1,67.98,51.24,yes,,G506,TLS-120,website identification,Table 5,11,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)",-,-,application or service
+334,F1,71.28,37.29,yes,,G507,CipherSpectrum,website identification,Table 5,11,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)",-,-,application or service
+165,ROC-AUC,93,91,unclear,,G508,"Synthetic TLS 1.3, QUIC and VPN (five sites)",binary malware detection in flows,Table 2,6,"IEEE I-SMAC 2025 proceedings article, pp. 808–815",PDF,Proposed Model,-,-,attack or malware
+708,F1,96.02,69.78,no,,G509,CICIoT2023 (16 attack types and benign traffic),flow classification,Table 1,41,"IEEE Communications Magazine 64(5), May 2026, pp. 36–42",printed,"YaTC+MLP, Average",-,-,attack or malware
+676,F1,79,67,no,,G510,"CTU-13 (mixed traffic, window decisions)",malicious window detection,Table 3,61,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,mixed_filterenc,-,-,attack or malware
+676,F1,88,34,no,,G511,"CTU-13 (mixed traffic, host decisions)",malicious host detection,Table 4,61,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,mixed_filterenc,-,-,attack or malware
+245,F1,97.29,92.97,unclear,,G512,Ton-IoT,channel intrusion classification,Table V,12609,"IEEE Internet of Things Journal 13(7), April 2026, pp. 12598–12612",printed,RCML-IDS,-,-,attack or malware
+212,F1,95.4,90.8,no,,G513,"Kyoto-2006+ (2010 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+212,F1,95.2,94.5,no,,G514,"Kyoto-2006+ (2011 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+212,F1,95.2,73.4,no,,G515,"Kyoto-2006+ (2012 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+212,F1,86.6,76.9,no,,G516,"Kyoto-2006+ (2013 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+212,F1,83.4,70.4,no,,G517,"Kyoto-2006+ (2014 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+212,F1,77.3,73.4,no,,G518,"Kyoto-2006+ (2015 test, labels from 2006–2009)",flow intrusion detection under drift,Table VI,10,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR,-,-,attack or malware
+358,PR-AUC,68.72,62.54,yes,,G519,CICIDS2017,flow anomaly detection,Table 4,177,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed),-,-,attack or malware
+358,PR-AUC,33.06,12.82,yes,,G520,CICIDS2018,flow anomaly detection,Table 4,177,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed),-,-,attack or malware
+358,PR-AUC,17.48,14.86,yes,,G521,HIKARI2021,flow anomaly detection,Table 4,177,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed),-,-,attack or malware
+304,MRR,27.8,4.1,yes,,G522,"Paired IoT malware runs, Random, same-ISA gallery",retrieve the matching binary from a traffic capture,Table 4,11,arXiv 2612.25906v1,PDF,"TwinView (5), Random, R p→s",-,-,attack or malware
+304,F1,90.7,87.2,yes,,G523,"Paired IoT malware runs, Random, F-pp",classify the malware family of a traffic capture,Table 4,11,arXiv 2612.25906v1,PDF,"TwinView (5), Random, F-pp",-,-,attack or malware
+299,F1,74.72,69.90,yes,,G524,ISCX-VPN and ISCX-Tor,application classification,Table IX / Table VII,12619,Journal article,printed,"Ours (TraCare on ET-BERT), Task 1",ISCX-VPN,yes,application or service
+299,F1,93.85,91.91,yes,,G525,ISCX-VPN,service identification,Table IX / Table VII,12619,Journal article,printed,"Ours (TraCare on ET-BERT), Task 2",ISCX-VPN,no,application or service
+299,F1,98.43,93.98,yes,,G526,USTC-TFC,malware family classification,Table IX / Table VII,12619,Journal article,printed,"Ours (TraCare on ET-BERT), Task 3",USTC-TFC,no,attack or malware
+299,F1,89.39,88.91,yes,,G527,CIC-IoT,IoT attack and targeted device identification,Table IX / Table VII,12619,Journal article,printed,"Ours (TraCare on ET-BERT), Task 4",-,-,attack or malware
+600,accuracy,65.19,30.14,no,,G528,"Local IoT flows, condition (1)",device model classification,Table 2,14,HAL hal-03266453v1,PDF,"CNN (After Denoising, Normal, row 1)",-,-,other
+600,accuracy,53.1,51.55,no,,G529,"BoT-IoT flows, condition (1)",attack type classification,Table 2,14,HAL hal-03266453v1,PDF,"CNN (After Denoising, Attack, row 1)",-,-,attack or malware
+210,F1,96.41,74.14,no,,G530,X-IIoTID,binary intrusion detection,Table 3,6,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings),-,-,attack or malware
+210,F1,99.40,96.25,no,,G531,WUSTL-IIoT,binary intrusion detection,Table 3,6,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings),-,-,attack or malware
+210,F1,99.95,99.94,no,,G532,Edge-IIoTset,binary intrusion detection,Table 3,6,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings),-,-,attack or malware
+210,F1,91.38,44.69,no,,G533,MQTTset,binary intrusion detection,Table 3,6,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings),-,-,attack or malware
+658,F1,99.82,99.68,no,,G534,"Electra Modbus, deduplicated test",multiclass packet anomaly classification,Table 9,12,Journal article,PDF,DAE+SMOTE+T-Link+XGBoos,-,-,attack or malware
+658,F1,99.98,99.98,no,,G535,"Electra S7Comm, deduplicated test",multiclass packet anomaly classification,Table 9,12,Journal article,PDF,DAE+SMOTE+T-Link+XGBoost,-,-,attack or malware
+374,F1,92.55,88.75,no,,G536,CSTNET-TLS 1.3,website identification,Table 8,XML,Publisher XML,XML,FLARE,-,-,application or service
+374,F1,90.09,68.31,no,,G537,ISCX-VPN-App,VPN application identification,Table 8,XML,Publisher XML,XML,FLARE,ISCX-VPN,no,application or service
+374,F1,94.07,91.76,no,,G538,UNSW-TON-IoT,IoT attack and normal traffic classification,Table 8,XML,Publisher XML,XML,FLARE,-,-,attack or malware
+374,F1,99.37,97.50,no,,G539,CipherSpectrum-mix,website identification across cipher suites,Table 8,XML,Publisher XML,XML,FLARE,-,-,application or service
+176,macro F1-score,97.60,92.63,yes,,G540,IoMT2024,multiclass intrusion detection,Table VI,8,Journal article,PDF,Continue-Pretraining,-,-,attack or malware
+372,macro recall,79.35,37.86,no,,G541,"CESNET-QUIC22 (week 3, held-out domains)",SNI domain recognition,Table II,8,Journal article,PDF,"Emb Φ, Top-1",-,-,application or service
+269,F1,96.54,93.75,no,,G542,QUIC (flows),application classification,Table IV,11,Journal article,PDF,GSSL (ours),-,-,application or service
+269,F1,73.09,65.72,no,,G543,Orange'20 (flows),service classification,Table IV,11,Journal article,PDF,GSSL (ours),-,-,application or service
+269,F1,42.76,42.45,no,,G544,ISCX (flows),traffic category classification,Table IV,11,Journal article,PDF,GSSL (ours),ISCX-VPN,no,application or service
+269,F1,45.31,62.01,no,,G545,AppClassNet (flows),application classification,Table IV,11,Journal article,PDF,GSSL (ours),-,-,application or service
+280,F1-score,40.19,45.88,no,,G546,CESNET-QUIC22 (Week 3),domain name classification,Table IV,6,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head,-,-,application or service
+280,F1-score,38.97,44.32,no,,G547,CESNET-QUIC22 (Week 4),domain name classification,Table IV,6,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head,-,-,application or service
+78,accuracy,80.2,47.7,yes,,G548,"AWF-attack (lower throughput, 5 labeled traces per site)",website fingerprinting,Table 3,11,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+78,accuracy,90.9,55.3,yes,,G549,"AWF-attack (higher throughput, 5 labeled traces per site)",website fingerprinting,Table 3,11,ACM CCS 2023,PDF,NetCLR,-,-,application or service
+78,F1,72.2,33.9,yes,,G550,AWF-attack and AWF-OW10k (5 labeled traces per monitored site),open-world detection of monitored visits,Table 8,13,ACM CCS 2023,PDF,NetCLR (tuned for precision),-,-,application or service
+78,accuracy,65.1,35.1,yes,,G551,"Drift90 (low guard bandwidth, 5 labeled traces per site)",website fingerprinting,Table 14,18,arXiv 2309.10147v1,PDF,NetCLR,-,-,application or service
+78,accuracy,69.9,37.8,yes,,G552,"Drift90 (high guard bandwidth, 5 labeled traces per site)",website fingerprinting,Table 14,18,arXiv 2309.10147v1,PDF,NetCLR,-,-,application or service
+317,top-10 accuracy,66.35,50.58,yes,,G553,Crossmarkets (210 apps),application fingerprinting,Table 4,13,arXiv 2310.17025v4,PDF,"netFound (L, T, M, H, PT)",-,-,application or service
+451,served user ratio,81.7,65.2,no,,G554,Nanchang (Jiutian live mobility trajectories),base station deployment,Fig. 9(a),8,arXiv 2410.15322v4,PDF,UoMo-based,-,-,other
+666,F1,50,36,no,,G555,DGArchive (50 families),domain family classification after clustering,Table 4,7,"ACM CIKM 2020 Applied Research Track PDF, 8 pp",PDF,Helix Embeddings,-,-,attack or malware
+370,F1,89.20,86.16,no,,G556,CSTNET-TLS1.3 (flow),flow-level application classification,Table IV,7,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),-,-,application or service
+370,F1,83.92,77.39,no,,G557,ISCX-Direct (flow),flow-level application classification,Table IV,7,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),ISCX-VPN,no,application or service
+370,F1,74.34,66.43,no,,G558,ISCX-Direct (packet),packet-level application classification,Table V,7,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),ISCX-VPN,no,application or service
+370,F1,83.36,75.92,no,,G559,ISCXVPN2016 (packet),packet-level application classification,Table V,7,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),ISCX-VPN,no,application or service
+370,F1,25.78,25.65,no,,G560,ISCX-Tor (packet),packet-level application classification,Table X,9,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),-,-,application or service
+370,F1,24.97,37.21,no,,G561,CSTNET-TLS1.3 (packet),packet-level application classification,Table XI,9,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen),-,-,application or service
+235,AUC,99.99,92.25,no,,G562,"HyperVision, flooding",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,75.41,no,,G563,"HyperVision, Prob",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,87.01,no,,G564,"HyperVision, Web",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,90.68,no,,G565,"HyperVision, malware",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,99.61,94.71,no,,G566,"HyperVision, Adv.",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,96.85,no,,G567,CIC-IDS2017,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,97.78,no,,G568,"CIC, IDS’18",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,78.49,no,,G569,CIC-DDoS2019,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,74.94,no,,G570,"CIC, Android",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,93.44,86.10,no,,G571,"CIC, IoT",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,98.57,92.61,no,,G572,"CIC, DoH",malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,99.76,98.08,no,,G573,CTU,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,90.79,no,,G574,Whisper,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,100.00,97.47,no,,G575,Kitsune,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+235,AUC,99.99,86.68,no,,G576,NetBeacon,malicious flow detection,Table 2,9,ACM CCS 2025,PDF,tFusion-RF,-,-,attack or malware
+485,mean average precision,90.8,53.3,no,,G577,WLAN retransmission series (40 queries),network incident retrieval,Table 3,9,arXiv 2509.24446v1,PDF,CLSR-10-scale,-,-,other
+332,F1,83.64,68.24,no,,G578,SMB,field boundary detection in messages,Table II(a),12,Journal article,PDF,SLMSP (Case 4),-,-,other
+332,F1,84.45,80.19,no,,G579,Modbus,field boundary detection in messages,Table II(b),12,Journal article,PDF,SLMSP (Case 4),-,-,other
+332,F1,83.42,75.22,no,,G580,DNP3,field boundary detection in messages,Table II(c),12,Journal article,PDF,SLMSP (Case 4),-,-,other
+332,F1,86.40,78.15,no,,G581,S7Comm,field boundary detection in messages,Table II(d),12,Journal article,PDF,SLMSP (Case 4),-,-,other
+332,message coverage,95.96,83.04,no,,G582,SMB,message format inference,Table III,13,Journal article,PDF,SLMSP,-,-,other
+332,message coverage,95.11,89.51,no,,G583,BOTIM,message format inference,Table III,13,Journal article,PDF,SLMSP,-,-,other
+332,message coverage,95.49,52.79,no,,G584,Zoom,message format inference,Table III,13,Journal article,PDF,SLMSP,-,-,other
+332,message coverage,94.58,70.62,no,,G585,Skype,message format inference,Table III,13,Journal article,PDF,SLMSP,-,-,other
+332,message coverage,98.38,81.78,no,,G586,Youku,message format inference,Table III,13,Journal article,PDF,SLMSP,-,-,other
+339,AUC,99.50,83.62,unclear,,G587,NSL-KDD,intrusion detection,Table 8,XML,Publisher XML,XML,PCCA-Net,-,-,attack or malware
+339,AUC,99.87,94.10,unclear,,G588,CIC-IDS-2017 (Tuesday),intrusion detection,Table 8,XML,Publisher XML,XML,PCCA-Net,-,-,attack or malware
+339,AUC,99.04,92.33,unclear,,G589,CIC-IDS-2017 (Wednesday),intrusion detection,Table 8,XML,Publisher XML,XML,PCCA-Net,-,-,attack or malware
+339,AUC,85.30,70.22,unclear,,G590,CIC-IDS-2017 (Thursday),intrusion detection,Table 8,XML,Publisher XML,XML,PCCA-Net,-,-,attack or malware
+339,AUC,99.85,93.17,unclear,,G591,CIC-IDS-2017 (Friday),intrusion detection,Table 8,XML,Publisher XML,XML,PCCA-Net,-,-,attack or malware
+454,F1,95.58,80.38,no,,G592,CSE-CIC-IDS-2018,binary anomaly detection by graph snapshot,Fig. 2 and text / Fig. 2,9,Journal article,PDF,STE-GC,-,-,attack or malware
+454,F1,76.41,69.1,no,,G593,CIC-IDS-2017,binary anomaly detection by graph snapshot,Fig. 3,10,Journal article,PDF,STE-GC,-,-,attack or malware
+438,F1,77.42,60.37,no,,G594,CSE-CIC-IDS2018,"binary anomaly detection, Task 1",Table VIII,8,IEEE TCCN 12 (2026),PDF,UniNet + AE head,-,-,attack or malware
+525,macro F1,30.1,26.0,no,,G595,Private HTTP request-response pairs grouped by threat publication date,multiclass threat classification of HTTP request-response pairs,Table I,4,arXiv 2603.20181v1,PDF,SALM,-,-,attack or malware
+525,macro F1,14.3,13.2,no,,G596,"independent synthetic HTTP benchmark, 11 represented classes",multiclass threat classification of HTTP request-response pairs,Table I,4,arXiv 2603.20181v1,PDF,SALM,-,-,attack or malware
+282,F1,97.50,90.48,no,,G597,NF-ToN-IoT-v2,binary network anomaly detection with window inputs,Table II,4,"IEEE EEISS 2026 proceedings PDF, 6 pp",PDF,FOTIN,-,-,attack or malware
+490,F1,98,99,no,,G598,CSIC2010,HTTP request anomaly detection,Table 3,5,Conference paper,PDF,RoBERTa with RF (3072),-,-,attack or malware
+490,F1,99,98,no,,G599,UNSW-NB15 (HTTP requests),HTTP request anomaly detection,Table 3,5,Conference paper,PDF,RoBERTa with RF (3072),-,-,attack or malware
+3,accuracy,86.57,85.90,no,,G602,CTU-13 (Scenario 50),infected versus normal host clustering,Table IV,6,"IEEE ICDMW proceedings PDF, November 2017",PDF,IP2Vec with DBSCAN,-,-,attack or malware
+3,accuracy,96.15,69.23,no,,G603,"CIDDS-001 (OpenStack, week 3)",server versus client host clustering,Table VII,8,"IEEE ICDMW proceedings PDF, November 2017",PDF,IP2Vec with DBSCAN,-,-,other
+204,F1,99.90,68.90,no,,G604,CICIoT2022 (final 10% by time),six-class IoT traffic classification,Table 5,6,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN,-,-,other
+204,F1,96.54,80.19,no,,G605,CIC-IDS2017 (final 10% by time),intrusion classification,Table 5,6,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN,-,-,attack or malware
+204,F1,91.64,86.14,no,,G606,CrossPlatform (Android) (final 10% by time),mobile application classification,Table 5,6,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN,-,-,application or service
+204,F1,99.69,81.92,no,,G607,USTC-TFC2016 (final 10% by time),malware and benign traffic classification,Table 5,6,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN,USTC-TFC,no,attack or malware
+590,F1,66.4039871779,48.5707150101,no,,G608,NSL-KDD (four classes),intrusion classification,Table 4,130,Journal article,printed,SDAE+Gausian NB,-,-,attack or malware
+336,weighted F1,99.15,94.93,no,,G609,CICIDS2017,binary malicious flow detection,Table II,9,Journal article,PDF,RearView,-,-,attack or malware
+336,weighted F1,97.90,84.77,no,,G610,ACI-IoT-2023,binary malicious flow detection,Table II,9,Journal article,PDF,RearView,-,-,attack or malware
+336,weighted F1,94.72,74.60,no,,G611,UNSW-NB15,binary malicious flow detection,Table II,9,Journal article,PDF,RearView,-,-,attack or malware
+336,weighted F1,97.83,97.23,no,,G612,CICAPT2024,binary malicious flow detection,Table II,9,Journal article,PDF,RearView,-,-,attack or malware
+336,weighted F1,99.37,94.08,no,,G613,CrossAttack,binary malicious flow detection,Table II,9,Journal article,PDF,RearView,-,-,attack or malware
+626,F2,71.56,67.30,no,,G614,zanbil.ir and generated sessions (P99),binary attack detection by session,Table 5,20,"IEEE Access volume 14 PDF, current version 2026-10-07",PDF,"TraceLog (CNN + IF, GS + GR + GU, Full)",-,-,attack or malware
+626,F2,40.16,41.46,no,,G615,"Org Y (rebuilt, P99)",binary attack detection by session,Table 5,20,"IEEE Access volume 14 PDF, current version 2026-10-07",PDF,"TraceLog (CNN + IF, GS + GR + GU, Full)",-,-,attack or malware
+464,weighted F1,81.60,72.24,no,,G619,own Wi-Fi testbed with Cloud VR,three-class root cause diagnosis by window,Table 2,12,"HAL hal-05219367v1, submitted 2025-08-22, cover plus 18 manuscript pages",PDF,RAID,-,-,other
+173,F1,97,92,no,,G620,CSE-CIC-IDS2018,binary intrusion detection,Fig. 6,7,"IEEE ICUS 2025 proceedings PDF, 7 pages",PDF,Ours (BERT-RL),-,-,attack or malware
+715,F1,65.82,74.29,no,,G621,CIC-DoH D1 (browser),binary malicious flow detection,Table 2,4561,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+715,F1,56.23,38.65,no,,G622,CIC-DoH D2 (server),binary malicious flow detection,Table 2,4561,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+715,F1,75.34,57.94,no,,G623,CIC-DoH D3 (mixed),binary malicious flow detection,Table 2,4561,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+715,F1,0,0,no,,G624,CIC-IDS2017 to CIC-IDS2018 D4,binary malicious flow detection,Table 2,4561,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+715,F1,61.39,76.57,no,,G625,MAWILab D5 (12 to 19 May 2024),binary malicious flow detection,Table 3,4562,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+715,F1,56.64,74.99,no,,G626,CSD D6 (2 June to 19 August 2024),binary malicious flow detection,Table 3,4562,ACM CCS 2026,printed,LSTM × Rosetta,-,-,attack or malware
+513,F1,95.12,87.01,no,,G627,ISCXIDS2012,binary malicious traffic detection,Table 3,17,"MDPI J. Cybersecur. Priv. PDF, version of record 2025-07-17, 24 pp",PDF,EFTransformer 384 (Word2Vec + FastText),-,-,attack or malware
+312,F1,82.66,82.34,no,,G629,NF-BoT-IoT,multiclass flow intrusion detection,Table VI,31902,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete),-,-,attack or malware
+312,F1,97.92,95.15,no,,G630,NF-BoT-IoT-v2,multiclass flow intrusion detection,Table VI,31902,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete),-,-,attack or malware
+312,F1,95.12,94.79,no,,G631,NF-CSE-CIC-IDS2018,multiclass flow intrusion detection,Table VI,31902,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete),-,-,attack or malware
+312,F1,98.36,96.89,no,,G632,NF-CSE-CIC-IDS2018-v2,multiclass flow intrusion detection,Table VI,31902,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete),-,-,attack or malware
+149,lifelong PR-AUC,65.96,70.77,no,,G633,X-IIoTID,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+149,lifelong PR-AUC,80.45,90.50,no,,G634,UNSW-NB15,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+149,lifelong PR-AUC,97.85,99.72,no,,G635,WUSTL-IIoT,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+149,lifelong PR-AUC,72.74,69.98,no,,G636,MQTTset,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+149,lifelong PR-AUC,54.49,62.27,no,,G637,CIC-IDS 2017,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+149,lifelong PR-AUC,47.45,50.82,no,,G638,CIC-IDS 2018,binary continual intrusion detection,Table 4,XML,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features),-,-,attack or malware
+398,AUC,99.8,99.8,no,,G640,CTU-6 (Zeus) and Benign-ALL,known Zeus traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+398,AUC,99.6,98.9,no,,G641,CTU-6 (Emotet) and Benign-ALL,known Emotet traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+398,AUC,98.1,95.1,no,,G642,CTU-6 (Miuref) and Benign-ALL,known Miuref traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+398,AUC,99.7,97.9,no,,G643,CTU-6 (Trickbot) and Benign-ALL,known Trickbot traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+398,AUC,99.2,98.4,no,,G644,CTU-6 (Dridex) and Benign-ALL,known Dridex traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+398,AUC,99.9,99.7,no,,G645,CTU-6 (Downloadguide) and Benign-ALL,known Downloadguide traffic detection,Table II / Table III,5021,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq,-,-,attack or malware
+564,100 - MAPE,90.27,72.79,unclear,,G649,Milan SMS (gNB 5584),traffic volume prediction,Table 4 / Table 3,95,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), SMS",-,-,other
+564,100 - MAPE,90.15,78.27,unclear,,G650,Milan call (gNB 5584),traffic volume prediction,Table 4 / Table 3,95,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), call",-,-,other
+564,100 - MAPE,97.03,90.48,unclear,,G651,Milan Internet (gNB 5584),traffic volume prediction,Table 4 / Table 3,95,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), Internet",-,-,other
+506,detection rate,82.49,69.23,no,,G653,"Industrial control testbed (INL captures, 30-second windows)",network-wide anomaly detection,Table III,6,arXiv 2202.12997v1,PDF,NeT-AE,-,-,attack or malware
+377,accuracy,87.3,68.2,no,,G654,UAV-NIDD (held-out attack types),zero-shot attack classification,Table 5,117,"Elsevier issue PDF, Alexandria Engineering Journal 136 (2026)",printed,Full Model (ZeroUAV),-,-,attack or malware
+75,F1,98.97,96.94,no,,G655,USTC-TFC2016 and ISCX VPN-nonVPN (held-out types),binary malicious traffic detection,Table III,285,"IEEE ICETCI 2023 proceedings PDF, pp. 282–287",printed,Bert+1D-CNN,ISCX-VPN; USTC-TFC,yes,attack or malware
+143,F1,98.48,31.24,yes,,G656,ISCX-Tor,Tor application classification,Table VII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,-,-,application or service
+143,F1,90.51,22.75,yes,,G657,ISCX-nonTor,non-Tor application classification,Table VII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,-,-,application or service
+143,F1,98.86,97.63,yes,,G658,CICAndMal2017-8,eight-category Android malware classification,Table VII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,-,-,attack or malware
+143,F1,95.79,17.86,yes,,G659,ISCX-VPN,VPN application classification,Table VIII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,ISCX-VPN,no,application or service
+143,F1,92.54,1.17,yes,,G660,ISCX-nonVPN,non-VPN application classification,Table VIII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,ISCX-VPN,no,application or service
+143,F1,99.67,65.83,yes,,G661,USTC-TFC2016,classification of 10 benign and 10 malicious traffic categories,Table VIII,1891,IEEE ICAACE 2025 proceedings PDF,printed,CoMask,USTC-TFC,no,attack or malware
+654,F1,96.64,95.93,no,,G663,USTC-TFC2016,Flow classification into 10 malware families and 10 benign applications,Table 4 / Table 3,9,"Electronics 15 (2026), 5013",PDF,Two-stage (τ = 0.80),USTC-TFC,no,attack or malware
+654,F1,93.11,88.08,no,,G664,MCFP-14-M2,Flow classification into 14 malware families,Table 7,14,"Electronics 15 (2026), 5013",PDF,Two-stage (τ = 0.80),-,-,attack or malware
+403,F1,99.24,97.21,no,,G665,Cross-Platform (iOS) (flow),Flow classification into 196 applications,Table IX,6,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow),-,-,application or service
+403,F1,96.61,93.12,no,,G666,Cross-Platform (Android) (flow),Flow classification into 215 applications,Table IX,6,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow),-,-,application or service
+403,F1,99.43,98.13,no,,G667,Cross-Platform (iOS) (packet),Packet classification into 196 applications,Table IX,6,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet),-,-,application or service
+403,F1,96.49,93.46,no,,G668,Cross-Platform (Android) (packet),Packet classification into 215 applications,Table IX,6,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet),-,-,application or service
+403,F1,59.14,58.28,no,,G669,ISCX-Tor (flow),Flow classification into 16 Tor applications,Table X,7,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow),-,-,application or service
+403,F1,99.67,99.03,no,,G670,USTC-TFC (flow),Flow classification into 10 malware and 10 benign classes,Table X,7,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow),USTC-TFC,no,attack or malware
+403,F1,99.68,99.39,no,,G671,ISCX-Tor (packet),Packet classification into 16 Tor applications,Table X,7,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet),-,-,application or service
+403,F1,99.71,99.23,no,,G672,USTC-TFC (packet),Packet classification into 10 malware and 10 benign classes,Table X,7,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet),USTC-TFC,no,attack or malware
+632,F1,100,89.17,no,,G673,UNSW-NB15 (five-fold validation),Binary benign versus malicious flow classification,Table 7,20,"Scientific Reports 16 (2026), 12886",PDF,BTWMM3-MODEL (Average),-,-,attack or malware
+265,F1,91.5,91.0,yes,,G674,Cross-Platform (Android),Android application classification,Table 1,13989,Conference paper,printed,Echo-Traffic,-,-,application or service
+265,F1,94.5,91.0,yes,,G675,Cross-Platform (IOS),iOS application classification,Table 1,13989,Conference paper,printed,Echo-Traffic,-,-,application or service
+265,F1,98.9,98.3,yes,,G676,ISCX-Tor,Tor service classification,Table 1,13989,Conference paper,printed,Echo-Traffic,-,-,application or service
+265,F1,99.5,99.2,yes,,G677,USTC-TFC,Traffic nature classification (20 categories),Table 1,13989,Conference paper,printed,Echo-Traffic,USTC-TFC,no,attack or malware
+38,F1,97.342,94.558,unclear,,G678,Generated SDN testbed traffic (Table III test split),Five-class application classification of subflows,Table IV,244,NetSoft 2022 conference paper,printed,Self-supervised method,-,-,application or service
+314,F1,93.14,93.00,no,,G679,IoT-NID,Multiclass misuse classification of biflows,Table 5,XML,"Results in Engineering 2026, publisher XML, version of record",XML,"SimCLR FT (NET + PSQ, intermediate fusion)",-,-,attack or malware
+514,accuracy,99.9685,99.7751,no,,G680,InSDN,five-class flow classification,Table 2,1463,"Bulletin of Electrical Engineering and Informatics 14(2), April 2025",printed,"Our model (no feature selection, iteration 18, k=115)",-,-,attack or malware
+514,accuracy,98.6536,98.0126,no,,G681,CIC-DDoS2019,six-class flow classification,Table 4,1464,"Bulletin of Electrical Engineering and Informatics 14(2), April 2025",printed,"Our model (no feature selection, iteration 23, k=280)",-,-,attack or malware
+633,F1,99.55,99.95,no,,G683,"UNSW-NB15, fivefold cross-validation on the training file",binary malicious traffic detection,Table 7,14,"Scientific Reports 16, 14727 (2026)",PDF,BOW-M1-RNN,-,-,attack or malware
+243,F1,58.6,90.6,no,,G687,"CIC-IDS-2017, stratified 15% test across five days",binary flow classification by day-derived attack label,Table 3,11,arXiv 2606.00155v1,PDF,PLM-CLS (ours),-,-,attack or malware
+470,attack success rate,99.9,99.0,no,,G689,Kitsune (OS Scan),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.9,93.6,no,,G690,Kitsune (Fuzzing),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.9,43.4,no,,G691,Kitsune (SSDP Flood),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.9,32.5,no,,G692,Kitsune (SYN DoS),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.0,89.5,no,,G693,Kitsune (Mirai),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,94.5,50.8,no,,G694,PeerRush (Zeus),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.7,23.3,no,,G695,PeerRush (Storm),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+470,attack success rate,99.9,72.7,no,,G696,PeerRush (Waledac),flow-level evasion evaluation,Table VI,18,NDSS 2026 proceedings,PDF,NetM. (NetBeacon),-,-,other
+636,F1,99.12,99.93,no,,G697,USTC-TFC2016,"malicious and benign encrypted traffic classification (20 classes, biflow)",Table 2,12,"Security and Communication Networks 2024, article 8725832",PDF,HMMED,USTC-TFC,no,attack or malware
+264,silhouette score,85.28,62.39,no,,G698,Drifted flow sample (collection unspecified),Fine-grained clustering of candidate threats,Table XI,9632,IEEE TIFS 21 (6 November 2026 version),printed,Ensemble (Ours),-,-,attack or malware
+275,F1,96.57,90.89,no,,G699,CSE-CIC-IDS2018 (quantity skew 0.1),Zero-day detection on traffic windows,Table 8,26,"Sensors 26, 1918 (18 March 2026)",PDF,Fed-DTCN (Full),-,-,attack or malware
+552,F1,67.24,68.50,yes,,G701,CipherSpectrum (held-out cipher suites),website classification,Table III,9,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,application or service
+552,F1,65.10,65.00,yes,,G702,NUDT-Mobile (held-out Android groups),mobile application classification,Table III,9,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,application or service
+552,F1,95.34,92.47,yes,,G703,CICIDS2017 (held-out days),binary attack detection,Table III,9,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,attack or malware
+552,F1,96.49,96.54,yes,,G704,"CipherSpectrum (mixed domains, 8:1:1)",website classification,Table V,11,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,application or service
+552,F1,83.52,82.32,yes,,G705,"NUDT-Mobile (mixed domains, 8:1:1)",mobile application classification,Table V,11,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,application or service
+552,F1,99.95,99.95,yes,,G706,"CICIDS2017 (mixed domains, 8:1:1)",binary attack detection,Table V,11,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22],-,-,attack or malware
+138,F1,93.29,80.95,no,,G707,Unspecified dataset in Table II,binary IoT intrusion detection,Table II,7,IEEE IJCNN 2025 proceedings article,PDF,Ours,-,-,attack or malware
+518,F1,93.92,90.47,no,,G709,NF-UNSW-NB15-v2 (0% training contamination),binary flow anomaly detection,Table VIII,13,arXiv 2404.10800v3,PDF,N2V-EGS-PCA (Ours),-,-,attack or malware
+518,F1,96.16,95.33,no,,G710,NF-CSE-CIC-IDS2018-v2 (0% training contamination),binary flow anomaly detection,Table VIII,13,arXiv 2404.10800v3,PDF,N2V-EGS-PCA (Ours),-,-,attack or malware
+108,F1,87,78,no,,G711,MIRAGE,mobile application classification by flow,Table 5,12,arXiv 2405.02649v1,PDF,MAE,-,-,application or service
+108,F1,98,98,no,,G712,DARKNET,classification of sender IP addresses into known coordinated groups,Table 5,12,arXiv 2405.02649v1,PDF,MAE,-,-,attack or malware
+108,F1,68,65,no,,G713,ISCX (non-tunnelled),traffic type classification by flow,Table 5,12,arXiv 2405.02649v1,PDF,MAE,ISCX-VPN,no,application or service
+296,accuracy,91.74,88.62,yes,,G714,"not stated (Table V, sliding window study)",multiclass application classification,Table V,8489,"IEEE Transactions on Cognitive Communications and Networking, vol. 12, 2026, journal PDF",printed,IHUD-BERT (window size 12),-,-,application or service
+694,weighted F1-score,99.38,80.28,no,,G715,ISCX-Tor,anonymous traffic classification (AETC),Table IV,12290,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear,-,-,application or service
+694,weighted F1-score,99.43,80.12,no,,G716,ISCX-VPN,VPN traffic classification (VETC),Table IV,12290,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear,ISCX-VPN,no,application or service
+694,weighted F1-score,100.00,80.00,no,,G717,CSTNET-TLS1.3,new-protocol traffic classification (ETCP),Table IV,12290,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear,-,-,application or service
+694,weighted F1-score,98.49,79.96,no,,G718,USTC-TFC2016,malicious traffic classification (METC),Table IV,12290,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear,USTC-TFC,no,attack or malware
+200,macro top-1 accuracy,85.6,0.1,no,,G719,ACI-IoT-2023,ten-class zero-shot packet classification,Table 1,7,"Frontiers in Artificial Intelligence 8, 1593944, 2025",printed,PacketCLIP (SSL Head on both Encoder),-,-,attack or malware
+240,macro F1-score,77.47,78.65,yes,,G720,VPN-16,application and encapsulation classification,Table 6,14,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT),ISCX-VPN,no,application or service
+240,macro F1-score,90.01,90.20,yes,,G721,MIRAGE-19,mobile application classification,Table 6,14,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT),-,-,application or service
+240,macro F1-score,95.31,96.23,yes,,G722,MIRAGE-24,mobile application classification,Table 6,14,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT),-,-,application or service
+597,F1,93.81,88.71,no,,G725,NSL-KDD,binary intrusion detection,Table 3,499,Conference paper,printed,DAE-3WD,-,-,attack or malware
+166,F1,96.16,93.91,no,,G726,Self-generated traffic with ISCX VPN-nonVPN labels,"Application classification, final classifier on client test flows",Table 7,10033,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"Fusion (AE ⊕ TabCL), Pseudo-label Source with Full Model",-,-,application or service
+166,F1,89.32,86.84,no,,G727,Self-generated traffic with ISCX VPN-nonVPN labels,"Application classification, pseudo-label predictions for the client pool",Table 10,10036,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"SSL Fusion (AE+TabCL), Federated",-,-,application or service
+166,F1,98.34,96.20,no,,G728,UCDavis-QUIC,"QUIC service classification, final classifier on client test flows",Table 14,10037,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"Fusion (AE ⊕ TabCL), Pseudo-label Source with Full Model",-,-,application or service
+166,F1,95.55,93.65,no,,G729,UCDavis-QUIC,"QUIC service classification, pseudo-label predictions for the client pool",Table 16,10038,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"SSL Fusion (AE+TabCL), Federated",-,-,application or service
+422,macro F1-score,92,0,yes,,G731,"Customer darknet, 1 January 2023, darknet provider",Host classification with the original labels,Table II,6,"IEEE TNSM accepted author manuscript, © 2023",PDF,Collaborative Transfer,-,-,attack or malware
+422,macro F1-score,86,1,yes,,G732,"Customer darknet, 1 January 2023, honeypot provider",Host classification with two additional labels,Table IV,9,"IEEE TNSM accepted author manuscript, © 2023",PDF,Collaborative Transfer,-,-,attack or malware
+673,accuracy,95.7,79.1,no,,G739,"Rimmer et al., Alexa Top 1200 (scenario B)",website classification,Table 4,183,"Computer Engineering 49(3), March 2023",printed,"OS-ELM (数据编码, SDAE codes)",-,-,application or service
+702,F1,93.47,89.12,no,,G741,"PDNS-Net, mDNS",malicious domain detection,Table 5 / Table 3,4837–4858,"Journal of Software 35(10), 2024, publisher HTML without page breaks",printed,MD-GCL (HeteroSAGE + HeteroGAT),-,-,attack or malware
+702,F1,95.85,92.68,no,,G742,"PDNS-Net, DNS",malicious domain detection,Table 5 / Table 3,4837–4858,"Journal of Software 35(10), 2024, publisher HTML without page breaks",printed,MD-GCL (HeteroSAGE + HeteroGAT),-,-,attack or malware
+727,F1,99.50,94.17,yes,,G743,MedBIoT,"flow classification of attacks or malware, 6 classes",Table 5,13,Journal article,PDF,+SFP(BERT4NID),-,-,attack or malware
+727,F1,98.77,94.71,yes,,G744,MQTT_IoT,"flow classification of attacks or malware, 5 classes",Table 5,13,Journal article,PDF,+SFP(BERT4NID),-,-,attack or malware
+727,F1,99.45,94.34,yes,,G745,Kitsune,"flow classification of attacks or malware, 9 classes",Table 5,13,Journal article,PDF,+SFP(BERT4NID),-,-,attack or malware
+727,F1,97.44,95.67,yes,,G746,USTC-TFC,"flow classification of attacks or malware, 20 classes",Table 5,13,Journal article,PDF,+SFP(BERT4NID),USTC-TFC,no,attack or malware
+729,macro F1,76.37,70.10,yes,,G747,ISCX-VPN (App),application classification,Table IV,9,Author manuscript,PDF,FIDET (default),ISCX-VPN,no,application or service
+729,macro F1,98.08,97.70,yes,,G748,USTC-TFC,malware classification,Table IV,9,Author manuscript,PDF,FIDET (default),USTC-TFC,no,attack or malware
+733,F1,98.7,97.7,yes,,G749,Dataset not named in the ablation,intrusion detection,Table 10,25,Journal article,PDF,Self-Supervised Pretraining,-,-,attack or malware
+735,accuracy,87.0,61.6,no,,G750,AWF100,"website fingerprinting, closed world, 5-shot",Table II,8,Conference paper,PDF,"SwCC(ours), 5-shot",-,-,application or service
+735,accuracy,83.2,57.7,no,,G751,DF95,"website fingerprinting, closed world, 5-shot",Table II,8,Conference paper,PDF,"SwCC(ours), 5-shot",-,-,application or service
+735,accuracy,83.5,52.4,no,,G752,SwCC100,"website fingerprinting, closed world, 5-shot",Table II,8,Conference paper,PDF,"SwCC(ours), 5-shot",-,-,application or service
+735,TPR,77.9,71.2,no,,G753,SwCC100 with unmonitored websites,"website fingerprinting, open world, 5-shot",Table III,8,Conference paper,PDF,"SwCC(ours), 5-shot",-,-,application or service
+736,accuracy,95.02,74.98,no,,G754,AWF200-AWF100,closed-world website fingerprinting,Table II,10,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,90.77,74.03,no,,G755,DS-19,closed-world website fingerprinting,Table III,10,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,95.86,67.25,no,,G756,AWF200 re-collected after 3 days,closed-world website fingerprinting,Table IV,11,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,95.56,67.13,no,,G757,AWF200 re-collected after 10 days,closed-world website fingerprinting,Table IV,11,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,95.60,66.06,no,,G758,AWF200 re-collected after 2 weeks,closed-world website fingerprinting,Table IV,11,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,93.22,63.24,no,,G759,AWF200 re-collected after 4 weeks,closed-world website fingerprinting,Table IV,11,Journal article,PDF,WF-TFC,-,-,application or service
+736,accuracy,92.62,61.70,no,,G760,AWF200 re-collected after 6 weeks,closed-world website fingerprinting,Table IV,11,Journal article,PDF,WF-TFC,-,-,application or service
+736,F1,87.20,74.80,no,,G761,"AWF200-AWF100 with 10,000 unmonitored websites",open-world website fingerprinting,Table VI,12,Journal article,PDF,WF-TFC,-,-,application or service
+736,F1,96.81,96.77,no,,G762,"DS-19 with 1,000 unmonitored websites",open-world website fingerprinting,Table VII,13,Journal article,PDF,WF-TFC,-,-,application or service
+737,macro F1,90,83,no,,G763,Darknet (15 host classes),host classification,Table 2,5,Workshop paper,PDF,ML (darknet D),-,-,attack or malware
+737,macro F1,91,73,no,,G764,Honeypot (15 host classes),host classification,Table 2,5,Workshop paper,PDF,ML (honeypot H),-,-,attack or malware
+739,F1,76.58,62.59,unclear,,G765,CTU-13,attack detection with ten labels per class,Table 2,6,Conference paper,PDF,Proposed Method,-,-,attack or malware
+739,F1,84.36,78.05,unclear,,G766,CIC-DDoS2019,attack detection with ten labels per class,Table 2,6,Conference paper,PDF,Proposed Method,-,-,attack or malware
+744,F1,70.6,59.0,no,,G767,GÉANT backbone flows,"LHCONE flows against other flows, unsupervised",Table IV / Sec. V-B3,6,Conference paper,PDF,"k-means on the embeddings, k = 3",-,-,application or service
+746,macro F1,94.26,56.28,no,,G768,CSE-CIC-IDS2018,unsupervised detection of attack traffic,Table 2,16,Conference paper,PDF,"HBOS, Learned Embeddings",-,-,attack or malware
+746,macro F1,92.75,66.87,no,,G769,UNSW-NB15,unsupervised detection of attack traffic,Table 3,16,Conference paper,PDF,"HBOS, Learned Embeddings",-,-,attack or malware
+748,AUC,99.5,97.0,no,,G770,"CIC-IDS2017, CW examples from the DCN surrogate",detection of adversarial flows that evade classical detectors,Fig. 8,18,Conference paper,PDF,Full framework,-,-,attack or malware
+748,AUC,98.9,97.3,no,,G771,"CIC-IDS2017, CW examples from the DCN surrogate",detection of adversarial flows that evade neural detectors,Fig. 8,18,Conference paper,PDF,Full framework,-,-,attack or malware
+749,accuracy,95.63,63.09,yes,,G772,CrossPlatform (Android),application classification,Sec. 3.3 (Fig. 3),4,Conference paper,PDF,full,-,-,application or service
+750,accuracy,99.69,94.71,unclear,,G773,CIRACIC DoH2021 with custom malicious DoH samples,DoH tunnel detection,Table V / Table IV,5,Conference paper,PDF,SimCLR + BERT,-,-,attack or malware
+751,macro F1,99.6,96.1,no,,G774,"Mon(IoT)r-uk, known devices",device type identification,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+751,macro F1,99.2,96.4,no,,G775,"Mon(IoT)r-uk, known devices",device manufacturer identification,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+751,macro F1,96.8,93.8,no,,G776,"Mon(IoT)r-uk, known devices",device model identification,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+751,accuracy,98.0,87.9,no,,G777,"Mon(IoT)r-uk, held-out device models",device type identification,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+751,accuracy,98.0,84.6,no,,G778,"Mon(IoT)r-uk, held-out device models",device manufacturer identification,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+751,unknown rate,95.6,89.8,no,,G779,"Mon(IoT)r-uk, held-out device models",rejection of unseen device models,Table VIII,12,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL",-,-,other
+752,F1,92.0,90.2,unclear,,G780,"not named in the table (ISCX-VPN, MIRAGE-2019, CIC-IDS2018 and UNSW-NB15 are used in the paper)",traffic classification by a distilled lightweight classifier,Table II,5,Conference paper,PDF,XGBoost w/ ITE,-,-,other
+754,normalized mutual information,54.69,65.22,no,,G781,RealPlant,"clustering of protocol functions, 20 classes",Table II,8,"IEEE early access, issue not assigned",PDF,ET-BERT,-,-,application or service
+754,normalized mutual information,86.50,89.90,no,,G782,RT-Ethernet-State,"clustering of operating states, 26 classes",Table II,8,"IEEE early access, issue not assigned",PDF,ET-BERT,-,-,other
+754,normalized mutual information,21.12,19.94,no,,G783,Cyber4OT,"clustering of attack scenarios, 9 classes",Table II,8,"IEEE early access, issue not assigned",PDF,ET-BERT,-,-,attack or malware
+754,normalized mutual information,26.17,43.76,no,,G784,Edge-IIoTset,"clustering of threat families, 6 classes",Table II,8,"IEEE early access, issue not assigned",PDF,ET-BERT,-,-,attack or malware
+755,accuracy,96.7,92.3,yes,,G785,"Dataset not named in the ablation, clean traffic",malicious encrypted traffic detection,Table 5,4,Conference paper,PDF,METRA,-,-,attack or malware
+755,accuracy,89.8,83.4,yes,,G786,"Dataset not named in the ablation, traffic under adversarial attack",malicious encrypted traffic detection,Table 5,4,Conference paper,PDF,"METRA, Adv. Rob.",-,-,attack or malware
+757,F1,99.48,92.09,no,,G787,SJTU-APT23 against MTA malware,binary detection of APT flows,Table VI,14,Journal article,PDF,STAPT,-,-,attack or malware
+761,F1,91,79,no,,G788,UNSW-NB15,anomaly detection,Table 3,23,Journal article,PDF,CRAD-Defender (full model),-,-,attack or malware
+763,macro F1,97.8,95.6,yes,,G789,TON_IoT,multiclass attack classification of flows,Table 3,10,Conference paper,PDF,A5: EC-GT-full,-,-,attack or malware
+763,macro F1,96.0,93.7,yes,,G790,Edge-IIoT,multiclass attack classification of flows,Table 3,10,Conference paper,PDF,A5: EC-GT-full,-,-,attack or malware
+763,macro F1,58.7,58.7,yes,,G791,CICIoT2023,multiclass attack classification of flows,Table 3,10,Conference paper,PDF,A5: EC-GT-full,-,-,attack or malware
+765,macro F1,97.95,97.42,yes,,G792,TOR (source unspecified),"Tor traffic classification, 8 classes",Table 4,12,Conference paper,PDF,Complete HPTF,-,-,application or service
+766,F1,99.15,97.95,no,,G793,Instant messaging dataset of Erdenebaatar et al.,"six messaging applications and other traffic, 7 classes",Sec. 4.4 and Fig. 3 / Sec. 4.4,10,Conference paper,PDF,TabNet with pretraining,-,-,application or service
+767,F1,79.5,77.2,yes,,G794,NF-UNSW,detection of anomalous hosts,Table IV,5,Conference paper,PDF,Complete model,-,-,attack or malware
+768,macro F1,93.88,88.39,yes,,G795,CICIoT2023,binary attack detection,Table 9,9,Journal article,PDF,Full hybrid,-,-,attack or malware
+768,macro F1,89.49,85.13,yes,,G796,CICIoT2023,classification of 30 traffic classes,Table 9,9,Journal article,PDF,Full hybrid,-,-,attack or malware
+769,macro F1,67.46,8.58,yes,,G797,TLS-120 (imbalanced subset),"website classification of flows, 120 classes, with addresses and ports",Table 4,11,Conference paper,PDF,PFMamba-Base,-,-,application or service
+770,F1,97.05,96.52,yes,,G798,UNSW-NB15,intrusion detection,Fig. 4,9,Conference paper,PDF,A. Ours Full (SSL+PA),-,-,attack or malware
+770,F1,95.85,95.27,yes,,G799,UNSW-NB15,intrusion detection under Gaussian noise (0.2),Fig. 4,9,Conference paper,PDF,A. Ours Full (SSL+PA),-,-,attack or malware
+770,F1,95.72,95.10,yes,,G800,UNSW-NB15,intrusion detection under 20% feature masking,Fig. 4,9,Conference paper,PDF,A. Ours Full (SSL+PA),-,-,attack or malware
+775,F1,86,81,no,,G801,private industrial IoT testbed,binary anomaly detection under benign drift,Table 10,26,Journal article,PDF,Without adaptation,-,-,attack or malware
+776,energy saving rate,14.588,12.373,no,,G802,"4G network, cells with traffic and user counts",choice of cells to switch off for energy saving,Fig. 15 and text,15,Journal article,PDF,Our Method (MARL with MobiFM forecasts),-,-,other
+776,energy saving rate,6.655,4.786,no,,G803,"5G network, cells with traffic and user counts",choice of cells to switch off for energy saving,Fig. 15 and text,15,Journal article,PDF,Our Method (MARL with MobiFM forecasts),-,-,other
+779,weighted F1,98.49,96.80,yes,,G804,USTC-TFC,classification of 16 benign and malicious classes,Table 2,10,Conference paper,PDF,Ours (MACL),USTC-TFC,no,attack or malware
+780,F1,96.20,83.73,yes,,G805,SJTU-AN21,classification of anonymity network traffic with 100 labels per class,Table 2 / Fig. 4 and Sec. 4.3,10,Conference paper,PDF,Ours,-,-,application or service
+784,AUROC,86.81,64.51,no,,G806,DAPT2020,unsupervised detection of attack flows,Table III,4,Conference paper,PDF,Ours,-,-,attack or malware
+786,accuracy,94.64,92.04,no,,G807,"NUDT Mobile Traffic, 32 applications, 5 percent packet loss",application identification,Table III,6,Conference paper,PDF,"FS-NET, TFMana",-,-,application or service
+787,accuracy,80.71,70.65,yes,,G808,N-BaIoT,"detection of botnet traffic, 50 clients, non-IID",Table 5,16,Journal article,PDF,CF-IDS,-,-,attack or malware
+790,F1,96.99,55.17,no,,G809,"UNSW-NB15 (T1, balanced)",10-class attack classification,Table V,9,Journal article,PDF,MTRF(Ours)-ET,-,-,attack or malware
+790,F1,95.06,47.17,no,,G810,"UNSW-NB15 (T2, imbalanced)",10-class attack classification,Table VI,10,Journal article,PDF,MTRF(Ours)-ET,-,-,attack or malware
+790,F1,94.94,82.77,no,,G811,"MQTT-IoT-IDS2020 (T4, imbalanced)",binary attack detection,Table VI,10,Journal article,PDF,MTRF(Ours)-ET,-,-,attack or malware
+791,accuracy,80.7,64.1,unclear,,G812,CTU-13,node classification,Table 1,6,Conference paper,PDF,EPS-DDGI (ours),-,-,attack or malware
+792,macro F1,48.05,46.93,unclear,,G813,4SICS,"device classification, 1% of the flows",Table 3,9,Conference paper,PDF,PHierT,-,-,other
+792,macro F1,99.20,79.34,unclear,,G814,PROTOCOL (own collection),"protocol classification, 1% of the flows",Table 3,9,Conference paper,PDF,PHierT,-,-,application or service
+792,macro F1,48.98,33.84,unclear,,G815,2017QUT_DNP3,"intrusion detection, 1% of the flows",Table 3,9,Conference paper,PDF,PHierT,-,-,attack or malware
+795,macro F1,87,66,no,,G816,"CESNET-TLS22, scenario alpha (single lost packets, p = 0.01)","TLS application category classification, 8 classes",Table 7,16,Conference paper,PDF,Ours,-,-,application or service
+795,macro F1,93,53,no,,G817,"CESNET-TLS22, scenario beta (bursts of lost packets, p = 0.05)","TLS application category classification, 8 classes",Table 7,16,Conference paper,PDF,Ours,-,-,application or service
+796,macro F1,92.64,71.34,no,,G818,NF-UNSW-NB15-v2 (0% contamination),unsupervised detection of attack flows,Table 2,4,Conference paper,PDF,"HBOS, SID",-,-,attack or malware
+798,accuracy,98.52,55.19,yes,,G819,ISCX-VPN,service classification (12 classes),Table 2,12,Conference paper,PDF,APMA(full model),ISCX-VPN,no,application or service
+798,accuracy,99.25,76.51,yes,,G820,ISCX-Tor,service classification (16 classes),Table 2,12,Conference paper,PDF,APMA(full model),-,-,application or service
+798,accuracy,97.11,51.80,yes,,G821,USTC-TFC,malware and normal traffic classification (20 classes),Table 2,12,Conference paper,PDF,APMA(full model),USTC-TFC,no,attack or malware
+798,accuracy,95.52,60.55,yes,,G822,CICIoT2022,IoT device traffic classification,Table 2,12,Conference paper,PDF,APMA(full model),-,-,other
+799,F1,92.94,60.25,no,,G823,NF-UNSW-NB15-v2,benign and attack flows,Table 2,9,Conference paper,PDF,IF on embeddings (CoGN-IF),-,-,attack or malware
+799,F1,93.30,62.01,no,,G824,NF-CSE-CIC-IDS2018-v2,benign and attack flows,Table 2,9,Conference paper,PDF,IF on embeddings (CoGN-IF),-,-,attack or malware
+800,accuracy,98.88,97.66,no,,G825,"ISCX-VPN, 12 classes",classification of six services inside and outside a VPN,Table 3 / Table 4,5,Journal article,PDF,"BCFNet, sequence length 64, Service",ISCX-VPN,no,application or service
+803,F1,92.95,84.85,no,,G826,not stated (recall and false positive rate as for the Real World Dataset),web attack detection,Fig. 14,12,Journal article,PDF,Feature fusion,-,-,attack or malware
+804,macro F1,90.66,60.65,yes,,G827,University DNS traffic,malicious domain detection,Figure 2,10,Conference paper,PDF,DoDe-CL,-,-,attack or malware
+805,F1,99.52,97.35,yes,,G828,CIC-DDoS2019,binary detection of malicious flows with 1% of the labels,Table 1,10,Journal article,PDF,Experiment 3,-,-,attack or malware
+808,accuracy,99.71,91.02,unclear,,G829,NF-UNSW-NB15,intrusion detection on unified NetFlow features,Table 2,9,Conference paper,PDF,SSAL,-,-,attack or malware
+808,accuracy,99.57,88.42,unclear,,G830,CIC-IDS2017,intrusion detection on unified NetFlow features,Table 2,9,Conference paper,PDF,SSAL,-,-,attack or malware
+808,accuracy,99.89,83.13,unclear,,G831,CSE-CIC-IDS2018,intrusion detection on unified NetFlow features,Table 2,9,Conference paper,PDF,SSAL,-,-,attack or malware
+808,accuracy,98.63,76.63,unclear,,G832,"Merged NF-UNSW-NB15, CIC-IDS2017 and CSE-CIC-IDS2018",intrusion detection with 16 classes,Table 3,9,Conference paper,PDF,"SSAL, Overall",-,-,attack or malware
+809,AUC,49.65,49.14,no,,G833,KDD99,unsupervised anomaly detection,Table 6,19,Conference paper,PDF,MCD with ODDITY,-,-,attack or malware
+809,AUC,84.07,82.19,no,,G834,UNSW-NB15,unsupervised anomaly detection,Table 6,19,Conference paper,PDF,MCD with ODDITY,-,-,attack or malware
+810,accuracy,98.36,96.34,no,,G835,CSE-CIC-IDS2018,detection of brute force,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.96,99.43,no,,G836,CSE-CIC-IDS2018,detection of DoS traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.80,98.58,no,,G837,CSE-CIC-IDS2018,detection of DDoS traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.66,99.74,no,,G838,CSE-CIC-IDS2018,detection of infiltration,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.82,98.33,no,,G839,CSE-CIC-IDS2018,detection of botnet traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,98.70,98.82,no,,G840,CSE-CIC-IDS2018,detection of SQL injection,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.01,92.93,no,,G841,CIC-IDS2017,detection of brute force,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,98.80,92.87,no,,G842,CIC-IDS2017,detection of DoS traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.44,99.92,no,,G843,CIC-IDS2017,detection of DDoS traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,96.43,89.92,no,,G844,CIC-IDS2017,detection of infiltration,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,93.24,93.05,no,,G845,CIC-IDS2017,detection of botnet traffic,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+810,accuracy,99.53,98.84,no,,G846,CIC-IDS2017,detection of SQL injection,Table I,5,Conference paper,PDF,Cascading Representation,-,-,attack or malware
+811,accuracy,99.84,97.74,unclear,,G847,NF-BoT-IoT-v2,intrusion detection,Table 2,14,Conference paper,PDF,Proposed,-,-,attack or malware
+811,accuracy,98.78,97.25,unclear,,G848,NF-ToN-IoT-v2,intrusion detection,Table 2,14,Conference paper,PDF,Proposed,-,-,attack or malware
+811,accuracy,99.29,95.37,unclear,,G849,NF-UNSW-NB15-v2,intrusion detection,Table 2,14,Conference paper,PDF,Proposed,-,-,attack or malware
+812,F1,98.30,96.66,yes,,G850,CIC-IDS2017,threat detection,Table 3,5,Conference paper,PDF,Proposed AGCFL (Complete Model),-,-,attack or malware
+813,F1,97.91,95.44,unclear,,G851,USTC-TFC,encrypted traffic classification of normal and malware traffic,Table 1,8,Conference paper,PDF,GSC-SAGE (ours),USTC-TFC,no,attack or malware
+813,F1,98.36,96.28,unclear,,G852,DoHBrw,"classification of DoH traffic, benign and malicious",Table 2,9,Conference paper,PDF,GSC-SAGE (ours),-,-,attack or malware
+817,AUC,86,63,yes,,G853,N-BaIoT,detection of botnet flows by distance to the benign centroid,Table 1,5,Conference paper,PDF,After Triplet Training,-,-,attack or malware
+819,F1,96.12,95.28,yes,,G854,NSL-KDD,attack classification,Table II,7,Conference paper,PDF,Proposed AGNN–LeNet (Full Model),-,-,attack or malware
+821,F1,93.8,89.7,yes,,G855,CIC-DDoS2019 (120 windows),DDoS detection,Table III,3,Conference paper,PDF,Tiny-MTCL (KD),-,-,attack or malware
+823,macro F1,99.6,98.7,unclear,,G856,"IoT-23, known attack families and benign traffic",malware family classification,Table V,9,Journal article,PDF,HeG-Defend (Ours),-,-,attack or malware
+823,accuracy,91.4,71.4,unclear,,G857,"IoT-23, known families, 5% of the graph edges perturbed at test time",malware family classification under topology attack,Table IX,11,Journal article,PDF,"Full, HeG-Defend (Full)",-,-,attack or malware
+823,accuracy,92.6,76.2,yes,,G858,"IoT-23, held-out Mirai and Recon families, 5-way 5-shot",few-shot malware classification,Table IX,11,Journal article,PDF,"Full, HeG-Defend (Full)",-,-,attack or malware
+830,F1,99.74,65.08,no,,G859,CICIDS2017,malicious traffic detection,Table X,14,Journal article,PDF,Original experiment,-,-,attack or malware
+837,accuracy,96.7338,95.1398,no,,G860,UNSW-NB15,binary classification of attack and normal records,Table 2,5,Journal article,PDF,Our Model,-,-,attack or malware
+838,F1,71.68,69.1,no,,G861,CIC-IDS2017,detection of graph snapshots with attacks,Table IV,4,Conference paper,PDF,DyGCN,-,-,attack or malware
+838,F1,95.29,80.38,no,,G862,CSE-CIC-IDS2018,detection of graph snapshots with attacks,Table IV,4,Conference paper,PDF,DyGCN,-,-,attack or malware
+846,macro F1,43.97,16.01,no,,G863,Internet Microscope household NetFlow,classification of flows into 29 applications,Table 4.2,56,Thesis,PDF,NEGSC,-,-,application or service
+847,F1,99.01,91.00,no,,G864,CIC-IDS2017,intrusion detection,Table 2,5,Conference paper,PDF,Full pipeline (W2V + CNN + Ensemble),-,-,attack or malware
+850,coverage,51.0,0.0,no,,G865,CICIoMT,generation of packet records after transfer from MAWI,Table VIII,14,Journal article,PDF,DANT,-,-,other
+850,coverage,54.5,0.0,no,,G866,IoT-NUGU,generation of packet records after transfer from MAWI,Table VIII,14,Journal article,PDF,DANT,-,-,other
+850,coverage,44.0,12.7,no,,G867,ICS-NAD,generation of packet records after transfer from MAWI,Table VIII,14,Journal article,PDF,DANT,-,-,other
+853,F1,97.87,97.02,no,,G868,SR-BH 2020 (balanced),binary web attack detection,Fig. 5(a) / Table X,14,TechRxiv v1,PDF,"Ensemble TP-SSL and MP-SSL, epoch 30",-,-,attack or malware
+853,F1,94.42,94.13,no,,G869,"SR-BH 2020 (imbalanced, three benign requests per attack)",binary web attack detection,Table XII / Table XI,16,TechRxiv v1,PDF,"Our model (ensemble), epoch 30",-,-,attack or malware
+856,accuracy,99.96,92.00,no,,G870,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 1",DoH against other HTTPS flows,Table 3 / Text to Fig. 8,9,Journal article,PDF,WEDoHTool,-,-,application or service
+856,accuracy,99.66,68.74,no,,G871,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 2",identification of the DoH tunnel tool (seven classes),Table 4 / Text to Fig. 8,9,Journal article,PDF,WEDoHTool,-,-,attack or malware
+857,macro F1,56.36,40.86,yes,,G872,"mean of ToN-IoT, BoT-IoT, UNSW-NB15 and CSE-CIC-IDS2018 in NetFlow version 3, each held out once",binary detection of attacks on a network without labels,"Text to Fig. 8, Sec. 3.6",14,Journal article,PDF,Full SeqSwin-IDS,-,-,attack or malware
+858,F1,99,95,no,,G873,UNSW-NB15,intrusion detection,Table 2,5,Conference paper,PDF,With Latent-Statistical Date,-,-,attack or malware
+858,F1,100,95,no,,G874,KDD99,intrusion detection,Table 2,5,Conference paper,PDF,With Latent-Statistical Date,-,-,attack or malware
+860,R2,93.41,92.56,no,,G875,"Telecom Italia Milan, SMS",forecast of the next 24 hours for base stations with 7 days of data,Table I,7,Conference paper,PDF,DAGTN,-,-,other
+860,R2,95.33,94.65,no,,G876,"Telecom Italia Milan, calls",forecast of the next 24 hours for base stations with 7 days of data,Table I,7,Conference paper,PDF,DAGTN,-,-,other
+860,R2,96.28,95.38,no,,G877,"Telecom Italia Milan, Internet",forecast of the next 24 hours for base stations with 7 days of data,Table I,7,Conference paper,PDF,DAGTN,-,-,other
+861,F1,20,21,no,,G878,"T4, cyber defense exercise",detection of dependencies between devices,Table IV,6,Conference paper,PDF,Base model,-,-,other
+861,F1,94,95,no,,G879,"MU, university campus",detection of dependencies between devices,Table IV,6,Conference paper,PDF,Base model,-,-,other
+863,macro F1,99.89,99.04,yes,,G880,"Obfuscated Tor traffic, own capture","pluggable transport classification, 6 classes",Table 6,19,Conference paper,PDF,TorHunter,-,-,application or service
+863,macro F1,99.46,98.31,yes,,G881,"Obfuscated Tor traffic, own capture","application classification, 24 classes",Table 6,19,Conference paper,PDF,TorHunter,-,-,application or service
+864,F1,98.5,96.74,no,,G882,UNSW-NB15,intrusion classification with seven classes,Table IV,13,Journal article,PDF,With Word2Vec,-,-,attack or malware
+866,macro F1,68.01,62.69,no,,G883,"UNSW IoT traces, 21 device types, 30% of the windows measured",device type classification,Table VII / text of Sec. VII.B and Fig. 12,12,Journal article,PDF,GTC-RF,-,-,other
+867,F1,97.96,93.91,no,,G884,Own capture of 15 wireless cameras,camera against non-camera flows,Table I,5,Conference paper,PDF,Pre-Finetuned-LSTM,-,-,other
+873,R2,88.6,88.3,no,,G885,"Labayen et al. user activity traffic, Interactive","traffic generation, R2 on real data of a predictor trained on the synthetic series (TSTR)",Table II,3,Conference paper,PDF,"SigCWGAN, w IP2Vec, Interactive",-,-,other
+873,R2,94.2,94.7,no,,G886,"Labayen et al. user activity traffic, Bulk","traffic generation, R2 on real data of a predictor trained on the synthetic series (TSTR)",Table II,3,Conference paper,PDF,"SigCWGAN, w IP2Vec, Bulk",-,-,other
+873,R2,87.0,89.5,no,,G887,"Labayen et al. user activity traffic, Video","traffic generation, R2 on real data of a predictor trained on the synthetic series (TSTR)",Table II,3,Conference paper,PDF,"SigCWGAN, w IP2Vec, Video",-,-,other
+873,R2,91.6,85.6,no,,G888,"Labayen et al. user activity traffic, Web","traffic generation, R2 on real data of a predictor trained on the synthetic series (TSTR)",Table II,3,Conference paper,PDF,"SigCWGAN, w IP2Vec, Web",-,-,other
+878,F1,98.4,93.9,no,,G889,"CIC-IDS2017, five logical tenants",detection of attack traffic,Table 8,15,Journal article,PDF,FTA-IDS (ablation-protocol complete),-,-,attack or malware
+886,F1,99.7,63.2,no,,G896,CTU-13,botnet traffic detection,Table I,7,Conference paper,PDF,Ours,-,-,attack or malware
+887,AUC,91,82,no,,G897,"NSL-KDD (inferred, not named in the table)",anomaly detection,Table III,5,Conference paper,PDF,Full model (SSL + GNN),-,-,attack or malware
+889,F1,89.5,81.1,no,,G898,Synthetic 6G edge benchmark,"attack against benign, known and zero-day attacks pooled",Table II,5,Conference paper,PDF,Full PHOENIX,-,-,attack or malware
+889,AUC,96.3,97.3,no,,G899,Synthetic 6G edge benchmark,two held-out attack classes against benign,Table II,5,Conference paper,PDF,Full PHOENIX,-,-,attack or malware
+890,F1,99.96,99.90,unclear,,G900,CSE-CIC-IDS2018,binary intrusion detection,Table VI,12,Journal article,PDF,HAECHI (Proposed),-,-,attack or malware
+890,F1,99.32,97.42,unclear,,G901,ToN-IoT,binary intrusion detection,Table VI,12,Journal article,PDF,HAECHI (Proposed),-,-,attack or malware
+894,F1,91.08,71.89,no,,G902,"DApp traffic, 100 applications",classification of decentralized applications,Table 4,17,Conference paper,PDF,GNN+BERT,-,-,application or service
+895,F1,94.39,82.00,yes,,G903,USTC-TFC2016,encrypted anomaly traffic detection,Table 2,3,Conference paper,PDF,MTP + BHP,USTC-TFC,no,attack or malware
+896,macro F1,76,76,no,,G904,CIC-IDS2017,anomaly detection,Figure 3,7,Conference paper,PDF,ProfilE-ISO,-,-,attack or malware
+896,macro F1,52,51,no,,G905,CICModbus2023,anomaly detection,Figure 3,7,Conference paper,PDF,ProfilE-ISO,-,-,attack or malware
+897,F1,63.99,37.48,no,,G906,CICIoMT2024,detection of ARP spoofing,Table II,4,Conference paper,PDF,Embeddings-based features,-,-,attack or malware
+897,F1,51.75,24.49,no,,G907,IoMT-TrafficData,detection of ARP spoofing on a second dataset,Table III,5,Conference paper,PDF,Embeddings-based features,-,-,attack or malware
+897,F1,62.55,32.16,no,,G908,CICIoMT2024,detection of MQTT malformed data,Table IV,5,Conference paper,PDF,Embeddings-based features,-,-,attack or malware
+897,F1,19.38,17.57,no,,G909,CICIoMT2024,detection of reconnaissance,Table V,5,Conference paper,PDF,Embeddings-based features,-,-,attack or malware
+901,F1,91.77,4.12,no,,G910,passive DNS logs of three ISPs,malicious domain detection,Table 8,20,Conference paper,PDF,Dom-BERT,-,-,attack or malware
+902,weighted F1,99.94,96.06,unclear,,G911,NF-BoT-IoT-v2,binary attack detection,Table 5,23,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+902,weighted F1,96.80,96.36,unclear,,G912,NF-ToN-IoT-v2,binary attack detection,Table 5,23,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+902,weighted F1,99.33,99.44,unclear,,G913,NF-CSE-CIC-IDS2018-v2,binary attack detection,Table 5,23,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+902,weighted F1,98.51,94.02,unclear,,G914,NF-BoT-IoT-v2,attack classes,Table 6,26,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+902,weighted F1,95.53,95.12,unclear,,G915,NF-ToN-IoT-v2,attack classes,Table 6,26,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+902,weighted F1,99.22,99.21,unclear,,G916,NF-CSE-CIC-IDS2018-v2,attack classes,Table 6,26,Journal article,PDF,E-GRACL(Ours),-,-,attack or malware
+906,F1,99.37,97.50,yes,,G917,ISCXVPN 2016,VPN service classification,Table 3,13,Conference paper,PDF,HetraNet,ISCX-VPN,no,application or service
+906,F1,99.35,95.47,yes,,G918,ISCXTor 2016,Tor service classification,Table 3,13,Conference paper,PDF,HetraNet,-,-,application or service
+906,F1,96.09,80.43,yes,,G919,CICIoT 2023,IoT attack classification,Table 3,13,Conference paper,PDF,HetraNet,-,-,attack or malware
+906,F1,100,82.56,yes,,G920,USTC-TFC 2016,malware detection,Table 3,13,Conference paper,PDF,HetraNet,USTC-TFC,no,attack or malware
+907,F1,98.61,98.10,yes,,G921,CrossPlatform (Android),254 applications,Table 3,14,Conference paper,PDF,TrafficConMamba,-,-,application or service
+907,F1,98.17,97.61,yes,,G922,CrossPlatform (iOS),253 applications,Table 3,14,Conference paper,PDF,TrafficConMamba,-,-,application or service
+907,F1,99.93,99.49,yes,,G923,CICIoT2022,6 classes of attack traffic,Table 3,14,Conference paper,PDF,TrafficConMamba,-,-,attack or malware
+907,F1,99.91,99.59,yes,,G924,USTC-TFC2016,20 classes of malicious and benign traffic,Table 4,14,Conference paper,PDF,TrafficConMamba,USTC-TFC,no,attack or malware
+907,F1,99.93,97.97,yes,,G925,ISCXTor2016,8 categories of Tor traffic,Table 4,14,Conference paper,PDF,TrafficConMamba,-,-,application or service
+907,F1,99.91,99.84,yes,,G926,ISCXVPN2016,7 categories of VPN traffic,Table 4,14,Conference paper,PDF,TrafficConMamba,ISCX-VPN,no,application or service
+908,accuracy,93.4,91.8,yes,,G927,Browser,classification of 4 browsers with 10% wrong training labels,Table 2,13,Conference paper,PDF,TCNL (Ours),-,-,application or service
+908,accuracy,96.2,93.6,yes,,G928,SEU-QUIC2022,classification of 8 video services with 10% wrong training labels,Table 2,13,Conference paper,PDF,TCNL (Ours),-,-,application or service
+908,accuracy,90.7,84.9,yes,,G929,CICIoT2022,classification of 9 device classes with 10% wrong training labels,Table 2,13,Conference paper,PDF,TCNL (Ours),-,-,other
+910,V-measure (beta 0.1),93,86,no,,G930,"UNSW IoT, ICS PCAPs and CAIDA (ten protocols)",message format clustering,Table 2,8,Conference paper,PDF,EHFC,-,-,other
+911,macro F1,94.77,60.54,yes,,G931,UNSW-2016,"device identification, 20 types",Table V,12,Journal article,PDF,LHDI,-,-,other
+914,accuracy,99.41,98.65,no,,G932,ZE-CDT,attack classification,Table IV,4,Conference paper,PDF,SENTINEL (Full Model),-,-,attack or malware
+916,accuracy,98.08,99.34,no,,G933,CIC-IDS2017,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, CICIDS2017",-,-,attack or malware
+916,accuracy,98.46,98.94,no,,G934,UNSW-NB15,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, UNSW-NB15",-,-,attack or malware
+916,accuracy,95.07,96.41,no,,G935,NSL-KDD,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, NSL-KDD",-,-,attack or malware
+916,accuracy,97.87,97.72,no,,G936,BoT-IoT,attack type classification,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, Bot-IoT*",-,-,attack or malware
+916,accuracy,99.83,99.4,no,,G937,NF-UNSW-NB15-V1,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, NF-UNSW-NB15-V1",-,-,attack or malware
+916,accuracy,99.47,99.53,no,,G938,NF-UNSW-NB15-V2,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, NF-UNSW-NB15-V2",-,-,attack or malware
+916,accuracy,97.96,97.99,no,,G939,NF-BoT-IoT-V1,intrusion detection,Table II / Table III,5,Conference paper,PDF,"GraphSAGE, NF-Bot-IoT-V1",-,-,attack or malware
+917,F1,99.511,95.948,no,,G940,Zeek logs,reconnaissance detection,Table II,6,Conference paper,PDF,"Doc2Vec Embeddings, SVM",-,-,attack or malware
+919,macro F1,96.49,88.57,no,,G941,CICIDS2017,attack classification (4 labels),Fig. 8,11,Journal article,PDF,"MLP, feature set L",-,-,attack or malware
+919,F1,99.86,99.46,no,,G942,CICIDS2017,attack detection (2 labels),Fig. 9,12,Journal article,PDF,"MLP, feature set L",-,-,attack or malware
+919,macro F1,86.18,86.05,no,,G943,CICDDoS2019,attack classification (4 labels),Fig. 13,14,Journal article,PDF,"MLP, feature set L",-,-,attack or malware
+919,F1,100.00,100.00,no,,G944,CICDDoS2019,attack detection (2 labels),Fig. 13,14,Journal article,PDF,"MLP, feature set L",-,-,attack or malware
+921,F1,97.42,86.44,yes,,G945,ISCXVPN-Service,classification of services in VPN and other traffic,Table 4,7,Journal article,PDF,PreDyn-IDS (full model),ISCX-VPN,no,application or service
+921,F1,97.01,91.77,yes,,G946,ISCXTor,classification of applications over Tor,Table 4,7,Journal article,PDF,PreDyn-IDS (full model),-,-,application or service
+925,F1,98.5,94.2,no,,G947,CTU-13,detection of botnet sessions by clustering,Table 4,14,SSRN preprint 5336687,PDF,MUBOT,-,-,attack or malware
+925,F1,97.7,95.8,no,,G948,ISCX_Botnet2014,detection of botnet sessions by clustering,Table 5,14,SSRN preprint 5336687,PDF,MUBOT,-,-,attack or malware
+929,F1,69.1,54.6,no,,G949,ISP flow graph,botnet host detection,Table II,5,Conference paper,PDF,Proposal,-,-,attack or malware
+931,F1,97.7,88.0,no,,G950,"MAWILab (100,000 packets of 3 June 2018)",anomaly detection,Table III,5,Conference paper,PDF,Spatial-Temporal Features,-,-,attack or malware
+933,accuracy,100,69.23,no,,G951,"CIDDS-001, OpenStack, week 3",clustering of internal hosts into servers and clients,Table VI,5,Conference paper,PDF,NeVe,-,-,other
+934,cluster purity,72,48,no,,G952,"YouTube video streams, 100 titles",clustering of encrypted video streams by title,Table 4,7,Journal article,PDF,"Word2Vec, GMM",-,-,application or service
+941,accuracy,94.1,93.1,no,,G953,passive DNS of CSTNET,malicious domain detection,Table IV,7,Conference paper,PDF,"RandomForest, all (194 dim)",-,-,attack or malware
+944,F1,97,97,no,,G954,KDD99,binary intrusion detection,Table III,6,Conference paper,PDF,"SVM_w2v, 80% training data",-,-,attack or malware
+944,F1,97,97,no,,G955,KDD99,classification into five categories,Table IV,8,Conference paper,PDF,"SVM_w2v, 80% training data",-,-,attack or malware
+948,F1,52,67,no,,G956,BoT-IoT,multiclass intrusion detection,Table I / Table IV,4,Conference paper,PDF,"BoT-IoT, Ridge, 64 features",-,-,attack or malware
+950,R2,95.06,94.56,yes,,G957,"Telecom Italia Trentino, SMS",forecast of the next hour,Table I,7,Conference paper,PDF,CTLP (ours),-,-,other
+950,R2,97.22,96.77,yes,,G958,"Telecom Italia Trentino, calls",forecast of the next hour,Table I,7,Conference paper,PDF,CTLP (ours),-,-,other
+950,R2,98.52,98.21,yes,,G959,"Telecom Italia Trentino, internet",forecast of the next hour,Table I,7,Conference paper,PDF,CTLP (ours),-,-,other
+954,R2,91,81,unclear,,G960,"Labayen et al., Bulk",forecast of the traffic volume at the next time step,Table II,3,Conference paper,PDF,TransTraffic (w/ TL),-,-,other
+954,R2,41,25,unclear,,G961,"Labayen et al., Video",forecast of the traffic volume at the next time step,Table II,3,Conference paper,PDF,TransTraffic (w/ TL),-,-,other
+954,R2,25,13,unclear,,G962,"Labayen et al., Web",forecast of the traffic volume at the next time step,Table II,3,Conference paper,PDF,TransTraffic (w/ TL),-,-,other
+957,Rank@10,89.11,87.35,no,,G963,DataCon 2019 web alarms,similar attackers among IP addresses,Table I,5,Conference paper,PDF,Graph and Requests,-,-,attack or malware
+961,F1,78.69,70.16,no,,G964,UGR'16,classification of windows of 100 flows into background and six attacks,Table 5.9,64,Thesis,PDF,"XGBoost, Embedded",-,-,attack or malware
+964,recall at 80% precision,79,76,no,,G965,HTTPS domain names of 21 networks,malicious domain classification,Table 3,11,Conference paper,PDF,Neural,-,-,attack or malware
+966,F1,93,44,no,,G966,"D3M and NCD, ten-fold cross-validation",malicious HTTP log line detection,Table 6,13,Conference paper,PDF,"1 line, Doc2vec, MLP",-,-,attack or malware
+966,F1,98,96,no,,G967,"BOS and NCD, ten-fold cross-validation",malicious HTTP log line detection,Table 7,13,Conference paper,PDF,"1 line, Doc2vec, MLP",-,-,attack or malware
+966,F1,93,33,no,,G968,"D3M and NCD, later half",malicious HTTP log line detection,Table 8,13,Conference paper,PDF,"1 line, Doc2vec, MLP",-,-,attack or malware
+966,F1,80,95,no,,G969,"BOS and NCD, later half",malicious HTTP log line detection,Table 9,14,Conference paper,PDF,"1 line, Doc2vec, MLP",-,-,attack or malware
+968,macro F1,93.9,91.6,no,,G970,CIC-IDS2017,normal traffic and attack classes,Table 1,4,Conference paper,PDF,AE + LightGBM,-,-,attack or malware
+969,macro F1,84.44,88.52,no,,G971,UNSW-NB15,attack detection,Table II / Table I,4,Conference paper,PDF,"XGB embeddings, UNSW-NB15 test",-,-,attack or malware
+971,F1,99.24,97.35,no,,G972,NSL-KDD,intrusion detection,Table 7,23,Journal article,PDF,Combined Model,-,-,attack or malware
+972,F1,90.7,83.7,no,,G973,CIC-IDS2017,attack classification,Table I,3,Conference paper,PDF,"Random Forest, DAE",-,-,attack or malware
+975,F1,97.63,96.52,no,,G974,CTCS-3 simulation,detection of malicious traffic,Fig. 13,9,Journal article,PDF,SPR,-,-,attack or malware
+975,F1,79.25,77.08,no,,G975,NSL-KDD (20 percent subset),detection of malicious traffic,Fig. 14a,10,Journal article,PDF,SPR,-,-,attack or malware
+975,F1,86.45,86.38,no,,G976,Water Storage Tank,detection of malicious traffic,Fig. 14b,10,Journal article,PDF,SPR,-,-,attack or malware
+975,F1,99.96,99.92,no,,G977,CIC-DDoS2019 (5% UDP-Lag),detection of malicious traffic,Fig. 14c,10,Journal article,PDF,SPR,-,-,attack or malware
+975,F1,89.37,71.52,no,,G978,UNSW-NB15,detection of malicious traffic,Fig. 14d,10,Journal article,PDF,SPR,-,-,attack or malware
+977,F1,82.63,82.21,no,,G979,UNSW-NB15,classification of attack types,Table II,4,Conference paper,PDF,SDAE-ABiGRU,-,-,attack or malware
+978,weighted F1,63.34,18.38,no,,G980,"CSE-CIC-IDS2018, first 500,000 observations",intrusion detection,Table III,6,Conference paper,PDF,w IDSda,-,-,attack or malware
+979,F1,94.18,90.46,no,,G981,UNSW-NB15,intrusion detection,Fig. 5,4,Conference paper,PDF,Complete Model,-,-,attack or malware
+985,accuracy,97.05,95.54,no,,G982,AWF (CW100),"Tor website fingerprinting, closed world, 100 websites",Table 2,5,Journal article,PDF,MHA-SDAE-GRU,-,-,application or service
+987,accuracy,84.69,82.18,no,,G983,NSL-KDD,binary intrusion detection,Text to Fig. 6 / Fig. 5 and text,4,Conference paper,PDF,SDAE and SVM,-,-,attack or malware
+987,accuracy,83.15,81.27,no,,G984,NSL-KDD,classification into five classes,Fig. 7 (two figures) and text,5,Conference paper,PDF,SDAE and SVM,-,-,attack or malware
+988,macro F1,98.71,98.13,no,,G985,NSL-KDD (four test sets),normal traffic or attack,Table IV,4,Conference paper,PDF,DAE-XGB,-,-,attack or malware
+988,macro F1,86.77,82.41,no,,G986,NSL-KDD (four test sets),normal traffic and four attack classes,Table V,5,Conference paper,PDF,DAE-XGB,-,-,attack or malware
+989,100 - MAPE,88.97,88.40,no,,G987,Telecom Italia Trentino,forecast of the next traffic volume of each cell,Table I,9,Journal article,PDF,CCTP,-,-,other
+992,accuracy,82.73,78.53,no,,G988,NSL-KDD (KDDTest+),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+992,accuracy,65.89,61.53,no,,G989,NSL-KDD (KDDTest-21),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+992,accuracy,82.46,78.02,no,,G990,NSL-KDD (KDDTest+ with Gaussian noise),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+992,accuracy,81.31,76.38,no,,G991,NSL-KDD (KDDTest+ with salt-and-pepper noise),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+992,accuracy,65.64,60.82,no,,G992,NSL-KDD (KDDTest-21 with Gaussian noise),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+992,accuracy,64.34,59.26,no,,G993,NSL-KDD (KDDTest-21 with salt-and-pepper noise),normal traffic and four attack classes,Fig. 7,5,Conference paper,PDF,sDSAE-ELM,-,-,attack or malware
+994,F1,85.40,76.59,no,,G994,NSL-KDD (test set of 18794 records),normal traffic or attack,Table 3(a),3,Conference paper,PDF,SDAE+SVM,-,-,attack or malware
+994,F1,80.88,71.15,no,,G995,NSL-KDD (test set of 18794 records),normal traffic and four attack classes,Table 3(b),4,Conference paper,PDF,SDAE+SVM,-,-,attack or malware
+995,F1,96.47,80.49,no,,G996,NSL-KDD,anomaly detection,Table I,4,Conference paper,PDF,SDA(ReLU)+SVDD,-,-,attack or malware
+996,F1,95.31,89.30,no,,G997,NSL-KDD,detection of attacks,Table I,3,Conference paper,PDF,SDSAE,-,-,attack or malware
+996,F1,95.37,82.13,no,,G998,KDD99 (10 percent subset),detection of attacks,Table I,3,Conference paper,PDF,SDSAE,-,-,attack or malware
+996,F1,95.69,91.61,no,,G999,UNSW-NB15,detection of attacks,Table I,3,Conference paper,PDF,SDSAE,-,-,attack or malware
+996,F1,96.54,91.86,no,,G1000,CIC-IDS2017,detection of attacks,Table I,3,Conference paper,PDF,SDSAE,-,-,attack or malware
+1004,100 - MAPE,98.669,98.485,no,,G1001,"Provincial access network, inflow",forecast one step ahead after imputation of a long gap,Table 2,7,Journal article,PDF,TL-LSTM,-,-,other
+1004,100 - MAPE,98.436,98.406,no,,G1002,"Provincial access network, outflow",forecast one step ahead after imputation of a long gap,Table 2,7,Journal article,PDF,TL-LSTM,-,-,other
+1004,100 - MAPE,97.654,97.292,no,,G1003,"Information region network, inflow",forecast one step ahead after imputation of a long gap,Table 5,10,Journal article,PDF,TL-LSTM,-,-,other
+1004,100 - MAPE,97.742,97.626,no,,G1004,"Information region network, outflow",forecast one step ahead after imputation of a long gap,Table 5,10,Journal article,PDF,TL-LSTM,-,-,other
+1005,100 - MAPE,95.188,92.16,yes,,G1005,"simulated satellite traffic, constellation of 72 x 22",traffic forecasting,Table 3,12,Journal article,PDF,LSTM-Attention-DANN,-,-,other
+1005,100 - MAPE,90.341,82.961,yes,,G1006,"simulated satellite traffic, constellation of 18 x 40",traffic forecasting,Table 3,12,Journal article,PDF,LSTM-Attention-DANN,-,-,other
+1011,accuracy,80.05,78.44,no,,G1007,NSL-KDD test set with adversarial perturbation,attack detection,Table 12,17,Journal article,PDF,Model after applying DAE,-,-,attack or malware
+1012,accuracy,96.85,93.70,no,,G1008,KDD99,normal traffic and four attack classes,Table 3,11,Repository copy without a printed venue,PDF,SDAEs,-,-,attack or malware
+1016,F1,99,99.90,no,,G1009,MQTT-IoT-IDS2020,"attack detection, two classes",Table 2 / Table 1,8,Journal article,PDF,Proposed,-,-,attack or malware
+561,F1,99.01,99.56,no,,G1010,Edge-IIoTset (FGSM),15-class intrusion classification under the FGSM attack,Table 3,18,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), FGSM",-,-,attack or malware
+561,F1,98.98,99.52,no,,G1011,Edge-IIoTset (PGD),15-class intrusion classification under the PGD attack,Table 3,18,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), PGD",-,-,attack or malware
+613,accuracy,99.0459,98.4125,no,,G1012,Edge-IIoTset (adversarial samples),IoT intrusion detection under adversarial attack (15 classes),Table 3,14,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,"Full Model, Adv. Acc.",-,-,attack or malware
+613,accuracy,99.2630,98.6933,no,,G1013,CICIoT2023 (adversarial samples),IoT intrusion detection under adversarial attack (benign vs DDoS),Table 3,14,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,"Full Model, Adv. Acc.",-,-,attack or malware
+732,accuracy,90.41,90.48,yes,,G1014,"ISCX-VPN, ten VoIP or video applications",application identification,Table II,5,Workshop paper,PDF,Joint,ISCX-VPN,no,application or service
+756,F1,99.13,98.72,yes,,G1015,"FR, smart homes in France, event interception",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+756,F1,99.72,98.86,yes,,G1016,"GR, smart homes in Germany, event interception",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+756,F1,99.26,98.25,yes,,G1017,"FR, smart homes in France, event spoofing",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+756,F1,99.53,97.76,yes,,G1018,"GR, smart homes in Germany, event spoofing",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+756,F1,99.42,99.03,yes,,G1019,"FR, smart homes in France, command spoofing",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+756,F1,99.47,98.21,yes,,G1020,"GR, smart homes in Germany, command spoofing",detection of stealthy attacks,Table 4,16,Conference paper,PDF,A5,-,-,attack or malware
+794,F1,90.47,89.23,no,,G1021,"bDNS, part of PDNS-Net with mostly benign domains",detection of malicious domains,Table VI,13,Journal article,PDF,GAEs+SVD,-,-,attack or malware
+940,AUC,94,89,no,,G1022,private campus DNS traffic,detection of malicious domains,Figure 6 / Figure 7,8,Conference paper,PDF,combined feature vector of three graphs,-,-,attack or malware

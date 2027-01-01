@@ -1,0 +1,851 @@
+study,fpr,fixed,evasion,evasion_ref,gradient,sampled,oneway,quic,places
+3,no,no,no,-,-,no,no,no,-
+7,yes,yes,no,-,-,no,no,no,"fpr: p. 12, Table VI; fixed: p. 12, Table VI (threshold optimized for FPR, 3.40-3.82%)"
+9,no,no,no,-,-,no,no,yes,"quic: p. 7 (QUIC dataset); p. 10, Table 2"
+13,yes,no,no,-,-,no,no,no,"fpr: p. 14, Tables 4-7"
+14,no,no,no,-,-,no,no,no,-
+17,no,no,no,-,-,no,no,no,-
+20,no,no,no,-,-,no,no,no,-
+23,no,no,no,-,-,no,no,no,-
+24,no,no,no,-,-,no,no,no,-
+27,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table 1"
+28,no,no,no,-,-,no,no,no,-
+29,no,no,no,-,-,no,no,no,-
+32,yes,no,no,-,-,no,no,no,"fpr: p. 11, Table 2"
+33,no,no,no,-,-,no,no,no,-
+34,no,no,no,-,-,no,no,no,-
+37,no,no,no,-,-,no,no,no,-
+38,no,no,no,-,-,no,no,no,-
+39,no,no,no,-,-,no,no,yes,"quic: p. 5; p. 6, Table II (QUIC data set)"
+40,no,no,no,-,-,no,no,no,-
+41,no,no,no,-,-,no,no,no,-
+42,no,no,no,-,-,no,no,no,-
+44,no,no,no,-,-,no,no,no,-
+45,no,no,no,-,-,no,no,no,-
+46,no,no,no,-,-,no,no,no,-
+47,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table 4; p. 7, Table 5 and text (4.66%, 1.38%, 4.32%)"
+48,no,no,no,-,-,no,no,no,-
+49,no,no,no,-,-,no,no,no,-
+52,yes,no,no,-,-,no,no,no,"fpr: p. 9, Table 1; p. 10, Table 2; p. 11, Tables 3 and 4; p. 13, Table 5"
+54,yes,no,no,-,-,no,no,no,"fpr: p. 10, Table III"
+55,no,no,no,-,-,no,no,no,-
+56,yes,no,no,-,-,no,no,no,"fpr: p. 16-21, Sec. 5, false alarm rate given with the confusion matrices (e.g., 1.32% on p. 17, Table 10)"
+58,no,no,no,-,-,no,no,no,-
+59,no,no,no,-,-,no,no,no,-
+60,no,no,no,-,-,no,no,no,-
+62,no,no,no,-,-,no,no,no,-
+63,no,no,no,-,-,no,no,no,-
+67,no,no,no,-,-,no,no,no,-
+68,no,no,no,-,-,no,no,no,-
+69,no,no,no,-,-,no,no,no,-
+70,no,no,no,-,-,no,no,no,-
+72,no,no,no,-,-,no,no,no,-
+74,no,no,no,-,-,no,no,no,-
+75,no,no,no,-,-,no,no,no,-
+76,yes,no,no,-,-,no,no,no,"fpr: p. 13, Tables 4 and 5"
+78,no,no,no,-,-,no,no,no,-
+79,no,no,no,-,-,no,no,no,-
+80,no,no,no,-,-,no,no,no,-
+81,no,no,no,-,-,no,no,no,-
+82,no,no,no,-,-,no,no,no,-
+83,no,no,no,-,-,no,no,no,-
+84,no,no,no,-,-,no,no,no,-
+85,yes,no,no,-,-,no,no,no,"fpr: p. 10, text on Fig. 7 (15% of benign samples)"
+86,no,no,no,-,-,no,no,no,-
+87,no,no,no,-,-,no,no,no,-
+88,no,no,no,-,-,no,no,no,-
+89,no,no,no,-,-,no,no,no,-
+90,no,no,no,-,-,no,no,no,-
+93,no,no,no,-,-,no,no,no,-
+94,no,no,no,-,-,no,no,yes,"quic: p. 6, Table 1; p. 8, Table 4 (Netflow-QUIC)"
+95,no,no,no,-,-,no,no,no,-
+96,no,no,no,-,-,no,no,no,-
+98,no,no,no,-,-,no,no,no,-
+99,no,no,no,-,-,no,no,no,-
+100,no,no,no,-,-,no,no,no,-
+101,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table III"
+102,no,no,no,-,-,no,no,yes,"quic: p. 5, Table I; p. 6, Fig. 7 (class QUIC of the own data set)"
+105,no,no,no,-,-,no,no,no,-
+107,no,no,no,-,-,no,no,no,-
+108,no,no,no,-,-,no,no,no,-
+109,no,no,yes,no,-,no,no,no,"evasion: p. 10, Sect. IV-D; p. 12, Fig. 8"
+110,no,no,no,-,-,no,no,no,-
+111,yes,no,no,-,-,yes,no,no,"fpr: p. 11, Table 5; p. 13, Table 6; p. 14, Table 9; sampled: p. 8, Section 4.1 (sampled NetFlow of an ISP)"
+112,no,no,no,-,-,no,no,no,-
+113,no,no,no,-,-,no,no,no,-
+115,no,no,no,-,-,no,no,no,-
+117,no,no,no,-,-,no,no,no,-
+118,no,no,no,-,-,no,no,no,-
+119,no,no,no,-,-,no,no,no,-
+120,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table III and text (FAR)"
+121,no,no,no,-,-,no,no,yes,"quic: p. 6 (UC Davis, QUIC Google services); p. 8, Tables II and III"
+122,no,no,no,-,-,no,no,no,-
+123,no,no,no,-,-,no,no,no,-
+124,no,no,no,-,-,no,no,no,-
+125,no,no,no,-,-,no,no,no,-
+126,no,no,no,-,-,no,no,no,-
+127,no,no,no,-,-,no,no,no,-
+128,no,no,no,-,-,no,no,no,-
+130,no,no,no,-,-,no,no,no,-
+131,no,no,no,-,-,no,no,no,-
+133,no,no,no,-,-,no,no,no,-
+135,no,no,no,-,-,no,no,no,-
+136,no,no,no,-,-,no,no,no,-
+137,no,no,no,-,-,no,no,no,-
+138,yes,no,no,-,-,no,no,no,"fpr: p. 7, Tables I and II, Fig. 9"
+139,yes,no,yes,no,-,no,no,no,"fpr: p. 11, Table 4; p. 12, Table 5; evasion: p. 16, Table 12 (spoofed headers, randomized patterns)"
+141,no,no,no,-,-,no,no,no,-
+143,no,no,no,-,-,no,no,no,-
+144,no,no,no,-,-,no,no,no,-
+145,no,no,no,-,-,no,no,no,-
+146,no,no,no,-,-,no,no,no,-
+147,no,no,no,-,-,no,no,no,-
+148,no,no,no,-,-,no,no,no,-
+149,no,no,no,-,-,no,no,no,-
+150,no,no,no,-,-,no,no,no,-
+151,no,no,no,-,-,no,no,no,-
+152,no,no,no,-,-,no,no,no,-
+153,no,no,no,-,-,no,no,no,-
+154,no,no,no,-,-,no,no,no,-
+156,no,no,no,-,-,no,no,no,-
+157,no,no,no,-,-,no,no,no,-
+158,no,no,no,-,-,no,no,no,-
+159,no,no,no,-,-,no,no,no,-
+160,no,no,no,-,-,no,no,no,-
+162,no,no,no,-,-,no,no,no,-
+163,no,no,no,-,-,no,no,no,-
+164,yes,yes,no,-,-,no,no,yes,"fpr: p. 6, Table 4 (rate fixed at 0.1%), p. 7 (97.0% true negatives); fixed: p. 6, Table 4 (TPR and PPV at 0.1% FPR); quic: p. 4, Section III-F"
+165,yes,yes,no,-,-,no,no,no,"fpr: p. 5, Fig. 4 and p. 6, Table 2; fixed: p. 6, Table 2 (PPV at FPR of 0.01 or less)"
+166,no,no,no,-,-,no,no,yes,"quic: p. 9, Sect. IV (UCDavis-QUIC); pp. 13-14, Tables 12 and 13"
+167,no,no,no,-,-,no,no,no,-
+168,yes,no,no,-,-,no,no,no,"fpr: p. 7, text (benign false-positive rate below 0.5%)"
+169,no,no,no,-,-,no,no,no,-
+170,no,no,no,-,-,no,no,no,-
+171,yes,yes,no,-,-,no,no,no,"fpr: p. 6, Section on overall performance (TNR); p. 7, Figs. 12 and 13; p. 8, Tables V and VI; fixed: p. 6, Figs. 6 and 7 (FNR of 0.068% and 16.71% at an FPR of 3%)"
+173,no,no,no,-,-,no,no,no,-
+174,no,no,no,-,-,no,no,no,-
+175,no,no,no,-,-,no,no,no,-
+176,no,no,no,-,-,no,no,no,-
+177,no,no,no,-,-,no,no,no,-
+178,no,no,no,-,-,no,no,no,-
+179,yes,no,no,-,-,no,no,no,"fpr: p. 9, Tables III to V, p. 10, Table VI"
+180,no,no,no,-,-,no,no,no,-
+181,no,no,no,-,-,no,no,no,-
+182,no,no,no,-,-,no,no,no,-
+183,no,no,no,-,-,no,no,no,-
+184,no,no,no,-,-,no,no,no,-
+185,no,no,no,-,-,no,no,no,-
+186,no,no,no,-,-,no,no,no,-
+187,no,no,no,-,-,no,no,no,-
+188,no,no,no,-,-,no,no,no,-
+191,no,no,no,-,-,no,no,yes,"quic: p. 12, Sec. on data sets (UCDavis-QUIC); p. 17, Table 13; p. 18, Table 14; p. 19, Table 16"
+192,no,no,no,-,-,no,no,no,-
+195,yes,no,no,-,-,no,no,no,"fpr: p. 3, Tables 1 and 2 (false alarm rate)"
+196,no,no,no,-,-,no,no,no,-
+197,no,no,no,-,-,no,no,no,-
+198,no,no,no,-,-,no,no,no,-
+200,no,no,no,-,-,no,no,no,-
+201,no,no,no,-,-,no,no,no,-
+202,no,no,no,-,-,no,no,no,-
+203,no,no,no,-,-,no,no,no,-
+204,no,no,no,-,-,no,no,no,-
+205,no,no,no,-,-,no,no,no,-
+206,no,no,no,-,-,no,no,no,-
+207,no,no,no,-,-,no,no,no,-
+208,no,no,yes,no,-,no,no,no,"evasion: p. 11, Table VII and Fig. 8; p. 14, Table XI (dummy packets, benign packets, packet rate, noise bytes)"
+209,no,no,no,-,-,no,no,no,-
+210,no,no,no,-,-,no,no,no,-
+211,no,no,no,-,-,no,no,no,-
+212,no,no,no,-,-,no,no,no,-
+213,no,no,no,-,-,no,no,no,-
+214,no,no,no,-,-,no,no,no,-
+215,yes,no,no,-,-,no,no,no,"fpr: p. 9, Table 2 (false alarm rate)"
+216,no,no,no,-,-,no,no,no,-
+217,no,no,no,-,-,no,no,yes,"quic: p. 5, Fig. 7; p. 3, Sec. III"
+218,no,no,no,-,-,no,no,no,-
+221,yes,yes,no,-,-,no,no,no,"fpr: p. 7, Sec. V-B; fixed: p. 7, Sec. V-B and V-D (TPR above 0.95 at FPR below 0.001 and 0.01)"
+222,no,no,no,-,-,no,no,no,-
+223,no,no,no,-,-,no,no,no,-
+226,no,no,yes,no,-,no,no,no,"evasion: pp. 6-7, Section V-D and Fig. 4 (insertion of dummy packets)"
+227,no,no,no,-,-,no,no,no,-
+228,no,no,no,-,-,no,no,no,-
+229,no,no,no,-,-,no,no,no,-
+230,no,no,no,-,-,no,no,no,-
+232,no,no,no,-,-,no,no,no,-
+233,no,no,no,-,-,no,no,no,-
+234,no,no,no,-,-,no,no,no,-
+235,yes,yes,yes,no,-,no,no,no,"fpr: p. 13, Sect. 5.5 and Figure 19 (2.322 false alerts per hour); fixed: p. 13, Sect. 5.5 (false alerts per hour); evasion: p. 10-11, Sect. 5.3, Figure 12"
+236,no,no,yes,no,-,no,no,no,"evasion: p. 14, Section VI, and p. 18, Appendix A-D (random and gradient-guided changes of 5% of the input bytes, CIC-EVSE)"
+237,no,no,no,-,-,no,no,yes,"quic: p. 9-11, VisQUIC"
+238,no,no,no,-,-,no,no,no,-
+239,no,no,no,-,-,no,no,no,-
+240,no,no,no,-,-,no,yes,no,"oneway: p. 12, Fig. 8; p. 15, Fig. 12"
+241,no,no,no,-,-,no,no,no,-
+242,no,no,no,-,-,no,no,no,-
+243,yes,yes,no,-,-,no,no,no,"fpr: p. 12, text (4.9%); fixed: p. 13, Figure 7 (TPR 0.41 at FPR 0.05, threshold at the 95th percentile of benign scores)"
+244,no,no,no,-,-,no,no,no,-
+245,no,no,no,-,-,no,no,no,-
+246,no,no,no,-,-,no,no,no,-
+247,no,no,yes,no,-,no,no,yes,"evasion: p. 16, Section VII-C (dummy packets of random size on ISCX-VPN); quic: p. 10 (CESNET-QUIC22, UCDavisQUIC); p. 14, Fig. 5; p. 15, Table V"
+248,no,no,no,-,-,no,no,no,-
+249,yes,no,no,-,-,no,no,no,"fpr: p. 4-5, Table II"
+250,no,no,no,-,-,no,no,no,-
+251,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table II (false alarm rate)"
+252,yes,yes,no,-,-,no,no,no,"fpr: p. 16, Table 3; fixed: p. 16, Table 3, p. 17, Tables 4 and 5 (TPR at 0.1, 1 and 5 % FPR)"
+253,no,no,yes,no,-,no,no,no,"evasion: p. 4, Tables 1 and 2 (PGD, FGSM)"
+254,no,no,no,-,-,no,no,no,-
+255,no,no,no,-,-,no,no,no,-
+256,no,no,no,-,-,no,no,no,-
+257,no,no,no,-,-,no,no,no,-
+258,no,no,no,-,-,no,no,no,-
+259,no,no,no,-,-,no,no,no,-
+260,yes,yes,yes,no,-,no,no,no,"fpr: p. 11, Table VII; p. 15; fixed: p. 11, Table VII (88.81% detection at 1.63%, 65.46% at 1.23%); evasion: p. 13, Table IX (TTL values mapped to the benign distribution)"
+262,no,no,no,-,-,no,no,no,-
+263,no,no,no,-,-,no,no,no,-
+264,yes,yes,no,-,-,no,no,no,"fpr: p. 12, Tables VII and VIII; p. 4, Sec. III; p. 11, Fig. 5; fixed: p. 13, Table X and text (calibrated to a rate of 1%)"
+265,no,no,no,-,-,no,no,no,-
+266,no,no,no,-,-,no,no,no,-
+267,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table III (specificity)"
+268,no,no,no,-,-,no,no,no,-
+269,no,no,no,-,-,no,no,yes,"quic: p. 9, Table I, p. 11-12, Tables IV and V"
+270,no,no,no,-,-,no,no,no,-
+272,no,no,no,-,-,no,no,no,-
+274,yes,yes,no,-,-,no,no,no,"fpr: p. 14, Table 12; fixed: p. 11, Section 7 (thresholds calibrated for an FPR target of 5%, effective 4.5%) with recall and FPR on p. 14, Table 12"
+275,no,no,no,-,-,no,no,no,-
+277,no,no,no,-,-,no,no,no,-
+278,no,no,no,-,-,no,no,no,-
+279,no,no,no,-,-,no,no,no,-
+280,no,no,no,-,-,no,no,yes,"quic: p. 3 (CESNET-QUIC22), p. 6, Table V (UC Davis)"
+281,no,no,no,-,-,no,no,yes,"quic: pp. 4-5, Table III (UCDAVIS19)"
+282,no,no,no,-,-,no,no,no,-
+284,no,no,no,-,-,no,no,no,-
+285,no,no,no,-,-,no,yes,no,oneway: p. 3 (only outgoing flows from the device to the network)
+286,no,no,no,-,-,no,no,no,-
+287,no,no,no,-,-,no,no,no,-
+288,yes,no,no,-,-,no,no,no,"fpr: p. 7-9, Tables 2 to 4, p. 15, Figure 5"
+289,no,no,no,-,-,no,no,no,-
+290,no,no,no,-,-,no,no,no,-
+291,no,no,no,-,-,no,no,no,-
+292,no,no,no,-,-,no,no,no,-
+294,no,no,no,-,-,no,no,no,-
+295,yes,no,yes,no,-,no,no,no,"fpr: p. 17, appendix text on distribution shift; evasion: p. 9, Section 4.2.2 with p. 11, Figure 8(a); p. 17, Appendix F.1"
+296,no,no,no,-,-,no,no,no,-
+297,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table II and Figure 3"
+298,no,no,no,-,-,no,no,no,-
+299,no,no,no,-,-,no,no,no,-
+300,no,no,yes,no,-,no,no,no,"evasion: p. 2, Fig. 1(b) (FGSM on the metric features)"
+301,yes,no,no,-,-,no,no,yes,"fpr: p. 10, Table V (UTA); quic: p. 10, Table IV"
+302,no,no,no,-,-,no,no,no,-
+303,no,no,no,-,-,no,no,no,-
+304,yes,yes,yes,no,-,no,no,no,"fpr: p. 16, Sec. 6.4, p. 17, Fig. 9; fixed: p. 15, Sec. 6.4 (TPR at FPR 0.1 % and 0.01 %), p. 23, Table 7 (recall at 1 % FPR); evasion: pp. 22-23, Fig. 15, pp. 24-26, Fig. 17"
+305,yes,no,yes,no,-,no,no,no,"fpr: p. 10, Fig. 6; evasion: p. 10, Fig. 7"
+306,no,no,no,-,-,no,no,no,-
+307,no,no,no,-,-,no,no,no,-
+308,no,yes,yes,no,-,no,no,no,"fixed: p. 9 (threshold for 0.1% FPR on benign validation traffic), p. 10, Tables II and III; evasion: p. 13, Table VI"
+309,no,no,no,-,-,no,no,no,-
+310,no,no,no,-,-,no,no,no,-
+311,no,no,no,-,-,no,no,no,-
+312,yes,no,no,-,-,no,no,no,"fpr: p. 11, text to Fig. 3"
+313,no,no,yes,no,-,no,no,no,"evasion: p. 14, Sec. VI-K and Fig. 12 (obfuscated attack flows as fifth attack, AUC above 0.97)"
+314,yes,yes,no,-,-,no,no,no,"fpr: Sec. 5.2.3, Fig. 11; fixed: Sec. 5.2.3, Figs. 7 and 11, Sec. 5.2.6, Table 9 (TPR at 1 % FPR, partial AUC up to 1 % FPR)"
+315,no,no,no,-,-,no,no,no,-
+317,no,no,no,-,-,no,no,no,-
+318,no,no,no,-,-,no,no,no,-
+319,no,no,no,-,-,no,no,no,-
+320,yes,no,no,-,-,no,no,no,"fpr: p. 14, Table IX (FPR95)"
+321,yes,yes,no,-,-,no,no,no,"fpr: p. 3, Table I; fixed: p. 4, Section IV (threshold chosen under FPR of 5% or less) with recall and FPR on p. 3, Table I"
+322,no,no,no,-,-,no,no,no,-
+324,no,no,no,-,-,no,no,no,-
+325,yes,no,no,-,-,no,no,no,"fpr: p. 16, Table 5; p. 17, Table 6; p. 21, Table 10"
+326,no,no,no,-,-,no,no,no,-
+327,no,no,no,-,-,no,no,no,-
+328,no,no,no,-,-,no,no,no,-
+329,no,no,no,-,-,no,no,no,-
+330,no,no,no,-,-,no,no,no,-
+332,no,no,no,-,-,no,no,no,-
+333,no,no,no,-,-,no,no,no,-
+334,no,no,no,-,-,no,no,no,-
+335,no,no,no,-,-,no,no,no,-
+336,yes,no,yes,no,-,no,no,no,"fpr: p. 9, Sect. V-B and Figure 7; evasion: p. 9-11, Sect. V-C, Figures 8 to 10 and 12"
+337,no,no,no,-,-,no,no,no,-
+338,no,no,no,-,-,no,no,no,-
+339,no,no,no,-,-,no,no,no,-
+340,no,no,no,-,-,no,no,no,-
+341,no,no,yes,no,-,no,no,no,"evasion: p. 19, Fig. 12 (FGSM)"
+342,no,no,no,-,-,no,no,no,-
+343,no,no,no,-,-,no,no,no,-
+344,no,no,no,-,-,no,no,no,-
+345,no,no,no,-,-,no,no,no,-
+346,no,no,no,-,-,no,no,no,-
+347,no,no,no,-,-,no,no,no,-
+349,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table 3; p. 10, Table 5"
+350,no,no,no,-,-,no,no,no,-
+351,no,no,no,-,-,no,no,no,-
+352,no,no,no,-,-,no,no,no,-
+353,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table 1 (continued from p. 7)"
+354,no,no,no,-,-,no,no,no,-
+355,no,no,no,-,-,no,no,no,-
+356,no,no,no,-,-,no,no,no,-
+357,no,no,no,-,-,no,no,no,-
+358,no,no,no,-,-,no,no,no,-
+360,no,no,no,-,-,no,no,no,-
+361,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table II"
+362,no,no,no,-,-,no,no,no,-
+363,no,no,no,-,-,no,no,no,-
+364,no,no,no,-,-,no,no,no,-
+365,no,no,no,-,-,no,no,no,-
+366,no,no,no,-,-,no,no,no,-
+367,no,no,no,-,-,no,no,no,-
+368,yes,no,no,-,-,no,no,no,"fpr: p. 15, Table V"
+369,no,no,no,-,-,no,no,no,-
+370,no,no,no,-,-,no,no,no,-
+371,no,no,no,-,-,no,no,no,-
+372,no,no,no,-,-,no,no,yes,"quic: p. 3, Section III-A (CESNET-QUIC22), p. 8, Table II; p. 12 (UCDAVIS19)"
+373,yes,no,yes,no,-,no,no,no,"fpr: Sec. 4.7.2, Fig. 9; evasion: Sec. 4.6.1, Table 5"
+374,no,no,no,-,-,no,no,yes,"quic: Section 4.3, Table 6 (VisQUIC)"
+375,no,no,yes,no,-,no,no,no,"evasion: p. 12-13, Sec. V-E and Fig. 5 (FGSM on the test set)"
+376,no,no,no,-,-,no,no,no,-
+377,no,no,yes,no,-,no,no,no,"evasion: p. 17, Sec. 5.9"
+378,no,no,no,-,-,no,no,no,-
+379,no,no,no,-,-,no,no,no,-
+380,yes,no,no,-,-,no,no,no,"fpr: Section 5.2 (3.11% on UNSW-NB15); Section 5.4, Fig. 7 (text without page marks)"
+397,no,no,no,-,-,no,no,no,-
+398,yes,no,no,-,-,no,no,no,"fpr: p. 11, Table II; p. 13, Table III"
+399,no,no,no,-,-,no,no,no,-
+400,no,no,no,-,-,no,no,no,-
+401,no,no,no,-,-,no,no,no,-
+402,no,no,no,-,-,no,no,no,-
+403,no,no,no,-,-,no,no,no,-
+404,no,no,yes,no,-,no,no,no,"evasion: p. 8, Table 2; p. 21, Table 7"
+405,no,no,no,-,-,no,no,no,-
+406,no,no,no,-,-,no,no,no,-
+407,no,no,no,-,-,no,no,no,-
+408,no,no,no,-,-,no,no,yes,"quic: p. 3, Sect. 3.1.1, p. 5, Tables 1 and 2"
+409,no,no,no,-,-,no,no,no,-
+410,no,no,no,-,-,no,no,no,-
+411,no,no,no,-,-,no,no,no,-
+420,no,no,no,-,-,no,no,no,-
+421,no,no,no,-,-,no,no,no,-
+422,no,no,no,-,-,no,no,no,-
+424,no,no,no,-,-,no,no,no,-
+426,yes,yes,no,-,-,no,no,no,"fpr: p. 8, Table 1; fixed: p. 8, Table 1 and Fig. 2 (TPR 95.00% at FPR 3.73% on DRUPAL)"
+427,no,no,no,-,-,no,no,no,-
+428,no,no,no,-,-,no,no,no,-
+429,no,no,no,-,-,no,no,no,-
+430,yes,no,no,-,-,no,no,no,"fpr: p. 8, text to Table 6"
+431,no,no,no,-,-,no,no,no,-
+432,yes,yes,no,-,-,no,no,no,"fpr: p. 3, Table III; fixed: p. 3, Tables I and III (recall and partial AUC at FPR of 0.1% and 1%)"
+433,no,no,no,-,-,no,no,no,-
+434,no,no,no,-,-,no,no,no,-
+435,no,no,no,-,-,no,no,no,-
+437,no,no,no,-,-,no,no,no,-
+438,yes,yes,no,-,-,no,no,yes,"fpr: p. 8, Table VIII, p. 9, Table X; fixed: p. 9-10, Figure 4a (TPR at FPR 1e-2 and 1e-3), p. 12, Figure 6 (TPR 81% at FPR 1e-3); quic: p. 11-12, DoQ-2024 with HTTP/3 sites"
+439,no,no,no,-,-,no,no,no,-
+440,no,no,no,-,-,no,no,no,-
+441,no,no,no,-,-,no,no,no,-
+442,no,no,no,-,-,no,no,no,-
+443,no,no,no,-,-,no,no,no,-
+445,yes,yes,no,-,-,no,no,no,"fpr: p. 9, Table 4; fixed: p. 8, Tables 2 and 3 (detection rate at target rates of 0.1%, 0.5% and 1.5%)"
+446,no,yes,no,-,-,no,no,no,"fixed: p. 9, Figure 6"
+447,no,no,no,-,-,no,no,no,-
+449,no,no,no,-,-,no,no,no,-
+450,no,no,no,-,-,no,no,no,-
+451,no,no,no,-,-,no,no,no,-
+452,no,no,no,-,-,no,no,no,-
+453,no,no,no,-,-,no,no,no,-
+454,no,no,no,-,-,no,no,no,-
+456,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table 2"
+458,no,no,no,-,-,no,no,no,-
+459,no,no,no,-,-,no,no,no,-
+460,no,no,no,-,-,no,no,no,-
+462,no,no,no,-,-,no,no,no,-
+464,no,no,no,-,-,no,no,no,-
+465,no,no,no,-,-,no,no,no,-
+466,no,no,no,-,-,no,no,no,-
+468,no,no,no,-,-,no,no,no,-
+469,no,no,no,-,-,no,no,no,-
+470,no,no,yes,no,-,no,no,no,"evasion: p. 10, Table II"
+472,yes,no,no,-,-,no,no,no,"fpr: p. 19, Sec. 5.4 and p. 20, Table 14 (false-alarm rate of 0% of the drift detector over windows)"
+473,yes,yes,yes,no,-,no,no,no,"fpr: p. 9 (2.1%); fixed: p. 9 (94.3% detection at 2.1% false positives); evasion: p. 8, Section on adversarial testing, and p. 10, Section on robustness"
+474,no,no,no,-,-,no,no,no,-
+475,no,no,no,-,-,no,no,no,-
+478,no,no,no,-,-,no,no,no,-
+479,no,no,no,-,-,no,no,no,-
+480,yes,no,no,-,-,no,no,no,"fpr: p. 9, Tables 1 and 2; p. 11, bar chart of FPR"
+481,no,no,no,-,-,no,no,no,-
+482,no,no,no,-,-,no,no,no,-
+484,yes,no,no,-,-,no,no,no,"fpr: p. 8, text below the tables; p. 11, Table 7"
+485,no,no,no,-,-,no,no,no,-
+486,yes,no,no,-,-,no,no,no,"fpr: p. 12, Table 4; p. 15, Tables 12 and 14"
+488,no,no,no,-,-,no,no,no,-
+489,no,no,no,-,-,no,no,no,-
+490,yes,no,no,-,-,no,no,no,"fpr: p. 5, Tables 3 and 4; p. 8, Table 8"
+491,no,no,no,-,-,no,no,no,-
+492,no,no,no,-,-,no,no,no,-
+493,no,no,no,-,-,no,no,no,-
+494,no,no,yes,no,-,no,no,no,"evasion: p. 5, Appendix, Scenario B"
+495,no,no,no,-,-,no,no,no,-
+496,no,no,no,-,-,no,no,no,-
+497,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table 2 and Fig. 4"
+499,no,no,no,-,-,no,no,no,-
+501,no,no,no,-,-,no,no,no,-
+502,no,no,no,-,-,no,no,no,-
+503,no,no,no,-,-,no,no,no,-
+504,no,no,no,-,-,no,no,no,-
+506,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table III"
+510,no,no,no,-,-,no,no,no,-
+511,no,no,no,-,-,no,no,no,-
+512,no,no,no,-,-,no,no,no,-
+513,yes,no,no,-,-,no,no,no,"fpr: p. 17, Table 3; p. 18, Table 4; p. 20, Table 5"
+514,no,no,no,-,-,no,no,no,-
+517,yes,no,no,-,-,no,no,no,"fpr: p. 10, Fig. 7 and text (0.73%, 9.2%)"
+518,no,no,no,-,-,no,no,no,-
+519,no,no,no,-,-,no,no,no,-
+520,no,no,no,-,-,no,no,no,-
+521,no,no,no,-,-,no,no,no,-
+522,no,no,no,-,-,no,no,no,-
+523,no,no,no,-,-,no,no,yes,"quic: p. 9, Sect. 5.2; p. 11, Table 3"
+524,no,no,yes,no,-,no,no,no,"evasion: p. 8, Table 4; p. 9, Table 5 and Fig. 6a (adversarial samples from a GAN)"
+525,no,no,no,-,-,no,no,no,-
+527,no,no,no,-,-,no,no,no,-
+528,yes,no,no,-,-,no,no,no,"fpr: p. 9, Tables 2 and 3"
+529,no,no,no,-,-,no,no,no,-
+530,no,no,no,-,-,no,no,no,-
+532,no,no,no,-,-,no,yes,no,"oneway: p. 3 and p. 6, DC-Raw and DC-Enc (number of uplink packets only)"
+535,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table 2 and Fig. 5; p. 10, Table 3"
+536,yes,no,no,-,-,no,no,no,"fpr: p. 11, text on Fig. 7 (9% of the benign samples misclassified)"
+537,yes,no,no,-,-,no,no,no,"fpr: p. 5, Tables III to V"
+539,no,no,no,-,-,no,no,no,-
+541,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table IV; p. 8, Table VI; p. 9, Tables VII and VIII"
+542,no,no,no,-,-,no,no,no,-
+545,no,no,no,-,-,no,no,no,-
+546,no,no,no,-,-,no,no,no,-
+547,yes,no,no,-,-,no,no,no,"fpr: p. 10, results (86% of the normal traffic recognized) and p. 9, text on Table 3 (8 of 8,284 normal payloads flagged)"
+548,yes,no,no,-,-,no,no,no,"fpr: p. 8, text, p. 10, Table 4 (true-negative rate)"
+549,yes,no,no,-,-,no,no,no,"fpr: p. 8, Tables 4 to 6"
+550,no,no,no,-,-,no,no,no,-
+551,no,no,no,-,-,no,no,no,-
+552,no,no,no,-,-,no,no,no,-
+554,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table 7"
+557,no,no,no,-,-,no,no,no,-
+558,no,no,no,-,-,no,no,no,-
+559,no,no,no,-,-,no,no,no,-
+560,no,no,no,-,-,no,no,no,-
+561,no,no,yes,yes,yes,no,no,no,"evasion: p. 18, Table 3; p. 20, Table 4; p. 33, Table 7 (FGSM, PGD, BPDA); gradient: pp. 16-17, Sec. 5.4 (FGSM, PGD)"
+564,no,no,no,-,-,no,no,no,-
+565,no,no,no,-,-,no,no,no,-
+566,no,no,no,-,-,no,no,no,-
+567,no,no,no,-,-,no,no,no,-
+569,no,no,no,-,-,no,no,no,-
+570,no,no,no,-,-,no,no,no,-
+571,yes,no,no,-,-,no,no,no,"fpr: p. 5, Tables 3 and 4 (specificity)"
+572,no,no,no,-,-,no,no,no,-
+575,no,no,no,-,-,no,no,no,-
+577,yes,no,no,-,-,no,no,no,"fpr: p. 12, Fig. 7; p. 13, Table V; p. 14 (false alarms on unseen devices, 0.0201)"
+578,no,no,no,-,-,no,no,no,-
+579,no,no,no,-,-,no,no,no,-
+580,no,no,no,-,-,no,no,no,-
+581,no,no,no,-,-,no,no,no,-
+583,no,no,no,-,-,no,no,no,-
+584,no,no,no,-,-,no,no,no,-
+586,no,no,no,-,-,no,no,no,-
+587,no,no,no,-,-,no,no,no,-
+589,no,no,no,-,-,no,no,no,-
+590,no,no,no,-,-,no,no,no,-
+591,no,no,no,-,-,no,no,no,-
+593,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table 2"
+594,yes,no,no,-,-,no,no,no,"fpr: p. 132, Table 6.11; p. 133, Table 6.12; p. 139, Table 6.14; p. 141, Table 6.15; pp. 143-146, Tables 6.16-6.25"
+595,no,no,no,-,-,no,no,no,-
+596,no,no,yes,no,-,no,no,no,"evasion: p. 7, Section 4.2; p. 8, Figs. 6 to 8, and p. 9, Fig. 9 (benign flows injected into malware samples)"
+597,yes,no,no,-,-,no,no,no,"fpr: p. 5, Tables 3 and 4"
+598,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table 2"
+599,no,no,no,-,-,no,no,no,-
+600,no,no,yes,yes,no,no,no,no,"evasion: p. 12, Table 1; p. 14, Table 2 (ten mutations of packet sizes and times); evasion_ref: p. 14, Table 2"
+601,no,no,no,-,-,no,no,no,-
+604,no,no,no,-,-,no,no,no,-
+607,yes,no,no,-,-,no,no,no,"fpr: p. 4, Fig. 2, legend (true-negative rate of 0.97)"
+608,no,no,yes,yes,yes,no,no,no,"evasion: pp. 13-14, Section 5.3 (FGSM, PGD, GAN samples); evasion_ref: p. 14, Section 5.4; gradient: p. 10 and pp. 13-14, Sec. 5.3 (FGSM, PGD)"
+609,no,no,no,-,-,no,no,no,-
+610,no,no,no,-,-,no,no,no,-
+611,no,no,no,-,-,no,no,no,-
+612,no,no,no,-,-,no,no,no,-
+613,no,no,yes,yes,yes,no,no,no,"evasion: pp. 10-12, Figs. 6 to 9, p. 14, Table 3; evasion_ref: p. 14, Table 3; gradient: p. 6 (PGD)"
+614,yes,no,no,-,-,no,no,no,"fpr: p. 15, Table 10, p. 17, Table 15"
+616,yes,yes,no,-,-,no,no,no,"fpr: p. 13, Figure 4; p. 14, Tables 5 and 6; fixed: p. 13, Figure 4 (threshold calibrated for a false-alarm rate of 5%) with recall on p. 9, Table 2"
+617,no,no,yes,no,-,no,no,no,"evasion: pp. 11-12, Fig. 9 (PGD attack on the fine-tuned models)"
+618,no,no,no,-,-,no,no,no,-
+619,no,no,no,-,-,no,no,no,-
+621,no,no,no,-,-,no,no,no,-
+622,yes,no,no,-,-,no,no,no,"fpr: p. 21, Table 7; p. 28, Table 9"
+623,yes,no,no,-,-,no,no,no,"fpr: p. 7, Tables 4-6 (false alarm)"
+624,no,no,no,-,-,no,no,no,-
+625,no,no,no,-,-,no,no,no,-
+626,yes,yes,no,-,-,no,no,no,"fpr: p. 18-19, Table 4; fixed: p. 14 and 18-19, Table 4 (threshold at the 99th percentile of normal calibration scores, recall 0.8489 at FPR 0.0098)"
+629,no,no,no,-,-,no,no,no,-
+632,yes,no,no,-,-,no,no,no,"fpr: p. 20, Table 8 (specificity)"
+633,yes,no,no,-,-,no,no,no,"fpr: p. 13, Table 6 (specificity)"
+636,no,no,no,-,-,no,no,no,-
+637,no,no,no,-,-,no,no,no,-
+639,yes,no,no,-,-,no,no,no,"fpr: p. 68, Table 6.1; p. 70, Table 6.3; p. 71, Table 6.5 (false alarm rate, specificity)"
+648,no,no,no,-,-,no,no,no,-
+649,no,no,no,-,-,no,no,no,-
+651,yes,no,no,-,-,no,no,no,"fpr: p. 11, text on Table 5 (173 of 906,435 benign flows flagged)"
+652,no,no,no,-,-,no,yes,no,"oneway: pp. 2-3, Secs. 3 and 4 (packets from the server to the client)"
+653,no,no,no,-,-,no,no,no,-
+654,no,no,no,-,-,no,no,no,-
+655,no,no,no,-,-,no,no,no,-
+656,yes,no,no,-,-,no,no,no,"fpr: p. 7, Tables 3, 5 and 6"
+657,yes,yes,no,-,-,no,no,no,"fpr: p. 16, Table 10; p. 18, Table 11; fixed: p. 13 (TPR > 0.97 at FPR = 0.01); p. 16, Table 10 (thresholds at the 95th, 97.5th and 99th percentile of normal errors)"
+658,no,no,no,-,-,no,no,no,-
+660,no,no,no,-,-,no,no,no,-
+661,yes,no,no,-,-,no,no,no,"fpr: p. 8, Tables 2 and 3"
+663,yes,no,no,-,-,no,no,no,"fpr: p. 10-11, text and Table 4"
+664,no,no,no,-,-,no,no,no,-
+665,no,no,no,-,-,no,no,no,-
+666,no,no,yes,no,-,no,no,no,"evasion: p. 7, Section 6.6 (CharBot, DeepDGA, MaskDGA)"
+667,no,no,no,-,-,no,no,no,-
+668,no,no,no,-,-,no,no,no,-
+669,yes,no,no,-,-,no,no,no,"fpr: p. 8, Tables 7 to 9; p. 9, Fig. 2; p. 10, Table 10"
+670,no,no,no,-,-,no,no,no,-
+671,no,no,no,-,-,no,no,no,-
+672,no,no,no,-,-,no,no,no,-
+673,no,no,no,-,-,no,no,no,-
+676,no,no,no,-,-,no,no,no,-
+678,no,no,no,-,-,no,no,no,-
+681,no,no,no,-,-,no,no,no,-
+682,no,no,no,-,-,no,no,no,-
+683,yes,no,no,-,-,no,no,no,"fpr: p. 10, Table 1; p. 12, Table 2 (specificity)"
+685,no,no,no,-,-,no,no,no,-
+686,no,no,no,-,-,no,no,no,-
+687,no,no,no,-,-,no,no,no,-
+688,no,no,no,-,-,no,no,no,-
+689,no,no,no,-,-,no,no,no,-
+690,yes,no,no,-,-,no,no,no,"fpr: p. 10, Fig. 7 and text"
+691,no,no,no,-,-,no,no,no,-
+692,no,no,no,-,-,no,no,no,-
+693,no,no,no,-,-,no,no,no,-
+694,no,no,no,-,-,no,no,no,-
+695,no,no,no,-,-,no,no,no,-
+696,no,no,no,-,-,no,no,no,-
+697,no,no,no,-,-,no,no,no,-
+698,no,no,no,-,-,no,no,no,-
+699,no,no,no,-,-,no,no,no,-
+700,no,no,no,-,-,no,no,no,-
+701,yes,no,no,-,-,no,no,no,"fpr: p. 3, Table I"
+702,no,no,no,-,-,no,no,no,-
+703,no,no,no,-,-,no,no,no,-
+704,no,no,no,-,-,no,no,no,-
+705,no,no,no,-,-,no,no,no,-
+706,no,no,no,-,-,no,no,no,-
+707,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table V (FP of 0.008 and 0.006)"
+708,no,no,no,-,-,no,no,no,-
+709,yes,yes,no,-,-,no,no,no,"fpr: p. 7, Tables III and IV; p. 10, Tables VI to VIII; fixed: p. 7, Table IV, LOOCV columns (threshold at the 95th percentile of benign scores, recall 0.856 at FAR 0.050)"
+710,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table 2; p. 8, Fig. 2c; p. 16, Table 1 of the appendix"
+711,no,no,no,-,-,no,no,no,-
+712,no,no,no,-,-,no,no,no,-
+713,no,no,no,-,-,no,no,no,-
+714,no,no,no,-,-,no,no,no,-
+715,yes,no,no,-,-,no,no,no,"fpr: p. 10, Table 2; p. 11, Table 3"
+716,yes,yes,yes,no,-,no,no,no,"fpr: p. 13, Table 8; fixed: p. 12, Figure 8 and p. 13, Section 5.2 (recall at 1% and 0.1% FPR); evasion: p. 9, Section EG6 and p. 7, Figure 5 (covering edges), p. 13, Section 5.5"
+717,no,no,no,-,-,no,no,no,-
+718,yes,yes,no,-,-,no,no,no,"fpr: p. 25, Table 19; fixed: p. 25, Table 19 (TPR at 1% FPR); p. 26, Table 20 (threshold set for FPR of 1% or less, false alarms per day in the text)"
+719,yes,yes,no,-,-,no,no,no,"fpr: p. 13, Table 6 (benign false positives per 10,000 flows); p. 22-23, Tables A.1 and A.2; p. 31, Table D.3; fixed: p. 5, example on alert volumes (7,000 false alerts per day at the measured rate) and p. 13, Table 6"
+720,no,no,no,-,-,no,no,no,-
+721,no,no,no,-,-,no,no,no,-
+722,no,no,no,-,-,no,no,no,-
+723,yes,no,no,-,-,no,no,no,"fpr: p. 9, Table 2; p. 10, Tables 3 and 4"
+724,no,no,no,-,-,no,no,no,-
+725,yes,no,no,-,-,no,no,no,"fpr: p. 18, Table 6"
+726,no,no,no,-,-,no,no,no,-
+727,no,no,no,-,-,no,no,no,-
+728,no,no,no,-,-,no,no,no,-
+729,no,no,no,-,-,no,no,no,-
+730,no,no,no,-,-,no,no,no,-
+731,no,no,no,-,-,no,no,no,-
+732,no,no,no,-,-,no,no,no,-
+733,yes,no,yes,no,-,no,no,no,"fpr: p. 22, Table 7; p. 24, Tables 8 and 9; p. 25, Table 10; p. 26, Table 14; evasion: p. 27, Table 15 (FGSM, PGD)"
+734,no,no,no,-,-,no,no,no,-
+735,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table III"
+736,no,no,no,-,-,no,no,no,-
+737,no,no,no,-,-,no,no,no,-
+738,no,no,no,-,-,no,no,no,-
+739,no,no,no,-,-,no,no,no,-
+740,no,no,no,-,-,no,no,no,-
+741,no,no,no,-,-,no,no,no,-
+742,no,no,no,-,-,no,no,no,-
+743,yes,no,no,-,-,no,no,no,"fpr: p. 10, Tables I-III and Fig. 4; p. 11, Tables IV-VI"
+744,no,no,no,-,-,yes,no,no,"sampled: p. 2, Section on network flow data (NetFlow with one packet in 300); p. 6, Tables III and IV"
+745,no,no,yes,no,-,no,no,no,"evasion: p. 9, Table 1, p. 10, Table 3"
+746,no,no,no,-,-,no,no,no,-
+747,no,no,no,-,-,no,no,no,-
+748,yes,yes,yes,yes,yes,no,no,no,"fpr: p. 14-15, Tables 3-5; fixed: p. 14-15, Tables 3-5 (TPR at FPR 1%, 5%); evasion: p. 9-16, Figs. 1-7, Tables 3-5 (FGSM, BIM, PGD, CW); evasion_ref: p. 18, Fig. 8, and p. 16, Fig. 7; gradient: p. 2 (FGSM, BIM, PGD, CW)"
+749,no,no,no,-,-,no,no,no,-
+750,no,no,no,-,-,no,no,no,-
+751,no,no,no,-,-,no,no,no,-
+752,no,no,no,-,-,no,no,no,-
+753,no,no,no,-,-,no,no,no,-
+754,no,no,no,-,-,no,no,no,-
+755,no,no,yes,yes,unclear,no,no,no,"evasion: p. 4, Table 2; evasion_ref: p. 4, Table 5"
+756,no,no,no,-,-,no,no,no,-
+757,yes,no,no,-,-,no,no,no,"fpr: p. 11, text; p. 12, Table V; p. 13, text"
+758,no,no,no,-,-,no,no,no,-
+759,yes,no,yes,no,-,no,no,no,"fpr: p. 6, Sec. III-B (text, FPR of 0.0000); evasion: pp. 5-6, Sec. III-A and III-B and Fig. 3 (HTTP obfuscation with FTEproxy, DNS tunnels)"
+760,no,no,no,-,-,no,no,no,-
+761,yes,no,no,-,-,no,no,no,"fpr: p. 21, Table 1; p. 21, Table 2; p. 23, Table 3"
+762,yes,no,no,-,-,no,no,no,"fpr: p. 5, Section 4 (10.12% of the benign test windows above the threshold)"
+763,yes,no,no,-,-,no,no,no,"fpr: pp. 9-10, Table 3 (false alarm rate)"
+764,no,no,no,-,-,no,no,no,-
+765,no,no,no,-,-,no,no,no,-
+766,no,no,no,-,-,no,no,no,-
+767,no,no,no,-,-,no,no,no,-
+768,no,no,yes,no,-,no,no,no,"evasion: p. 6 and 8, Table 5 (FGSM and PGD)"
+769,no,no,no,-,-,no,no,no,-
+770,no,no,no,-,-,no,no,no,-
+771,no,no,no,-,-,no,no,no,-
+772,no,no,no,-,-,no,no,no,-
+773,no,no,no,-,-,no,no,no,-
+774,no,no,no,-,-,no,no,no,-
+775,yes,no,no,-,-,no,no,no,"fpr: p. 21, Table 3; p. 22, Table 5; p. 23, Table 8; p. 26, Table 10"
+776,no,no,no,-,-,no,no,no,-
+777,no,no,no,-,-,no,no,no,-
+778,no,no,no,-,-,no,no,no,-
+779,no,no,no,-,-,no,no,no,-
+780,no,no,no,-,-,no,no,no,-
+781,yes,no,no,-,-,no,no,no,"fpr: p. 14, Tables 5 to 7"
+782,yes,no,no,-,-,no,no,no,"fpr: p. 23, Table 7"
+783,no,no,no,-,-,no,no,no,-
+784,no,no,no,-,-,no,no,no,-
+785,no,no,no,-,-,no,no,no,-
+786,no,no,no,-,-,no,no,no,-
+787,no,no,no,-,-,no,no,no,-
+788,no,no,no,-,-,no,no,no,-
+789,no,no,no,-,-,no,no,no,-
+790,no,no,no,-,-,no,no,no,-
+791,no,no,no,-,-,no,no,no,-
+792,no,no,no,-,-,no,no,no,-
+793,no,no,no,-,-,no,no,no,-
+794,no,no,yes,yes,no,no,no,no,"evasion: p. 12, Figures 6 and 7; p. 13, Figures 8 and 9; evasion_ref: p. 14, Table VII"
+795,no,no,no,-,-,no,no,yes,"quic: p. 16, Section 4.4; p. 17, Tables 8 and 9; p. 18, Table 10 (CESNET-QUIC22)"
+796,no,no,no,-,-,no,no,no,-
+797,no,no,no,-,-,no,no,no,-
+798,no,no,no,-,-,no,no,no,-
+799,no,no,no,-,-,no,no,no,-
+800,no,no,no,-,-,no,no,no,-
+801,no,no,no,-,-,no,no,no,-
+802,no,no,no,-,-,no,no,no,-
+803,yes,no,no,-,-,no,no,no,"fpr: p. 11, text to Figures 10 and 12 (2.02%, 3.27%)"
+804,no,no,no,-,-,no,no,no,-
+805,no,no,no,-,-,no,no,no,-
+806,no,no,no,-,-,no,no,no,-
+807,no,no,no,-,-,no,no,no,-
+808,no,no,no,-,-,no,no,no,-
+809,yes,no,no,-,-,no,no,no,"fpr: p. 14, Table 4"
+810,no,no,no,-,-,no,no,no,-
+811,no,no,no,-,-,no,no,no,-
+812,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table 1"
+813,no,no,no,-,-,no,no,no,-
+814,yes,yes,no,-,-,no,no,no,"fpr: p. 5, Sec. on the ROC curve (specificity of 0.959); fixed: p. 5, same place (sensitivity of 0.939 at the selected operating point)"
+815,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table I (0.021)"
+816,no,no,no,-,-,no,no,no,-
+817,no,no,no,-,-,no,no,no,-
+818,no,no,no,-,-,no,no,no,-
+819,no,no,no,-,-,no,no,no,-
+820,yes,no,no,-,-,no,no,no,"fpr: p. 9, text (specificity); p. 10, Fig. 11, and p. 11, text (FAR)"
+821,no,no,no,-,-,no,no,no,-
+822,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table II and Fig. 3"
+823,no,no,yes,yes,yes,no,no,no,"evasion: p. 10, Table VII (PGD attack on 5% of the edges of the graph); evasion_ref: p. 11, Table IX; gradient: p. 8 (PGD on the edges of the graph)"
+824,no,no,no,-,-,no,no,no,-
+825,yes,no,no,-,-,no,no,no,"fpr: p. 9, Sec. 4.4 (less than 1%, about 2%); p. 11, Fig. 7 (percentages in the confusion matrices)"
+826,no,no,no,-,-,no,no,no,-
+827,yes,no,no,-,-,no,no,no,"fpr: p. 6, text and Fig. 7"
+828,no,no,yes,no,-,no,no,no,"evasion: p. 3, Table III and Fig. 3; p. 5, Table VI"
+829,no,no,no,-,-,no,no,no,-
+830,yes,no,yes,no,-,no,no,no,"fpr: p. 15, Sec. V-K (text, 13.84% on CICIDS2018); evasion: pp. 11-12, Sec. V-D and Table VI"
+831,no,no,no,-,-,no,no,no,-
+832,yes,no,no,-,-,no,no,no,"fpr: p. 3, Table I"
+833,no,no,no,-,-,no,no,no,-
+834,no,no,no,-,-,no,no,no,-
+835,no,no,no,-,-,no,no,no,-
+836,no,no,no,-,-,no,no,no,-
+837,no,no,no,-,-,no,no,no,-
+838,no,no,no,-,-,no,no,no,-
+839,no,no,no,-,-,no,no,no,-
+840,no,no,no,-,-,no,no,no,-
+841,no,no,no,-,-,no,no,no,-
+842,no,no,no,-,-,no,no,no,-
+843,yes,no,no,-,-,no,no,no,"fpr: p. 6, Table II"
+844,yes,yes,no,-,-,no,no,yes,"fpr: p. 19, Table 1; p. 20, Table 2; p. 22, Table 3; fixed: p. 17 (threshold at the 95% quantile of benign scores, target of 5%), p. 20, Section 6.3.2 (99.9% recall at 4.6%); quic: p. 15, CESNET-QUIC22 and Kadi"
+845,no,no,no,-,-,no,no,no,-
+846,no,no,no,-,-,no,no,no,-
+847,no,no,no,-,-,no,no,no,-
+849,no,no,no,-,-,no,no,no,-
+850,no,no,no,-,-,no,no,no,-
+851,yes,yes,no,-,-,no,no,no,"fpr: p. 9, Table 5; p. 14, Table 6; fixed: p. 8, Section 4.2, and p. 14, Table 6 (thresholds calibrated for false alarm rates of 2%, 5% and 10%, recall 99.21% at 2% and 99.97% at 5%)"
+852,no,no,no,-,-,no,no,no,-
+853,no,no,no,-,-,no,no,no,-
+854,no,no,no,-,-,no,no,no,-
+855,no,no,no,-,-,no,no,no,-
+856,no,no,no,-,-,no,no,no,-
+857,no,no,no,-,-,no,no,no,-
+858,no,no,no,-,-,no,no,no,-
+859,no,no,no,-,-,no,no,no,-
+860,no,no,no,-,-,no,no,no,-
+861,no,no,no,-,-,no,no,no,-
+862,no,no,no,-,-,no,no,no,-
+863,no,no,no,-,-,no,no,no,-
+864,no,no,no,-,-,no,no,no,-
+865,no,no,no,-,-,no,no,no,-
+866,no,no,no,-,-,no,no,no,-
+867,yes,no,no,-,-,no,yes,no,"fpr: p. 6, Figs. 4 and 5 and text (true negative rate above 95%); oneway: p. 4 and p. 7 (downlink frames only)"
+868,no,no,no,-,-,no,no,no,-
+869,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table VI, p. 6, Table IX (FP rate)"
+870,no,no,no,-,-,no,no,no,-
+871,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table III"
+872,no,no,no,-,-,no,no,no,-
+873,no,no,no,-,-,no,no,no,-
+874,no,no,no,-,-,no,no,no,-
+875,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table 2, p. 9"
+876,yes,no,no,-,-,no,no,no,"fpr: p. 7, Sec. 3.5"
+877,no,no,no,-,-,no,no,no,-
+878,yes,yes,no,-,-,no,no,no,"fpr: p. 11, Table 4; p. 14, Table 5; p. 15, Table 8; fixed: p. 20, Table 18 (recall at target FPR of 0.1%, 0.5%, 1%, 2%, 5%)"
+879,no,no,no,-,-,no,no,no,-
+880,yes,no,no,-,-,no,no,no,"fpr: p. 13, Table 3"
+881,no,no,no,-,-,no,no,no,-
+882,no,no,no,-,-,no,no,no,-
+883,yes,yes,yes,no,-,no,no,no,"fpr: p. 17, Section 8.3; p. 20, Section 8.6; fixed: p. 19, Table 6 (recall at 1%, 5% and 10% FPR); evasion: p. 18, Table 4; p. 19, Table 6; p. 20, Table 7"
+884,no,no,no,-,-,no,no,no,-
+885,no,no,no,-,-,no,no,no,-
+886,no,no,no,-,-,no,no,no,-
+887,no,no,no,-,-,no,no,no,-
+888,yes,yes,yes,no,-,no,no,no,"fpr: p. 4, Tables I and II; p. 5, Table III; fixed: p. 4, Fig. 1 (marked operating point) and Table I; evasion: p. 5, Table IV and Sec. VIII"
+889,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table I; p. 5, Table II"
+890,no,no,no,-,-,no,no,no,-
+891,no,no,no,-,-,no,no,no,-
+892,no,no,no,-,-,no,no,no,-
+893,no,no,no,-,-,no,no,no,-
+894,no,no,no,-,-,no,no,no,-
+895,no,no,yes,no,-,no,no,no,"evasion: p. 1 and 4, Table 4 (mean drop under FGSM and PGD)"
+896,no,no,no,-,-,no,no,no,-
+897,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table II; p. 5, Tables III to V"
+898,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table 2, p. 8, Table 3"
+899,no,no,no,-,-,no,no,no,-
+900,no,no,no,-,-,no,no,no,-
+901,no,no,no,-,-,no,no,no,-
+902,no,no,no,-,-,no,no,no,-
+903,no,no,no,-,-,no,no,no,-
+904,no,no,no,-,-,no,no,no,-
+905,no,no,no,-,-,no,no,no,-
+906,no,no,no,-,-,no,no,no,-
+907,no,no,no,-,-,no,no,no,-
+908,no,no,no,-,-,no,no,yes,quic: pp. 11-13 (scores on SEU-QUIC2022)
+909,no,no,no,-,-,no,no,no,-
+910,no,no,no,-,-,no,no,no,-
+911,no,no,no,-,-,no,no,no,-
+912,no,no,no,-,-,no,no,no,-
+913,no,no,no,-,-,no,no,no,-
+914,no,no,no,-,-,no,no,no,-
+915,no,no,no,-,-,no,no,no,-
+916,no,no,no,-,-,no,no,no,-
+917,yes,no,no,-,-,no,no,no,"fpr: p. 5, text; p. 6, Table II (also true-negative rate)"
+918,no,no,no,-,-,no,no,no,-
+919,no,no,no,-,-,no,no,no,-
+920,no,no,no,-,-,no,no,no,-
+921,no,no,no,-,-,no,no,no,-
+922,yes,no,no,-,-,no,no,no,"fpr: p. 113, Fig. 3.1; p. 114, Table 3.2 and Fig. 3.2"
+923,no,no,no,-,-,no,no,no,-
+924,no,no,yes,no,-,no,no,no,"evasion: p. 7, Table III (attack success rate of triggered traffic)"
+925,no,no,no,-,-,no,no,no,-
+926,no,no,no,-,-,no,no,no,-
+927,no,no,no,-,-,no,no,no,-
+928,no,no,no,-,-,no,no,no,-
+929,no,no,no,-,-,no,no,no,-
+930,no,no,no,-,-,no,no,no,-
+931,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table III, p. 6, Tables IV to VI"
+932,no,no,no,-,-,no,no,no,-
+933,no,no,no,-,-,no,no,no,-
+934,no,no,no,-,-,no,no,no,-
+935,no,no,no,-,-,no,no,no,-
+936,no,no,no,-,-,no,no,no,-
+937,no,no,no,-,-,no,no,yes,"quic: p. 5, Table I, p. 6, Table IV (QUIC data set of UC Davis)"
+938,no,no,no,-,-,no,no,no,-
+939,yes,yes,no,-,-,no,no,no,"fpr: p. 11, Section 5.3; fixed: p. 11, Section 5.3 (TPR 96.08% at an FPR of about 0.1%)"
+940,no,no,no,-,-,no,no,no,-
+941,no,no,no,-,-,no,no,no,-
+942,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table I and Figure 5"
+943,no,no,no,-,-,no,no,no,-
+944,no,no,no,-,-,no,no,no,-
+945,no,no,no,-,-,no,no,no,-
+946,no,no,no,-,-,no,no,no,-
+947,no,no,no,-,-,no,no,no,-
+948,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table I; p. 5, Table II; p. 6, Tables III and IV (specificity)"
+949,no,no,no,-,-,no,no,no,-
+950,no,no,no,-,-,no,no,no,-
+951,no,no,no,-,-,no,no,no,-
+952,no,no,no,-,-,no,yes,no,oneway: pp. 2-4 (downlink of a VR connection)
+953,no,no,no,-,-,no,no,no,-
+954,no,no,no,-,-,no,no,no,-
+955,yes,no,no,-,-,no,no,no,"fpr: p. 4, Tables 5 and 6 (column FP)"
+956,yes,yes,no,-,-,no,no,no,"fpr: p. 8, Section 5 (about 0.08); fixed: p. 8, Section 4.4 and Fig. 7"
+957,no,no,no,-,-,no,no,no,-
+958,yes,yes,no,-,-,no,no,no,"fpr: p. 4, text; fixed: p. 4, Sect. ""Performance Criteria""; p. 5, Table II (precision at 5% false-positive rate)"
+959,no,no,no,-,-,no,no,no,-
+960,no,no,no,-,-,no,no,no,-
+961,no,no,no,-,-,no,no,no,-
+962,yes,no,no,-,-,no,no,no,"fpr: p. 10, Tables 3 and 4"
+963,yes,no,no,-,-,no,no,no,"fpr: p. 7, Table II"
+964,no,no,no,-,-,no,no,no,-
+965,no,no,no,-,-,no,no,no,-
+966,no,no,no,-,-,no,no,no,-
+967,yes,no,no,-,-,no,no,no,"fpr: p. 11, Tables 3 to 5 (per class)"
+968,no,no,no,-,-,no,no,no,-
+969,no,no,no,-,-,no,no,no,-
+970,no,no,no,-,-,no,no,no,-
+971,yes,no,no,-,-,no,no,no,"fpr: p. 21, Fig. 25"
+972,yes,no,no,-,-,no,no,no,"fpr: p. 4, Fig. 6 (12.8% and 4.5%)"
+973,yes,no,no,-,-,no,no,yes,"fpr: p. 9, Table 5; p. 10, Table 6; quic: p. 8, Table 4; p. 10, Table 6 (TQH-C2 over QUIC)"
+974,no,no,no,-,-,no,no,no,-
+975,no,no,no,-,-,no,no,no,-
+976,no,no,no,-,-,no,no,no,-
+977,no,no,no,-,-,no,no,no,-
+978,no,no,no,-,-,no,no,no,-
+979,yes,no,no,-,-,no,no,no,"fpr: p. 4, Table I (2.3% to 1.1% for the Bot class)"
+980,no,no,no,-,-,no,no,no,-
+981,no,no,no,-,-,no,no,no,-
+982,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table I (specificity)"
+983,no,no,no,-,-,no,no,no,-
+984,yes,no,no,-,-,no,no,no,"fpr: p. 9, Table 5"
+985,no,no,no,-,-,no,no,no,-
+986,no,no,no,-,-,no,no,no,-
+987,no,no,no,-,-,no,no,no,-
+988,yes,no,no,-,-,no,no,no,"fpr: p. 3, Eq. (15) and p. 4, Table IV (0.148%)"
+989,no,no,no,-,-,no,no,no,-
+990,no,no,no,-,-,no,no,no,-
+991,no,no,no,-,-,no,no,no,-
+992,yes,no,no,-,-,no,no,no,"fpr: p. 6, Fig. 8 (values printed under the bars)"
+993,no,no,no,-,-,no,no,no,-
+994,no,no,no,-,-,no,no,no,-
+995,no,no,no,-,-,no,no,no,-
+996,no,no,no,-,-,no,no,no,-
+997,no,no,no,-,-,no,no,no,-
+998,yes,no,no,-,-,no,no,no,"fpr: p. 5, Table IV (0.57%)"
+999,no,no,no,-,-,no,no,no,-
+1000,no,no,no,-,-,no,no,no,-
+1001,no,no,no,-,-,no,no,no,-
+1002,no,no,no,-,-,no,no,yes,"quic: p. 4, Section 3 (UC Davis QUIC); p. 11, Table 2"
+1003,no,no,no,-,-,no,no,no,-
+1004,no,no,no,-,-,no,no,no,-
+1005,no,no,no,-,-,no,no,no,-
+1006,no,no,no,-,-,no,no,no,-
+1007,no,no,no,-,-,no,no,no,-
+1008,no,no,no,-,-,no,no,no,-
+1009,no,no,no,-,-,no,no,no,-
+1010,yes,no,no,-,-,no,no,no,"fpr: p. 8, Table 11, Table 12 and Fig. 9"
+1011,yes,no,yes,yes,yes,no,no,no,"fpr: p. 13, Tables 5 and 7, p. 14, Table 8; evasion: pp. 16-17, Sec. 7.5, Table 12; evasion_ref: p. 17, Table 12; gradient: p. 11 (JSMA, from the derivatives of the outputs)"
+1012,no,no,no,-,-,no,no,no,-
+1013,yes,no,no,-,-,no,no,no,"fpr: p. 39, Section 5.2 (text)"
+1014,no,no,no,-,-,no,no,no,-
+1015,no,no,no,-,-,no,no,no,-
+1016,no,no,yes,no,-,no,no,no,"evasion: p. 7, Sec. 3.4 (JSMA); p. 8, Sec. 5.1 (F1 0.94); p. 9, Fig. 7; p. 10, Fig. 8"
+1017,no,no,no,-,-,no,no,no,-
+1018,no,no,no,-,-,no,yes,no,oneway: pp. 2-4 and Sec. V (video packets sent to the cloud)
+1019,no,no,no,-,-,no,no,no,-

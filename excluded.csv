@@ -1,0 +1,629 @@
+title,venue,year,doi,arxiv,search,first_seen,reason
+Deep Learning Approach Combining Sparse Autoencoder With SVM for Network Intrusion Detection,IEEE Access,2018,10.1109/access.2018.2869577,,second,second,E2
+Effective Feature Extraction via Stacked Sparse Autoencoder to Improve Intrusion Detection System,IEEE Access,2018,10.1109/access.2018.2858277,,second,second,E2
+A Novel Two-Stage Deep Learning Model for Efficient Network Intrusion Detection,IEEE Access,2019,10.1109/access.2019.2899721,,second,second,E2
+Network Intrusion Detection through Stacking Dilated Convolutional Autoencoders,Security and Communication Networks,2017,10.1155/2017/4184196,,second,second,E2
+Introducing Deep Learning Self-Adaptive Misuse Network Intrusion Detection Systems,IEEE Access,2019,10.1109/access.2019.2893871,,second,second,E2
+The Applications of Deep Learning on Traffic Identification,Black Hat USA (briefing white paper),2015,,,second,second,E2
+Fingerprinting Attack on Tor Anonymity using Deep Learning,APAN Research Workshop,2016,,,second,second,E2
+A Deep Learning Based DDoS Detection System in Software-Defined Networking (SDN),EAI Endorsed Transactions on Security and Safety,2017,10.4108/eai.28-12-2017.153515,1611.07400v1,second,second,E2
+"p1-FP: Extraction, Classification, and Prediction of Website Fingerprints with Deep Learning",Proceedings on Privacy Enhancing Technologies,2019,10.2478/popets-2019-0043,1711.03656v2,second,second,E2
+Low-Quality Training Data Only? A Robust Framework for Detecting Encrypted Malicious Network Traffic,Proceedings 2024 Network and Distributed System Security Symposium,2024,10.14722/ndss.2024.23081,2309.04798,second,second,E2
+Unsupervised Feature Learning Methodology for Tree based Classifier and SVM to Classify Encrypted Traffic,International Journal of Advanced Computer Science and Applications,2023,10.14569/ijacsa.2023.01402102,,second,second,E2
+Efficient Intrusion Detection System Data Preprocessing Using Deep Sparse Autoencoder with Differential Evolution,IET Information Security,2024,10.1049/2024/9937803,,second,second,E2
+An Enhanced Intrusion Detection System Using Attention-Based Stacked Sparse Autoencoder Feature Extraction,"Engineering, Technology & Applied Science Research",2025,10.48084/etasr.11034,,second,second,E2
+Column-Wise Autoencoder Representation Learning for Intrusion Detection in Multi-MEC Edge Networks,Applied Sciences,2026,10.3390/app16063055,,second,second,E2
+Distributed Abnormal Behavior Detection Approach Based on Deep Belief Network and Ensemble SVM Using Spark,IEEE Access,2018,10.1109/access.2018.2875045,,second,second,E2
+Intrusion Detection for IoT Based on Improved Genetic Algorithm and Deep Belief Network,IEEE Access,2019,10.1109/access.2019.2903723,,second,second,E2
+Research on Feature Selection Method of Intrusion Detection Based on Deep Belief Network,"3rd International Conference on Machinery, Materials and Information Technology Applications (ICMMITA 2015)",2015,10.2991/icmmita-15.2015.107,,second,second,E2
+Intrusion Detection of UAVs Based on the Deep Belief Network Optimized by PSO,Sensors,2019,10.3390/s19245529,,second,second,E2
+Building an Effective Intrusion Detection System Using the Modified Density Peak Clustering Algorithm and Deep Belief Networks,Applied Sciences,2019,10.3390/app9020238,,second,second,E2
+Towards Deep-Learning-Driven Intrusion Detection for the Internet of Things,Sensors,2019,10.3390/s19091977,,second,second,E2
+An Optimization Method for Intrusion Detection Classification Model Based on Deep Belief Network,IEEE Access,2019,10.1109/access.2019.2925828,,second,second,E2
+Large-Scale and Robust Intrusion Detection Model Combining Improved Deep Belief Network With Feature-Weighted SVM,IEEE Access,2020,10.1109/access.2020.2994947,,second,second,E2
+ARGANIDS: a novel Network Intrusion Detection System based on adversarially Regularized Graph Autoencoder,ACM Symposium on Applied Computing,2023,10.1145/3555776.3577651,,second,second,E2
+Attention-Based Self-Supervised Feature Learning for Security Data,arXiv,2020,,2003.10639v1,second,second,E2
+An Intrusion Detection System Based on Deep Belief Networks,Science of Cyber Security,2022,10.1007/978-3-031-17551-0_25,2207.02117v1,second,second,E2
+Deep Abstraction and Weighted Feature Selection for Wi-Fi Impersonation Detection,IEEE Transactions on Information Forensics and Security,2018,10.1109/tifs.2017.2762828,,second,second,E2
+An Online Network Traffic Classification Method Based on Deep Learning,2019 IEEE 2nd International Conference on Electronic Information and Communication Technology (ICEICT),2019,10.1109/iceict.2019.8846395,,first,first,E3
+A hybrid Deep Learning Strategy for an Anomaly Based N-IDS,2020 International Conference on Intelligent Systems and Computer Vision (ISCV),2020,10.1109/iscv49265.2020.9204227,,first,first,E2
+A software upgrade security analysis method on network traffic classification using deep learning,2020 International Conference on Urban Engineering and Management Science (ICUEMS),2020,10.1109/icuems50872.2020.00125,,first,first,E3
+Cross-domain Network Traffic Classification Using Unsupervised Domain Adaptation,2020 International Conference on Information Networking (ICOIN),2020,10.1109/icoin48656.2020.9016470,,first,first,E2
+SFE-GACN: A Novel Unknown Attack Detection Method Using Intra Categories Generation in Embedding Space,arXiv,2020,,2004.05693v1,first,first,E7
+Combating Imbalance in Network Traffic Classification Using GAN Based Oversampling,2021 IFIP Networking Conference (IFIP Networking),2021,10.23919/ifipnetworking52078.2021.9472777,,first,first,E3
+Few-Shot Class-Adaptive Anomaly Detection with Model-Agnostic Meta-Learning,2021 IFIP Networking Conference (IFIP Networking),2021,10.23919/ifipnetworking52078.2021.9472814,,first,first,E2
+PWG-IDS: An Intrusion Detection Model for Solving Class Imbalance in IIoT Networks Using Generative Adversarial Networks,arXiv,2021,,2110.03445,first,first,E2
+Contrastive Learning Enhanced Intrusion Detection,IEEE Transactions on Network and Service Management,2022,10.1109/tnsm.2022.3218843,,first,first,E3
+SC-Net: Network Intrusion Detection with Deep Supervised Contrastive Learning and Normalized Classifier,2022 IEEE 8th International Conference on Computer and Communications (ICCC),2022,10.1109/iccc56324.2022.10065890,,first,first,E3
+SETTI: A Self-supervised AdvErsarial Malware DeTection ArchiTecture in an IoT Environment,"ACM Transactions on Multimedia Computing, Communications, and Applications",2022,10.1145/3536425,,first,first,E5
+Supervised contrastive learning over prototype-label embeddings for network intrusion detection,Information Fusion,2022,10.1016/j.inffus.2021.09.014,,first,first,E3
+A Deep Learning Based Semi-Supervised Network Intrusion Detection System Robust to Adversarial Attacks,"10th International Conference on Networking, Systems and Security",2023,10.1145/3629188.3629189,,first,first,E2
+A Multi-Channel Contrastive Learning Network Based Intrusion Detection Method,Electronics,2023,10.3390/electronics12040949,,first,first,E2
+A Multi-Modal Deep Transfer Learning Framework for Attack Detection in Software-Defined Networks,IEEE Access,2023,10.1109/access.2023.3324878,,first,first,E4
+A New Systematic Network Intrusion Detection System Using Deep Belief Network,"2023 International Conference on Quantum Technologies, Communications, Computing, Hardware and Embedded Systems Security (iQ-CCHESS)",2023,10.1109/iq-cchess56596.2023.10391651,,first,first,E2
+A New Transfer Learning-Based Traffic Classification Algorithm for a Multi-Domain SDN Network,Proceedings of the 12th International Symposium on Information and Communication Technology,2023,10.1145/3628797.3628804,,first,first,E3
+A Novel Poisoning Attack on Few-Shot based Network Intrusion Detection,NOMS 2023-2023 IEEE/IFIP Network Operations and Management Symposium,2023,10.1109/noms56928.2023.10154453,,first,first,E6
+Are Existing Out-Of-Distribution Techniques Suitable for Network Intrusion Detection?,2023 IEEE Conference on Communications and Network Security (CNS),2023,10.1109/cns59707.2023.10288685,2308.14376v1,first,first,E3
+"Congestion Management: Using Deep transfer learning for Traffic Classification, Layer4 forwarding, OpenFlow meter",2023 2nd International Conference on Vision Towards Emerging Trends in Communication and Networking Technologies (ViTECoN),2023,10.1109/vitecon58111.2023.10157854,,first,first,E3
+Contrastive Learning Over Random Fourier Features for IoT Network Intrusion Detection,IEEE Internet of Things Journal,2023,10.1109/jiot.2022.3214758,,first,first,E3
+DTL-IDS: Deep Transfer Learning-Based Intrusion Detection System in 5G Networks,2023 19th International Conference on Network and Service Management (CNSM),2023,10.23919/cnsm59352.2023.10327918,,first,first,E3
+EVS2vec: A Low-dimensional Embedding Method for Encrypted Video Stream Analysis,"2023 20th Annual IEEE International Conference on Sensing, Communication, and Networking (SECON)",2023,10.1109/secon58729.2023.10287432,,first,first,E3
+Federated Deep Learning for Intrusion Detection in IoT Networks,GLOBECOM 2023 - 2023 IEEE Global Communications Conference,2023,10.1109/globecom54140.2023.10437860,2306.02715v3,first,first,E2
+Intelligent Unsupervised Network Traffic Classification Method Using Adversarial Training and Deep Clustering for Secure Internet of Things,Future Internet,2023,10.3390/fi15090298,,first,first,E2
+IoT Network Intrusion Detection using Contrastive Learning with a Lightweight Autoencoder,2023 IEEE Smart World Congress (SWC),2023,10.1109/swc57546.2023.10449070,,first,first,E3
+Maximizing Information in Domain-Invariant Representation Improves Transfer Learning,2025 IEEE 11th International Conference on Collaboration and Internet Computing (CIC),2025,10.1109/cic67133.2025.00013,2306.00262v5,first,first,E5
+NadGPT: Semi-Supervised Network Anomaly Detection via Auto-Regressive Auxiliary Prediction,"2023 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",2023,10.1109/smc53992.2023.10394639,,first,first,E5
+"Network Meets ChatGPT: Intent Autonomous Management, Control and Operation",Journal of Communications and Information Networks,2023,10.23919/jcin.2023.10272352,,first,first,E5
+Real-time Traffic Classification in Encrypted Wireless Communication Network,IEEE ISCAS,2023,10.1109/iscas46773.2023.10181886,,first,first,E3
+A High-Accuracy Unknown Traffic Identification Method Based on Multi-View Contrastive Learning,"2024 IEEE 23rd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",2024,10.1109/trustcom63139.2024.00108,,first,first,E3
+A Study on Classification of Tor Encrypted Traffic Based on Mamba,2024 IEEE Smart World Congress (SWC),2024,10.1109/swc62898.2024.00356,,first,first,E4
+A balanced supervised contrastive learning-based method for encrypted network traffic classification,Computers & Security,2024,10.1016/j.cose.2024.104023,,first,first,E3
+Applying Self-supervised Learning to Network Intrusion Detection for Network Flows with Graph Neural Network,Computer Networks,2024,10.1016/j.comnet.2024.110495,2403.01501,first,first,E5
+AutoMHS-GPT: Automated Model and Hyperparameter Selection with Generative Pre-Trained Model,2024 IEEE 13th International Conference on Cloud Networking (CloudNet),2024,10.1109/cloudnet62863.2024.10815898,,first,first,E1
+ContraMTD: An Unsupervised Malicious Network Traffic Detection Method based on Contrastive Learning,Proceedings of the ACM Web Conference 2024,2024,10.1145/3589334.3645479,,first,first,E5
+Deep self-taught learning framework for intrusion detection in cloud computing environment,IAES International Journal of Artificial Intelligence (IJ-AI),2024,10.11591/ijai.v13.i1.pp747-755,,first,first,E2
+EG-ConMix: An Intrusion Detection Method based on Graph Contrastive Learning,Big Data and Social Computing,2024,10.1007/978-981-97-5803-6_2,2403.17980v1,first,first,E3
+ETGuard: Malicious Encrypted Traffic Detection in Blockchain-based Power Grid Systems,"Blockchain and Web3.0 Technology Innovation and Application, Communications in Computer and Information Science",2024,10.1007/978-981-97-9412-6_40,2408.10657v1,first,first,E2
+Efficient Anomaly Detection for Edge Clouds: Mitigating Data and Resource Constraints,IEEE Access,2024,10.1109/access.2024.3492815,,first,first,E3
+End-to-End Network Intrusion Detection Based on Contrastive Learning,Sensors,2024,10.3390/s24072122,,first,first,E3
+Enhanced Few-Shot Malware Traffic Classification via Integrating Knowledge Transfer With Neural Architecture Search,IEEE Transactions on Information Forensics and Security,2024,10.1109/tifs.2024.3396624,,first,first,E3
+FEDDBN-IDS: federated deep belief network-based wireless network intrusion detection system,EURASIP Journal on Information Security,2024,10.1186/s13635-024-00156-5,,first,first,E2
+Federated Contrastive Learning of Graph-Level Representations,2024 IEEE International Conference on Big Data (BigData),2024,10.1109/bigdata62323.2024.10825209,,first,first,E1
+INTELLECT: Adapting Cyber Threat Detection to Heterogeneous Computing Environments,arXiv,2024,,2407.13043v1,first,first,E3
+Meta-UAD: A Meta-Learning Scheme for User-level Network Traffic Anomaly Detection,"ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",2025,10.1109/icassp49660.2025.10889734,2408.17031v2,first,first,E3
+Network traffic classification based- masked language regression model using CNN,Concurrency and Computation: Practice and Experience,2024,10.1002/cpe.8223,,first,first,E1
+Optimising Intrusion Detection Through Long Short-Term Memory Model,2024 International Conference on Advances in Modern Age Technologies for Health and Engineering Science (AMATHE),2024,10.1109/amathe61652.2024.10582186,,first,first,E1
+Research on Deep Learning Model of Computer Image Vision Technology in Network Traffic Analysis,2024 IEEE 7th International Conference on Information Systems and Computer Aided Education (ICISCAE),2024,10.1109/iciscae62304.2024.10761788,,first,first,E1
+SKT-IDS: Unknown attack detection method based on Sigmoid Kernel Transformation and encoder–decoder architecture,Computers & Security,2024,10.1016/j.cose.2024.104056,,first,first,E3
+Take Package as Language: Anomaly Detection Using Transformer,arXiv,2024,,2412.04473v1,first,first,E5
+Towards Novel Malicious Packet Recognition: A Few-Shot Learning Approach,MILCOM 2024 - 2024 IEEE Military Communications Conference (MILCOM),2024,10.1109/milcom61039.2024.10774059,,first,first,E3
+Trustable Network Intrusion Detection System through Wisdomnet and Uncertainty Measures,2024 IEEE 49th Conference on Local Computer Networks (LCN),2024,10.1109/lcn60385.2024.10639737,,first,first,E3
+Unknown Application Layer Protocol Recognition Method Based on Deep Clustering,China Communications,2024,10.23919/jcc.ea.2022-0254.202401,,first,first,E2
+A Big Data and Large Model-based Multidimensional Security Situational Awareness and Unknown Threat Detection Approach,2025 7th International Conference on Frontier Technologies of Information and Computer (ICFTIC),2025,10.1109/icftic68075.2025.11324801,,first,first,E1
+A Contrastive Learning-Based Unknown Attack Detection Method,WCCIS,2025,10.1109/wccis68230.2025.00018,,first,first,E5
+A Federated Learning Framework with Self-Attention and Deep Reinforcement Learning for IoT Intrusion Detection,Proceedings of the 2024 13th International Conference on Software and Information Engineering,2024,10.1145/3708635.3708649,,first,first,E3
+A Self-supervised Learning Approach for Zero-day Attack Detection in Network Traffic Analysis,International Conference on Advanced Algorithms and Control Engineering (ICAACE),2025,10.1109/icaace65325.2025.11020458,,first,first,E5
+A network intrusion detection method based on contrastive learning and Bayesian Gaussian Mixture Model,Cybersecurity,2025,10.1186/s42400-025-00364-7,,first,first,E3
+Advanced Few-Shot Network Intrusion Detection Method Using Lightweight Transfer Learning,IEEE Internet of Things Journal,2025,10.1109/jiot.2025.3606497,,first,first,E3
+An Adaptive DoH Encrypted Tunnel Detection Method Based on Contrastive Learning,IEEE Internet of Things Journal,2025,10.1109/jiot.2025.3561015,,first,first,E2
+An Intrusion Detection System over the IoT Data Streams Using eXplainable Artificial Intelligence (XAI),Sensors,2025,10.3390/s25030847,,first,first,E4
+Anomaly Detection in Imbalanced Network Traffic Using a ResCAE-BiGRU Framework,Symmetry,2025,10.3390/sym17122087,,first,first,E2
+Beyond Single Tabs: A Transformative Few-Shot Approach to Multi-Tab Website Fingerprinting Attacks,Proceedings of the ACM on Web Conference 2025,2025,10.1145/3696410.3714811,,first,first,E3
+"Bottom Aggregating, Top Separating: An Aggregator and Separator Network for Encrypted Traffic Understanding",IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3529316,,first,first,E1
+Building robust traffic classifier under low quality data: A federated contrastive learning approach,Digital Communications and Networks,2025,10.1016/j.dcan.2025.06.001,,first,first,E3
+Deep Belief Network Based Intrusion Detection System with L1 and L2 in IoT Environment,2025 International Conference on Emerging Technologies in Computing and Communication (ETCC),2025,10.1109/etcc65847.2025.11108595,,first,first,E2
+Dynamic Prediction of Malicious Behaviors in Smart Healthcare Devices,2025 IEEE International Conference on Computing (ICOCO),2025,10.1109/icoco67189.2025.11334116,,first,first,E1
+EDFormer: Enhanced Datagram Representation with Transformer for Encrypted Traffic Classification in Internet of Vehicles,2025 9th IEEE International Conference on Network Intelligence and Digital Content (IC-NIDC),2025,10.1109/ic-nidc67200.2025.11390542,,first,first,E3
+EIDS-DTL: Edge-Based Intrusion Detection System for IoUAVs Using Metaheuristic Task Optimization and Deep Transfer Learning,IEEE Internet of Things Journal,2025,10.1109/jiot.2025.3610367,,first,first,E3
+Enhance Graph-Based Intrusion Detection in Optical Networks via Spectral-Oriented Contrastive Learning,2025 International Conference on Data Science and Intelligent Systems (DSIS),2025,10.1109/dsis67228.2025.11390611,,first,first,E3
+Enhancing Intrusion Detection for IoT and Sensor Networks Through Semantic Analysis and Self-Supervised Embeddings,Sensors,2025,10.3390/s25227074,,first,first,E1
+Enhancing network traffic detection via interpolation augmentation and contrastive learning,PLOS One,2025,10.1371/journal.pone.0338546,,first,first,E3
+Few-Shot Website Fingerprinting With Distribution Calibration,IEEE Transactions on Dependable and Secure Computing,2025,10.1109/tdsc.2024.3411014,,first,first,E3
+Foundation-Model-Based Federated Learning for Intrusion Detection in Drone-Aided Industrial IoT,IEEE Internet of Things Journal,2025,10.1109/jiot.2025.3597349,,first,first,E1
+HC-MVGAE: An Encrypted Traffic Classification Method Based on Contrastive Learning,2025 10th International Conference on Electronic Technology and Information Science (ICETIS),2025,10.1109/icetis66286.2025.11144428,,first,first,E5
+Hybrid IDS System with Neural Algorithmic Reasoning and Evolutionary Feature Selection for Internet-Based Optimized Communication,ICONSTEM,2025,10.1109/iconstem65670.2025.11374686,,first,first,E4
+Integration of Reinforcement Agents and Self-Supervised Representation Learning for Real-Time Cyberthreat Analysis: Direction of Cyber Defense Intelligent,2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF),2025,10.1109/iceconf65644.2025.11379548,,first,first,E4
+MTRC: A self-supervised network intrusion detection framework based on multiple Transformers enabled data reconstruction with contrastive learning,Journal of Network and Computer Applications,2025,10.1016/j.jnca.2025.104300,,first,first,E5
+Margin-Based Supervised Contrastive Learning for Robust Malware Detection,IEEE Access,2025,10.1109/access.2025.3609670,,first,first,E3
+Multi-Level Resource-Coherented Graph Learning for Website Fingerprinting Attacks,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2024.3520014,,first,first,E5
+NetSage: Self-Supervised Learning for Real-Time Anomaly Detection in Encrypted Network Traffic,2025 3rd International Conference on Intelligent Cyber Physical Systems and Internet of Things (ICoICI),2025,10.1109/icoici65217.2025.11254482,,first,first,E5
+Network Traffic Intrusion Detection by Convolutional Variational Self-Encoder Incorporating Improved Convolutional Attention,"Proceedings of the 2025 4th International Conference on Big Data, Information and Computer Network",2025,10.1145/3727353.3727467,,first,first,E2
+Neurosymbolic Artificial Intelligence for Robust Network Intrusion Detection: From Scratch to Transfer Learning,arXiv,2025,,2506.04454v1,first,first,E2
+Research on Cloud Platform Network Traffic Monitoring and Anomaly Detection System based on Large Language Models,"2025 IEEE 7th International Conference on Communications, Information System and Computer Engineering (CISCE)",2025,10.1109/cisce65916.2025.11065413,2504.17807v1,first,first,E5
+SCGIN-ID: A Self-Supervised Contrastive Learning Framework For Graph-Based Network Intrusion Detection,Concurrency and Computation: Practice and Experience,2025,10.1002/cpe.70346,,first,first,E5
+Semi-Supervised Learning for Anomaly Traffic Detection via Bidirectional Normalizing Flows,IEEE Transactions on Network and Service Management,2025,10.1109/tnsm.2025.3591533,2403.10550,first,first,E2
+SnifferDog: Comprehensively Learning Heterogeneous Features of Network Traffic to Identify Malicious Flows,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3620640,,first,first,E2
+TGDCLNet: Teacher-Guided Denoising Contrastive Learning Network-Based IoT Network Intrusion Detection,IEEE Internet of Things Journal,2025,10.1109/jiot.2025.3586290,,first,first,E5
+A Drift-Aware Human-in-the-Loop Edge AI Agent for Wireless IoMT Sensor-Network Intrusion Detection Under Cross-Corpus Shift,Electronics,2026,10.3390/electronics15143015,,first,first,E3
+A Network Intrusion Anomaly Detection Method Based on Graph Attention Networks and Contrastive Learning,"2026 6th International Conference on Artificial Intelligence, Big Data and Algorithms (CAIBDA)",2026,10.1109/caibda70336.2026.11621347,,first,first,E5
+A Study on Adaptive Deep Learning Models for Network Intrusion Detection in Heterogeneous Environments,2026 International Conference on ICT and Photonics (ICTP),2026,10.1109/ictp67998.2026.11485185,,first,first,E4
+AI-Driven Metaheuristic Recurrent Neural Model for Cloud Network Intrusion Detection,"2026 Innovations in Machine, Engineering, and Digital Conference (IMED)",2026,10.1109/imed68921.2026.11484268,,first,first,E4
+Adaptive encrypted traffic classification via online hash center evolution,Journal of King Saud University Computer and Information Sciences,2026,10.1007/s44443-026-00949-3,,first,first,E3
+Contrastive learning based network attack classifier for imbalanced data,Journal of Communications and Networks,2026,10.23919/jcn.2025.000082,,first,first,E3
+Cyber-physical anomaly detection a deep adversarial fusion of sensor and network data,Discover Computing,2026,10.1007/s10791-026-10064-6,,first,first,E2
+DACL: Double-Anchor Contrastive Learning for IoT Network Intrusion Detection,IEEE Internet of Things Journal,2026,10.1109/jiot.2026.3658904,,first,first,E3
+Diffusion Model-Based Network Traffic Synthesis for Private 5G Network,2026 Seventeenth International Conference on Ubiquitous and Future Networks (ICUFN),2026,10.1109/icufn69619.2026.11628773,,first,first,E5
+Dynamic Graph-Based Intrusion Detection in IoT-Cloud Integrated Networks Using Attention-Driven Representation Learning,OTCON,2026,10.1109/otcon69332.2026.11629637,,first,first,E3
+Energy-Efficient and Privacy-Preserving Intrusion Detection in Edge-Based Networks Using Federated Self-Supervised Learning,International Journal of Wireless and Microwave Technologies,2026,10.5815/ijwmt.2026.03.17,,first,first,E2
+Enhancing Network Intrusion Detection Using Dual-Path Dilated Gated Recurrent Units with Contrastive Learning for Detecting Rare and Unknown Attack Patterns,2026 2nd International Conference on Intelligent Systems and Computational Networks (ICISCN),2026,10.1109/iciscn67954.2026.11566511,,first,first,E5
+Enhancing network intrusion detection with adaptive spatial convolution and salient contrastive learning,Computer Networks,2026,10.1016/j.comnet.2026.112226,,first,first,E3
+Entropy-regulated cross-modal generative fusion for multimodal network intrusion detection,Information Fusion,2026,10.1016/j.inffus.2025.103581,,first,first,E5
+Federated Learning for Intrusion Detection Under Class Imbalance: A Multi-Domain Ablation Study with Per-Client SMOTE,Applied Sciences,2026,10.3390/app16020801,,first,first,E2
+FlexNS: Flexible Neuron Selection for Multitask Transfer Learning in AIoT,IEEE Internet of Things Journal,2026,10.1109/jiot.2025.3645735,,first,first,E3
+Frequency-Aware Shared Mixture-of-Experts for Efficient Network Traffic Anomaly Detection,2026 11th International Conference on Intelligent Computing and Signal Processing (ICSP),2026,10.1109/icsp69961.2026.11540885,,first,first,E2
+Graph-Based Contrastive Learning and Clustering for Open-World Encrypted Traffic Classification,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3705313,,first,first,E3
+HG-CL: Heterogeneous Graph Contrastive Learning for Encrypted Malicious Traffic Detection with Scarce Labels,"2026 9th International Conference on Advanced Electronic Technology, Computers and Software Engineering (AETCSE)",2026,10.1109/aetcse69203.2026.11504312,,first,first,E5
+"Hybrid Deep Architectures in Contrastive Latent Space: Performance Analysis of VAE-MLP, VAE-MoTE, and VAE-GAT for IoT Botnet Detection",IoT,2026,10.3390/iot7020041,,first,first,E2
+INTELLECT: From federated training to resource-aware cyber threat detection,Computer Networks,2026,10.1016/j.comnet.2026.112577,,first,first,E3
+Investigating Contrastive Learning for Conditional Variational Autoencoders in Network Intrusion Detection,Applied Sciences,2026,10.3390/app16168323,,first,first,E2
+MAGNN: Multi-scale adaptive graph neural networks with contrastive learning for malicious network traffic detection,Journal of Parallel and Distributed Computing,2026,10.1016/j.jpdc.2026.105240,,first,first,E5
+MET-LLM: Enhancing large language models for malicious encrypted traffic detection,Expert Systems with Applications,2026,10.1016/j.eswa.2025.130621,,first,first,E1
+MT-DEGCL: Multi-Task Encrypted Traffic Classification With Dual Embedding and Graph Contrastive Learning,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3664007,,first,first,E3
+On the Stability of Edge-level Self-supervised Contrastive Learning under Noisy Pseudo-supervision,IEEE INFOCOM 2026 - IEEE Conference on Computer Communications,2026,10.1109/infocom59046.2026.11571705,,first,first,E5
+Poster: An Intrinsic Flow Generation-Guided Pre-trained Model for Network Traffic Classification,"2026 22nd Annual IEEE International Conference on Sensing, Communication, and Networking (SECON)",2026,10.1109/secon68281.2026.11578999,,first,first,E5
+SCL-RFM: supervised contrastive learning-based intrusion detection with correlation-driven feature arrangement and regional feature masking,Computer Networks,2026,10.1016/j.comnet.2026.112431,,first,first,E3
+Self-Supervised Learning and Few Shot Learning to Enhance Network Intrusion Detection in the IoT Environment,ETAACT,2026,10.1109/etaact69135.2026.11541875,,first,first,E4
+Stochastic Diffusion Networks for Zero-Day Metamorphic Malware Detection: A PDE-Driven Contrastive Learning Framework,"2026 International Conference on Smart Applications, Communications and Networking (SmartNets)",2026,10.1109/smartnets69662.2026.11604760,,first,first,E1
+Towards Intrusion Detection Systems for RPL-based IoT Networks using Foundation Models,arXiv,2026,,2606.03530v1,first,first,E1
+Trackfficer: A few-shot website fingerprinting attack framework with robust traffic representation and quintuplet contrastive learning,Knowledge-Based Systems,2026,10.1016/j.knosys.2026.115849,,first,first,E3
+"TrafficCL: Contrastive learning on network traffic for accurate, efficient and robust IP cross-regional detection",Computer Networks,2026,10.1016/j.comnet.2026.112022,,first,first,E5
+MT-FlowFormer: A Semi-Supervised Flow Transformer for Encrypted Traffic Classification,Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining,2022,10.1145/3534678.3539314,,first,first,E5
+Packet Representation Learning for Traffic Classification,Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining,2022,10.1145/3534678.3539085,,first,first,E1
+Subverting Website Fingerprinting Defenses with Robust Traffic Representation,USENIX Security Symposium,2023,,,first,first,E3
+Few-shot encrypted traffic classification via multi-task representation enhanced meta-learning,Computer Networks,2023,10.1016/j.comnet.2023.109731,,first,first,E2
+TrafficLLM: Enhancing Large Language Models for Network Traffic Analysis with Generic Traffic Representation,arXiv,2025,,2504.04222v2,first,first,E5
+Enhancing Internet of Things Security Through Self-supervised Graph Neural Networks,Lecture Notes in Networks and Systems,2025,10.1007/978-3-031-91235-1_17,2412.13240v1,first,first,E2
+A Real-Time Label-Free Self-Supervised Deep Learning Intrusion Detection for Handling New Type and Few-Shot Attacks in IoT Networks,IEEE Internet of Things Journal,2024,10.1109/jiot.2024.3414492,,first,first,E5
+An Extreme Semi-supervised Framework Based on Transformer for Network Intrusion Detection,Proceedings of the 31st ACM International Conference on Information & Knowledge Management,2022,10.1145/3511808.3557549,,first,first,E3
+Encrypted Mobile Traffic Classification with a Few-shot Incremental Learning Approach,2023 IEEE 18th Conference on Industrial Electronics and Applications (ICIEA),2023,10.1109/iciea58696.2023.10241782,,first,first,E3
+A Deep Learning Approach for Network Intrusion Detection System,9th EAI International Conference on Bio-inspired Information and Communications Technologies (formerly BIONETICS),2016,10.4108/eai.3-12-2015.2262516,,first,first,E2
+Network traffic classification based on transfer learning,Computers & Electrical Engineering,2018,10.1016/j.compeleceng.2018.03.005,,first,first,E3
+Unsupervised Traffic Flow Classification Using a Neural Autoencoder,2017 IEEE 42nd Conference on Local Computer Networks (LCN),2017,10.1109/lcn.2017.57,,first,first,E2
+Network traffic classification using deep convolutional recurrent autoencoder neural networks for spatial-temporal features extraction,Journal of Network and Computer Applications,2021,10.1016/j.jnca.2020.102890,,first,first,E2
+Few-shot website fingerprinting attack,Computer Networks,2021,10.1016/j.comnet.2021.108298,,first,first,E3
+An intrusion detection method based on stacked sparse autoencoder and improved gaussian mixture model,Computers & Security,2023,10.1016/j.cose.2023.103144,,first,first,E5
+Deep packet: a novel approach for encrypted traffic classification using deep learning,Soft Computing,2020,10.1007/s00500-019-04030-2,1709.02656,first,first,E2
+Datanet: Deep Learning Based Encrypted Network Traffic Classification in SDN Home Gateway,IEEE Access,2018,10.1109/access.2018.2872430,,first,first,E2
+An Improved Stacked Auto-Encoder for Network Traffic Flow Classification,IEEE Network,2018,10.1109/mnet.2018.1800078,,first,first,E2
+Sustaining the High Performance of AI-Based Network Traffic Classification Models,IEEE/ACM Transactions on Networking,2023,10.1109/tnet.2022.3203227,,first,first,E3
+Toward Real-World IoT Security: Concept Drift-Resilient IoT Botnet Detection via Latent Space Representation Learning and Alignment,arXiv,2025,,2512.22488,first,first,E2
+A Reminiscent Intrusion Detection Model Based on Deep Autoencoders and Transfer Learning,2021 IEEE Global Communications Conference (GLOBECOM),2021,10.1109/globecom46510.2021.9685724,,first,first,E2
+Autoencoder-based deep metric learning for network intrusion detection,Information Sciences,2021,10.1016/j.ins.2021.05.016,,first,first,E3
+CENTIME: A Direct Comprehensive Traffic Features Extraction for Encrypted Traffic Classification,2021 IEEE 6th International Conference on Computer and Communication Systems (ICCCS),2021,10.1109/icccs52626.2021.9449280,,first,first,E5
+Hierarchical Byte-Level Modeling via CNN and Mamba for Encrypted Traffic Classification,2025 IEEE 10th International Conference on Data Science in Cyberspace (DSC),2025,10.1109/dsc67331.2025.00034,,first,first,E3
+SSPT: A self supervised network traffic anomaly detection method,"2024 20th International Conference on Mobility, Sensing and Networking (MSN)",2024,10.1109/msn63567.2024.00177,,first,first,E5
+Enhanced anomaly traffic detection framework using BiGAN and contrastive learning,Cybersecurity,2024,10.1186/s42400-024-00297-7,,first,first,E5
+FlowPicClip: Improving Network Traffic Classification Using Language Supervision,"2025 21th International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",2025,10.1109/wimob66857.2025.11257550,,first,first,E3
+A Framework for Encrypted Traffic Classification With Decoupled Yet Aligned Information Representation,IEEE Access,2026,10.1109/access.2026.3667347,,first,first,E5
+Hybrid Cross-Temporal Contrastive Model with Spiking Energy-Efficient Network Intrusion Detection in IOMT,International Journal of Computational Intelligence Systems,2025,10.1007/s44196-025-00995-1,,first,first,E5
+Federated Self-Supervised Learning for Intrusion Detection,2023 IEEE Symposium Series on Computational Intelligence (SSCI),2023,10.1109/ssci52147.2023.10371956,,first,first,E2
+An Efficient Feature Extraction Model Based on Asymmetric Deep Convolutional Autoencoder for Abnormal Traffic Detection,"2025 IEEE 24th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",2025,10.1109/trustcom66490.2025.00080,,first,first,E2
+Masked Generative Models for Real-Time Network Traffic Forecasting,IEEE Internet of Things Journal,2026,10.1109/jiot.2026.3681003,2506.09647,second,second,E2
+DMGCRL: Dynamic Multi-Scale Graph Contrastive Representation Learning for Network Intrusion Detection,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3726282,,second,second,E5
+Contrastive Learning with Class Collision Awareness for Periodic Forecasting in 6G Urban Digital Twins,Electronics,2026,10.3390/electronics15102173,,second,second,E5
+Cognitive Network Intrusion Detection Systems: Anomaly and Malware Detection for Zero-Day Attack Resilience,Network,2026,10.3390/network6020041,,second,second,E4
+Unsupervised cross domain adaptive anomaly detection network for Internet of Things traffic.,PLoS ONE,2026,10.1371/journal.pone.0344009,,second,second,E2
+ARES: Anomaly Recognition Model For Edge Streams,Knowledge Discovery and Data Mining,2026,10.1145/3770854.3780242,2511.22078v2,second,second,E2
+DK-Root: A Joint Data-and-Knowledge-Driven Framework for Root Cause Analysis of QoE Degradations in Mobile Networks,IEEE Transactions on Networking,2026,10.1109/ton.2026.3705395,2511.11737v1,second,second,E3
+Malicious Traffic Classification via Edge Intelligence in IIoT,Mathematics,2023,10.3390/math11183951,,second,second,E4
+Cybersecurity Intelligence: A Foundation Model for Proactive Network Defense,Preprints.org,2026,10.20944/preprints202601.1174.v1,,second,second,E7
+DEEP REINFORCEMENT LEARNING FOR PROACTIVE CYBERSECURITY THREAT DETECTION,Journal of Theoretical and Applied Information Technology,2026,10.5281/zenodo.19367074,,second,second,E5
+Graph-Based Anomaly Detection Framework for Network Security,"International Conference on Cyber Security, Artificial Intelligence and Digital Economy (CSAIDE)",2026,10.1145/3819836.3819838,,second,second,E2
+Anomalous Network Access Detection with Large Language Model,International Conference on Computer Network Security and Software Engineering (CNSSE),2025,10.1145/3732365.3732409,,second,second,E1
+Multi-Scale Contrastive Attention Representation Learning for Encrypted Traffic Classification,ACM International Conference on Information and Knowledge Management (CIKM),2024,10.1145/3627673.3679968,,second,second,E5
+Federated Representation Learning for Encrypted Application Type Classification in Beyond 5G RAN,IEEE Consumer Communications and Networking Conference,2025,10.1109/ccnc54725.2025.10976139,,second,second,E7
+Contrastive Fingerprinting: A Novel Website Fingerprinting Attack over Few-shot Traces,WWW,2024,10.1145/3589334.3645575,,second,second,E3
+Detecting Irregular Network Activity with Adversarial Learning and Expert Feedback,IEEE International Conference on Data Mining (ICDM),2022,10.1109/icdm54844.2022.00148,2210.02841v2,second,second,E1
+WiP: Beyond Tokenization: Structure-Aware Attention and Hybrid Backbone for Wireless Foundation Models,ACM Annual International Conference on Mobile Computing and Networking (MobiCom),2026,10.1145/3795866.3844745,,second,second,E5
+ThreatFormer-IDS: Robust Transformer Intrusion Detection with Zero-Day Generalization and Explainable Attribution,IEEE 2026,2026,10.1109/aicconf69182.2026.11600642,2603.00185v1,second,second,E5
+G-PFL-ID: Graph-Driven Personalized Federated Learning for Unsupervised Intrusion Detection in Non-IID IoT Systems,IoT,2026,10.3390/iot7010013,,second,second,E2
+A Network Scanning Organization Discovery Method Based on Graph Convolutional Neural Network,Inf.,2025,10.3390/info16100899,,second,second,E3
+Designing an Improved Cyberattack Prediction Model Using Context-Aware Behavioral Modeling Analysis,"Engineering, Technology & Applied Science Research",2025,10.48084/etasr.11799,,second,second,E5
+Network Intrusion Detection With Spatial and Temporal Knowledge Graphs and Semi-Supervised Learning,IEEE Access,2026,10.1109/access.2026.3706431,,second,second,E3
+RD-KNN: Detecting Malicious Encrypted Traffic as Processing Natural Language,Asia-Pacific Workshop on Networking,2025,10.1145/3735358.3737755,,second,second,E1
+Multi-label Classification of Hosts Observed through a Darknet,IEEE/IFIP NOMS (Experience Session),2023,10.1109/noms56928.2023.10154356,,second,second,E2
+Local2Global: a distributed approach for scaling representation learning on graphs,Machine Learning,2023,10.1007/s10994-022-06285-7,2201.04729v1,second,second,E2
+Structure-Aware Pretraining and Fine-Tuning for Encrypted Traffic Classification,KNOM Conference,2026,,,second,second,E7
+A Semi-supervised Few-Shot Framework for Detecting Stealth Malicious Network Traffic,Machine Learning,2026,10.1007/s10994-026-07190-z,,second,second,E2
+An Efficient Approach for Encrypted Traffic Classification and Intrusion Detection using Packet Transformer Encoder and CNN,International Journal of Computational and Experimental Science and Engineering,2025,10.22399/ijcesen.1377,,second,second,E1
+PLATONT: Learning a Platonic Representation for Unified Network Tomography,arXiv,2025,,2511.15251v1,second,second,E5
+Mapping Cyber Bot Behaviors: Understanding Payload Patterns in Honeypot Traffic,Sensors,2026,10.3390/s26010011,,second,second,E1
+A Distributed Representation for Domain Names: An Initial Report,Journal of Biomedical Research & Environmental Sciences,2025,10.37871/jbres2117,,second,second,E5
+Research on network security threat detection system based on large language model Optimized by GloVe technology,International Conference on Computer Network Security and Software Engineering (CNSSE),2025,10.1145/3732365.3732430,,second,second,E1
+"Cross-domain Network Intrusion Detection Based on 1-D CNN, PCA, and GloVe Embedding",American Journal of Networks and Communications,2026,10.11648/j.ajnc.20261502.11,,second,second,E1
+Internet Of Things Intrusion Detection Based on Deep Learning,The Asian Bulletin of Big Data Management,2026,10.62019/n87ayj75,,second,second,E2
+A Graph Neural Network Approach for Scalable and Dynamic IP Similarity in Enterprise Networks,2020 IEEE 9th International Conference on Cloud Networking (CloudNet),2020,10.1109/cloudnet51028.2020.9335789,2010.04777v1,second,second,E2
+Interpreting Manifolds and Graph Neural Embeddings from Internet of Things Traffic Flows,arXiv,2026,,2602.05817v2,second,second,E5
+Keep Experts Diverse: A Task-Aware MoE for Multi-Task Traffic Analysis,IJCAI/ECAI,2026,10.24963/ijcai.2026/290,,second,second,E3
+Understanding IoT Domain Names: Analysis and Classification Using Machine Learning,arXiv,2024,,2404.15068v1,second,second,E7
+Graph-Based Intrusion Detection for Edge-Cloud IoT Energy Systems,Premier Journal of Computer Science,2026,10.70389/pjcs.100013,,second,second,E5
+TraceCodec: A Compiler-Backed Neural Codec for Network Traffic Traces,arXiv,2026,,2605.29941v2,second,second,E2
+Deep Learning-based DDoS Detection in Network Traffic Data,International journal of electrical and computer engineering systems,2024,10.32985/ijeces.15.5.3,,second,second,E2
+Network Intrusion Detection with 1D Convolutional Neural Networks,Digital Technologies Research and Applications,2022,10.54963/dtra.v1i2.64,,second,second,E5
+An LSTM-Based Deep Learning Approach for Classifying Malicious Traffic at the Packet Level,Applied Sciences,2019,10.3390/app9163414,,second,second,E3
+High-Performance Unsupervised Anomaly Detection for Cyber-Physical System Networks,Workshop on Cyber-Physical Systems Security and PrivaCy (CPS-SPC),2018,10.1145/3264888.3264890,,second,second,E5
+A Pipeline of Augmentation and Sequence Embedding for Classification of Imbalanced Network Traffic,arXiv,2025,,2502.18909v1,second,second,E5
+Detektion sicherheitskritischer Ereignisse in Unternehmensnetzwerken mittels Data Mining,"University of Würzburg, doctoral thesis",2021,10.25972/opus-21956,,second,second,E7
+Advanced website fingerprinting for detecting VPN-based censorship evasion: a transformer-based approach,Scientific Reports,2026,10.1038/s41598-026-41976-4,,second,second,E3
+Masking-based Hierarchical Embedding for Generalized Network Traffic Classification,KICS Fall Conference,2025,,,second,second,E2
+Cross-modal Contrastive Learning for Encrypted Traffic Classification,Computer Science (Jisuanji kexue),2026,10.11896/jsjkx.260300110,,second,first,E1
+DIFFUSION GRAPH TRANSFORMER (DIGTRAN): A NOVEL SELF SUPERVISED DIFFUSION AND KNOWLEDGE GRAPH ENHANCED FRAMEWORK FOR PROACTIVE NETWORK CYBERSECURITY,Annual Methodological Archive Research Review,2025,10.63075/s6mhwp77,,second,second,E5
+Transformer-Based Application Traffic Classification via Packet Structure Learning,KICS Summer Conference,2025,,,second,second,E2
+NetVigil: Robust and Low-Cost Anomaly Detection for East-West Data Center Security,Symposium on Networked Systems Design and Implementation,2024,,,second,second,E5
+Network Traffic Classification Under Label Scarcity and Privacy Constraints Using Federated Self-Supervised and Confident Learning,"Concordia University, thesis",2025,,,second,second,E7
+IOT SECURITY ENHANCEMENT VIA DECISION TREE RFE AND PEARSON CORRELATION,International Journal of Electronics Engineering and Applications,2025,10.30696/ijeea.xiii.i.2025.01-19,,second,second,E3
+Advancing Packet-Level Traffic Predictions with Transformers,ETH Zurich master thesis,2022,10.3929/ethz-b-000569234,,second,second,E7
+Hierarchical Spatio-Temporal Graph Auto-encoded Federated Contrastive Learning For Attack Detection in VPN-Assisted Wireless IoT Network.,International Journal of Drug Delivery Technology,2026,10.25258/ijddt.16.3s.18,,second,second,E5
+AI-Driven Zero Trust Architecture: Adaptive Intrusion Detection Using Federated and Self-Supervised Learning- Conclusion,International Journal of Advanced Research in Science Communication and Technology,2026,10.48175/ijarsct-31101,,second,second,E1
+Enhancing anomaly-based zero-day attack detection framework using CNN-driven feature extraction and OC-SVM,Scientific Reports,2026,10.1038/s41598-026-55170-z,,second,second,E3
+Reinforcing Zero-Trust Security with AI: Federated and Self-Supervised Learning for Adaptive Intrusion Detection,International Journal of Advanced Research in Science Communication and Technology,2026,10.48175/ijarsct-31129,,second,second,E5
+Robust unsupervised outlier detection in IoT using contrastive learning-driven autoencoders,Scientific Reports,2026,10.1038/s41598-026-51397-y,,second,second,E5
+On Machine Learning-based Network Traffic Intrusion Detection,"Université de Toulon and Université Mohamed Khider, doctoral thesis",2025,,,second,second,E7
+Toward Automated Augmentation for Traffic Classification,"Sorbonne Université, thesis",2025,10.70675/ca8a68afz0cfez494fz956cz8c5c68d82a95,,second,second,E6
+A Matrix Factorization Based Network Embedding Method for DNS Analysis,arXiv,2024,,2401.07410v2,second,second,E5
+AI-Driven Network Traffic Anomaly Detection Using Contrastive Learning in Cloud-Native Infrastructures,Journal of Advanced Artificial Intelligence Research,2023,,,second,second,E6
+Deep Packet Filtering Mechanism for Secure Internetworks,Türk bilgisayar ve matematik eğitimi dergisi,2021,10.17762/turcomat.v12i6.1956,,second,second,E5
+Performance Evaluation of Network Flow and Device Classification using Network Features and Device Embeddings,Lawrence Livermore National Laboratory (LLNL-CONF-812452),2020,,,second,second,E7
+An Intrusion Detection System Using SDAE to Enhance Dimensional Reduction in Machine Learning,JOIV: International Journal on Informatics Visualization,2022,10.30630/joiv.6.2.990,,second,second,E2
+Enhance Intrusion Detection (IDS) System Using Deep SDAE to Increase Effectiveness of Dimensional Reduction in Machine Learning and Deep Learning,International Journal of Intelligent Engineering and Systems,2022,10.22266/ijies2022.0831.13,,second,second,E2
+Effective Analysis of Encrypted Traffic for Mining Detection,Proceedings of the 12th International Conference on Information Systems Security and Privacy,2026,10.5220/0014316300004061,,second,second,E2
+Harnessing feature pruning with optimal deep learning based DDoS cyberattack detection on IoT environment,Scientific Reports,2025,10.1038/s41598-025-02152-2,,second,second,E5
+Leveraging explainable artificial intelligence for early detection and mitigation of cyber threat in large-scale network environments,Scientific Reports,2025,10.1038/s41598-025-08597-9,,second,second,E5
+An Effective Anomaly Detection Approach based on Hybrid Unsupervised Learning Technologies in NIDS,KSII Transactions on Internet and Information Systems (TIIS),2024,10.3837/tiis.2024.02.012,,second,second,E2
+Edge noise limits graph neural networks for encrypted traffic classification: A tabular-first protocol,Neurocomputing,2027,10.1016/j.neucom.2026.135334,,first,first,E5
+A Controlled Study of Shared-Endpoint Flow Topology for Self-Supervised Network Intrusion Detection,International Conference on Artificial Intelligence and Intelligent Information Processing (AIIIP),2026,10.1145/3856389.3856511,,first,first,E5
+A Three-Axis Stress Test of LLM vs Classical ML for Network Intrusion Detection under Distribution Shift and Adversarial Evasion,arXiv,2026,,2609.13511v1,first,first,E6
+Encrypted Social Media Traffic Fingerprinting Under Cross-Session Temporal Separation: A Public Benchmark and Multi-Flow Evaluation,Journal of Cybersecurity and Privacy,2026,10.3390/jcp6060216,,first,first,E6
+Evaluating Tabular Representation Learning for Network Intrusion Detection,IEEE International Conference on Cyber Security and Resilience (CSR),2026,10.1109/csr69374.2026.11759614,,first,first,E6
+Evaluation of Tabular Foundation Models on IoT Intrusion Benchmarks with Mixed Packet Windows,Electronics,2026,10.3390/electronics15245932,,first,first,E6
+From Model-centric to Problem-centric: Revisit Machine Learning for Network Traffic Classification,Proceedings of the 2026 Network Traffic Classification – Reloaded,2026,10.1145/3843199.3857228,,first,first,E6
+A First-Principles Evaluation of Graph-Based Network Intrusion Detection Systems,Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security,2026,10.1145/3830454.3846576,2609.12263v2,first,first,E7
+Locating and Repairing Negative Transfer in Few-Shot IoT and Encrypted Traffic Classification with a Control-Led Evaluation Protocol,Machine Learning and Knowledge Extraction,2026,10.3390/make8110377,,first,first,E3
+Matched-View Cross-Domain Evaluation of WireGuard VPN Traffic Classification Using Early-Flow Fingerprints,2026 22nd International Conference on Network and Service Management (CNSM),2026,10.23919/cnsm71600.2026.11814829,2608.30000v1,first,first,E6
+On the Effectiveness of Lightweight Models for Encrypted Traffic Classification,"2026 9th International Conference on Networking, Intelligent Systems & Security (NISS)",2026,10.23919/nisscps00007.2026.00037,,first,first,E2
+On the Spatiotemporal Generalization Limits of Website Fingerprinting on Tor v3 Onion Services,2026 35th International Conference on Computer Communications and Networks (ICCCN),2026,10.1109/icccn69946.2026.11662810,,first,first,E6
+POSTER: Robust Encrypted Traffic Classification under Cross-Scenario Shift,Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security,2026,10.1145/3830454.3846421,,first,first,E3
+PacketLoom: A Unified Preprocessing Framework for Multi-Modal Network Traffic Analysis,"IEEE INFOCOM Workshops, DOICT-IndSoc",2026,10.1109/infocom59046.2026.11571397,,first,first,E1
+Replicability: Challenging the Myth of Randomness Patterns in Encrypted Traffic,ACM Internet Measurement Conference (IMC),2026,10.1145/3777912.3839783,,first,first,E6
+Shortcut in Generalization: Rethinking Evaluation Protocol for Encrypted Traffic Classification,arXiv,2026,,2610.17961v1,first,first,E6
+ShortcutCatcher: Making Traffic Classification Reliable,ACM,2026,10.1145/3808671,,first,first,E3
+SoK: How Are Flows Labeled? A Lifecycle Audit of Encrypted Traffic Classification Benchmarks,arXiv,2026,,2609.02140v2,first,first,E6
+The Colossus with Feet of Clay: Debunking Encrypted Traffic Classifiers under PQC Evolution,arXiv,2026,,2608.22683v1,first,first,E6
+The Split Protocol Decides the Result: Re-Evaluating Encrypted Traffic Classification,arXiv,2026,,2611.06290v1,first,first,E3
+"Toward deployment-oriented benchmarking of intrusion detection systems: integrating threshold dynamics, distribution shift, and interpretability into comparative model evaluation",Scientific Reports,2026,10.1038/s41598-026-78345-0,,first,first,E6
+"Unknown-Traffic Detection, Calibration and Shortcut Reliance in Distilled Encrypted-Traffic Classifiers over One Year",arXiv,2026,,2609.31141v1,first,first,E6
+Demystifying Network Foundation Models,"NeurIPS, Datasets and Benchmarks Track",2025,,2509.23089v3,first,first,E6
+Exploring the application of Time Series Foundation Models to network monitoring tasks,Computer Networks,2025,10.1016/j.comnet.2025.111395,,first,first,E1
+Foundation Models for Tabular Intrusion Detection: Evaluating TabPFN and LLM Few-Shot Classification on IoT Network Security,2025 3rd International Conference on Foundation and Large Language Models Fllm 2025,2025,10.1109/fllm67465.2025.11391169,,first,first,E6
+On the Benefit of Transfer Learning in Intrusion Detection Systems,2025 IEEE Middle East Conference on Communications and Networking Mecom 2025,2025,10.1109/mecom67453.2025.11439200,,first,first,E3
+SoK: Decoding the Enigma of Encrypted Network Traffic Classifiers,IEEE S&P,2025,10.1109/sp61157.2025.00165,2503.20093v4,first,first,E6
+The Sweet Danger of Sugar: Debunking Representation Learning for Encrypted Traffic Classification,Proceedings of the ACM SIGCOMM 2025 Conference,2025,10.1145/3718958.3750498,2507.16438v1,first,first,E2
+Adversarial Attacks on Pre-trained Deep Learning Models for Encrypted Traffic Analysis,Journal of Web Engineering,2024,10.13052/jwe1540-9589.2361,,first,first,E6
+NetBench: A Large-Scale and Comprehensive Network Traffic Benchmark Dataset for Foundation Models,Proceedings 2024 IEEE International Workshop on Foundation Models for Cyber Physical Systems and Internet of Things Fmsys 2024,2024,10.1109/fmsys62467.2024.00008,2403.10319,first,first,E6
+Towards Reusable Models in Traffic Classification,TMA 2024 Proceedings of the 8th Network Traffic Measurement and Analysis Conference,2024,10.23919/tma62044.2024.10559009,,first,first,E6
+Replication: Contrastive Learning and Data Augmentation in Traffic Classification Using a Flowpic Input Representation,Proceedings of the ACM SIGCOMM Internet Measurement Conference IMC,2023,10.1145/3618257.3624820,2309.09733,first,first,E6
+Rethinking Data-driven Networking with Foundation Models: Challenges and Opportunities,Hotnets 2022 Proceedings of the 2022 21st ACM Workshop on Hot Topics in Networks,2022,10.1145/3563766.3564109,2211.06494,first,first,E6
+A Lightweight Transformer-Based Masked Autoencoder for Zero-Day Anomaly Detection in IoT Environments,2026 3rd International Conference on Cognitive Computing and Artificial Intelligence Icccai 2026,2026,10.1109/icccai69309.2026.11759117,,first,first,E5
+An Enterprise Network Encrypted Traffic Anomaly Detection Method Based on Contrastive Learning Transformer,Advances in Transdisciplinary Engineering,2026,10.3233/atde260962,,first,first,E5
+Beyond Model Scaling: Rethinking Sequence Construction for Transformer-based Network Intrusion Detection,arXiv,2026,,2610.17725v2,first,first,E1
+Continuous Select-and-Prune Incremental Learning for Encrypted Traffic Classification in Distributed SDN Networks,2024 IEEE 49th Conference on Local Computer Networks (LCN),2024,10.1109/lcn60385.2024.10639717,2612.29678v1,first,first,E3
+Curv-Tail: Lightweight Long-Tailed Encrypted Traffic Classification with Discrete Packet-Length Encoding and Lorentz Prototypes,arXiv,2026,,2609.32242v2,first,first,E5
+DCMV-FM: A dual-channel multi-view method for inner VPN tool recognition in nested encrypted tunnel,Computer Networks,2026,10.1016/j.comnet.2026.112835,,first,first,E3
+Dual-autoencoder multi-task self-supervised one-class graph anomaly detection for network traffic,Journal of King Saud University Computer and Information Sciences,2026,10.1007/s44443-026-01241-0,,first,first,E5
+Early-Stage Detection of Encrypted Malware Traffic via Multi-Flow Temporal Graph Learning,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3685079,,first,first,E3
+Encrypted Traffic Classification Based on Parallel Traffic Graphs and Graph Contrastive Learning,Electronics,2026,10.3390/electronics15235571,,first,first,E3
+Enhancing IoT network security with self-supervised multi-residual attention graph networks,Peer-to-Peer Networking and Applications,2026,10.1007/s12083-026-02288-6,,first,first,E2
+Federated Unknown Traffic Detection With Enhanced Contrastive Pre-Training and Prototyping,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3739767,,first,first,E3
+FlowETC: Behavioral Modeling and Adaptive Decision for Encrypted Traffic Classification,IEEE Transactions on Networking,2027,10.1109/ton.2026.3757888,,first,first,E3
+Foundation Models for Temporal Network Intrusion Detection,International Conference on ICT Convergence,2026,10.1109/ictc71249.2026.11796833,,first,first,E1
+GT²D: Unifying Temporal Dynamics and Spatial Topology for Encrypted Traffic Anomaly Detection,IEEE Transactions on Cognitive Communications and Networking,2026,10.1109/tccn.2026.3711089,,first,first,E3
+GraphINR-IDS: Graph-Topology-Aware implicit neural reconstruction for zero-day intrusion detection in encrypted network traffic,Journal of King Saud University - Computer and Information Sciences,2026,10.1007/s44443-026-01260-x,,first,first,E2
+HCAE-NIDS: A Hybrid Contrastive Autoencoder for Zero-Day Attack Detection,Proceedings 6th International Conference on Soft Computing for Security Applications Icscsa 2026,2026,10.1109/icscsa69367.2026.11708368,,first,first,E5
+ICT-META: In-Context Aware Few-Shot Learner for Encrypted Traffic Classification,IEEE Transactions on Machine Learning in Communications and Networking,2026,10.1109/tmlcn.2026.3685578,,first,first,E3
+MSCSA-SAFL: A Self-Supervised Semiasynchronous Federated Framework for Zero-Day Intrusion Detection in Distributed IoT,IEEE Internet of Things Journal,2026,10.1109/jiot.2026.3733547,,first,first,E5
+MambaNetBurst: Direct Byte-level Network Traffic Classification without Tokenization or Pretraining,arXiv,2026,,2605.11034v1,first,first,E3
+NetCoFi: A Budget-Aware Coarse-Fine Dual-Branch Model for Encrypted Traffic Classification,arXiv,2026,,2610.17978v1,first,first,E4
+NetLF: A Unified Traffic Classification Framework Integrating Protocol Parsing and Hybrid Sparse Attention,Proceedings of the International Conference on Computer Supported Cooperative Work in Design Cscwd,2026,10.1109/cscwd68734.2026.11581745,,first,first,E1
+Network Intrusion Detection Based on the BERT Pretrained Language Model,Big Data and Cognitive Computing,2026,10.3390/bdcc10120443,,first,first,E1
+No More Shortcuts: Network Traffic Anomaly Detection via Bidirectional Prediction,International Joint Conference on Artificial Intelligence,2026,10.24963/ijcai.2026/312,,first,first,E5
+Packet Grammar Without Labels: A Hybrid Transformer for Zero-Day Threat Detection in Network Flows,Proceedings 10th International Conference on I Smac Iot in Social Mobile Analytics and Cloud I Smac 2026,2026,10.1109/i-smac70384.2026.11747570,,first,first,E5
+PrismLLM: A traffic-domain recursive large language model with dynamic routing strategy for network traffic analysis,Computer Networks,2027,10.1016/j.comnet.2026.112920,,first,first,E3
+Recall or Relearn? A Mixture of In-Context Experts for Recurring Concept Drift,arXiv,2026,,2610.36585v1,first,first,E1
+Reliable Intrusion Detection via Conformalized Tabular Foundation Models,Proceedings of the 2026 IEEE International Conference on Cyber Security and Resilience Csr 2026,2026,10.1109/csr69374.2026.11759915,,first,first,E1
+RepTC: Representation-Aware Optimization for Efficient Traffic Classification on Edge IoT Devices,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3763387,2610.04784v1,first,first,E3
+"Robust, efficient detection of network intrusion attacks: A large language model approach",Computer Networks,2026,10.1016/j.comnet.2026.112559,,first,first,E1
+ST-GNN+AE: A Spatial-Temporal Graph Neural Network with Autoencoder Pertaining for Intrusion Detection in in IoT-Enabled Healthcare Systems,ICoICI,2026,10.1109/icoici69824.2026.11724348,,first,first,E2
+Self Supervised Graph Learning with Causal Trust Modeling for Intrusion Detection in 5G Edge Systems,Proceedings of 2nd International Conference on Recent Innovation in Science Engineering and Technology Icriset 2026,2026,10.1109/icriset69660.2026.11758836,,first,first,E5
+Self-Supervised Anomaly Detection Using Contrastive Learning for Network Security,2026 Innovations in Machine Engineering and Digital Conference Imed 2026,2026,10.1109/imed68921.2026.11484335,,first,first,E5
+Self-Supervised Federated Learning for Zero-Day Intrusion Detection in Heterogeneous Industrial IoTs,2026 22nd International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT),2026,10.1109/dcoss-iot69657.2026.00044,,first,first,E5
+TriFusion: A Self-Supervised Learning Enhanced Dual-Level Multimodal Framework for Traffic Classification,"ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",2026,10.1109/icassp55912.2026.11460777,,first,first,E5
+Trident: Structural-Temporal-Semantic Fusion via GAT-Transformer for Multi-Stage Attack Detection,IEEE International Conference on Communications,2026,10.1109/icc59461.2026.11588290,,first,first,E1
+Unravel: Robust Multi-Tab Website Fingerprinting through Reinforcement Learning-Based Sequential Traffic Disentanglement,arXiv,2026,,2612.02703v1,first,first,E5
+Adaptive Real-Time Meta-Learning Framework with Hybrid AI Classifiers for Live Detection and Mitigation of DDoS Attacks,Ietacs 2025 2025 International Conference on Innovations and Emerging Technologies in AI and Communication Systems Unifying AI and Communication for A Smarter Tomorrow,2025,10.1109/ietacs68750.2025.11385481,,first,first,E3
+Deeply fused flow and topology features for botnet detection based on a pretrained GCN,Computer Communications,2025,10.1016/j.comcom.2025.108084,,first,first,E3
+"Large Language Models Powered Malicious Traffic Detection: Architecture, Opportunities, and Case Study",IEEE Network,2025,10.1109/mnet.2025.3583088,2503.18487,first,first,E1
+M3S-UPD: Efficient Multi-Stage Self-Supervised Learning for Fine-Grained Encrypted Traffic Classification with Unknown Pattern Discovery,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3729337,2505.21462,first,first,E3
+Network Intrusion Detection Based on Few-Shot Learning with Unsupervised Pre-Training,"2025 IEEE 3rd International Conference on Control, Electronics and Computer Technology (ICCECT)",2025,10.1109/iccect64621.2025.11339535,,first,first,E2
+Self-Supervised Anomaly Detection for DoS Attacks Using Autoencoders with Attention Mechanism and Real-Time Detection,Proceedings of the 6th International Conference on Inventive Research in Computing Applications Icirca 2025,2025,10.1109/icirca65293.2025.11089924,,first,first,E5
+Self-Supervised Anomaly Detection in Encrypted Network Flows Using GRU Models with Sequence Reconstruction Loss,Iccr 2025 3rd International Conference on Cyber Resilience,2025,10.1109/iccr67387.2025.11292160,,first,first,E5
+Self-Supervised Learning of Graph Representations for Network Intrusion Detection,NeurIPS (main conference),2025,10.52202/085713-3653,2509.16625,first,first,E5
+TrustMyIDS: A BERT-Based Intrusion Detection System for Network Security,International Conference on Innovations in Intelligent Systems Advancements in Computing Communication and Cybersecurity Isac3 2025,2025,10.1109/isac364032.2025.11156784,,first,first,E5
+Unlocking Few-Shot Encrypted Traffic Classification: A Contrastive-Driven Meta-Learning Approach,Electronics Switzerland,2025,10.3390/electronics14214245,,first,first,E3
+One Train for Two Tasks: An Encrypted Traffic Classification Framework Using Supervised Contrastive Learning,arXiv,2024,,2402.07501v1,first,first,E5
+SSC-IDS: A Robust In-vehicle Intrusion Detection System Based on Self-Supervised Contrastive Learning,"2024 IEEE 23rd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",2024,10.1109/trustcom63139.2024.00278,,first,first,E1
+Towards a Transformer-Based Pre-trained Model for IoT Traffic Classification,Proceedings of IEEE IFIP Network Operations and Management Symposium 2024 NOMS 2024,2024,10.1109/noms59830.2024.10575448,2407.19051,first,first,E3
+Autoencoder Feature Residuals for Network Intrusion Detection: One-Class Pretraining for Improved Performance,Machine Learning and Knowledge Extraction,2023,10.3390/make5030046,,first,first,E2
+Deep fused flow and topology features for botnet detection basing on pretrained GCN,arXiv,2023,,2307.10583,first,first,E3
+Robust unsupervised network intrusion detection with self-supervised masked context reconstruction,Computers and Security,2023,10.1016/j.cose.2023.103131,,first,first,E5
+netFound: Foundation Model for Network Security,arXiv,2023,,2310.17025v1,first,first,E7
+Autoencoder Feature Residuals for Network Intrusion Detection: Unsupervised Pre-training for Improved Performance,2022 21st IEEE International Conference on Machine Learning and Applications (ICMLA),2022,10.1109/icmla55696.2022.00212,,first,first,E2
+Hierarchical Detection of Network Anomalies : A Self-Supervised Learning Approach,IEEE Signal Processing Letters,2022,10.1109/lsp.2022.3203296,,first,first,E2
+"A Survey on Encrypted Traffic Classification: Techniques, Challenges, and Future Directions",2026 6th International Conference on Big Data Engineering and Education (BDEE),2026,10.23919/bdeecps00013.2026.00023,,first,first,E6
+A Survey on Self-Supervised Learning in Cybersecurity: Network Intrusion and Malware Detection,Machine Learning and Knowledge Extraction,2026,10.3390/make8050121,,first,first,E6
+A Systematic Literature Review on Data-Efficient and Adaptive Learning Techniques for Encrypted Traffic Classification Under Modern Protocols,Computers,2026,10.3390/computers15050319,,first,first,E6
+A Systematic Review on the use of Deep Learning in Classifying Malicious Network Traffic,International Journal of Wireless and Microwave Technologies,2026,10.5815/ijwmt.2026.03.13,,first,first,E6
+A comprehensive survey on encrypted network traffic classification,Computer Networks,2026,10.1016/j.comnet.2026.112524,,first,first,E6
+"Few-Shot Learning for Network Intrusion Detection: Methods, Datasets, and Performance",arXiv,2026,,2609.11275v1,first,first,E6
+Network traffic classification from handcrafted features to foundation models: A comprehensive survey,Computer Networks,2026,10.1016/j.comnet.2026.112578,,first,first,E6
+GETA: Generalized Encrypted Traffic Analysis,2026 IEEE 51st Conference on Local Computer Networks (LCN),2026,10.1109/lcn67947.2026.11660777,2605.31277v1,first,first,E3
+SepSpace: payload-free open-set network traffic classification via supervised contrastive representation learning and prototype-radius rejection,Cybersecurity,2026,10.1186/s42400-026-00635-x,,first,first,E3
+Hybrid Transfer and Self-Supervised Learning Approaches in Neural Networks for Intelligent Vehicle Intrusion Detection and Analysis,IEEE Internet of Things Journal,2025,10.1109/jiot.2024.3518636,,first,first,E1
+A Multi-Scenario Traffic Classification Method Based on Pretrained Encoder and Text Convolutional Neural Network,"2024 IEEE 7th Advanced Information Technology, Electronic and Automation Control Conference (IAEAC)",2024,10.1109/iaeac59436.2024.10503735,,first,first,E1
+Payload Level Anomaly Network Traffic Detection via Semi-Supervised Contrastive Learning,"2024 IEEE 23rd International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",2024,10.1109/trustcom63139.2024.00357,,first,first,E2
+ET-SSM: Linear-Time Encrypted Traffic Classification Method Based On Structured State Space Model,2024 Asia Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC),2024,10.1109/apsipaasc63619.2025.10849155,,first,first,E4
+Facing Unknown: Open-World Encrypted Traffic Classification Based on Contrastive Pre-Training,2023 IEEE Symposium on Computers and Communications (ISCC),2023,10.1109/iscc58397.2023.10218269,,first,first,E3
+FewFine: Few-shot Malware Traffic Classification Via Transfer Learning based on Fine-tuning Strategy,"2022 IEEE Smartworld, Ubiquitous Intelligence & Computing, Scalable Computing & Communications, Digital Twin, Privacy Computing, Metaverse, Autonomous & Trusted Vehicles (SmartWorld/UIC/ScalCom/DigitalTwin/PriComp/Meta)",2022,10.1109/smartworld-uic-atc-scalcom-digitaltwin-pricomp-metaverse56740.2022.00080,,first,first,E3
+Attribute-Based Zero-Shot Learning for Encrypted Traffic Classification,IEEE Transactions on Network and Service Management,2022,10.1109/tnsm.2022.3183247,,first,first,E3
+An Encrypted Traffic Classification Method Combining Graph Convolutional Network and Autoencoder,2020 IEEE 39th International Performance Computing and Communications Conference (IPCCC),2020,10.1109/ipccc50635.2020.9391542,,first,first,E2
+"Mobile Encrypted Traffic Classification Using Deep Learning: Experimental Evaluation, Lessons Learned, and Challenges",IEEE Transactions on Network and Service Management,2019,10.1109/tnsm.2019.2899085,,first,first,E2
+Multi-Task Learning at the Mobile Edge: An Effective Way to Combine Traffic Classification and Prediction,IEEE Transactions on Vehicular Technology,2020,10.1109/tvt.2020.3005724,,first,first,E2
+Encrypted Voice Traffic Fingerprinting: An Adaptive Network Traffic Feature Encoding Model,ICC 2023 - IEEE International Conference on Communications,2023,10.1109/icc45041.2023.10279018,,first,first,E2
+The Analysis of Encrypted Video Stream Based on Low-Dimensional Embedding Method,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2024.3515816,,first,first,E3
+Learning to classify: A flow-based relation network for encrypted traffic classification,Proceedings of The Web Conference 2020,2020,10.1145/3366423.3380090,,first,first,E3
+CARD: Robustness-Preserving Transfer Learning for Network Intrusion Detection via Contrastive Adversarial Representation Distillation,IEEE Transactions on Dependable and Secure Computing,2025,10.1109/tdsc.2025.3562600,,first,first,E3
+A Website Fingerprinting Attack Based on Parameter Prediction Model for Conceptual Drift,2024 IEEE International Conference on Software System and Information Processing (ICSSIP),2024,10.1109/icssip63203.2024.11012425,,first,first,E3
+Intrusion detection using deep sparse auto-encoder and self-taught learning,Neural Computing and Applications,2020,10.1007/s00521-019-04152-6,,first,first,E2
+"FeCo: Boosting Intrusion Detection Capability in IoT Networks via Contrastive Learning,",IEEE Transactions on Dependable and Secure Computing,2025,10.1109/tdsc.2025.3544106,,first,first,E3
+A Deep Learning Approach to Network Intrusion Detection,IEEE Transactions on Emerging Topics in Computational Intelligence,2018,10.1109/tetci.2017.2772792,,first,first,E2
+Improving the Classification Effectiveness of Intrusion Detection by Using Improved Conditional Variational AutoEncoder and Deep Neural Network,Sensors,2019,10.3390/s19112528,,first,first,E2
+An Intrusion Detection Model Based on Deep Belief Networks,2014 Second International Conference on Advanced Cloud and Big Data,2014,10.1109/cbd.2014.41,,first,first,E2
+A two-stage intrusion detection system with auto-encoder and LSTMs,Applied Soft Computing,2022,10.1016/j.asoc.2022.108768,,first,first,E2
+Knacks of a hybrid anomaly detection model using deep auto-encoder driven gated recurrent unit,Computer Networks,2023,10.1016/j.comnet.2023.109681,,first,first,E2
+A novel GPU based intrusion detection system using deep autoencoder with Fruitfly optimization,SN Applied Sciences,2021,10.1007/s42452-021-04579-4,,first,first,E2
+Fed-Evolver: An automated evolving approach for federated Intrusion Detection System using adversarial autoencoder in SDN-enabled networks,Internet of Things,2024,10.1016/j.iot.2024.101397,,first,first,E5
+Deep SSAE-BiLSTM Model for DDoS Detection In SDN,2021 2nd International Conference on Computer Communication and Network Security (CCNS),2021,10.1109/ccns53852.2021.00015,,first,first,E2
+Optimizing Blockchain Communication Systems Security With Deep Logic Sparse Autoencoder and Kookaburra Search-Based Intrusion Detection,International Journal of Communication Systems,2025,10.1002/dac.70071,,first,first,E2
+A novel approach for APT attack detection based on feature intelligent extraction and representation learning,PLOS ONE,2024,10.1371/journal.pone.0305618,,first,first,E3
+Traffic Embedding: Improving the Transferability of Deep Learning Model in Anomaly Detection,2025 IEEE 45th International Conference on Distributed Computing Systems Workshops (ICDCSW),2025,10.1109/icdcsw63273.2025.00022,,first,first,E2
+A Semi-Supervised Meta-Negative-Learning Approach to Few-Shot Network Intrusion Detection in Internet of Things,IEEE Internet of Things Journal,2026,10.1109/jiot.2026.3653672,,first,first,E3
+Neural Network Method for Detecting Low-Intensity DDoS Attacks with Stochastic Fragmentation and Its Adaptation to Law Enforcement Activities in the Cyber Protection of Critical Infrastructure Facilities,Computers,2026,10.3390/computers15020084,,first,first,E2
+MAE-CAD: An IP-Based Core Network Asset Discovery Technology Based on Multiple Autoencoders,Security and Communication Networks,2022,10.1155/2022/6854344,,first,first,E1
+Dual-Channel Interactive Graph Transformer for Traffic Classification with Message-Aware Flow Representation,AAAI (main technical track),2025,10.1609/aaai.v39i1.32050,,sweep,sweep,E3
+Disentangling Multi-View Scanning in Mamba for Network Traffic Anomaly Detection,KDD,2026,10.1145/3770855.3817980,2607.22829v1,sweep,sweep,E5
+"Decompose to Understand, Fuse to Detect: Frequency-Decoupled Anomaly Detection for Encrypted Network Traffic",IEEE INFOCOM,2026,10.1109/infocom59046.2026.11571273,2605.02970v1,sweep,sweep,E5
+Facing Anomalies Head-On: Network Traffic Anomaly Detection via Uncertainty-Inspired Inter-Sample Differences,ACM Web Conference (WWW),2025,10.1145/3696410.3714621,,sweep,sweep,E5
+Zenith: Real-time Identification of DASH Encrypted Video Traffic with Distortion,ACM Multimedia,2024,10.1145/3664647.3680695,,sweep,sweep,E5
+DoLLM: Mining Inter-Flow Correlations by Pretrained Language Models to Detect Carpet Bombing DDoS,IEEE Transactions on Networking,2027,10.1109/ton.2026.3760326,2405.07638v1,sweep,sweep,E1
+Mamba4Net: Distilled Hybrid Mamba Large Language Models for Networking,IEEE ICNP,2025,10.1109/icnp65844.2025.11192368,2510.17147v1,sweep,sweep,E1
+Towards Practical Few-shot Multi-tab Website Fingerprinting,USENIX Security,2026,,,sweep,sweep,E3
+Entente: Cross-silo Intrusion Detection on Network Log Graphs with Federated Learning,NDSS,2026,10.14722/ndss.2026.230093,2503.14284v2,sweep,sweep,E5
+Navigating the Latent Manifold: Proactive Concept Drift Adaptation for Resilient NIDS,ACM CCS,2026,10.1145/3830454.3846612,2609.08623v1,sweep,sweep,E5
+KNOWML: Improving Generalization of ML-NIDS with Attack Knowledge Graphs,IEEE EuroS&P,2026,10.1109/eurosp68448.2026.00064,2506.19802v2,sweep,sweep,E5
+A Novel Contrastive Loss for Zero-Day Network Intrusion Detection,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3652529,2601.09902v1,sweep,sweep,E3
+Self-supervised Application-level Network Traffic Inversion,INET4AI Workshop at ACM CoNEXT,2025,10.1145/3769695.3771674,,sweep,sweep,E5
+AnomGraphAdv: Enhancing Anomaly and Network Intrusion Detection in Wireless Networks Using Adversarial Training and Temporal Graph Networks,ACM WiSec,2024,10.1145/3643833.3656130,,sweep,sweep,E5
+Poster: Unsupervised Dataset Cleaning Framework for Encrypted Traffic Classification,IEEE ICNP,2025,10.1109/icnp65844.2025.11192404,2509.00701v1,sweep,sweep,E5
+Quantifying the Privacy Implications of High-Fidelity Synthetic Network Traffic,ACM IMC,2026,10.1145/3777912.3839833,2511.20497v1,sweep,sweep,E6
+Specialized Foundation Models Struggle to Beat Supervised Baselines,ICLR,2025,,2411.02796v2,sweep,sweep,E1
+Bad Design Smells in Benchmark NIDS Datasets,IEEE EuroS&P,2024,10.1109/eurosp60621.2024.00042,,sweep,sweep,E6
+In Search of netUnicorn: A Data-Collection Platform to Develop Generalizable ML Models for Network Security Problems,ACM CCS,2023,10.1145/3576915.3623075,2306.08853v2,sweep,sweep,E6
+SoK: Pragmatic Assessment of Machine Learning for Network Intrusion Detection,IEEE EuroS&P,2023,10.1109/eurosp57164.2023.00042,2305.00550v1,sweep,sweep,E6
+A Review on Self-Supervised Learning in Time Series Anomaly Detection: Recent Advances and Open Challenges,ACM Computing Surveys,2026,10.1145/3770575,2501.15196v2,sweep,sweep,E6
+A Survey on Data-driven Network Intrusion Detection,ACM Computing Surveys,2022,10.1145/3472753,2009.07352v1,sweep,sweep,E6
+Website Fingerprinting Attacks and Defense Techniques: A Survey,ACM Computing Surveys,2026,10.1145/3817115,,sweep,sweep,E6
+Applying Generative Machine Learning to Intrusion Detection: A Systematic Mapping Study and Review,ACM Computing Surveys,2024,10.1145/3659575,,sweep,sweep,E6
+WiP: PRISM: Packet-level Recurrent Inference for Synthetic Mobile Traffic Generation,ACM MobiCom,2026,10.1145/3795866.3844740,,sweep,sweep,E5
+Fingerprinting the Shadows: Unmasking Malicious Servers with Machine Learning-Powered TLS Analysis,ACM Web Conference (WWW),2024,10.1145/3589334.3645719,,sweep,sweep,E3
+AI/ML for Network Security: The Emperor has no Clothes,ACM CCS,2022,10.1145/3548606.3560609,,sweep,sweep,E6
+"Deep Learning on Network Traffic Prediction: Recent Advances, Analysis, and Future Directions",ACM Computing Surveys,2025,10.1145/3703447,,sweep,sweep,E6
+Network Traffic Generation: A Survey and Methodology,ACM Computing Surveys,2023,10.1145/3488375,,sweep,sweep,E6
+Machine Learning for Cybersecurity: A Comprehensive Literature Review,ACM Computing Surveys,2026,10.1145/3796543,,sweep,sweep,E6
+A Systematic Comparison of Large Language Models Performance for Intrusion Detection,Proceedings of the ACM on Networking (CoNEXT),2024,10.1145/3696379,,sweep,sweep,E6
+DeviceGPT: A Generative Pre-Training Transformer on the Heterogenous Graph for Internet of Things,ACM SIGIR,2023,10.1145/3539618.3591972,,sweep,sweep,E1
+Net-Ev2: A Generative Simulator for Network Event Evolution,KDD,2026,10.1145/3770855.3817972,,sweep,sweep,E1
+NetLLM: Adapting Large Language Models for Networking,ACM SIGCOMM (research track),2024,10.1145/3651890.3672268,2402.02338,sweep,sweep,E1
+NetDiffusion: Network Data Augmentation Through Protocol-Constrained Traffic Generation,Proceedings of the ACM on Measurement and Analysis of Computing Systems,2024,10.1145/3639037,,sweep,sweep,E5
+Reading the Wire: Labeling IoT Device Types using Passive Network Telemetry,ACM/IRTF Applied Networking Research Workshop,2026,10.1145/3822163.3827924,,sweep,sweep,E1
+Raw Temporal Packet Fingerprint as Features for IoT Device Identification via Contrastive Continual Learning,IEEE Transactions on Networking,2026,10.1109/ton.2026.3767201,,sweep,sweep,E3
+Few-Packet Traffic Classification under Dynamic Network Conditions,IEEE/ACM IWQoS,2026,10.1109/iwqos70441.2026.11661262,,sweep,sweep,E5
+Fooling Multi-Tab Browsing: Few-Shot Website Fingerprinting Attacks and Lightweight Obfuscation Defenses,IEEE Transactions on Dependable and Secure Computing,2026,10.1109/tdsc.2026.3722663,,sweep,sweep,E3
+HomeGuardian: Detecting Behavioral Anomalies Through Implicit Profiling in Smart Home Systems,IEEE Transactions on Mobile Computing,2026,10.1109/tmc.2026.3730188,,sweep,sweep,E5
+End-to-End Open-Set Semi-Supervised Learning for Fine-Grained Encrypted Traffic Classification,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3653575,,sweep,sweep,E5
+An Adaptability-Enhanced Few-Shot Website Fingerprinting Attack Based on Collusion,IEEE Transactions on Information Forensics and Security,2024,10.1109/tifs.2024.3433586,,sweep,sweep,E3
+A Zero-Latency Website Identification for QUIC Traffic Based on Feature Alignment,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3615743,,sweep,sweep,E3
+Two Heads Are Not Better Than One: Continual Learning From Multiple Models for Encrypted Traffic Analysis,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3712230,,sweep,sweep,E3
+Two Heads Are Better Than One: Models-to-Model Learning for Encrypted Traffic Analysis,IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3723131,,sweep,sweep,E3
+A Semantic Detection Method for Network Flows With Global and Generalized Nature,IEEE Transactions on Network and Service Management,2024,10.1109/tnsm.2024.3390180,,sweep,sweep,E3
+MOTA: Mixture of Traffic Agents for Robust Network Traffic Classification,IEEE/ACM IWQoS,2025,10.1109/iwqos65803.2025.11143417,,sweep,sweep,E1
+Relational Graph Attention Network Combined with Burst Position Encoding for Traffic Classification,IEEE/ACM IWQoS,2025,10.1109/iwqos65803.2025.11143313,,sweep,sweep,E3
+Poster: SCL-IDS - A Semi-Supervised Continual Learning Framework for Adaptive Intrusion Detection,IEEE ICNP (poster),2025,10.1109/icnp65844.2025.11192323,,sweep,sweep,E3
+Traffic2Chain: Revealing Covert Multi-Step Attacks Through Unsupervised Traffic Behaviour Correlation,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3601396,,sweep,sweep,E1
+SOFA: Service-Oriented Fine-Grained Attack Traffic Detection With Meta Learning,IEEE Transactions on Networking,2026,10.1109/ton.2025.3648394,,sweep,sweep,E3
+On the Quest for Foundation Generative-AI Models for Anomaly Detection in Time-Series Data,IEEE EuroS&P Workshops,2024,10.1109/eurospw61312.2024.00034,,sweep,sweep,E2
+Beyond Token Attention: Contiguous and Interpretable Payload Identification for Web Attacks,IEEE/IFIP DSN,2026,10.1109/dsn69566.2026.00044,,sweep,sweep,E3
+Take a Deep Look at Network Traffic Analysis Based Internet of Things Device Fingerprinting,IEEE Transactions on Mobile Computing,2026,10.1109/tmc.2026.3712070,,sweep,sweep,E3
+QuCAD-IDS: cross-domain network intrusion detection via hierarchical contrastive autoencoding and queue-based adaptive distillation,Journal of King Saud University Computer and Information Sciences,2026,10.1007/s44443-026-00688-5,,second,second,E2
+Early Attack Identification in the Wild,IEEE Transactions on Networking,2026,10.1109/ton.2026.3677135,,second,second,E2
+Self supervised intrusion detection algorithm based on dynamic spatiotemporal graph,Applied Intelligence,2026,10.1007/s10489-026-07371-2,,second,first,E5
+Self supervised traffic embedding for high resolution risk assessment in large scale campus networks,Scientific Reports,2026,10.1038/s41598-026-60627-2,,second,second,E3
+A deep learning–driven cyber attack avoidance framework for secure IoT-enabled smart city transportation systems,The Journal of Supercomputing,2026,10.1007/s11227-026-08343-6,,second,second,E5
+A Federated Semi-Supervised Framework for Data Efficiency and Privacy-Preserving Intrusion Detection in Internet of Things,IEEE Transactions on Network and Service Management,2026,10.1109/tnsm.2026.3742261,,second,second,E5
+A robust hybrid deep learning framework for IoT intrusion detection with adaptive feature embedding and imbalance-aware optimization,Scientific Reports,2026,10.1038/s41598-026-59121-6,,second,second,E3
+Adaptive and Privacy-Resilient Intrusion Detection Using Federated Open-Set Contrastive Learning with Calibrated Threat Intelligence,IEEE International Symposium on Technology and Society (ISTAS),2026,10.1109/istas70684.2026.11818001,,second,second,E5
+An ensemble intrusion detection model for an airborne network using data augmentation and dynamic sampling,Cluster Computing,2027,10.1007/s10586-026-06793-4,,second,second,E1
+IoT-CAGraph: A Confidence-Aware Graph Learning Framework for Dependable Malicious Domain Detection in IoT Networks,IEEE Internet of Things Journal,2026,10.1109/jiot.2026.3748288,,second,second,E3
+NIDS-GPT: A New GPT-Based Model for Anomaly Data Package Detection,"Information Security Practice and Experience (ISPEC 2025), Lecture Notes in Computer Science 16418",2026,10.1007/978-981-95-9284-5_23,,second,second,E5
+A Self-Learning Cyber Threat Detection Framework Using Federated Contrastive Intelligence,Conference on Latest Innovations in Computing and Knowledge (CLICK),2026,10.1109/click68749.2026.11741482,,second,second,E5
+A Time–Frequency Multi-Task Framework for Network Monitoring and Anomaly Detection,IEEE Transactions on Cognitive Communications and Networking,2026,10.1109/tccn.2026.3721519,,second,second,E1
+Compression Enhanced Masked Autoencoders for IoT Intrusion Detection,10th International Workshop on Advances in Sensors and Interfaces (IWASI),2025,10.1109/iwasi66786.2025.11122006,,second,second,E1
+Network Traffic Foundation Model with Adaptation via In-Context Learning and Mixture-of-Experts,NeurIPS 2025 Workshop: AI and ML for Next-Generation Wireless Communications and Networking (AI4NextG),2025,,,second,second,E2
+Management of Sensor-Temporal Threats AIML-Based Explainable IDS for Cyber-Physical Systems,IEEE International Conference on Recent Trends in Computing and Smart Mobility (RCSM),2025,10.1109/rcsm67767.2025.11506754,,second,second,E5
+Self-Supervised and Domain-Adaptive Deep Learning for Early Detection of Cyber-Attacks in Healthcare IoT Systems,"International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)",2025,10.1109/3ict68299.2025.11442237,,second,second,E5
+AFedSLL-LDL: a framework based-on federated self-supervised learning and lightweight deep learning for attack detection in serverless edge computing,Cluster Computing,2025,10.1007/s10586-025-05673-7,,second,second,E2
+Reinforcement Learning with Contrastive Unsupervised Representations for Traffic Engineering in Hybrid SDN,2023 15th International Conference on Communication Software and Networks (ICCSN),2023,10.1109/iccsn57992.2023.10297329,,second,second,E7
+Anomaly Detection in Network Traffic Using Advanced Machine Learning Techniques: A Self-Supervised Contrastive Learning Approach,IEEE International Conference on Intelligent Technologies for a Sustainable and Inclusive Future (ICITSIF),2026,10.1109/icitsif69060.2026.11608892,,second,second,E5
+C2 Traffic Detection Based on Context-aware Language Model,Computer Engineering,2026,10.19678/j.issn.1000-3428.0070472,,second,second,E1
+Dynamic Malicious Encrypted Traffic Detection via Temporal Knowledge Graph in Cloud-Edge Networks,2026 IEEE/ACM International Symposium on Quality of Service (IWQoS),2026,10.1109/iwqos70441.2026.11661217,,second,second,E5
+FCAL: An Asynchronous Federated Contrastive Semi-supervised Learning Approach for Network Traffic Classification,"Information and Communications Security (ICICS 2025), Lecture Notes in Computer Science",2026,10.1007/978-981-95-3537-8_23,,second,second,E2
+MCLA: A self-supervised learning-powered lightweight multi-scale convolutional linear attention framework for unknown attack detection in maritime IoT intrusion detection systems,Applied Soft Computing,2026,10.1016/j.asoc.2026.115726,,second,second,E5
+SA-IDS: a self-supervised and adaptive intrusion detection system for edge-based IIoT security with label-free drift resilience,Cluster Computing,2026,10.1007/s10586-026-06562-3,,second,second,E1
+A threat-aware self-healing federated intrusion detection framework for secure IIoT supply-chain networks,Journal of Big Data,2026,10.1186/s40537-026-01525-2,,second,second,E3
+Buffer-Guided Online Intrusion Detection under Dynamic Wireless Traffic,2026 IEEE International Conference on Communications Workshops (ICC Workshops),2026,10.1109/iccworkshops63917.2026.11586308,,second,second,E2
+MAG-IDS: Multi-level Adaptive Gated Graph Learning for Network Intrusion Detection,"International Symposium on Advances in Electrical, Electronics and Computer Engineering (ISAEECE)",2026,10.1109/isaeece70502.2026.11635660,,second,second,E5
+PANACEA: A Model-Based Framework for Self-Protecting Systems,"2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",2026,10.1109/compsac69091.2026.00216,,second,second,E6
+Unsupervised representation learning for anomaly detection in power grid communications via spatio-temporal graph neural networks,Neurocomputing,2026,10.1016/j.neucom.2026.134408,,second,second,E5
+An Intelligent Intrusion Detection and Mitigation Model Using Self-Supervised Auto Encoders and Ensemble Learning,Communications in Computer and Information Science (ASCIS 2025),2026,10.1007/978-3-032-17834-3_13,,second,first,E5
+X-GraphIDS: Explainable Graph Neural Network-based Intrusion Detection System,2026 International Conference on Data Science for Cyber-Physical Systems Resilience using Advanced Applications (ICDCA),2026,10.1109/icdca69396.2026.11620243,,second,second,E5
+A Communication-Efficient Federated Contrastive Learning Framework for Intrusion Detection,"Advanced Intelligent Computing Technology and Applications (ICIC 2025), Communications in Computer and Information Science 2569",2025,10.1007/978-981-96-9958-2_24,,second,second,E5
+MGCRL: Multi-Scale Graph Contrastive Representation Learning For Network Intrusion Detection,IEEE Global Communications Conference (GLOBECOM),2025,10.1109/globecom59602.2025.11431646,,second,second,E5
+Mining Multi-Scale Spatial-Frequency Clues for Unsupervised Intrusion Detection,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3620090,,second,second,E5
+SemiAF: Semi-Supervised App Fingerprinting on Unknown Traffic via Graph Neural Network,IEEE/IFIP International Conference on Dependable Systems and Networks (DSN),2025,10.1109/dsn64029.2025.00051,,second,second,E3
+Artificial Intelligence-Powered Cybersecurity Reinforcement Agents: Self-Supervised Deep Representation Learning Using High-Dimensional Real-Time Attack Mitigation Techniques,IEEE International Conference on ICT in Business Industry & Government (ICTBIG),2025,10.1109/ictbig68706.2025.11323852,,second,second,E4
+CAEAID: An incremental contrast learning-based intrusion detection framework for IoT networks,Computer Networks,2025,10.1016/j.comnet.2025.111161,,second,second,E2
+DygLM: Detecting Lateral Movement Threat via Continuous-time Dynamic Graph Learning,2025 28th International Conference on Computer Supported Cooperative Work in Design (CSCWD),2025,10.1109/cscwd64889.2025.11033299,,second,second,E5
+Multi-view graph contrastive representative learning for intrusion detection in EV charging station,Applied Energy,2025,10.1016/j.apenergy.2025.125439,,second,second,E1
+SSA-GAT: Graph-Based Self-supervised Learning for Network Intrusion Detection,"Artificial Neural Networks and Machine Learning (ICANN 2024), Lecture Notes in Computer Science",2024,10.1007/978-3-031-72356-8_31,,second,first,E5
+Towards Graph Embedding-Based Early and Reliable Network Intrusion Detection,2024 Global Conference on Communications and Information Technologies (GCCIT),2024,10.1109/gccit63234.2024.10862770,,second,second,E3
+Jbeil: Temporal Graph-Based Inductive Learning to Infer Lateral Movement in Evolving Enterprise Networks,2024 IEEE Symposium on Security and Privacy (SP),2024,10.1109/sp54263.2024.00009,,second,second,E5
+DNSScope: Fine-Grained DNS Cache Probing for Remote Network Activity Characterization,IEEE INFOCOM 2024 - IEEE Conference on Computer Communications,2024,10.1109/infocom52122.2024.10621277,,second,second,E3
+Hermes: Boosting the Performance of Machine-Learning-Based Intrusion Detection System through Geometric Feature Learning,ACM MobiHoc,2024,10.1145/3641512.3686380,,second,second,E3
+MonkeyGPT: Generative AI in Network Anomaly Detection of Video Conference Applications,2024 IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA),2024,10.1109/ispa63168.2024.00171,,second,second,E5
+RFG-HELAD: A Robust Fine-Grained Network Traffic Anomaly Detection Model Based on Heterogeneous Ensemble Learning,IEEE Transactions on Information Forensics and Security,2024,10.1109/tifs.2024.3402439,,second,second,E3
+Using Siamese Networks and Autoencoders for Feature Reduction in IoT Security,GLOBECOM 2024 - 2024 IEEE Global Communications Conference,2024,10.1109/globecom52923.2024.10901591,,second,second,E2
+Self-Supervised Graph Neural Networks Uncover User Activity Patterns,"Uppsala University, Department of Information Technology, master's thesis IT mDV 24 035",2024,,,second,second,E5
+A Zero-shot Deep Learning Approach for Unknown IoT Botnet Attack Detection,RIVF International Conference on Computing and Communication Technologies (RIVF),2023,10.1109/rivf60135.2023.10471793,,second,second,E2
+Train Without Label: A Self-supervised One-Class Classification Approach for IoT Anomaly Detection,"IITI 2023, Lecture Notes in Networks and Systems 777",2023,10.1007/978-3-031-43792-2_8,,second,second,E2
+2MiCo: A Contrastive Semi-Supervised Method with Double Mixup for Smart Meter Modbus RS-485 Communication Security,"2023 IEEE 9th Intl Conference on Big Data Security on Cloud (BigDataSecurity), IEEE Intl Conference on High Performance and Smart Computing (HPSC) and IEEE Intl Conference on Intelligent Data and Security (IDS)",2023,10.1109/bigdatasecurity-hpsc-ids58521.2023.00016,,second,second,E1
+Robust Malicious Domain Detection against Adversarial Attacks on Heterogeneous Graph,"IEEE International Conference on Systems, Man, and Cybernetics (SMC)",2023,10.1109/smc53992.2023.10394463,,second,second,E5
+Self-Supervised Association of Wi-Fi Probe Requests Under MAC Address Randomization,IEEE Transactions on Mobile Computing,2023,10.1109/tmc.2022.3205924,,second,second,E3
+InvarFlow: Shortcut-Invariant Pre-training for Generalizable Encrypted Traffic Classification,ICLR 2027 conference submission,2026,,,second,second,E5
+ADHCE-IDS Adaptive Hybrid Embedding and Transformer-based Packet-Level Intrusion Detection System,International Conference on Trends in Material Science and Inventive Materials (ICTMIM),2026,10.1109/ictmim68190.2026.11507579,,second,second,E7
+EarlyDLM: Early Detecting Lateral Movements Through Graph and Loopback Sequence Embedding,IEEE Transactions on Network Science and Engineering,2026,10.1109/tnse.2025.3584627,,second,second,E5
+A Resilient IoT Security Model Based on Hybrid Deep Learning and Active Traffic Filtering with Ensemble Voting,"IEEE International Conference on Cybernetics, Cognition and Machine Learning Applications (ICCCMLA)",2025,10.1109/icccmla66092.2025.11580990,,second,second,E7
+Understanding and Bridging the Gap Between Unsupervised Network Representation Learning and Security Analytics,2024 IEEE Symposium on Security and Privacy (SP),2024,10.1109/sp54263.2024.00012,,second,second,E5
+Network Intrusion Detection Using Transformer Models and Natural Language Processing for Enhanced Web Application Attack Detection,Jurnal Nasional Pendidikan Teknik Informatika (JANAPATI),2024,10.23887/janapati.v13i3.82462,,second,second,E1
+Structural Node Representation Learning for Detecting Botnet Nodes,"Computational Science and Its Applications (ICCSA 2023), Lecture Notes in Computer Science 13956",2023,10.1007/978-3-031-36805-9_47,,second,second,E1
+IP2vec: an IP node representation model for IP geolocation,Frontiers of Computer Science,2024,10.1007/s11704-023-2616-9,,second,second,E1
+Malicious encrypted traffic features extraction model based on unsupervised feature adaptive learning,Journal of Computer Virology and Hacking Techniques,2022,10.1007/s11416-022-00429-y,,second,second,E2
+HGIB-Pro: Heterogeneous graph contrastive neural network with information bottleneck for open-set intrusion detection,Expert Systems with Applications,2027,10.1016/j.eswa.2026.134490,,second,second,E5
+MGCL: Tor Website Fingerprinting For Reload Scenario,SSRN Electronic Journal,2026,10.2139/ssrn.7434487,,second,second,E3
+Heterogeneous Graph Contrastive Learning for Stealth VPN Node Detection,2026 IEEE Symposium on Computers and Communications (ISCC),2026,10.1109/iscc70364.2026.11739939,,second,second,E3
+A capsule network approach for traffic anomaly detection based on enhanced representation learning,The Journal of Supercomputing,2026,10.1007/s11227-026-08336-5,,second,second,E1
+A neural-symbolic dynamic graph framework for real-time anomaly detection in software-defined industrial cyber-physical systems,Engineering Research Express,2026,10.1088/2631-8695/aea5e8,,second,second,E1
+"Federated Self-Supervised Graph and Transformer Architectures for Adaptive, Privacy-Preserving Network Traffic Anomaly Detection",International Scientific Journal of Engineering and Management,2026,10.55041/isjem.acme066,,second,second,E5
+Identifying Encrypted LLM Dialogue Traffic via Contrastive Dual-View Temporal Attention,2026 IEEE International Conference on Multimedia and Expo (ICME),2026,10.1109/icme66108.2026.11791528,,second,second,E5
+Intrusion detection in resource-constrained IoT with encoder-based anomaly detection and contrastive learning,Internet of Things,2026,10.1016/j.iot.2026.102129,,second,second,E3
+LSGLM: An Efficient Threat Detection Method Based on Large-Scale Graph Parallelized Learning,IEEE Transactions on Cognitive Communications and Networking,2026,10.1109/tccn.2026.3689845,,second,second,E3
+A Framework for Automation of Signatures Using Encrypted Traffic Analysis and Machine Learning,"SCI 2025, Lecture Notes in Networks and Systems 1683",2026,10.1007/978-3-032-08243-5_8,,second,second,E6
+A Quantitative Approach for Threat Assessment from Heterogeneous Web Security Logs,"Knowledge Science, Engineering and Management (KSEM 2026), Lecture Notes in Computer Science",2027,10.1007/978-981-92-2868-3_10,,second,second,E1
+A Secure Industrial IoT-based Battery Management System: Integrating Deep Learning Prognostics with Cyber-Resilient Intrusion Detection,International Conference on Modern Sustainable Systems (CMSS),2026,10.1109/cmss69636.2026.11688207,,second,second,E5
+Adapting Large Language Models for Encrypted Traffic Analysis Services: An Efficient Realization With Mixture of LoRA Experts,IEEE Transactions on Services Computing,2026,10.1109/tsc.2026.3671484,,second,second,E1
+Adaptive masked autoencoder for anomaly detection,Neural Computing and Applications,2026,10.1007/s00521-026-12281-y,,second,second,E5
+BiMamba: A Lightweight Bidirectional Mamba Network for Encrypted Traffic Classification,"Inscrypt 2026, Lecture Notes in Computer Science 17228",2027,10.1007/978-981-92-7678-3_8,,second,second,E3
+CAPTOR: Cyber Attack Protection via Temporal Online Graph Representation Learning,IEEE Transactions on Big Data,2026,10.1109/tbdata.2025.3621145,,second,second,E2
+Cloud Native Threat Intelligence Framework for AI and ML Enabled Detection and Mitigation of Zero Day Attacks,"International Congress on Information and Communication Technology (ICICT 2026), Lecture Notes in Networks and Systems 2113",2027,10.1007/978-3-032-36005-2_37,,second,second,E5
+Detecting Multi-Vector Attacks in FutureG Networks via LLM-Guided Contrastive Learning,IEEE Military Communications Conference (MILCOM),2026,10.1109/milcom67113.2026.11820273,,second,second,E5
+Evaluating Dual-View Representation Learning for Multi-Class Network Intrusion Detection,2026 19th Conference on Fundamental and Applied IT Research (FAIR),2026,10.1109/fair71071.2026.11826083,,second,second,E3
+Explainable AI for Industrial IoT Multi-Protocol Intrusion Detection in Private 5G Network,IEEE Conference on Local Computer Networks Companion Proceedings (LCN-C),2026,10.1109/lcn-c71703.2026.11775674,,second,second,E3
+Machine Learning for Semi-Autonomous Cybersecurity Operations: From Anomaly Detection to Threat Response,KTH Royal Institute of Technology,2026,,,second,second,E5
+MLC: A Hierarchical Correlation-Based Application Traffic Identification Method,International Conference on Computer Supported Cooperative Work in Design (CSCWD),2026,10.1109/cscwd68734.2026.11582462,,second,second,E3
+MVC-IDF: An Online Intrusion Detection Framework for Ship Communication Networks Based on Multi-View Collaboration,2026 3rd International Conference on Electronic Engineering and Information Systems (EEISS),2026,10.1109/eeiss69782.2026.11584545,,second,second,E2
+PCNA-IDS: An integrated lightweight intrusion detection system in internet of vehicles with federated contrastive learning and differential privacy,Knowledge-Based Systems,2026,10.1016/j.knosys.2026.115346,,second,second,E5
+"Robust Malicious Network Traffic Detection Framework With Automated Drift Detection, Identification, and Adaptation",IEEE Transactions on Information Forensics and Security,2026,10.1109/tifs.2026.3694664,,second,second,E2
+SiamIDS: A novel cloud-centric Siamese Bi-LSTM framework for interpretable intrusion detection in large-scale IoT networks,Computer Standards & Interfaces,2026,10.1016/j.csi.2025.104119,,second,second,E2
+Temporal Graph Networks for Lateral-Movement Detection in Enterprise Authentication Logs,Mesopotamian Journal of CyberSecurity,2026,10.68212/2958-6542.1135,,second,second,E5
+TGTC: A Temporal Graph Neural Network for Encrypted Traffic Classification,International Conference on Computer Supported Cooperative Work in Design (CSCWD),2026,10.1109/cscwd68734.2026.11582715,,second,second,E3
+Traffic Anomaly Detection via Dimension-Aware Multi-View Alignment,"IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",2026,10.1109/icassp55912.2026.11463205,,second,second,E5
+VLSA-CL: A variational latent space alignment and contrastive learning framework for robust detection of IoT botnet attacks under concept drift,Neurocomputing,2026,10.1016/j.neucom.2026.134098,,second,second,E2
+GIC-IDS: A Unified Graph Intrusion Detection Framework with Information Bottleneck and Contrastive Learning,Journal of Signal Processing Systems,2026,10.1007/s11265-026-02006-8,,second,second,E3
+UMH-ID: Unifying Multi-Expert Attention and Hard Contrastive Learning for Robust IoT Intrusion Detection,"2026 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",2026,10.1109/smc63593.2026.11788242,,second,second,E5
+Federated Learning for Network Traffic Classification: A Knowledge Consolidation Approach,IEEE Transactions on Network Science and Engineering,2026,10.1109/tnse.2025.3587310,,second,second,E1
+Attention-based and contrastive deep learning models for real-time anomaly detection in Edge-IIoT networks,Scientific Reports,2026,10.1038/s41598-026-70891-x,,second,second,E3
+Causal Trust-Adaptive Graph Transformer for Self-Supervised Intrusion Detection in 5G Edge Networks,2026 International Conference on Innovations in Engineering and Technology (ICIET),2026,10.1109/iciet70550.2026.11712788,,second,second,E5
+LLM-Auth: Protocol-Aware Large Language Model Fine-Tuning for Scalable IoT Device Behavioral Authentication,"International Conference on Algorithms, Software Engineering and Network Security (ASENS)",2026,10.1109/asens69964.2026.11605297,,second,second,E1
+SemiRoot: A Semi-Supervised Deep Learning Framework for Root-Cause Analysis of QoE Degradations in Mobile Networks,IEEE International Conference on Communications Workshops (ICC Workshops),2026,10.1109/iccworkshops63917.2026.11586658,,second,second,E3
+TSCCH: Three-Stage Contrastive Learning with Cross-domain Convolution Fusion and Hybrid Loss Function for IoT Attack Prediction,IEEE Transactions on Dependable and Secure Computing,2026,10.1109/tdsc.2026.3733564,,second,second,E3
+"Adaptive hybrid deep learning for smart grid cybersecurity: Integrating ST-GNN, transformers, and feature fusion",Energy Exploration & Exploitation 44(3),2026,10.1177/01445987251405490,,second,second,E5
+Hybrid-Net: A Multimodal Deep Learning Framework for Anonymous Traffic Classification,IEEE International Conference on Data Science in Cyberspace (DSC),2025,10.1109/dsc67331.2025.00035,,second,second,E1
+An Enhanced Intrusion Detection Method Combined with Contrastive Federated Learning,"Algorithms and Architectures for Parallel Processing (ICA3PP 2024), Lecture Notes in Computer Science 15255",2025,10.1007/978-981-96-1548-3_1,,second,second,E3
+Clusters in chaos: A deep unsupervised learning paradigm for network anomaly detection,Journal of Network and Computer Applications,2025,10.1016/j.jnca.2024.104083,,second,second,E2
+CyberGuardians: Emerging Applications of Advanced Deep Learning Architectures for Proactive Cybersecurity,Global AI Summit - International Conference on Artificial Intelligence and Emerging Technology (AI Summit),2025,10.1109/aisummit66170.2025.11410843,,second,second,E3
+IDS-Twin: Digital Twin-Based Intrusion Detection Systems for Wireless Networks,IEEE Networking Letters,2025,10.1109/lnet.2025.3606789,,second,second,E3
+LAGER: Layer-wise Graph Feature Extractor for Network Intrusion Detection,2025 55th Annual IEEE/IFIP International Conference on Dependable Systems and Networks (DSN),2025,10.1109/dsn64029.2025.00021,,second,second,E5
+unFlowS: An Unsupervised Construction Scheme of Flow Spectrum for Network Traffic Detection,IEEE Transactions on Information Forensics and Security,2025,10.1109/tifs.2025.3550060,,second,second,E2
+Zero-Day Attack Detection Based on BERT and Incremental Learning in IoT,44th Chinese Control Conference (CCC),2025,10.23919/ccc64809.2025.11178833,,second,second,E1
+EBIDS: efficient BERT-based intrusion detection system in the network and application layers of IoT,Cluster Computing,2025,10.1007/s10586-024-04775-y,,second,second,E3
+Spatio-Temporal Diffusion Model for Cellular Traffic Generation,IEEE Transactions on Mobile Computing,2026,10.1109/tmc.2025.3591183,,second,second,E1
+Unknown Category Malicious Traffic Detection Based on Contrastive Learning,"ML4CS 2024, Lecture Notes in Computer Science 15566",2025,10.1007/978-981-96-4566-4_16,,second,second,E3
+Exploring the unseen: A transformer-based unknown traffic detection scheme with contextual feature representation,Computer Networks 265,2025,10.1016/j.comnet.2025.111286,,second,second,E3
+Anomal-EFD: A self-supervised model for anomaly detection in dynamic IoT networks,Peer-to-Peer Networking and Applications,2026,10.1007/s12083-025-02184-5,,second,second,E5
+Self-Supervised Deep Learning for Secure and Efficient IoT Device Authentication,2025 International Conference on Inventive Computation Technologies (ICICT),2025,10.1109/icict64420.2025.11004963,,second,second,E5
+Towards Reliable Detection of Malicious DNS-over-HTTPS (DoH) Tunneling Traffic Under Low-Quality Training Data,"Advanced Intelligent Computing Technology and Applications (ICIC 2025), LNCS 15845",2025,10.1007/978-981-96-9872-1_35,,second,second,E2
+Machine Learning Models in Network Intrusion Detection Systems: Self-Supervised Detection of Malicious Flows and Traffic Patterns Recognition in Programmable Networks,Technische Universität Darmstadt,2024,10.26083/tuprints-00027840,,second,second,E7
+A credible traffic prediction method based on self-supervised causal discovery,Science China Information Sciences,2024,10.1007/s11432-023-3899-1,,second,second,E5
+A lightweight IoT intrusion detection model based on improved BERT-of-Theseus,Expert Systems with Applications,2024,10.1016/j.eswa.2023.122045,,second,second,E3
+Anomaly Based Intrusion Detection using Large Language Models,2024 IEEE/ACS 21st International Conference on Computer Systems and Applications (AICCSA),2024,10.1109/aiccsa63423.2024.10912623,,second,second,E1
+CluSAD: Self-Supervised Learning-Based Anomaly Detection for Industrial Control Systems,2024 5th International Conference on Electronic Communication and Artificial Intelligence (ICECAI),2024,10.1109/icecai62591.2024.10675256,,second,second,E1
+Federated continual representation learning for evolutionary distributed intrusion detection in Industrial Internet of Things,Engineering Applications of Artificial Intelligence,2024,10.1016/j.engappai.2024.108826,,second,second,E3
+Continual Contrastive Anomaly Detection under Natural Data Distribution Shifts,"International Conference on Automation, Control and Robotics Engineering (CACRE)",2023,10.1109/cacre58689.2023.10208545,,second,second,E5
+SSCMT-ETC: A Semi-Supervised Contrastive Mean Teacher Model for Encrypted Traffic Classification,"International Conference on Sensing, Measurement, Communication and Internet of Things Technologies (SMC-IoT)",2023,10.1109/smc-iot62253.2023.00031,,second,second,E5
+AI-enabled Multi-modal Network Anomaly Association: A Deep Self/Semi-Supervised Learning Approach,IEEE International Conference on Communications (ICC),2022,10.1109/icc45855.2022.9839022,,second,second,E1
+ETSGAN: A Semi-supervised Generative Adversarial Transformers for Encrypted Traffic Detection with Limited Supervision,"International Conference on Intelligent Computing (ICIC 2026), Communications in Computer and Information Science 3036",2027,10.1007/978-981-92-3541-4_21,,second,second,E4
+T-MTAD: A Lightweight Multiscale Time-Series Framework with Causal Attention for Network Traffic Anomaly Detection,"Information and Communications Security (ICICS 2026), Lecture Notes in Computer Science",2027,10.1007/978-981-92-6857-3_7,,second,second,E5
+Encrypted Malware Traffic Detection via Flow Behavior Graph Adapting to Protocol Evolution,2026 29th International Conference on Computer Supported Cooperative Work in Design (CSCWD),2026,10.1109/cscwd68734.2026.11582806,,second,second,E3
+Optimization Based Feature Selection and ML-Driven Anomaly Classification for Fog Environment,Internet Technology Letters,2026,10.1002/itl2.70299,,second,second,E5
+Large Language Models for Diagnostics of OT Real-Time Communication Networks,IEEE International Conference on Robot and Human Interactive Communication (RO-MAN),2026,10.1109/ro-man72286.2026.11714914,,second,second,E1
+Network Anomaly Detection Using Graph Embedding,"ICT for Sustainable Development (ICT4SD 2025), Lecture Notes in Networks and Systems 1656",2026,10.1007/978-3-032-06703-6_41,,second,second,E5
+A novel optimized hybrid deep learning model for intrusion detection in software defined internet of things (SDIoT) environment,Cluster Computing,2025,10.1007/s10586-025-05639-9,,second,second,E3
+A Robust Federated Learning System Against Data Poisoning Attacks in IoT Networks,Journal of Reliable Intelligent Environments,2025,10.1007/s40860-025-00263-1,,second,second,E5
+Anomaly-based network intrusion detection using denoising autoencoder and Wasserstein GAN synthetic attacks,Applied Soft Computing,2025,10.1016/j.asoc.2024.112455,,second,second,E2
+Graph-Based Detection of Encrypted Malicious Traffic with Spatio-Temporal Features,"International Conference on Emerging Internet, Data and Web Technologies (EIDWT 2024)",2024,10.1007/978-3-031-53555-0_8,,second,second,E4
+Abnormal Traffic Detection: Traffic Feature Extraction and DAE-GAN With Efficient Data Augmentation,IEEE Transactions on Reliability,2023,10.1109/tr.2022.3204349,,second,second,E5
+Leveraging Token-Based Representation to Detect Lateral Movement,"Asia-Pacific Conference on Image Processing, Electronics and Computers (IPEC)",2023,10.1109/ipec57296.2023.00074,,second,second,E1
+LogBERT-BiLSTM: Detecting Malicious Web Requests,"Artificial Neural Networks and Machine Learning - ICANN 2022, LNCS 13531",2022,10.1007/978-3-031-15934-3_58,,second,second,E3
+PEAN: A Packet-level End-to-end Attentive Network for Encrypted Traffic Identification,IEEE International Conference on High Performance Computing and Communications (HPCC/DSS/SmartCity/DependSys),2021,10.1109/hpcc-dss-smartcity-dependsys53884.2021.00061,,second,second,E7
+Short-time prediction of DNS queries using deep learning and pre-trained word embedding,2021 XLVII Latin American Computing Conference (CLEI),2021,10.1109/clei53233.2021.9640221,,second,second,E7
+Rare-Class Data Augmentation and Long-Tailed Network Traffic Classification via Conditional WGAN-GP and NetMamba,"ICIC 2026, Lecture Notes in Computer Science 16652",2027,10.1007/978-981-92-3423-3_45,,second,second,E5
+Self-Supervised Representation Learning for Zero-Day Attack Detection and Cross-Project Software Vulnerability Identification,SSRN Electronic Journal,2026,10.2139/ssrn.7729699,,second,second,E6
+SemiFlow: Website Fingerprinting Using Semi-Supervised Learning,"IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",2025,10.1109/trustcom66490.2025.00294,,second,second,E5
+SmartCityFM: A Multimodal Foundation Model for Urban Intelligence Trained on Telecom Network Data,SSRN Electronic Journal,2025,10.2139/ssrn.5210614,,second,second,E6
+Jibber-Jabber!: Encoding the (Un-)Natural Language of Network Devices and Applications,"DBSec 2025, Lecture Notes in Computer Science 15722",2025,10.1007/978-3-031-96590-6_1,,second,second,E3
+IoT Device Identification Method Based on Transformer and Clustering,SSRN,2025,10.2139/ssrn.5211585,,second,second,E3
+Predictive Incident Detection: Architectural Proposal for Local AI in SOC,"Padova Digital University Archive (Ateneo di Padova), master thesis",2026,,,second,second,E6
+ETKD: A Semi-Supervised Learning-based Knowledge Distillation Model for Encrypted Traffic Classification,"2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",2024,10.1109/smc54092.2024.10831035,,second,second,E3
+Encrypted Malicious Traffic Detection based on Albert and Deep Learning,SSRN (preprint submitted to Computer Networks),2024,10.2139/ssrn.4797431,,second,second,E1
+Representation learning-based network intrusion detection system by capturing explicit and implicit feature interactions,Computers & Security,2022,10.1016/j.cose.2021.102537,,second,second,E2
+Deep Representation of Raw Traffic Data: An Embed-and-Aggregate Framework for High-Level Traffic Analysis,"Advances in Computer Science and Ubiquitous Computing (CSA/CUTE), LNEE 474",2018,10.1007/978-981-10-7605-3_220,,second,second,E1
+Learning Representations for Log Data in Cybersecurity,"Cyber Security Cryptography and Machine Learning (CSCML 2017), Lecture Notes in Computer Science 10332",2017,10.1007/978-3-319-60080-2_19,,second,second,E2
+Reading Network Packets as a Natural Language for Intrusion Detection,"Information Security and Cryptology - ICISC 2017, LNCS 10779",2018,10.1007/978-3-319-78556-1_19,,second,second,E7
+Lightweight representation learning for network traffic towards malicious traffic detection in edge devices,Journal of Information Security and Applications,2025,10.1016/j.jisa.2025.104186,,second,second,E3
+A Graph Representation Framework for Encrypted Network Traffic Classification,SSRN,2024,10.2139/ssrn.4892699,,second,second,E3
+A Novel Malware Traffic Classification Method using Semi-Supervised Learning,2021 IEEE 94th Vehicular Technology Conference (VTC2021-Fall),2021,10.1109/vtc2021-fall52928.2021.9625438,,second,second,E3
+Detecting Botnet Nodes via Structural Node Representation Learning,2021 IEEE International Conference on Big Data (Big Data),2021,10.1109/bigdata52589.2021.9671728,,second,second,E1
+Hybrid semantic deep learning architecture and optimal advanced encryption standard key management scheme for secure cloud storage and intrusion detection,Neural Computing and Applications,2021,10.1007/s00521-021-06085-5,,second,second,E1
+AGE: Authentication Graph Embedding for Detecting Anomalous Login Activities,"Information and Communications Security, ICICS 2019, LNCS 11999",2020,10.1007/978-3-030-41579-2_20,,second,second,E1
+Vector representation of internet domain names using a word embedding technique,2017 XLIII Latin American Computer Conference (CLEI),2017,10.1109/clei.2017.8226415,,second,second,E7
+Centralized pre-training with aggregation-free distributed simulation for privacy-preserving IoT intrusion detection,Open Computer Science,2026,10.1515/comp-2025-0068,,second,second,E3
+Generative Pretrained Transformer for Wireless Traffic Prediction,"Wireless Artificial Intelligent Computing Systems and Applications (WASA 2025), LNCS 15686",2025,10.1007/978-981-96-8725-1_30,,second,second,E5
+A lightweight encrypted traffic classification method using contextual information,Computer Networks,2026,10.1016/j.comnet.2025.111798,,second,second,E3
+Deep Transfer Learning Based on 5G Service Classification for Scarce Datasets in 5G Networks,2025 3rd International Conference on Business Analytics for Technology and Security (ICBATS),2025,10.1109/icbats66542.2025.11258293,,second,second,E1
+Multi-temporal Domain Feature Adaptation Representation Framework for Website Fingerprinting,"MLCCIM 2024, Lecture Notes in Electrical Engineering 1328",2025,10.1007/978-981-96-1698-5_13,,second,second,E3
+Self-Supervised Learning Approaches for Traffic Engineering in Software-Defined Networks,"Congress on Intelligent Systems, Advances in Intelligent Systems and Computing, vol. 1335",2021,10.1007/978-981-33-6984-9_41,,second,second,E3
+Intrusion Detection Based on Cluster Analysis and Nonsymmetric Autoencoder,"Workshops of the International Conference on Advanced Information Networking and Applications (WAINA), AISC vol. 1150",2020,10.1007/978-3-030-44038-1_6,,second,second,E2
+Robust Feature Extraction and Ensemble Classification Against Cyber-Physical Attacks in the Smart Grid,2019 IEEE Electrical Power and Energy Conference (EPEC),2019,10.1109/epec47565.2019.9074827,,second,second,E1
+A Deep Learning Framework to Enhance Software Defined Networks Security,2018 32nd International Conference on Advanced Information Networking and Applications Workshops (WAINA),2018,10.1109/waina.2018.00172,,second,second,E2
+DeepGFL: Deep Feature Learning via Graph for Attack Detection on Flow-Based Network Traffic,MILCOM 2018 - 2018 IEEE Military Communications Conference,2018,10.1109/milcom.2018.8599821,,second,second,E3
+Multi-View Flow Representation and Relation Graph Modeling for Network Traffic Classification,IEEE/ACM International Symposium on Quality of Service (IWQoS),2026,10.1109/iwqos70441.2026.11661067,,second,second,E2
+Network Traffic Flow Anomaly Detection Using Transformer and DeepSVDD,2026 IEEE International Conference on Consumer Electronics - Taiwan (ICCE-Taiwan),2026,10.1109/icce-taiwan71481.2026.11652758,,second,second,E5
+Time Series Embeddings of Network Flows for Semi-Supervised Anomaly Detection,IEEE Symposium on Computers and Communications (ISCC),2026,10.1109/iscc70364.2026.11739938,,second,second,E5
+FedSAE-IDS: Robust Semi-Supervised Federated Intrusion Detection with Denoising Contractive Autoencoders and Trimmed Power Aggregation for IoT Networks,"2026 IEEE 4th International Conference on Device Intelligence, Computing and Communication Technologies (DICCT)",2026,10.1109/dicct69099.2026.11535985,,second,second,E5
+A Time Series Embedding Method for Attack Detection in Network Flows,IEEE Latin-American Conference on Communications (LATINCOM),2025,10.1109/latincom67778.2025.11345422,,second,second,E3
+6RIS: IPv6 Address Correlation Attacks on TLS Encrypted Traffic using Joint Representation of Interaction and Sequential Behavior,IEEE/ACM International Symposium on Quality of Service (IWQoS),2025,10.1109/iwqos65803.2025.11143276,,second,second,E3
+Deep Reinforcement Learning for Accurate Anomaly Detection in Multi-Cloud Environment,2024 Global Conference on Communications and Information Technologies (GCCIT),2024,10.1109/gccit63234.2024.10862913,,second,second,E1
+Network Traffic Classification Based on Domain Adaptive Migration for Multimedia Services in Smart City Networks,IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB),2022,10.1109/bmsb55706.2022.9828638,,second,second,E3
+Efficient ensemble to combat flash attacks,Computational Intelligence,2024,10.1111/coin.12488,,second,second,E8
+Intelligent Intrusion Detection of Measurement Automation System Based on Deep Learning,"Advances in Artificial Intelligence and Security (ICAIS 2021), CCIS vol. 1422",2021,10.1007/978-3-030-78615-1_7,,second,second,E2
+A semi-self-taught network intrusion detection system,Neural Computing and Applications,2020,10.1007/s00521-020-04914-7,,second,second,E5
+Deep Learning Hierarchical Representation From Heterogeneous Flow-Level Communication Data,IEEE Transactions on Information Forensics and Security,2020,10.1109/tifs.2019.2943236,,second,second,E3
+Network Anomaly Detection With Convolutional Neural Network Based Auto Encoders,Signal Processing and Communications Applications Conference,2020,10.1109/siu49456.2020.9302202,,second,second,E5
+An Unsupervised Embedding Learning Feature Representation Scheme for Network Big Data Analysis,IEEE Transactions on Network Science and Engineering,2020,10.1109/tnse.2019.2903913,,second,second,E1
+A Machine Learning Enhanced Scheme for Intelligent Network Management,"PhD thesis, University of Exeter",2019,,,second,second,E1
+An Intrusion Detection Method Based on Hierarchical Feature Learning and Its Application,"Cyberspace Safety and Security (CSS 2019), LNCS vol. 11982",2019,10.1007/978-3-030-37337-5_2,,second,second,E7
+A deep learning approach for proactive multi-cloud cooperative intrusion detection system,Future Generation Computer Systems,2019,10.1016/j.future.2019.03.043,,second,second,E1
+DDOS Multivariate Information Fusion Model Based on Hierarchical Representation Learning,"Cyberspace Safety and Security (CSS 2019), Lecture Notes in Computer Science",2019,10.1007/978-3-030-37352-8_5,,second,second,E3
+Leakage-Controlled Cross-Dataset Evaluation of Self-Supervised Graph-Based Network Intrusion Detection,Computer and Decision Making: An International Journal,2026,10.1922/comdem.v3i3s.18688,,first,first,E2
+Self-supervised Learning for Anomaly Detection in Large-Scale Cloud Infrastructure,"AIR 2025, Lecture Notes in Networks and Systems 1629",2025,10.1007/978-3-032-05548-4_28,,first,first,E1
+Malware Detection in Network Flows With Self-Supervised Deep Learning,Encyclopedia of Data Science and Machine Learning,2023,10.4018/978-1-7998-9220-5.ch139,,first,first,E5
+"Graph Neural Networks for Network Intrusion Detection: A Systematic Review of Contrastive, Explainable, and OOD-Robust Architectures","TICEC 2026, Communications in Computer and Information Science 3190",2027,10.1007/978-3-032-41327-7_19,,first,first,E6
+Representation levels and objective consistency of network traffic generation: a survey,ENGINEERING Information Technology & Electronic Engineering,2026,10.1631/eng.itee.2026.0095,,first,first,E6
+Survey on Feature Representation and Learning Paradigms in Encrypted Traffic Analysis,Computer Engineering and Applications,2026,10.3778/j.issn.1002-8331.2511-0227,,first,first,E6

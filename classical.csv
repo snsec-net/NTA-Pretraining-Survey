@@ -1,0 +1,796 @@
+key,study,dataset,metric,unit,pretrained,classical_model,classical,fields,table,page,score_scale,better,pretrained_model,edition,page_basis,classical_kind,intrusion_benchmark
+C1,84,ISCXVPN2016,F1,flow,98.04,AppScanner,80.85,other,Table 1,6,percent,higher,Ours (YaTC),"AAAI-23 proceedings PDF, 2023",PDF,fingerprinting,no
+C2,84,ISCXTor2016,F1,flow,99.72,AppScanner,49.68,other,Table 1,6,percent,higher,Ours (YaTC),"AAAI-23 proceedings PDF, 2023",PDF,fingerprinting,no
+C3,84,USTC-TFC2016,F1,flow,97.86,AppScanner,58.36,other,Table 1,6,percent,higher,Ours (YaTC),"AAAI-23 proceedings PDF, 2023",PDF,fingerprinting,no
+C4,84,CICIoT2022,F1,flow,96.58,AppScanner,76.81,other,Table 1,6,percent,higher,Ours (YaTC),"AAAI-23 proceedings PDF, 2023",PDF,fingerprinting,yes
+C5,119,UNSW-NB15,F1,flow,91,decision tree,87,same,Table 1,7,percent,higher,ReCDA,Conference paper,PDF,tree,yes
+C6,119,CIC-IDS2017,F1,flow,87.2,KNN,61.5,same,Table 2,7,percent,higher,ReCDA,Conference paper,PDF,other,yes
+C7,173,CSE-CIC-IDS2018,F1,flow,97,XGBoost,93,unclear,Table III,7,percent,higher,Ours,"IEEE ICUS 2025 proceedings PDF, 7 pages",PDF,tree,yes
+C9,204,CICIoT2022,F1,flow,99.90,random forest,82.71,unclear,Table 4,5,percent,higher,Ours,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,tree,yes
+C10,204,CIC-IDS2017,F1,flow,96.54,random forest,88.92,unclear,Table 4,5,percent,higher,Ours,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,tree,yes
+C11,204,USTC-TFC2016,F1,flow,99.69,random forest,88.20,unclear,Table 4,5,percent,higher,Ours,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,tree,no
+C12,204,CrossPlatform (Android),F1,flow,91.64,random forest,90.89,unclear,Table 4,5,percent,higher,Ours,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,tree,no
+C13,255,CSTNET-TLS1.3,F1,flow,95.52,RF,47.76,other,Table 6,17,percent,higher,CGF-Net,"Electronics PDF, published 2026-07-23",PDF,tree,no
+C14,255,CipherSpectrum,F1,flow,92.82,RF,41.06,other,Table 6,17,percent,higher,CGF-Net,"Electronics PDF, published 2026-07-23",PDF,tree,no
+C15,255,ISCXVPN2016,F1,flow,96.10,RF,59.82,other,Table 7,17,percent,higher,CGF-Net,"Electronics PDF, published 2026-07-23",PDF,tree,no
+C16,255,ISCXTor2016,F1,flow,95.37,RF,56.95,other,Table 7,17,percent,higher,CGF-Net,"Electronics PDF, published 2026-07-23",PDF,tree,no
+C17,260,UNSW-NB15,F1,window,98.88,one-class SVM,85.24,other,Table V,6,percent,higher,CTGAD-X (Proposed),"IEEE TDSC issue PDF, version dated 2026-09-01",PDF,other,yes
+C18,268,ToN-IoT,F1,flow,95.62,decision tree,91.76,other,Table I,6,percent,higher,D-SSL (Proposed),Conference paper,PDF,tree,yes
+C19,268,NF-UQ-NIDS-v2,F1,flow,96.05,decision tree,89.53,other,Table I,6,percent,higher,D-SSL (Proposed),Conference paper,PDF,tree,yes
+C20,282,NF-ToN-IoT-v2,F1,window,97.50,random forest,89.40,unclear,Table I,4,percent,higher,FOTIN,"IEEE EEISS 2026 proceedings PDF, 6 pp",PDF,tree,yes
+C21,274,CIC-IDS2017,F1,flow,97.41,XGBoost,99.61,other,Table 12,14,percent,higher,DLAD-SSL Frozen Head,Journal article,PDF,tree,yes
+C22,297,backbone and synthetic traces,F1,flow,97.1,machine learning on statistical flow features (model not named),81.6,other,Table II,5,percent,higher,Proposed approach,Conference paper,PDF,other,no
+C23,309,own collection from CIC-Bell-DNS and others,F1,host,99,PSO-XGBoost(0.3),76,other,Table 2,8,percent,higher,MDDB-AETB(0.3),"Elsevier Computers & Security issue PDF, March 2026",PDF,tree,no
+C24,309,Harm (cross-dataset),F1,host,56,PSO-XGBoost,29,other,Table 3,9,percent,higher,MDDB-AETB,"Elsevier Computers & Security issue PDF, March 2026",PDF,tree,no
+C25,309,"BM (same collection, fewer than 50 valid flows per domain)",F1,host,77,PSO-XGBoost,71,other,Table 3,9,percent,higher,MDDB-AETB,"Elsevier Computers & Security issue PDF, March 2026",PDF,tree,no
+C26,311,Edge-IIoTset,F1,flow,98.34,CART,87.61,unclear,Table 2,12,percent,higher,MeeDet,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,tree,yes
+C27,311,CICIoT2023,F1,flow,93.12,CART,85.89,unclear,Table 2,13,percent,higher,MeeDet,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,tree,yes
+C28,311,X-IIoTID,F1,flow,98.34,CART,86.71,unclear,Table 2,13,percent,higher,MeeDet,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,tree,no
+C29,311,TON-IoT,F1,flow,92.85,CART,84.64,unclear,Table 2,13,percent,higher,MeeDet,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,tree,yes
+C30,315,CIC-IDS2017,AUROC,flow,96.17,isolation forest,86.42,other,Table 3,9,percent,higher,Ours,Journal article,PDF,other,yes
+C31,315,DoHBrw-2020,AUROC,flow,95.24,isolation forest,84.21,other,Table 3,9,percent,higher,Ours,Journal article,PDF,other,no
+C34,330,CIC-IoT,F1,flow,88.72,FlowPrint,47.09,other,Table 6,8,percent,higher,NetMamba ef,Journal article,PDF,fingerprinting,yes
+C35,330,IDI,F1,flow,94.03,FlowPrint,46.35,other,Table 6,8,percent,higher,TrafficFormer ef,Journal article,PDF,fingerprinting,no
+C36,330,ISD,F1,flow,97.80,FlowPrint,54.82,other,Table 6,8,percent,higher,TrafficFormer ef,Journal article,PDF,fingerprinting,no
+C37,330,ISCXVPN2016 service,F1,flow,97.14,FlowPrint,46.13,other,Table 7,9,percent,higher,YaTC ef,Journal article,PDF,fingerprinting,no
+C38,76,Bot-IoT,F1,flow,99.46,LS-PIO ensemble,96.70,unclear,Section 4.3 (Fig. 7 discussion),12,percent,higher,Our,"Sensors 23(16), 7215. PDF version of record 2023-08-17",PDF,other,yes
+C39,82,CIC-IDS2017,F1,flow,99.51,CFS-BA-ensemble,99.34,other,Table VII,11,percent,higher,Graph2vec+RF,"IEEE TIFS PDF, current version 2023-09-27",PDF,other,yes
+C40,82,CSE-CIC-IDS2018,F1,flow,97.53,XGBoost,95.10,other,Table VIII,11,percent,higher,Graph2vec+RF,"IEEE TIFS PDF, current version 2023-09-27",PDF,tree,yes
+C42,174,UNSW IoT,F1,flow,98.70,IoTDevID,96.20,other,Fig. 7,9,percent,higher,IoT-SCNet (Ours),"IEEE Internet of Things Journal issue PDF, version dated 2025-11-20",PDF,other,no
+C43,174,Yourthings,F1,flow,92.02,IoTDevID,87.94,other,Fig. 7,9,percent,higher,IoT-SCNet (Ours),"IEEE Internet of Things Journal issue PDF, version dated 2025-11-20",PDF,other,no
+C44,149,X-IIoTID,lifelong PR-AUC,flow,65.96,LOF,70.77,other,Table 4,XML,percent,higher,CITADEL,Computer Networks (publisher XML),XML,other,no
+C45,149,UNSW-NB15,lifelong PR-AUC,flow,80.45,isolation forest,92.84,other,Table 4,XML,percent,higher,CITADEL,Computer Networks (publisher XML),XML,other,yes
+C46,149,WUSTL-IIoT,lifelong PR-AUC,flow,97.85,isolation forest,99.93,other,Table 4,XML,percent,higher,CITADEL,Computer Networks (publisher XML),XML,other,no
+C47,149,MQTTset,lifelong PR-AUC,flow,72.74,isolation forest,75.91,other,Table 4,XML,percent,higher,CITADEL,Computer Networks (publisher XML),XML,other,no
+C48,287,UNSW-NB15,F1,flow,94.47,XGBoost,96.08,same,Table 7,14,percent,higher,SST-IDS,"IJASCA 18(3) issue PDF, November 2026",PDF,tree,yes
+C49,287,CIC-IDS2017,F1,flow,85.09,XGBoost,99.05,same,Table 7,15,percent,higher,SST-IDS,"IJASCA 18(3) issue PDF, November 2026",PDF,tree,yes
+C50,370,CSTNET-TLS1.3 (flow),F1,flow,89.20,"Shallow learning (AutoGluon selection among RF, XGBoost, LightGBM)",58.50,other,Table IV,7,percent,higher,AlignTraffic (Unfrozen),arXiv 2611.07452v1,PDF,tree,no
+C51,370,ISCX-Direct (flow),F1,flow,83.92,"Shallow learning (AutoGluon selection among RF, XGBoost, LightGBM)",69.08,other,Table IV,7,percent,higher,AlignTraffic (Unfrozen),arXiv 2611.07452v1,PDF,tree,no
+C52,370,ISCX-Direct (packet),F1,packet,74.34,"Shallow learning (AutoGluon selection among RF, XGBoost, LightGBM)",68.37,other,Table V,7,percent,higher,AlignTraffic (Unfrozen),arXiv 2611.07452v1,PDF,tree,no
+C53,370,ISCXVPN2016 (packet),F1,packet,83.36,"Shallow learning (AutoGluon selection among RF, XGBoost, LightGBM)",59.35,other,Table V,7,percent,higher,AlignTraffic (Unfrozen),arXiv 2611.07452v1,PDF,tree,no
+C54,105,"Kyoto 2006+ (IID, 2006–10)",AUC,flow,99.35,XGBoost,97.29,same,Table V,6,percent,higher,SwapCon best,Conference paper,PDF,tree,yes
+C56,252,"DF dataset, undefended",accuracy,trace,91.2,k-FP (random forest),48.2,other,Table 1,13,percent,higher,Camouflage (Ours),"Springer journal article 38, 367 (2026), 22 pp",PDF,fingerprinting,no
+C57,252,"DF dataset, WTF-PAD defense",accuracy,trace,68.5,k-FP (random forest),35.6,other,Table 1,13,percent,higher,Camouflage (Ours),"Springer journal article 38, 367 (2026), 22 pp",PDF,fingerprinting,no
+C58,252,"DF dataset, Front defense",accuracy,trace,64.2,k-FP (random forest),31.2,other,Table 1,13,percent,higher,Camouflage (Ours),"Springer journal article 38, 367 (2026), 22 pp",PDF,fingerprinting,no
+C59,256,"own HTTPS website traces, 2,008 classes, closed world",macro-F1,trace,94.67,H&W,85.76,other,Table 1,6,percent,higher,CipherSight,arXiv 2608.13905v1,PDF,other,no
+C60,259,"CIRA-CIC-DoHBrw-2020, binary",F1,flow,97.98,XGBoost,99.81,same,Table 2,7,percent,higher,CL–TBiGRU–Attention,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,tree,no
+C61,259,"CIRA-CIC-DoHBrw-2020, tunneling tools",F1,flow,95.02,XGBoost,91.33,same,Table 3,8,percent,higher,CL–TBiGRU–Attention,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,tree,no
+C62,259,DoH-Tunnel-Traffic-HKD,F1,flow,99.98,XGBoost,98.87,same,Table 4,8,percent,higher,CL–TBiGRU–Attention,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,tree,no
+C63,259,DoH-DGA-Malware-Traffic-HKD,F1,flow,97.01,XGBoost,92.85,same,Table 5,8,percent,higher,CL–TBiGRU–Attention,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,tree,no
+C65,286,ISCX-VPN service,macro-F1,flow,99.27,XGBoost,87.78,other,Table IV,9,percent,higher,GenETC(Ours),"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,tree,no
+C66,286,ISCX-VPN app,macro-F1,flow,94.78,XGBoost,70.43,other,Table IV,9,percent,higher,GenETC(Ours),"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,tree,no
+C67,286,ISCX-Tor,macro-F1,flow,98.66,XGBoost,90.05,other,Table IV,9,percent,higher,GenETC(Ours),"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,tree,no
+C68,286,CIC-IoT2023,macro-F1,flow,93.41,XGBoost,35.22,other,Table V,9,percent,higher,GenETC(Ours),"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,tree,yes
+C69,294,MedBIoT,macro-F1,flow,97.82,FlowPrint,37.65,other,Table V,11,percent,higher,HyTMTC,Journal article,PDF,fingerprinting,no
+C70,294,CICIoMT2024,macro-F1,flow,92.60,FlowPrint,32.85,other,Table V,11,percent,higher,HyTMTC,Journal article,PDF,fingerprinting,no
+C71,294,USTC-TFC2016,macro-F1,flow,99.61,FlowPrint,19.12,other,Table V,11,percent,higher,HyTMTC,Journal article,PDF,fingerprinting,no
+C72,294,ISCX-VPN service,macro-F1,flow,98.55,FlowPrint,51.68,other,Table V,11,percent,higher,HyTMTC,Journal article,PDF,fingerprinting,no
+C73,295,DoHBrw sets (column DoHB),AUC,flow,99.97,NetBeacon,95.87,other,Table 1,10,percent,higher,IDSMorph-h,arXiv 2611.29964v1,PDF,other,no
+C74,295,HyperVision sets (column HV),AUC,flow,99.98,HyperVision,93.94,other,Table 1,10,percent,higher,IDSMorph-h,arXiv 2611.29964v1,PDF,other,no
+C75,295,USTC-TFC2016,AUC,flow,99.99,NetBeacon,95.23,other,Table 1,10,percent,higher,IDSMorph-h,arXiv 2611.29964v1,PDF,other,no
+C76,295,Kitsune (column Kits),AUC,flow,99.99,nPrintML (random forest),98.78,other,Table 1,10,percent,higher,IDSMorph-h,arXiv 2611.29964v1,PDF,other,no
+C77,304,"own paired IoT malware runs, family from traffic",macro-F1,window,90.7,LightGBM,94.7,unclear,Table 4,11,percent,higher,TwinView (5),arXiv 2612.25906v1,PDF,tree,no
+C78,305,USTC-TFC2016,macro-F1,flow,98.32,XGBoost,92.70,same,Table V / Table VII,11 / 12,percent,higher,LitCVit,Journal article,PDF,tree,no
+C79,305,CIC-IoT2022,macro-F1,flow,99.11,XGBoost,91.39,same,Table VII,12,percent,higher,LitCVit,Journal article,PDF,tree,yes
+C80,305,5GAD-2022,F1,flow,97.25,AppScanner,53.41,other,Table III,8,percent,higher,LitCVit,Journal article,PDF,fingerprinting,no
+C81,305,MCFP,macro-F1,flow,97.65,XGBoost,63.54,same,Table VII,12,percent,higher,LitCVit,Journal article,PDF,tree,no
+C82,312,NF-BoT-IoT,F1,flow,82.66,XGBoost,83.62,other,Table III,12,percent,higher,MFNID,"IEEE IoT Journal issue PDF, 2026-07-15",PDF,tree,yes
+C83,312,NF-BoT-IoT-v2,F1,flow,97.92,random forest,98.64,other,Table III,12,percent,higher,MFNID,"IEEE IoT Journal issue PDF, 2026-07-15",PDF,tree,yes
+C84,312,NF-CSE-CIC-IDS2018,F1,flow,95.12,XGBoost,95.83,other,Table III,12,percent,higher,MFNID,"IEEE IoT Journal issue PDF, 2026-07-15",PDF,tree,yes
+C85,312,NF-CSE-CIC-IDS2018-v2,F1,flow,98.36,XGBoost,98.70,other,Table III,12,percent,higher,MFNID,"IEEE IoT Journal issue PDF, 2026-07-15",PDF,tree,yes
+C86,320,CipherSpectrum,weighted F1,flow,96.52,AppScanner,63.57,other,Table IV,7370,percent,higher,NetMamba+,IEEE Transactions on Networking 34 (2026),printed,fingerprinting,no
+C87,320,CSTNET-TLS 1.3,weighted F1,flow,84.89,AppScanner,29.80,other,Table IV,7370,percent,higher,NetMamba+,IEEE Transactions on Networking 34 (2026),printed,fingerprinting,no
+C88,320,CIC-IoT2022,weighted F1,flow,97.50,AppScanner,68.84,other,Table IV,7370,percent,higher,NetMamba+,IEEE Transactions on Networking 34 (2026),printed,fingerprinting,yes
+C89,320,ISCX-VPN2016,weighted F1,flow,94.60,FlowPrint,92.66,other,Table IV,7370,percent,higher,NetMamba+,IEEE Transactions on Networking 34 (2026),printed,fingerprinting,no
+C90,318,ISCX-VPN app,F1,flow,75.55,AppScanner,58.03,other,Table 1,4,percent,higher,Nethira,Conference paper,PDF,fingerprinting,no
+C91,318,ISCX-VPN service,F1,flow,92.34,AppScanner,79.13,other,Table 1,4,percent,higher,Nethira,Conference paper,PDF,fingerprinting,no
+C92,318,USTC-TFC2016,F1,flow,96.40,FlowPrint,68.81,other,Table 1,4,percent,higher,Nethira,Conference paper,PDF,fingerprinting,no
+C93,318,CIC-IoT,F1,flow,97.29,AppScanner,25.45,other,Table 1,4,percent,higher,Nethira,Conference paper,PDF,fingerprinting,yes
+C94,322,ISCX-VPN,F1,flow,99.15,BIND,92.15,other,Table II,8,percent,higher,NCIL-ETC,Journal article,PDF,fingerprinting,no
+C95,322,USTC-TFC2016,F1,flow,99.34,BIND,72.42,other,Table II,8,percent,higher,NCIL-ETC,Journal article,PDF,fingerprinting,no
+C96,322,CIC-IDS2017,F1,flow,99.26,BIND,95.64,other,Table II,8,percent,higher,NCIL-ETC,Journal article,PDF,fingerprinting,yes
+C97,322,CSTNET-TLS 1.3,F1,flow,94.22,BIND,89.44,other,Table II,8,percent,higher,NCIL-ETC,Journal article,PDF,fingerprinting,no
+C98,324,"APP60, same time and place",F1,flow,96.36,AppScanner,71.72,other,Table I,7,percent,higher,Odysseus (context),Conference paper,PDF,fingerprinting,no
+C99,324,"ISCX-Botnet2014, two classes",F1,flow,99.75,AppScanner,99.53,other,Table I,7,percent,higher,Odysseus (context),Conference paper,PDF,fingerprinting,no
+C100,325,"CICIDS2017, split S1",macro-F1,flow,93.4,random forest,84.1,unclear,Table 3,14,percent,higher,MGPT-PCL-OSD,PLOS ONE article,PDF,tree,yes
+C102,336,CICIDS2017,weighted F1,flow,99.15,HyperVision (graph clustering),93.08,unclear,Table II,9,percent,higher,RearView,Journal article,PDF,other,yes
+C103,336,ACI-IoT-2023,weighted F1,flow,97.90,HyperVision (graph clustering),93.39,unclear,Table II,9,percent,higher,RearView,Journal article,PDF,other,yes
+C104,336,UNSW-NB15,weighted F1,flow,94.72,HyperVision (graph clustering),84.08,unclear,Table II,9,percent,higher,RearView,Journal article,PDF,other,yes
+C105,336,CICAPT2024,weighted F1,flow,97.83,HyperVision (graph clustering),95.71,unclear,Table II,9,percent,higher,RearView,Journal article,PDF,other,no
+C106,345,CIC-IDS2017,F1,flow,88.14,XGBoost,83.08,same,Table 2,11,percent,higher,SCL-XNID,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,tree,yes
+C107,368,"ISCX-Tor2016, NonTor",macro-F1,flow,89.00,AppScanner,74.36,other,Table II,9,percent,higher,Traffic-MoE,arXiv 2601.00357v2,PDF,fingerprinting,no
+C108,368,"ISCX-Tor2016, Tor",macro-F1,flow,80.72,AppScanner,72.54,other,Table II,9,percent,higher,Traffic-MoE,arXiv 2601.00357v2,PDF,fingerprinting,no
+C109,368,"ISCX-VPN2016, NonVPN",macro-F1,flow,80.05,AppScanner,65.88,other,Table II,9,percent,higher,Traffic-MoE,arXiv 2601.00357v2,PDF,fingerprinting,no
+C110,368,"ISCX-VPN2016, mixed",macro-F1,flow,83.32,AppScanner,72.48,other,Table II,9,percent,higher,Traffic-MoE,arXiv 2601.00357v2,PDF,fingerprinting,no
+C111,367,ISCX-VPN,F1,flow,94.13,FlowPrint,88.83,other,Table I,5,percent,higher,TrafficGraphMAE,"IEEE IJCNN 2026 proceedings article, 6 pp",PDF,fingerprinting,no
+C112,367,ISCX-nonVPN,F1,flow,90.84,AppScanner,73.57,other,Table I,5,percent,higher,TrafficGraphMAE,"IEEE IJCNN 2026 proceedings article, 6 pp",PDF,fingerprinting,no
+C113,376,CipherSpectrum,F1,flow,89.3,XGBoost Table Probe,71.2,same,Table II,7,percent,higher,ProtoTab,arXiv 2603.10051v3,PDF,tree,no
+C114,376,CSTNET-TLS1.3 (TLS-120),F1,flow,83.8,XGBoost Table Probe,65.0,same,Table II,7,percent,higher,ProtoTab,arXiv 2603.10051v3,PDF,tree,no
+C115,376,ISCX-VPN,F1,flow,68.5,XGBoost Table Probe,53.8,same,Table II,7,percent,higher,ProtoTab,arXiv 2603.10051v3,PDF,tree,no
+C116,376,USTC-TFC,F1,flow,98.4,XGBoost Table Probe,90.7,same,Table II,7,percent,higher,ProtoTab,arXiv 2603.10051v3,PDF,tree,no
+C117,151,Lycos2017 (mean over 13 attack classes),AUROC,flow,95.8591,isolation forest,83.8808,same,Table II,7,percent,higher,CLAN,Conference paper,PDF,other,yes
+C118,156,CSTNET-TLS1.3,F1,flow,86.83,FlowPrint,10.27,other,Table 2,6,percent,higher,NetClus,arXiv 2508.02282v1,PDF,fingerprinting,no
+C119,156,ISCX-VPN (Service),F1,flow,92.23,FlowPrint,62.27,other,Table 2,6,percent,higher,NetClus,arXiv 2508.02282v1,PDF,fingerprinting,no
+C120,156,ISCX-VPN (App),F1,flow,68.73,FlowPrint,54.51,other,Table 2,6,percent,higher,NetClus,arXiv 2508.02282v1,PDF,fingerprinting,no
+C121,156,USTC-TFC,F1,flow,97.27,FlowPrint,68.63,other,Table 2,6,percent,higher,NetClus,arXiv 2508.02282v1,PDF,fingerprinting,no
+C122,158,USTC-TFC2016 (ten classes),F1,flow,96.56,one-class SVM,91.81,unclear,Table I,5,percent,higher,Ours,Conference paper,PDF,other,no
+C123,164,private (EdgeGuard-ENC),ROC-AUC,flow,98.2,gradient boosting,95.7,unclear,Table 4,6,percent,higher,Proposed (EdgeGuard-ENC),"IEEE ICOSEC 2025 proceedings, CFP25V90-ART",PDF,tree,no
+C124,165,"synthetic TLS 1.3, QUIC and VPN (five sites)",ROC-AUC,flow,93,random forest,83,other,Table 2,6,percent,higher,Proposed Model,"IEEE I-SMAC 2025 proceedings article, pp. 808–815",PDF,tree,no
+C125,167,ISCX-VPN (Service),F1,flow,93.64,AppScanner,85.46,other,Table 2,5,percent,higher,FlowletFormer,arXiv 2508.19924v1,PDF,fingerprinting,no
+C126,167,ISCX-Tor2016,F1,flow,91.16,BIND,84.39,other,Table 2,5,percent,higher,FlowletFormer,arXiv 2508.19924v1,PDF,fingerprinting,no
+C127,167,ISCX-VPN (App),F1,flow,77.12,AppScanner,68.74,other,Table 2,5,percent,higher,FlowletFormer,arXiv 2508.19924v1,PDF,fingerprinting,no
+C128,167,CSTNET-TLS1.3,F1,flow,84.73,AppScanner,70.23,other,Table 2,5,percent,higher,FlowletFormer,arXiv 2508.19924v1,PDF,fingerprinting,no
+C133,184,Cross-Platform (iOS),F1,flow,99.34,BIND,37.38,other,Table 2,15,percent,higher,MS-PreTE,Journal article,PDF,fingerprinting,no
+C134,184,Cross-Platform (Android),F1,flow,98.61,BIND,55.35,other,Table 2,15,percent,higher,MS-PreTE,Journal article,PDF,fingerprinting,no
+C135,184,NUDT-Mobile-Traffic,F1,flow,87.70,BIND,74.80,other,Table 2,15,percent,higher,MS-PreTE,Journal article,PDF,fingerprinting,no
+C136,184,ISCX-VPN-2016,F1,flow,96.80,BIND,65.69,other,Table 3,15,percent,higher,MS-PreTE,Journal article,PDF,fingerprinting,no
+C137,210,X-IIoTID,F1,flow,96.41,PCA,89.65,other,Table 3,6,percent,higher,SAFE,arXiv 2502.07119v1,PDF,other,no
+C138,210,WUSTL-IIoT,F1,flow,99.40,isolation forest,98.52,other,Table 3,6,percent,higher,SAFE,arXiv 2502.07119v1,PDF,other,no
+C139,210,Edge-IIoTset,F1,flow,99.95,LOF,99.94,other,Table 3,6,percent,higher,SAFE,arXiv 2502.07119v1,PDF,other,yes
+C140,210,MQTTset,F1,flow,91.38,PCA,85.04,other,Table 3,6,percent,higher,SAFE,arXiv 2502.07119v1,PDF,other,no
+C144,234,ISCX-VPN (17 applications),F1,flow,74.84,AppScanner,58.03,other,Table II,5,percent,higher,TraGe,IEEE/ACM IWQoS 2025 proceedings PDF,PDF,fingerprinting,no
+C145,234,ISCX-VPN (12 services),F1,flow,93.31,AppScanner,79.13,other,Table III,5,percent,higher,TraGe,IEEE/ACM IWQoS 2025 proceedings PDF,PDF,fingerprinting,no
+C146,236,DataCon2021,F1,flow,99.14,XGBoost,82.08,unclear,Table III,11,percent,higher,Nepco,arXiv 2508.02001v3,PDF,tree,no
+C147,236,CIC-EVSE2024,F1,flow,88.38,XGBoost,61.88,unclear,Table III,11,percent,higher,Nepco,arXiv 2508.02001v3,PDF,tree,no
+C148,236,CIC-IoMT2024,F1,flow,83.41,XGBoost,44.10,unclear,Table III,11,percent,higher,Nepco,arXiv 2508.02001v3,PDF,tree,no
+C149,236,ISCX-VPN-App,F1,flow,70.34,AppScanner,58.73,other,Table III,11,percent,higher,Nepco,arXiv 2508.02001v3,PDF,fingerprinting,no
+C150,95,ISCXVPN2016,F1,flow,95.36,AppScanner,71.85,other,Table I,7,percent,higher,CMAE-MTC(ours),Conference paper,PDF,fingerprinting,no
+C151,95,ISCXTor2016,F1,flow,96.48,AppScanner,43.68,other,Table I,7,percent,higher,CMAE-MTC(ours),Conference paper,PDF,fingerprinting,no
+C152,95,USTC-TFC2016,F1,flow,97.95,AppScanner,58.04,other,Table I,7,percent,higher,CMAE-MTC(ours),Conference paper,PDF,fingerprinting,no
+C153,95,CICIoT2022,F1,flow,96.80,AppScanner,74.52,other,Table I,7,percent,higher,CMAE-MTC(ours),Conference paper,PDF,fingerprinting,yes
+C154,127,AWF100 (closed world),accuracy,trace,92.32,k-FP,82.57,other,Table III / Table II,5,percent,higher,TrafficSiam,Conference paper,PDF,fingerprinting,no
+C155,128,self-collected TSV (SSR),F1,flow,98.61,CUMUL,78.23,other,Table III,6,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C156,128,self-collected TSV (Vmess),F1,flow,94.92,AppScanner,79.69,other,Table III,6,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C159,60,NICT darknet sensor G,accuracy,host,90.37,Base K-NN,67.51,other,Table IV / Table V,5,percent,higher,DarkFT,Conference paper,PDF,other,no
+C160,74,CSTNET-TLS1.3,F1,flow,94.26,AppScanner,62.01,other,Table III,6,percent,higher,PASS,IEEE SECON 2023 proceedings PDF,PDF,fingerprinting,no
+C161,74,CICInvesAndMal2019,F1,flow,93.19,AppScanner,53.52,other,Table III,6,percent,higher,PASS,IEEE SECON 2023 proceedings PDF,PDF,fingerprinting,no
+C162,42,CIDDS-001 internal (same distribution as training),F1,flow,99.4,decision tree,99.6,other,Table 2,2,percent,higher,Proposal,"ACM CoNEXT-SW 2022 proceedings PDF, 2 pp",PDF,tree,no
+C163,42,CIDDS-001 external server (trained on CIDDS-001 large),F1,flow,90.4,decision tree,87.4,other,Table 2,2,percent,higher,Proposal,"ACM CoNEXT-SW 2022 proceedings PDF, 2 pp",PDF,tree,no
+C164,42,CIDDS-002 (trained on CIDDS-001 large),F1,flow,87.7,EFC,80.0,other,Table 2,2,percent,higher,Proposal,"ACM CoNEXT-SW 2022 proceedings PDF, 2 pp",PDF,other,no
+C165,237,CIC-ISCX2016 (VPN),precision,flow,99.82,AppScanner,74.98,other,Table 2,11,percent,higher,CDTF,Journal article,PDF,fingerprinting,no
+C166,237,CIC-IoT2023,precision,flow,88.61,AppScanner,54.27,other,Table 2,11,percent,higher,CDTF,Journal article,PDF,fingerprinting,yes
+C167,237,VisQUIC,precision,flow,85.63,AppScanner,80.25,other,Table 2,11,percent,higher,CDTF,Journal article,PDF,fingerprinting,no
+C168,237,CIC-AndMal2017 (Adware),precision,flow,78.90,AppScanner,50.43,other,Table 2,11,percent,higher,CDTF,Journal article,PDF,fingerprinting,no
+C169,321,ToN-IoT,micro-F1,flow,98.0,Isolation Forest (Raw Features),95.0,same,Table II,45,percent,higher,NetVAD (Ours),IEEE ISI 2026,printed,other,yes
+C170,280,"CESNET-QUIC22 (week 2, one week after training)",F1,flow,44.91,1-NN,27.56,same,Table II,5,percent,higher,FlowCLIP,arXiv 2606.17746v4,PDF,other,no
+C171,280,CESNET-QUIC22 (week 3),F1,flow,40.35,1-NN,26.27,same,Table II,5,percent,higher,FlowCLIP,arXiv 2606.17746v4,PDF,other,no
+C172,280,CESNET-QUIC22 (week 4),F1,flow,39.15,1-NN,25.14,same,Table II,5,percent,higher,FlowCLIP,arXiv 2606.17746v4,PDF,other,no
+C173,366,CipherSpectrum (AES128),F1,flow,96.01,AppScanner,95.53,other,Table 2,6,percent,higher,Traffic-CBM,arXiv 2606.29909v2,PDF,fingerprinting,no
+C174,366,CipherSpectrum (Mix),F1,flow,93.31,AppScanner,93.20,other,Table 2,6,percent,higher,Traffic-CBM,arXiv 2606.29909v2,PDF,fingerprinting,no
+C175,366,CSTNET-TLS1.3,F1,flow,72.20,AppScanner,50.23,other,Table 2,6,percent,higher,Traffic-CBM,arXiv 2606.29909v2,PDF,fingerprinting,no
+C176,366,ISCX-VPN (App),F1,flow,72.04,AppScanner,53.35,other,Table 3,6,percent,higher,Traffic-CBM,arXiv 2606.29909v2,PDF,fingerprinting,no
+C177,328,CrossPlatform (Android),F1,flow,92.36,FlowPrint,80.03,other,Table 3,9,percent,higher,PaT,Journal article,PDF,fingerprinting,no
+C178,328,CrossPlatform (iOS),F1,flow,95.90,FlowPrint,88.97,other,Table 3,9,percent,higher,PaT,Journal article,PDF,fingerprinting,no
+C179,328,CICIoT2022,F1,flow,99.95,AppScanner,76.10,other,Table 3,9,percent,higher,PaT,Journal article,PDF,fingerprinting,yes
+C180,328,ISCXTor2016,F1,flow,99.93,AppScanner,24.95,other,Table 4,9,percent,higher,PaT,Journal article,PDF,fingerprinting,no
+C181,241,ISCXVPN2016,F1,flow,93.62,AppScanner,80.83,other,Table 2,21,percent,higher,Ours (ETC),Journal article,PDF,fingerprinting,no
+C182,241,ISCXTor2016,F1,flow,93.14,AppScanner,49.66,other,Table 2,21,percent,higher,Ours (ETC),Journal article,PDF,fingerprinting,no
+C183,241,USTC-TFC2016,F1,flow,97.87,AppScanner,59.45,other,Table 2,21,percent,higher,Ours (ETC),Journal article,PDF,fingerprinting,no
+C184,241,CICIoT2022,F1,flow,96.03,AppScanner,76.41,other,Table 2,21,percent,higher,Ours (ETC),Journal article,PDF,fingerprinting,yes
+C185,288,CICIDS2017 (binary),F1,flow,97.64,XGBoost,99.85,other,Table 4,9,percent,higher,GCP (ours),"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,tree,yes
+C186,288,UNSW-NB15 (binary),F1,flow,99.32,XGBoost,92.87,other,Table 4,9,percent,higher,GCP (ours),"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,tree,yes
+C187,288,DoH-Combined L1 (binary),F1,flow,93.75,XGBoost,99.99,other,Table 4,9,percent,higher,GCP (ours),"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,tree,no
+C188,288,DoH-Combined L2 (binary),F1,flow,85.82,XGBoost,98.20,other,Table 4,9,percent,higher,GCP (ours),"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,tree,no
+C189,292,ISCX-VPN-Service,F1,flow,99.19,AppScanner,80.95,other,Table II,6,percent,higher,HiLo-MAE,Conference paper,PDF,fingerprinting,no
+C190,292,ISCX-VPN-App,F1,flow,98.53,AppScanner,46.09,other,Table II,6,percent,higher,HiLo-MAE,Conference paper,PDF,fingerprinting,no
+C191,292,USTC-TFC2016,F1,flow,99.98,AppScanner,84.11,other,Table II,6,percent,higher,HiLo-MAE,Conference paper,PDF,fingerprinting,no
+C192,292,CICIoT2022,F1,flow,99.96,AppScanner,79.90,other,Table II,6,percent,higher,HiLo-MAE,Conference paper,PDF,fingerprinting,yes
+C193,372,ISCXVPN2016 (application),accuracy,flow,77.44,"k-NN (first 10 packets, L1 distance)",70.91,other,Table VII,14,percent,higher,Best Transfer,Journal article,PDF,other,no
+C194,372,MIRAGE19,F1,flow,85.3,"k-NN (first 10 packets, L1 distance)",79.93,other,Table VII,14,percent,higher,Best Transfer,Journal article,PDF,other,no
+C195,372,MIRAGE22,F1,flow,98.67,"k-NN (first 10 packets, L1 distance)",95.63,other,Table VII,14,percent,higher,Best Transfer,Journal article,PDF,other,no
+C196,372,UTMOBILENET21,F1,flow,88.73,"k-NN (first 10 packets, L1 distance)",83.86,other,Table VII,14,percent,higher,Best Transfer,Journal article,PDF,other,no
+C197,183,DataCon2020,F1,flow,97.24,AppScanner,92.81,other,Table 2,9,percent,higher,MM4flow,Conference paper,PDF,fingerprinting,no
+C198,183,DataCon2021-p1,F1,flow,96.76,FlowLens,93.23,other,Table 2,9,percent,higher,MM4flow,Conference paper,PDF,other,no
+C199,183,DataCon2021-p2,F1,flow,89.76,AppScanner,83.30,other,Table 2,9,percent,higher,MM4flow,Conference paper,PDF,fingerprinting,no
+C200,183,Browser,F1,flow,99.26,FlowLens,83.71,other,Table 2,9,percent,higher,MM4flow,Conference paper,PDF,other,no
+C201,209,DataCon2020,F1,flow,94.72,AppScanner,92.84,other,Table III,9,percent,higher,SFT,Journal article,PDF,fingerprinting,no
+C202,209,DataCon2021-p1,F1,flow,96.42,FlowLens,93.30,other,Table III,9,percent,higher,SFT,Journal article,PDF,other,no
+C203,209,DataCon2021-p2,F1,flow,89.93,AppScanner,82.98,other,Table III,9,percent,higher,SFT,Journal article,PDF,fingerprinting,no
+C204,209,EBSNN dataset,F1,flow,91.15,AppScanner,84.81,other,Table III,9,percent,higher,SFT,Journal article,PDF,fingerprinting,no
+C205,212,"Kyoto-2006+ (2010, trained on 2006 to 2009)",F1,flow,95.4,decision tree,94.6,same,Table VI,10,percent,higher,ReCDA+LR,Journal article,PDF,tree,yes
+C206,212,"Kyoto-2006+ (2015, trained on 2006 to 2009)",F1,flow,77.3,k-NN,73.6,same,Table VI,10,percent,higher,ReCDA+LR,Journal article,PDF,other,yes
+C207,229,ISCX-VPN (App),F1,flow,99.76,AppScanner,80.90,other,Table III,7,percent,higher,TrafficBM,"IEEE IPCCC proceedings, 2025, 8 pp",PDF,fingerprinting,no
+C208,229,ISCX-Tor,F1,flow,100.00,AppScanner,34.53,other,Table III,7,percent,higher,TrafficBM,"IEEE IPCCC proceedings, 2025, 8 pp",PDF,fingerprinting,no
+C209,229,CIC-IoT 2022 Attacks (Flood),F1,flow,100.00,AppScanner,67.65,other,Table III,7,percent,higher,TrafficBM,"IEEE IPCCC proceedings, 2025, 8 pp",PDF,fingerprinting,yes
+C210,229,USTC-TFC2016 (Malware),F1,flow,99.32,FlowPrint,76.36,other,Table III,7,percent,higher,TrafficBM,"IEEE IPCCC proceedings, 2025, 8 pp",PDF,fingerprinting,no
+C213,94,CICInvesAndMal2019,F1,flow,93.86,AppScanner,53.52,other,Table 3,8,percent,higher,CETP,Journal article,PDF,fingerprinting,no
+C216,206,APP53-TIME (same period),F1,flow,93.19,AppScanner,72.27,other,Table IV,11,percent,higher,ETooL,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,fingerprinting,no
+C217,206,APP53-VERSION (same app version),F1,flow,92.11,AppScanner,73.29,other,Table IV,11,percent,higher,ETooL,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,fingerprinting,no
+C218,206,APP53 to TIME (one-month shift),F1,flow,74.88,AppScanner,44.03,other,Table IV,11,percent,higher,ETooL,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,fingerprinting,no
+C219,206,APP53 to VERSION (other app version),F1,flow,72.13,CUMUL,36.14,other,Table IV,11,percent,higher,ETooL,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,fingerprinting,no
+C220,145,ACI IoT 2023,F1,flow,97,CatBoost (SL),98,same,Table II,5,percent,higher,CatBoost (SSL),"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,tree,yes
+C221,145,CICIoT 2023,F1,flow,82,CatBoost (SL),98,same,Table III,5,percent,higher,CatBoost (SSL),"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,tree,yes
+C222,147,ISCXVPN2016,F1,flow,93.85,AppScanner,77.95,other,Table I,8,percent,higher,BTRFormer (Our),Conference paper,PDF,fingerprinting,no
+C223,147,ISCXTor2016,F1,flow,100.00,AppScanner,45.89,other,Table I,8,percent,higher,BTRFormer (Our),Conference paper,PDF,fingerprinting,no
+C224,147,USTC-TFC2016,F1,flow,98.40,AppScanner,54.47,other,Table I,8,percent,higher,BTRFormer (Our),Conference paper,PDF,fingerprinting,no
+C225,147,CICIoT2022,F1,flow,99.13,AppScanner,71.08,other,Table I,8,percent,higher,BTRFormer (Our),Conference paper,PDF,fingerprinting,yes
+C226,215,UNSW-NB15,accuracy,flow,90.34,XGBoost,88.42,same,Table 5,10,percent,higher,Our SSL-AE ↑,Journal article,PDF,tree,yes
+C227,215,CSE-CIC-IDS2018,accuracy,flow,95.72,XGBoost,96.18,same,Table 5,10,percent,higher,Our SSL-AE ↑,Journal article,PDF,tree,yes
+C228,68,CIC-IDS-2018,F1,flow,99.58,AppScanner,91.10,other,Table 3,10,percent,higher,Flow-MAE (ours),Conference paper,PDF,fingerprinting,yes
+C230,34,NF-UNSW-NB15-v2 (0% contamination),F1,flow,88.45,HBOS,71.34,other,Table 3,8,percent,higher,Anomal-E-HBOS (Ours),"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,other,yes
+C231,34,NF-CSE-CIC-IDS2018-v2 (0% contamination),F1,flow,95.39,CBLOF,87.41,other,Table 5,8,percent,higher,Anomal-E-IF (Ours),"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,other,yes
+C232,113,CrossPlatform (Android),weighted F1,flow,98.64,FlowPrint,87.00,other,Table IV,8,percent,higher,NetMamba,IEEE ICNP 2024,PDF,fingerprinting,no
+C233,113,CrossPlatform (iOS),weighted F1,flow,98.81,FlowPrint,86.03,other,Table IV,8,percent,higher,NetMamba,IEEE ICNP 2024,PDF,fingerprinting,no
+C234,113,CICIoT2022,weighted F1,flow,99.85,AppScanner,69.38,other,Table IV,8,percent,higher,NetMamba,IEEE ICNP 2024,PDF,fingerprinting,yes
+C235,113,ISCXTor2016,weighted F1,flow,99.93,AppScanner,21.13,other,Table V,8,percent,higher,NetMamba,IEEE ICNP 2024,PDF,fingerprinting,no
+C236,232,Cross-Platform (Android),F1,flow,61.67,AppScanner,39.82,other,Table 5,9,percent,higher,TrafficFormer w/ EA,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,fingerprinting,no
+C237,232,Cross-Platform (iOS),F1,flow,46.89,AppScanner,30.14,other,Table 5,9,percent,higher,TrafficFormer w/ EA,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,fingerprinting,no
+C238,232,CSTNET-TLS1.3,F1,flow,83.38,BIND,75.10,other,Table 5,9,percent,higher,TrafficFormer w/ EA,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,fingerprinting,no
+C239,232,ISCX-VPN (Service),F1,flow,95.80,AppScanner,91.13,other,Table 6,9,percent,higher,TrafficFormer w/ EA,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,fingerprinting,no
+C240,163,Real-Traffic2024,F1,flow,98,BIND,83,other,Table IV,9,percent,higher,ET-FS,Conference paper,PDF,fingerprinting,no
+C241,163,ISCX-VPN App,F1,flow,92,AppScanner,70,other,Table IV,9,percent,higher,ET-FS,Conference paper,PDF,fingerprinting,no
+C242,163,CIC-IDS2017 (attack),F1,flow,100,BIND,99,other,Table IV,9,percent,higher,ET-FS,Conference paper,PDF,fingerprinting,yes
+C243,163,CIC-IDS2017 (nature),F1,flow,100,AppScanner,99,other,Table IV,9,percent,higher,ET-FS,Conference paper,PDF,fingerprinting,yes
+C244,20,ISCX VPN-nonVPN,F1,flow,93.23,ML-2,88.98,other,Table 3,6,percent,higher,PERT(Ours),"IEEE Xplore proceedings PDF, ITU K 2020, 8 pages",PDF,other,no
+C245,20,"Android (private, HTTPS)",F1,flow,90.07,ML-2,73.21,other,Table 4,6,percent,higher,PERT(Ours),"IEEE Xplore proceedings PDF, ITU K 2020, 8 pages",PDF,other,no
+C246,109,ISCX-VPN,F1,flow,99.16,FlowPrint,78.28,other,Table V,9,percent,higher,GETRF,"IEEE issue PDF, current 2024-12-06",PDF,fingerprinting,no
+C247,109,ISCX-Tor,F1,flow,99.61,BIND,63.11,other,Table V,9,percent,higher,GETRF,"IEEE issue PDF, current 2024-12-06",PDF,fingerprinting,no
+C248,109,CSTNET-TLS1.3,F1,flow,98.17,BIND,75.79,other,Table V,9,percent,higher,GETRF,"IEEE issue PDF, current 2024-12-06",PDF,fingerprinting,no
+C249,109,USTC-TFC,F1,flow,99.85,BIND,86.91,other,Table VI,9,percent,higher,GETRF,"IEEE issue PDF, current 2024-12-06",PDF,fingerprinting,no
+C250,67,CIRA-CIC-DoHBrw-2020,F1,flow,99.72,CUMUL,97.09,other,Table III,6,percent,higher,FlowBERT,Conference paper,PDF,fingerprinting,no
+C251,67,DoH-HTTPS (private),F1,flow,98.70,CUMUL,90.07,other,Table IV,6,percent,higher,FlowBERT,Conference paper,PDF,fingerprinting,no
+C252,54,19 applications (private),F1 macro,flow,98.63,MaMPF (Markov model),67.51,other,Table III,10,percent,higher,PEAN,"IEEE/ACM issue PDF, current version 2023-06-16",PDF,other,no
+C253,45,Wang-DApps,F1,flow,98.44,AppScanner,75.63,other,Table I,6,percent,higher,METC-MVAE(Ours),Conference paper,PDF,fingerprinting,no
+C254,45,CSTNET-300 (private),F1,flow,94.097,BIND,78.76,other,Table I,6,percent,higher,METC-MVAE(Ours),Conference paper,PDF,fingerprinting,no
+C255,125,RAT-PN (private),F1,flow,86.18,FlowPrint,54.00,other,Table 2,8,percent,higher,TrafCL (Ours),Conference paper,PDF,fingerprinting,no
+C256,125,USTC-VPN,F1,flow,93.48,FlowPrint,85.41,other,Table 2,8,percent,higher,TrafCL (Ours),Conference paper,PDF,fingerprinting,no
+C257,154,CSTNET-TLS 1.3,F1,flow,85.97,BIND,82.50,other,Table 8,13,percent,higher,DBF-PSR,Journal article,PDF,fingerprinting,no
+C258,154,ISCX-VPN,F1,flow,89.24,BIND,70.29,other,Table 9,14,percent,higher,DBF-PSR,Journal article,PDF,fingerprinting,no
+C259,154,USTC-TFC,F1,flow,97.29,AppScanner,92.04,other,Table 10,14,percent,higher,DBF-PSR,Journal article,PDF,fingerprinting,no
+C260,313,IoTDeviceTrace-I,F1 macro,flow,97.31,ByteIoT (k-NN on packet length distributions),81.83,other,Table VIII,13,percent,higher,MUFFIN,"IEEE volume 34 PDF for 2026, current version 2025-12-30",PDF,other,no
+C261,313,IoTDeviceTrace-II,F1 macro,flow,96.61,ByteIoT (k-NN on packet length distributions),81.06,other,Table VIII,13,percent,higher,MUFFIN,"IEEE volume 34 PDF for 2026, current version 2025-12-30",PDF,other,yes
+C262,313,IoTDeviceTrace-III,F1 macro,flow,93.31,ByteIoT (k-NN on packet length distributions),71.60,other,Table VIII,13,percent,higher,MUFFIN,"IEEE volume 34 PDF for 2026, current version 2025-12-30",PDF,other,no
+C263,235,"HyperVision, flooding",AUC,flow,99.99,random forest on CICFlowMeter features,92.25,other,Table 2,9,percent,higher,tFusion-RF,ACM CCS 2025,PDF,tree,no
+C264,235,"HyperVision, malware",AUC,flow,100,Taurus (SVM),95.12,other,Table 2,9,percent,higher,tFusion-RF,ACM CCS 2025,PDF,other,no
+C265,186,USTC-TFC2016,F1,flow,99.93,FlowPrint,73.33,other,Table 2,12,percent,higher,MT-FBERT,Journal article,PDF,fingerprinting,no
+C266,186,CICMalAnal2017,F1,flow,86.83,FlowPrint,43.76,other,Table 2,12,percent,higher,MT-FBERT,Journal article,PDF,fingerprinting,no
+C267,186,IoT-22,F1,flow,99.40,FlowPrint,97.83,other,Table 2,12,percent,higher,MT-FBERT,Journal article,PDF,fingerprinting,yes
+C268,186,IoT-23,F1,flow,82.66,FlowPrint,51.72,other,Table 2,12,percent,higher,MT-FBERT,Journal article,PDF,fingerprinting,yes
+C269,409,CIDDS-001 external (trained on CIDDS-001 internal),F1,flow,93.11,"EFC, energy-based flow classifier",90.44,other,Table VI,3010,percent,higher,Proposal,IEEE ICC proceedings,printed,other,no
+C270,409,CIDDS-002 (trained on CIDDS-001 internal),F1,flow,85.78,random forest,79.61,other,Table VII,3010,percent,higher,Proposal,IEEE ICC proceedings,printed,tree,no
+C272,433,own encrypted DoS captures (SlowHTTPTest),accuracy,flow,99.35,k-NN,97.65,unclear,Fig. 5 (labelled bars),10,percent,higher,EN-Bert,Poster paper,PDF,other,no
+C273,464,own Wi-Fi testbed with Cloud VR,weighted F1,window,81.60,isolation forest with SVM,72.24,same,Table 2,12,percent,higher,RAID,"HAL hal-05219367v1, submitted 2025-08-22, cover plus 18 manuscript pages",PDF,other,no
+C274,488,ENTN1_subset (HTTP logs of an enterprise),AUC,host,97.14,"Random Forest (IPBG, Merge feature, 18 dim)",99.41,other,Table 8 / Table 9,7,percent,higher,"Node representation learning with Deep Graph Infomax (DNN, SrcIP + UserAgent + DstPort)",Conference paper,PDF,tree,no
+C275,495,Web Application Attack Dataset (Kaggle),F1,packet,99.76,random forest,91.00,unclear,Table III,6,percent,higher,ModernBERT (Proposed WAF),Research Square v1,PDF,tree,no
+C276,580,BoT-IoT (Mirai and benign flows),F1,flow,99.4,Original Raw Features / LightGBM,99.2,same,Table 3,5,percent,higher,DAE Dimensionality Reduction / LightGBM,"ACM SDDT 2026 proceedings PDF, 6 pp",PDF,tree,yes
+C277,656,ISCX2012,accuracy,flow,99.13,random forest on 44 flow statistics (RF-2),98.59,other,Table 5,7,percent,higher,TR-IDS,Journal article,PDF,tree,no
+C278,669,Roketsan MQTT,macro F1,flow,97.86,XGBoost,99.99,unclear,Table 7,8,percent,higher,Proposed,"IEEE Access volume 14, current version 2026-08-12",PDF,tree,no
+C279,669,Roketsan TCP,macro F1,flow,100.00,XGBoost,100.00,unclear,Table 8,8,percent,higher,Proposed,"IEEE Access volume 14, current version 2026-08-12",PDF,tree,no
+C280,669,CIC-IoMT2024 MQTT,macro F1,flow,99.99,random forest and XGBoost,100.00,unclear,Table 9,8,percent,higher,Proposed,"IEEE Access volume 14, current version 2026-08-12",PDF,tree,no
+C281,669,Edge-IIoTset (440K subset),macro F1,flow,99.94,XGBoost,99.79,unclear,Table 12,10,percent,higher,Proposed,"IEEE Access volume 14, current version 2026-08-12",PDF,tree,yes
+C283,676,"CTU-13 (mixed filter, labeled hosts with added background flows)",F1,window,79,linear SVM on raw windows,67,same,Table 3,61,percent,higher,mixed_filterenc,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,other,no
+C286,410,UNSW IoT Traces (device type),F1,flow,95.26,random forest,94.71,same,Fig. 7 and text,21,percent,higher,MIND-CNN,Journal article,PDF,tree,no
+C287,410,MonIoTr (device type),F1,flow,93.14,random forest,94.22,same,Fig. 7 and text,21,percent,higher,MIND-CNN,Journal article,PDF,tree,no
+C288,435,CICIDS2017,AUROC,flow,87.46,SVDD (one-class),75.63,same,Table 2,8,percent,higher,CEDAR,Conference paper,PDF,other,yes
+C289,435,NF3-CSE-CIC-IDS2018,AUROC,flow,90.74,SVDD (one-class),66.9,same,Table 2,8,percent,higher,CEDAR,Conference paper,PDF,other,yes
+C290,435,NF3-UNSW-NB15,AUROC,flow,99.63,SVDD (one-class),84.18,same,Table 2,8,percent,higher,CEDAR,Conference paper,PDF,other,yes
+C291,454,CSE-CIC-IDS2018,F1,graph,95.58,one-class SVM,80.38,other,Fig. 2 and text,9,percent,higher,STE-GC,Journal article,PDF,other,yes
+C292,454,CIC-IDS2017,F1,graph,76.41,one-class SVM,69.1,other,Fig. 3,10,percent,higher,STE-GC,Journal article,PDF,other,yes
+C293,465,"CTU-13, seven known scenarios (attribution, 5000 labels)",macro-F1,flow,79.1,Random Selection / GBT (raw NetFlow),66.6,same,Table 2 / Table 1,12,percent,higher,DYNAMO / GB,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,tree,no
+C294,465,"CTU-13, seven known and six unseen scenarios (detection, 5000 labels)",macro-F1,flow,100.0,DYNAMO / PU (GBT on raw NetFlow),89.3,same,Table 4 / Table 3,12,percent,higher,DYNAMO / PU,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,tree,no
+C295,489,"Airtel, life insurance clicks",AUC,host,54.5,LightGBM with telecom features and domain category counts,54.4,other,Table 5,7,percent,higher,Base Model + Customer Embeddings,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,tree,no
+C296,489,"Airtel, banking clicks",AUC,host,56.9,LightGBM with telecom features and domain category counts,56.6,other,Table 5,7,percent,higher,Base Model + Customer Embeddings,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,tree,no
+C297,489,"Airtel, gaming clicks",AUC,host,62.3,LightGBM with telecom features and domain category counts,61.4,other,Table 5,7,percent,higher,Base Model + Customer Embeddings,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,tree,no
+C298,489,"Airtel, age under 25",AUC,host,88.5,LightGBM with telecom features and domain category counts,87.7,other,Table 6,8,percent,higher,Base Model + Customer Embeddings,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,tree,no
+C299,497,"ISCXVPN2016 NonVPN and ISCXTor2016 NonTor, combined (34 behaviors)",F1,flow,91.58,AppScanner,73.71,other,Table 1,5,percent,higher,ABC-Model,"Journal issue 26(3), June 2025, pp. 352–358",PDF,fingerprinting,no
+C300,497,"private (Bilibili, QQ, WeChat, TikTok; 10 behaviors)",F1,flow,96.81,AppScanner,88.42,other,Table 1,5,percent,higher,ABC-Model,"Journal issue 26(3), June 2025, pp. 352–358",PDF,fingerprinting,no
+C303,537,"TUNET DNS logs (Tsinghua campus), all DGA families",F1,host,98.3,"random forest on lexical features (FANCI, all/all)",82.3,other,Table III,5,percent,higher,IWM,IEEE ISCC 2020,PDF,other,no
+C304,537,"TUNET DNS logs, wordlist-based DGA only",F1,host,99.5,"random forest on lexical features (FANCI, all/all)",11.2,other,Table IV,5,percent,higher,IWM,IEEE ISCC 2020,PDF,other,no
+C305,566,LTE base station El Born (teacher Poble-sec),MSE (lower is better),window,0.0060,support vector regression (RBF kernel),0.0061,same,Table 6 / Table 9,11 / 13,native,lower,RNN (T) / CNN (T),arXiv 2310.14456v2,PDF,other,no
+C306,566,LTE base station Les Corts (teacher Poble-sec),MSE (lower is better),window,0.0084,support vector regression (RBF kernel),0.0085,same,Table 7 / Table 9,12 / 13,native,lower,RNN (T) / CNN (T),arXiv 2310.14456v2,PDF,other,no
+C307,594,Water storage tank (Mississippi State University),F1,flow,79,random forest,79,same,Table XVI,43,percent,higher,Hybrid DNN,FJMS 128(2) (2021),PDF,tree,no
+C308,594,Gas pipeline (Mississippi State University),F1,flow,92,random forest,91,same,Table XXI,44,percent,higher,Hybrid DNN,FJMS 128(2) (2021),PDF,tree,no
+C310,548,"Site B, type of control device",accuracy,host,100,SVM (linear kernel) on 40 DNP3 fields,77,other,"Sec. 7.3, Fig. 14",13,percent,higher,DNP2Vec,LLNL-JRNL-819535 manuscript,PDF,other,no
+C311,548,"Site A, type of control device",accuracy,host,100,SVM (polynomial kernel) on 40 DNP3 fields,92,other,"Sec. 7.3, Fig. 15",13–14,percent,higher,DNP2Vec,LLNL-JRNL-819535 manuscript,PDF,other,no
+C312,666,DGArchive (50 families),F1,host,50,k-means on textual features,36,other,Table 4,7,percent,higher,Helix Embeddings,"ACM CIKM 2020 Applied Research Track PDF, 8 pp",PDF,other,no
+C313,670,NSL-KDD,weighted F1,flow,83.49,logistic regression with Basic SMOTE,76.05,other,Table 2 / Table 4,9 / 12,percent,higher,CTGAN-DAE 1000 epochs (RF),"Engineered Science vol. 42 PDF, 2026, article 2417",PDF,other,yes
+C314,7,"CW100 (Tor, 100 sites)",accuracy,trace,95.17,"CUMUL (best, 2000tr)",97.68,other,Table IV / Table I,9 / 6,percent,higher,SDAE (2000 traces),Conference paper,PDF,fingerprinting,no
+C319,411,ACI IoT 2023,macro F1,flow,90.1,CatBoost (SL),89.5,same,Table 6,12,percent,higher,DNF-Net (AE-SSL),"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,tree,yes
+C320,411,CICIoT 2023,macro F1,flow,84.8,AdaBoost (SL),84.7,same,Table 8,13,percent,higher,AdaBoost (AE-SSL),"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,tree,yes
+C321,424,H&W-1600,top-1 accuracy,trace,95.06,FineWP (random forest),92.21,other,Table III,7,percent,higher,STAR-Linear Probe,IEEE INFOCOM 2026,PDF,other,no
+C323,437,ISCXVPN,F1,flow,93.34,AppScanner,82.12,other,Table 1,7,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C324,437,CrossPlatform,F1,flow,99.71,AppScanner,67.34,other,Table 1,7,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C325,437,USTC-TFC,F1,flow,96.02,AppScanner,57.64,other,Table 1,7,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C326,437,Malware,F1,flow,93.33,AppScanner,77.86,other,Table 1,7,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C327,446,BCCC-cPacket-Cloud-DDoS-2024,F1,flow,93.5,XGBoost,84.1,same,Table 1,7,percent,higher,C-LLM-FW (proposed),"Journal, vol. 104(9), 15 May 2026. Version deposit on Zenodo",PDF,tree,yes
+C328,482,FinApps,weighted F1,flow,90.16,AppScanner,66.56,other,Table 1,6,percent,higher,TARDIS (Ours),ACM NGNO 2025 workshop proceedings,PDF,fingerprinting,no
+C329,482,ISCX-VPN-App,weighted F1,flow,75.29,AppScanner,63.51,other,Table 1,6,percent,higher,TARDIS (Ours),ACM NGNO 2025 workshop proceedings,PDF,fingerprinting,no
+C330,482,ISCX-VPN-Service,weighted F1,flow,79.67,AppScanner,66.90,other,Table 1,6,percent,higher,TARDIS (Ours),ACM NGNO 2025 workshop proceedings,PDF,fingerprinting,no
+C331,482,CSTNET-TLS 1.3,weighted F1,flow,90.39,AppScanner,80.46,other,Table 1,6,percent,higher,TARDIS (Ours),ACM NGNO 2025 workshop proceedings,PDF,fingerprinting,no
+C332,490,CSIC2010,F1,packet,98,random forest on bag of words,99,same,Table 3,5,percent,higher,RoBERTa,Conference paper,PDF,tree,no
+C333,490,UNSW-NB15 (HTTP requests),F1,packet,99,random forest on bag of words,98,same,Table 3,5,percent,higher,RoBERTa,Conference paper,PDF,tree,yes
+C341,513,ISCXIDS2012,F1,window,95.12,CIC-RF (random forest),91.65,other,Table 5,20,percent,higher,EFTransformer (Ours),"MDPI J. Cybersecur. Priv. PDF, version of record 2025-07-17, 24 pp",PDF,tree,no
+C342,548,Site A (ICS flows),F1,flow,97.4,SVM on traffic features,80,other,Table 4,10,percent,higher,Site A (IP2Vec),LLNL-JRNL-819535 manuscript,PDF,other,no
+C343,548,Site B (ICS flows),F1,flow,91,SVM on traffic features,89,other,Table 4,10,percent,higher,Site B (IP2Vec),LLNL-JRNL-819535 manuscript,PDF,other,no
+C344,583,CICIDS2017,F1,flow,98.8,Raw RF,97.3,same,Table 2,12,percent,higher,HAEnRF (Proposed),"IJCISIM 18(2), 2026, pp. 11–25",PDF,tree,yes
+C345,600,own IoT traffic (device model),accuracy,flow,65.19,RF (Before Denoising),54.47,other,Table 2,14,percent,higher,CNN (After Denoising),HAL hal-03266453v1,PDF,tree,no
+C346,600,IoT attack traffic of [26] (attack type),accuracy,flow,53.1,RF (Before Denoising),80.84,other,Table 2,14,percent,higher,CNN (After Denoising),HAL hal-03266453v1,PDF,tree,yes
+C347,611,CIC-IoT-2023 (T1),accuracy,flow,97.4,XGBoost,92.7,unclear,Table III,8,percent,higher,CyberSecLLM-7B,"Journal issue PDF, vol. 14, no. 10 (2026), pp. 27–41, obtained via CyberLeninka",PDF,tree,yes
+C348,611,held-out attack types (T3),AUROC,flow,95.3,XGBoost,71.2,unclear,Table III,8,percent,higher,CyberSecLLM-7B,"Journal issue PDF, vol. 14, no. 10 (2026), pp. 27–41, obtained via CyberLeninka",PDF,tree,no
+C351,658,Electra Modbus,F1,packet,99.82,XGBoost,99.68,same,Table 9,12,percent,higher,DAE+SMOTE+T-Link+XGBoos,Journal article,PDF,tree,no
+C352,658,Electra S7Comm,F1,packet,99.98,XGBoost,99.98,same,Table 9,12,percent,higher,DAE+SMOTE+T-Link+XGBoost,Journal article,PDF,tree,no
+C353,671,UNSW-NB15,F1,flow,99.5,SVM,89.0,unclear,Fig. 9,7,percent,higher,IRFD,Journal article,PDF,other,yes
+C354,671,CICIDS2017,F1,flow,99.7,SVM,91.2,unclear,Fig. 12,8,percent,higher,IRFD,Journal article,PDF,other,yes
+C355,430,CICIDS2018 and UNSW-NB15 (merged),F1,flow,98.07,XGBoost,93.44,same,Table 6,8,percent,higher,Proposed EXSCAD,"DJES August 2026 issue PDF, 3(3), 246-259",PDF,tree,yes
+C356,438,CSE-CIC-IDS2018,F1,window,77.42,LOF,67.19,other,Table VIII,8,percent,higher,UniNet + AE head,IEEE TCCN 12 (2026),PDF,other,yes
+C357,447,"synthetic port network logs (150, 0.5)",F1,flow,94.63,random forest,84.42,unclear,"Fig. 2C (image, 150 concurrency, attack rate 0.5)",11,percent,higher,LMD,Journal article,PDF,tree,no
+C358,472,CIC IoT dataset 2023,F1,flow,98.94,random forest,98.67,unclear,Table 11,16,percent,higher,Proposed model (adaptive),Journal article,PDF,tree,yes
+C359,525,private HTTP alerts of a vendor (split by threat publication date),macro F1,packet,30.1,TF-IDF and random forest,29.8,same,Table I,4,percent,higher,SALM,arXiv 2603.20181v1,PDF,tree,no
+C360,525,"synthetic HTTP payloads (11 classes, written by language models)",macro F1,packet,14.3,TF-IDF and random forest,9.0,same,Table I,4,percent,higher,SALM,arXiv 2603.20181v1,PDF,tree,no
+C364,578,"348 companies, threat ID",accuracy,window,77.6,random forest,80.9,other,Table 5,12,percent,higher,Transformer / Pre-tr.,arXiv 2106.12328v1,PDF,tree,no
+C365,578,"348 companies, malware category",accuracy,window,80.2,random forest,73.0,other,Table 5,12,percent,higher,Transformer / Pre-tr.,arXiv 2106.12328v1,PDF,tree,no
+C366,578,"348 companies, malware family",accuracy,window,99.2,random forest,99.4,other,Table 5,12,percent,higher,Transformer / Pre-tr.,arXiv 2106.12328v1,PDF,tree,no
+C367,584,UNSW-NB15,F1,flow,96.4,one-class SVM,97.9,same,Table 1,6,percent,higher,DA-MTM (Proposed),"IOP conference series PDF, 3334 (2026), 012087",PDF,other,yes
+C368,591,NSL-KDD (KDDTest+),F1,flow,71.49,KGSMOTE + SVEDM (w/o MDSAE),61.75,same,"Table 11, Proposed method / Table 11, row (3)",21,percent,higher,Proposed method,Journal article,PDF,tree,yes
+C369,591,N-BaIoT,F1,packet,99.92,KGSMOTE + SVEDM (w/o MDSAE),99.60,same,"Table 12, Proposed method / Table 12, row (3)",22,percent,higher,Proposed method,Journal article,PDF,tree,yes
+C370,601,DVWA (HTTP requests),F1,packet,99.84,C4.5 decision tree,98.27,other,Table 2,4,percent,higher,Xgboost,Conference paper,PDF,tree,no
+C371,601,real-world WordPress application (HTTP requests),F1,packet,100.00,C4.5 decision tree,93.86,other,Table 2,4,percent,higher,Xgboost,Conference paper,PDF,tree,no
+C372,612,"power-grid cloud platform, 112,509 encrypted flows (private)",F1,flow,99.92,GOSVM,98.86,other,Table 3,12,percent,higher,HMM-CSCD,Journal article,PDF,other,no
+C373,451,Beijing (48 to 16 steps),RMSE (lower is better),window,0.0284,HA (historical average),0.1199,other,Table 1,6,native,lower,UoMo,arXiv 2410.15322v4,PDF,other,no
+C374,451,Shanghai (48 to 16 steps),RMSE (lower is better),window,0.0588,HA (historical average),0.1151,other,Table 1,6,native,lower,UoMo,arXiv 2410.15322v4,PDF,other,no
+C375,451,Nanjing (48 to 16 steps),RMSE (lower is better),window,0.0442,HA (historical average),0.0788,other,Table 1,6,native,lower,UoMo,arXiv 2410.15322v4,PDF,other,no
+C376,451,Nanjing-4G (48 to 16 steps),RMSE (lower is better),window,0.0439,HA (historical average),0.0830,other,Table 1,6,native,lower,UoMo,arXiv 2410.15322v4,PDF,other,no
+C377,3,"CTU-13 (Scenario 50, normal vs infected)",accuracy,host,86.57,GRAPH with DBSCAN,85.90,other,Table IV,6,percent,higher,IP2Vec with DBSCAN,"IEEE ICDMW proceedings PDF, November 2017",PDF,other,no
+C378,3,"CIDDS-001 (week 3, server vs client)",accuracy,host,96.15,GRAPH with DBSCAN,69.23,other,Table VII,8,percent,higher,IP2Vec with DBSCAN,"IEEE ICDMW proceedings PDF, November 2017",PDF,other,no
+C379,159,ISCX-VPN-Service,F1,flow,97.44,FlowPrint,79.97,other,Table III,6,percent,higher,ETC-MTCTR (flow),Conference paper,PDF,fingerprinting,no
+C380,159,ISCX-VPN-App,F1,flow,89.06,FlowPrint,69.60,other,Table III,6,percent,higher,ETC-MTCTR (flow),Conference paper,PDF,fingerprinting,no
+C381,159,USTC-TFC,F1,flow,99.23,AppScanner,89.71,other,Table III,6,percent,higher,ETC-MTCTR (flow),Conference paper,PDF,fingerprinting,no
+C382,159,CSTNET-TLS 1.3,F1,flow,91.27,BIND,77.25,other,Table III,6,percent,higher,ETC-MTCTR (flow),Conference paper,PDF,fingerprinting,no
+C383,452,802.11 Bad Password vs healthy captures,AUROC,window,99,Pkt-Length (mean tokens per packet),95,other,Table 11,10,percent,higher,Plume,arXiv 2603.13647v1,PDF,other,no
+C384,452,802.11 EAPOL Timeout vs healthy captures,AUROC,window,100,Pkt-Length (mean tokens per packet),78,other,Table 11,10,percent,higher,Plume,arXiv 2603.13647v1,PDF,other,no
+C385,452,802.11 Invalid PMKID vs healthy captures,AUROC,window,100,Pkt-Length (mean tokens per packet),68,other,Table 11,10,percent,higher,Plume,arXiv 2603.13647v1,PDF,other,no
+C386,452,802.11 Unable to Handle STA vs healthy captures,AUROC,window,100,Pkt-Length (mean tokens per packet),79,other,Table 11,10,percent,higher,Plume,arXiv 2603.13647v1,PDF,other,no
+C387,7,"CW200 (Tor, open world, monitored vs other)",AUROC,trace,91,CUMUL (SVM),90,other,Figure 7,11,percent,higher,SDAE,Conference paper,PDF,fingerprinting,no
+C388,304,"IoT malware runs, Campaign, traffic to family",macro-F1,window,93.7,LightGBM,90.9,unclear,Table 4,11,percent,higher,TwinView,arXiv 2612.25906v1,PDF,tree,no
+C389,304,"IoT malware runs, Random, pcap to binary, within ISA",MRR,window,27.8,handmade CCA and cosine similarity,21.3,unclear,Table 4,11,percent,higher,TwinView (5),arXiv 2612.25906v1,PDF,other,no
+C390,304,"IoT malware runs, Campaign, pcap to binary, within ISA",MRR,window,27.4,handmade CCA and cosine similarity,17.9,unclear,Table 4,11,percent,higher,TwinView (5),arXiv 2612.25906v1,PDF,other,no
+C391,676,"CTU-13 (mixed, host decision)",F1,host,88,mixed_windows (linear SVM and logistic regression),34,same,Table 4,61,percent,higher,mixed_filterenc,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,other,no
+C392,321,IoT-23,micro-F1,flow,69.9,Isolation Forest (Raw Features),4.5,same,Table II,45,percent,higher,NetVAD,IEEE ISI 2026,printed,other,no
+C393,551,"Direct HTTPS (closed world, 100 monitored sites, m=1 per window)",micro-F1,window,99.35,CAWF [14],84.72,other,Table 1,4,percent,higher,FlowAtom,arXiv 2609.29330v1,PDF,other,no
+C394,551,"Direct HTTPS (closed world, 100 monitored sites, m=2 per window)",micro-F1,window,98.76,CAWF [14],86.59,other,Table 1,4,percent,higher,FlowAtom,arXiv 2609.29330v1,PDF,other,no
+C395,551,"Direct HTTPS (closed world, 100 monitored sites, m=3 per window)",micro-F1,window,96.71,CAWF [14],86.06,other,Table 1,4,percent,higher,FlowAtom,arXiv 2609.29330v1,PDF,other,no
+C396,551,"Direct HTTPS (closed world, 100 monitored sites, m=4 per window)",micro-F1,window,97.70,CAWF [14],81.00,other,Table 1,4,percent,higher,FlowAtom,arXiv 2609.29330v1,PDF,other,no
+C397,341,STIN (IID),F1,flow,94.38,KNN,93.08,same,Table II,14,percent,higher,SatFedGuard,"IEEE TNSM volume 23, current version 2026-05-01",PDF,other,no
+C398,341,STI (IID),F1,flow,99.80,SVM,94.65,same,Table II,14,percent,higher,SatFedGuard,"IEEE TNSM volume 23, current version 2026-05-01",PDF,other,no
+C399,341,STIN (non-IID),F1,flow,93.38,KNN,90.30,same,Table III,14,percent,higher,SatFedGuard,"IEEE TNSM volume 23, current version 2026-05-01",PDF,other,no
+C400,341,STI (non-IID),F1,flow,98.88,SVM,92.10,same,Table III,14,percent,higher,SatFedGuard,"IEEE TNSM volume 23, current version 2026-05-01",PDF,other,no
+C401,494,CIC-IDS2017 (DoS),AUROC,flow,87.71,isolation forest,87.90,unclear,Fig. 2,4,percent,higher,Contrastive SSL (Mahalanobis distance),"Zenodo preprint, record 18231967",PDF,other,yes
+C402,33,"ns-3, delay (10% training)",MSE in units of 0.001 (lower is better),packet,0.097,Last observed,0.121,other,Table 1,5,native,lower,NTT,"ACM HotNets 2022. C541 comes from the companion ETH Zurich thesis, DOI 10.3929/ethz-b-000569234, Table 4.5",PDF,other,no
+C403,33,"ns-3, log message completion time (10% training)",MSE in units of 0.001 (lower is better),flow,65,EWMA,1147,other,Table 1,5,native,lower,NTT,"ACM HotNets 2022. C541 comes from the companion ETH Zurich thesis, DOI 10.3929/ethz-b-000569234, Table 4.5",PDF,other,no
+C404,34,NF-UNSW-NB15-v2 (4% contamination),macro-F1,flow,92.35,CBLOF,71.73,other,Table 4,8,percent,higher,Anomal-E-IF,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,other,yes
+C405,34,NF-CSE-CIC-IDS2018-v2 (4% contamination),macro-F1,flow,94.38,CBLOF,86.18,other,Table 6,8,percent,higher,Anomal-E-CBLOF,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,other,yes
+C406,345,Target distribution (not further specified),F1,flow,82.47,XGBoost,75.46,same,Table 5,12,percent,higher,SCL-XNID,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,tree,no
+C407,626,zanbil.ir and generated sessions (P99),F1,flow,57.92,Markov + IF,56.93,same,Table 4,19,percent,higher,CNN + IF,"IEEE Access volume 14 PDF, current version 2026-10-07",PDF,other,no
+C408,626,"Org Y (rebuilt, P99)",F2,flow,40.16,Rule features + IF,43.20,other,Table 5,20,percent,higher,"TraceLog (CNN + IF, GS + GR + GU)","IEEE Access volume 14 PDF, current version 2026-10-07",PDF,other,no
+C409,373,Datacon-2020,F1,flow,99.03,FlowPrint,68.45,other,Table 2,XML,percent,higher,BLOCK-BERT,Publisher XML,XML,fingerprinting,no
+C410,373,CTU-MalwareCapture,F1,flow,99.83,FlowPrint,87.34,other,Table 2,XML,percent,higher,BLOCK-BERT,Publisher XML,XML,fingerprinting,no
+C411,373,CESNET-TLS22,F1,flow,98.81,FlowPrint,77.12,other,Table 2,XML,percent,higher,BLOCK-BERT,Publisher XML,XML,fingerprinting,no
+C412,373,USTC-TFC2016,F1,flow,99.08,FlowPrint,82.51,other,Table 2,XML,percent,higher,BLOCK-BERT,Publisher XML,XML,fingerprinting,no
+C413,213,NF-BoT-IoT,F1,flow,81.16,K-means,4.06,unclear,Table IV,7,percent,higher,SSGMHAN,Conference paper,PDF,other,yes
+C414,213,NF-BoT-IoT-v2,F1,flow,98.04,K-means,51.54,unclear,Table IV,7,percent,higher,SSGMHAN,Conference paper,PDF,other,yes
+C415,213,NF-ToN-IoT,F1,flow,31.74,K-means,13.91,unclear,Table IV,7,percent,higher,SSGMHAN,Conference paper,PDF,other,yes
+C416,485,"WLAN retransmission series (CLSR-10-scale, 40 queries)",mean average precision,window,90.8,L2Retriever,53.3,same,Table 3,9,percent,higher,CLSR-10-scale,arXiv 2509.24446v1,PDF,other,no
+C417,491,"Alexa multisessions (core domain, 100 unseen pages)",median precision,flow,100,Naïve (first domain only),100,other,Table 1,5,percent,higher,Word + Char emb.,ACM HotNets 2022 workshop proceedings,PDF,other,no
+C418,298,D5 (100 labeled addresses),F1,host,92.01,CF [22],70.11,other,Table VI,11,percent,higher,6Falcon (base),Journal article,PDF,other,no
+C419,347,NF-BoT-IoT,F1,flow,83.46,K-means,4.06,unclear,Table 5,14,percent,higher,SSGMHAN,Journal article,PDF,other,yes
+C420,347,NF-BoT-IoT-v2,F1,flow,97.46,K-means,51.54,unclear,Table 5,14,percent,higher,SSGMHAN,Journal article,PDF,other,yes
+C421,347,NF-ToN-IoT,F1,flow,50.28,K-means,13.91,unclear,Table 5,14,percent,higher,SSGMHAN,Journal article,PDF,other,yes
+C422,105,"Kyoto 2006+ (NEAR, 2011–13)",AUC,flow,98.85,XGBoost,83.87,same,Table V,6,percent,higher,SwapCon best (PLE),Conference paper,PDF,tree,yes
+C423,105,"Kyoto 2006+ (FAR, 2014–15)",AUC,flow,72.93,XGBoost,47.31,same,Table V,6,percent,higher,SwapCon best (PLE),Conference paper,PDF,tree,yes
+C424,652,"YouTube (100 clusters, in sample)",single-title clusters (%),flow,72,K-means (raw BPP),1,same,Section 5 and Figs. 4 and 8,4–5,percent,higher,Word2vec with K-means (window size 82),Author manuscript,PDF,other,no
+C425,256,"HTTPS us0304 to us0320 (16 days, 1,976 sites)",macro-F1,trace,92.07,H&W,77.92,other,Table 2,6,percent,higher,CipherSight,arXiv 2608.13905v1,PDF,other,no
+C426,256,"HTTPS us0409 to sg0409 (1,936 sites)",macro-F1,trace,89.99,H&W,72.87,other,Table 3,7,percent,higher,CipherSight,arXiv 2608.13905v1,PDF,other,no
+C427,256,"HTTPS us0409 to fr0409 (1,936 sites)",macro-F1,trace,89.19,H&W,62.57,other,Table 3,7,percent,higher,CipherSight,arXiv 2608.13905v1,PDF,other,no
+C428,40,Cross-Platform (iOS),F1,flow,96.43,FlowPrint,92.60,other,Table 2,6,percent,higher,ET-BERT(flow),arXiv 2202.06335v2,PDF,fingerprinting,no
+C429,40,Cross-Platform (Android),F1,flow,92.46,FlowPrint,87.02,other,Table 2,6,percent,higher,ET-BERT(flow),arXiv 2202.06335v2,PDF,fingerprinting,no
+C430,40,ISCX-VPN-Service,F1,flow,97.33,FlowPrint,78.20,other,Table 2,6,percent,higher,ET-BERT(flow),arXiv 2202.06335v2,PDF,fingerprinting,no
+C431,40,ISCX-VPN-App,F1,flow,73.06,FlowPrint,65.31,other,Table 2,6,percent,higher,ET-BERT(flow),arXiv 2202.06335v2,PDF,fingerprinting,no
+C432,339,NSL-KDD,AUC,flow,99.50,DiFF-RF,94.52,unclear,Table 5,XML,percent,higher,PCCA-Net,Publisher XML,XML,other,yes
+C433,339,CIC-IDS-2017 (Tuesday),AUC,flow,99.87,DiFF-RF,85.63,unclear,Table 5,XML,percent,higher,PCCA-Net,Publisher XML,XML,other,yes
+C434,339,CIC-IDS-2017 (Wednesday),AUC,flow,99.04,DiFF-RF,98.97,unclear,Table 5,XML,percent,higher,PCCA-Net,Publisher XML,XML,other,yes
+C435,339,CIC-IDS-2017 (Thursday),AUC,flow,85.30,DiFF-RF,69.96,unclear,Table 5,XML,percent,higher,PCCA-Net,Publisher XML,XML,other,yes
+C436,559,Milano (call-in),MAE (lower is better),window,4.44,ARIMA,5.62,unclear,Table 2,14,native,lower,"ICFed-T (α = 100, β = 150)",Journal article,PDF,other,no
+C437,559,Milano (Internet),MAE (lower is better),window,22.42,ARIMA,29.70,unclear,Table 2,14,native,lower,"ICFed-T (α = 100, β = 150)",Journal article,PDF,other,no
+C438,559,Trentino (call-in),MAE (lower is better),window,1.54,ARIMA,2.04,unclear,Table 2,14,native,lower,"ICFed-T (α = 100, β = 150)",Journal article,PDF,other,no
+C439,559,Trentino (Internet),MAE (lower is better),window,12.12,ARIMA,15.03,unclear,Table 2,14,native,lower,"ICFed-T (α = 100, β = 150)",Journal article,PDF,other,no
+C440,252,"DF dataset, undefended (open world)",TPR at 1% FPR,trace,86.9,CUMUL,48.5,other,Table 3,16,percent,higher,Softmax Threshold (Ours),"Springer journal article 38, 367 (2026), 22 pp",PDF,fingerprinting,no
+C441,287,CIC-IDS2017 to UNSW-NB15 (official test),F1,flow,6.76,XGBoost,0.09,same,Table 11,16,percent,higher,SST-IDS,"IJASCA 18(3) issue PDF, November 2026",PDF,tree,yes
+C442,332,SMB,F1,packet,83.6,NEMESYS,58.4,same,Fig. 6a,13,percent,higher,SLMSP,Journal article,PDF,other,no
+C443,332,Modbus,F1,packet,84.5,READ,77.7,same,Fig. 6b,13,percent,higher,SLMSP,Journal article,PDF,other,no
+C444,332,DNP3,F1,packet,83.4,ProWord,55.6,same,Fig. 6c,13,percent,higher,SLMSP,Journal article,PDF,other,no
+C445,332,S7comm,F1,packet,86.4,READ,52.6,same,Fig. 6d,13,percent,higher,SLMSP,Journal article,PDF,other,no
+C446,233,ISCX-TOR-Service,F1,flow,99.58,AppScanner,54.01,other,Table 2,XML,percent,higher,TrafficMAE,Publisher XML,XML,fingerprinting,no
+C447,233,USTC-TFC,F1,flow,99.37,AppScanner,72.17,other,Table 2,XML,percent,higher,TrafficMAE,Publisher XML,XML,fingerprinting,no
+C448,233,ISCX-VPN-Service,F1,flow,99.58,AppScanner,66.96,other,Table 2,XML,percent,higher,TrafficMAE,Publisher XML,XML,fingerprinting,no
+C449,233,ISCX-VPN-App,F1,flow,99.76,AppScanner,69.62,other,Table 2,XML,percent,higher,TrafficMAE,Publisher XML,XML,fingerprinting,no
+C450,135,NF-CSE-CIC-IDS2018-v2 (without contamination),F1,flow,94.67,CBLOF,87.39,other,Table 4,XML,percent,higher,SSTD + CBLOF,Publisher XML,XML,other,yes
+C451,135,NF-CSE-CIC-IDS2018-v2 (with contamination),F1,flow,96.12,CBLOF,86.12,other,Table 5,XML,percent,higher,SSTD + HBOS,Publisher XML,XML,other,yes
+C452,135,NF-UNSW-NB15-v2 (without contamination),F1,flow,92.64,HBOS,71.12,other,Table 6,XML,percent,higher,SSTD + HBOS,Publisher XML,XML,other,yes
+C453,135,NF-UNSW-NB15-v2 (with contamination),F1,flow,92.64,HBOS,68.45,other,Table 7,XML,percent,higher,SSTD + HBOS,Publisher XML,XML,other,yes
+C454,687,DataCon2020,F1,flow,82.90,IF,75.38,unclear,Table I,8,percent,higher,ConMD,Journal article,PDF,other,no
+C455,687,CIC-IDS2017,F1,flow,90.41,OCSVM,70.59,unclear,Table I,8,percent,higher,ConMD,Journal article,PDF,other,yes
+C456,687,USTC-TFC2016,F1,flow,99.01,IF,85.03,unclear,Table I,8,percent,higher,ConMD,Journal article,PDF,other,no
+C457,616,UAVIDS-2025 (Sybil + Flooding),F1,window,99.2,Isolation Forest,84.3,unclear,Table 2,9,percent,higher,HADAR-UAV,Journal article,PDF,other,no
+C458,700,NF-BoT-IoT (binary),weighted F1,flow,94.40,XGBoost,95.41,other,Table 4,XML,percent,higher,AnomalE,Publisher XML,XML,tree,yes
+C459,700,NF-ToN-IoT (binary),weighted F1,flow,85.31,XGBoost,99.59,other,Table 4,XML,percent,higher,AnomalE,Publisher XML,XML,tree,yes
+C460,700,NF-UNSW-NB15-v2 (binary),weighted F1,flow,99.50,XGBoost,99.61,other,Table 4,XML,percent,higher,AnomalE,Publisher XML,XML,tree,yes
+C461,700,NF-BoT-IoT (5 classes),weighted F1,flow,78.47,XGBoost,84.11,other,Table 5,XML,percent,higher,AnomalE,Publisher XML,XML,tree,yes
+C462,492,Enterprise wireless AP telemetry (DHCP),F1,window,93,VAR-Mahalanobis,94,unclear,Table 3,3,percent,higher,APEX-Large MC-drop,arXiv 2606.11553v1,PDF,other,no
+C463,539,UAV,F1,trace,95.82,K-Means + RF,96.82,other,Table 2,6134,percent,higher,ET-BERT* [35],USENIX Security 2026,printed,tree,no
+C464,539,KWS,F1,trace,96.15,K-Means + RF,51.84,other,Table 2,6134,percent,higher,ET-BERT* [35],USENIX Security 2026,printed,tree,no
+C465,539,IDI,F1,trace,98.85,K-Means + RF,74.58,other,Table 2,6134,percent,higher,ET-BERT* [35],USENIX Security 2026,printed,tree,no
+C466,539,ISD,F1,trace,98.62,K-Means + RF,90.57,other,Table 2,6134,percent,higher,ET-BERT* [35],USENIX Security 2026,printed,tree,no
+C467,604,Apollo validation (MERINA and UCC traces),QoE,window,28.17,WISH,24.70,unclear,Table IV,9,native,higher,Quasi_sig,arXiv 2612.19092v2,PDF,other,no
+C468,703,CSTNET-TLS1.3,macro F1,flow,97.10,AppScanner,62.01,other,Table 2,49,percent,higher,PTNet,Journal article,printed,fingerprinting,no
+C469,705,Cross-Platform (iOS),macro F1,flow,97.11,FlowPrint,92.60,other,Table 2,197–198,percent,higher,ET-SPERT (flow),Journal article,printed,fingerprinting,no
+C470,705,Cross-Platform (Android),macro F1,flow,93.79,FlowPrint,87.02,other,Table 2,197–198,percent,higher,ET-SPERT (flow),Journal article,printed,fingerprinting,no
+C471,705,ISCX-VPN-Service,macro F1,flow,98.03,FlowPrint,78.20,other,Table 2,197–198,percent,higher,ET-SPERT (flow),Journal article,printed,fingerprinting,no
+C472,705,ISCX-VPN-App,macro F1,flow,79.13,FlowPrint,65.31,other,Table 2,197–198,percent,higher,ET-SPERT (flow),Journal article,printed,fingerprinting,no
+C473,709,"NF-UNSW-NB15, NF-ToN-IoT, NF-BoT-IoT and NF-CSE-CIC-IDS2018 (Joint aggregate)",macro F1,flow,81.1,kNN on preprocessed input,80.2,same,Table IV,183,percent,higher,SimCLR (unsupervised),Journal article,printed,other,yes
+C474,709,"NF-UNSW-NB15, NF-ToN-IoT, NF-BoT-IoT and NF-CSE-CIC-IDS2018 (held-out network aggregate)",macro F1,flow,73.0,kNN on preprocessed input,72.6,same,Table IV,183,percent,higher,SimCLR (unsupervised),Journal article,printed,other,yes
+C475,496,"5G KPIs, 194 cells, injected anomalies",F1,window,72.8,Rule-based,42.6,other,Table II,477,percent,higher,Hybrid TCAN (ours),Journal of Communications,printed,other,no
+C476,94,C-TLS1.3,F1,flow,95.11,AppScanner,62.01,other,Table 4,8,percent,higher,CETP,Journal article,PDF,fingerprinting,no
+C477,94,Netflow-QUIC,F1,flow,99.26,AppScanner,80.49,other,Table 4,8,percent,higher,CETP,Journal article,PDF,fingerprinting,no
+C478,263,CSTNET-TLS 1.3,F1,flow,93.10,BIND,75.60,other,Table 5,XML,percent,higher,DPFT,Publisher XML,XML,fingerprinting,no
+C479,263,USTC-TFC 2016,F1,flow,98.87,AppScanner,88.92,other,Table 5,XML,percent,higher,DPFT,Publisher XML,XML,fingerprinting,no
+C480,263,ISCX-VPN-App,F1,flow,97.92,BIND,49.65,other,Table 6,XML,percent,higher,DPFT,Publisher XML,XML,fingerprinting,no
+C481,263,ISCX-VPN-Service,F1,flow,95.65,BIND,74.20,other,Table 6,XML,percent,higher,DPFT,Publisher XML,XML,fingerprinting,no
+C482,356,ISCXVPN2016,F1,flow,98.45,AppScanner,80.85,other,Table 2,XML,percent,higher,SepCo-R (Ours),Publisher XML,XML,fingerprinting,no
+C483,356,ISCXTor2016,F1,flow,96.42,AppScanner,49.68,other,Table 2,XML,percent,higher,SepCo-R (Ours),Publisher XML,XML,fingerprinting,no
+C484,356,USTC-TFC2016,F1,flow,98.99,AppScanner,58.36,other,Table 2,XML,percent,higher,SepCo-R (Ours),Publisher XML,XML,fingerprinting,no
+C485,356,CICIoT2022,F1,flow,98.18,AppScanner,76.81,other,Table 2,XML,percent,higher,SepCo-R (Ours),Publisher XML,XML,fingerprinting,yes
+C486,374,CSTNET-TLS 1.3,F1,flow,92.55,BIND,66.95,other,Table 4,XML,percent,higher,FLARE,Publisher XML,XML,fingerprinting,no
+C487,374,ISCX-VPN-Service,F1,flow,92.51,BIND,84.77,other,Table 4,XML,percent,higher,FLARE,Publisher XML,XML,fingerprinting,no
+C488,374,ISCX-VPN-App,F1,flow,90.09,AppScanner,55.23,other,Table 4,XML,percent,higher,FLARE,Publisher XML,XML,fingerprinting,no
+C489,374,UNSW-TON-IoT,F1,flow,94.07,BIND,79.16,other,Table 5,XML,percent,higher,FLARE,Publisher XML,XML,fingerprinting,yes
+C490,352,CICIoMT2024,F1,flow,95.5,AGC,87.4,other,Table 6,XML,percent,higher,Med-Diff,Publisher XML,XML,other,no
+C491,352,IoMT-TrafficData,F1,flow,98.9,AGC,89.4,other,Table 6,XML,percent,higher,Med-Diff,Publisher XML,XML,other,no
+C492,352,NF-UNSW-NB15-v2,F1,flow,93.4,AGC,84.2,other,Table 6,XML,percent,higher,Med-Diff,Publisher XML,XML,other,yes
+C493,352,CIC-ToN-IoT,F1,flow,96.1,AGC,84.2,other,Table 6,XML,percent,higher,Med-Diff,Publisher XML,XML,other,yes
+C494,410,YourThings,F1,flow,91.40,AdaBoost (Rep),71.20,unclear,Table 6,25,percent,higher,MIND-CNN,Journal article,PDF,tree,no
+C495,479,AERPAW 18 (forecast h=32),MSE (lower is better),window,25.55,ARIMA,31.78,unclear,Table 4,8,native,lower,TimeRANFF,arXiv 2604.04271v1,PDF,other,no
+C496,479,AERPAW 18 (forecast h=64),MSE (lower is better),window,26.46,ARIMA,34.12,unclear,Table 4,8,native,lower,TimeRANFF,arXiv 2604.04271v1,PDF,other,no
+C497,479,AERPAW 18 (forecast h=128),MSE (lower is better),window,28.17,ARIMA,37.21,unclear,Table 4,8,native,lower,TimeRANFF,arXiv 2604.04271v1,PDF,other,no
+C498,479,AERPAW 18 (forecast h=208),MSE (lower is better),window,28.69,ARIMA,40.11,unclear,Table 4,8,native,lower,TimeRANFF,arXiv 2604.04271v1,PDF,other,no
+C499,711,CrossNet2021,accuracy,flow,94.72,DT,89.36,unclear,"Table III, Full Feature",5,percent,higher,NM (NetMamba),IEEE IWQoS 2026,PDF,tree,no
+C500,711,CSTNET-TLS1.3,accuracy,flow,98.91,DT,97.03,unclear,"Table III, Full Feature",5,percent,higher,NM (NetMamba),IEEE IWQoS 2026,PDF,tree,no
+C501,711,ISCXVPN2016,accuracy,flow,88.47,DT,91.32,unclear,"Table III, Full Feature",5,percent,higher,NM (NetMamba),IEEE IWQoS 2026,PDF,tree,no
+C502,711,SurfsharkVPN,accuracy,flow,96.19,DT,96.61,unclear,"Table III, Full Feature",5,percent,higher,NM (NetMamba),IEEE IWQoS 2026,PDF,tree,no
+C503,590,NSL-KDD (four classes),accuracy,flow,85.59,Gaussian Naive Bayes,55.90,unclear,"Fig. 6(b),(d)",131,percent,higher,"SDAE, LSTM & Attention",Journal article,printed,other,yes
+C504,375,Cross-Platform (iOS) and Cross-Platform (Android) mean,macro F1,flow,60.6,AppScanner,39.5,other,"Table V, 100-shot",4489,percent,higher,Ours:100-shot,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,fingerprinting,no
+C505,375,USTC-TFC,macro F1,flow,99.2,AppScanner,88.9,other,"Table V, 100-shot",4489,percent,higher,Ours:100-shot,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,fingerprinting,no
+C506,375,ISCX-VPN (Service) and ISCX-VPN (App) mean,macro F1,flow,91.2,BIND,63.3,other,"Table V, 100-shot",4489,percent,higher,Ours:100-shot,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,fingerprinting,no
+C507,375,ISCX-Tor,macro F1,flow,98.0,BIND,45.1,other,"Table V, 100-shot",4489,percent,higher,Ours:100-shot,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,fingerprinting,no
+C508,235,"HyperVision, Prob",AUC,flow,100.00,HyperVision,98.32,other,Table 2,9,percent,higher,tFusion-RF,ACM CCS 2025,PDF,other,no
+C509,235,"HyperVision, Web",AUC,flow,100.00,HyperVision,96.64,other,Table 2,9,percent,higher,tFusion-RF,ACM CCS 2025,PDF,other,no
+C510,571,CSIC 2010 (trimmed HTTP GET),accuracy,packet,98.42,ModSecurity with CRS,55.20,unclear,Table 3,84,percent,higher,Our model with LSTM,"ACM ICNCC 2017 proceedings, 2017-12-08",printed,other,no
+C511,324,"ISCX-Botnet2014, eight classes",macro F1,flow,89.69,AppScanner,95.36,other,Table I,7,percent,higher,Odysseus (context),Conference paper,PDF,fingerprinting,no
+C512,324,"APP60, cross-spatiotemporal",macro F1,flow,71.93,AppScanner,51.87,other,Table II,8,percent,higher,Odysseus (context),Conference paper,PDF,fingerprinting,no
+C513,466,"US carrier LTE control plane, Connected Car, Sojourn time, CONNECTED",maximum CDF distance (%),host,26.4,SMM-20k,16.8,other,Table 6,10,percent,lower,Ours (CPT-GPT),arXiv 2411.07345v1,PDF,other,no
+C514,466,"US carrier LTE control plane, Tablet, Sojourn time, CONNECTED",maximum CDF distance (%),host,11.3,SMM-20k,17.6,other,Table 6,10,percent,lower,Ours (CPT-GPT),arXiv 2411.07345v1,PDF,other,no
+C515,466,"US carrier LTE control plane, Connected Car, Sojourn time, IDLE",maximum CDF distance (%),host,33.3,SMM-20k,14.8,other,Table 6,10,percent,lower,Ours (CPT-GPT),arXiv 2411.07345v1,PDF,other,no
+C516,466,"US carrier LTE control plane, Tablet, Sojourn time, IDLE",maximum CDF distance (%),host,11.5,SMM-20k,15.4,other,Table 6,10,percent,lower,Ours (CPT-GPT),arXiv 2411.07345v1,PDF,other,no
+C517,713,NF-BoT-IoT-v2 (binary),macro F1,flow,89.54,XGBoost,90.94,other,Table III,2275,percent,higher,Anomal-E [11],Journal article,printed,tree,yes
+C518,713,NF-BoT-IoT-v2 (multiclass),macro F1,flow,73.74,XGBoost,76.01,other,Table III,2275,percent,higher,Anomal-E [11],Journal article,printed,tree,yes
+C519,713,NF-ToN-IoT-v2 (binary),macro F1,flow,95.36,Decision Tree,96.32,other,Table III,2275,percent,higher,Anomal-E [11],Journal article,printed,tree,yes
+C520,713,NF-ToN-IoT-v2 (multiclass),macro F1,flow,62.12,XGBoost,65.94,other,Table III,2275,percent,higher,Anomal-E [11],Journal article,printed,tree,yes
+C521,715,CIC-DoH D1 (browser),F1,flow,99.92,Whisper (supervised forest) × Ours,82.22,other,Table 2,4561,percent,higher,SmartDetector × Ours,ACM CCS 2026,printed,other,no
+C522,715,CIC-DoH D2 (server),F1,flow,99.99,Whisper (supervised forest) × Ours,79.69,other,Table 2,4561,percent,higher,SmartDetector × Ours,ACM CCS 2026,printed,other,no
+C523,715,CIC-DoH D3 (mixed),F1,flow,99.96,Whisper (supervised forest) × Ours,90.77,other,Table 2,4561,percent,higher,SmartDetector × Ours,ACM CCS 2026,printed,other,no
+C524,715,CIC-IDS2017 to CIC-IDS2018 D4,F1,flow,42.60,Whisper (supervised forest) × Ours,0.00,other,Table 2,4561,percent,higher,SmartDetector × Ours,ACM CCS 2026,printed,other,yes
+C525,717,TrafficInstruct MTD (fine labels),macro F1,flow,62.3,Random forest,59.6,other,Table V,14,percent,higher,ET-BERT,arXiv 2611.03319v1,PDF,tree,no
+C526,717,TrafficInstruct BND (fine labels),macro F1,flow,85.1,Random forest,81.0,other,Table V,14,percent,higher,ET-BERT,arXiv 2611.03319v1,PDF,tree,no
+C527,717,TrafficInstruct MDD (fine labels),macro F1,flow,43.4,Random forest,46.5,other,Table V,14,percent,higher,ET-BERT,arXiv 2611.03319v1,PDF,tree,no
+C528,717,TrafficInstruct WAD-Plain (fine labels),macro F1,flow,61.0,Random forest,59.7,other,Table V,14,percent,higher,ET-BERT,arXiv 2611.03319v1,PDF,tree,no
+C529,723,D1 (9 negatives),accuracy,flow pair,98.42,CTA,69.63,other,Table 2,9,percent,higher,Early-MFC,arXiv 2503.16847v1,PDF,other,no
+C530,723,D1 (99 negatives),accuracy,flow pair,98.42,CTA,63.05,other,Table 2,9,percent,higher,Early-MFC,arXiv 2503.16847v1,PDF,other,no
+C531,723,D1 (190 negatives),accuracy,flow pair,96.85,CTA,58.77,other,Table 2,9,percent,higher,Early-MFC,arXiv 2503.16847v1,PDF,other,no
+C532,723,D2 (9 negatives),accuracy,flow pair,97.40,CTA,78.01,other,Table 2,9,percent,higher,Early-MFC,arXiv 2503.16847v1,PDF,other,no
+C533,637,LANL (basic),average precision,host link,11.6,HPF [5],16.0,other,Table 1,390,percent,higher,Ultra3g fine-tuned on LANL,"ESANN 2024 proceedings PDF, pp. 387–392",printed,other,no
+C534,637,LANL (rich),average precision,host link,1.5,HPF [5],10.7,other,Table 1,390,percent,higher,Ultra3g fine-tuned on LANL,"ESANN 2024 proceedings PDF, pp. 387–392",printed,other,no
+C535,637,OpTC (basic),average precision,host link,10.9,PTF [10],25.2,unclear,Table 2,391,percent,higher,Ultra3g fine-tuned on OpTC,"ESANN 2024 proceedings PDF, pp. 387–392",printed,other,no
+C536,637,OpTC (rich),average precision,host link,12.3,PTF [10],18.9,unclear,Table 2,391,percent,higher,Ultra3g fine-tuned on OpTC,"ESANN 2024 proceedings PDF, pp. 387–392",printed,other,no
+C537,724,UNSW-NB15 (intrusion detection),F1,flow,81.44,nPrint,98.07,unclear,Table 8,19,percent,higher,TrafficFormer,arXiv 2610.07386v1,PDF,other,yes
+C538,724,CIC-IDS2017 (web attacks),F1,flow,85.58,HyperVision [18],99.20,unclear,Table 8,19,percent,higher,TrafficFormer,arXiv 2610.07386v1,PDF,other,yes
+C539,724,CIC-IDS2018 (fine-grained),F1,flow,99.85,Gradient Boosting,99.99,unclear,Table 8,19,percent,higher,TrafficFormer,arXiv 2610.07386v1,PDF,tree,yes
+C540,724,CICIoT2023 (IoT),F1,flow,78.96,Random Forest,93.98,unclear,Table 8,19,percent,higher,TrafficFormer,arXiv 2610.07386v1,PDF,tree,yes
+C541,33,"ns-3, multipath delay (full training)",MSE in units of 0.001 (lower is better),packet,0.004,EWMA,4.0,other,Table 4.5,35,native,lower,NTT,"ETH Zurich thesis, DOI 10.3929/ethz-b-000569234",PDF,other,no
+C542,254,"CESNET-TimeSeries24, next hour",violation rate (%),window,23.3,EWMA × 1.2,38.7,other,"Section IV.C, equal overprovisioning",9,percent,lower,CENTILE,arXiv 2608.01725v2,PDF,other,no
+C543,254,"Telecom Italia Milano, next hour",violation rate (%),window,4.8,EWMA × 1.2,23.7,other,"Section IV.C, equal overprovisioning",9,percent,lower,CENTILE,arXiv 2608.01725v2,PDF,other,no
+C544,727,MedBIoT,F1,flow,99.50,decision tree,98.42,other,Table 3,8,percent,higher,BERT4NID,Journal article,PDF,tree,no
+C545,727,MQTT_IoT,F1,flow,98.77,KNN,98.74,other,Table 3,8,percent,higher,BERT4NID,Journal article,PDF,other,no
+C546,727,Kitsune,F1,flow,99.45,decision tree,99.17,other,Table 3,8,percent,higher,BERT4NID,Journal article,PDF,tree,no
+C547,727,USTC-TFC,F1,flow,97.44,decision tree,96.73,other,Table 3,8,percent,higher,BERT4NID,Journal article,PDF,tree,no
+C548,729,ISCX-VPN (App),macro F1,flow,76.37,AppScanner,58.03,other,Table III,9,percent,higher,FIDET,Author manuscript,PDF,fingerprinting,no
+C549,729,ISCX-VPN (Service),macro F1,flow,94.22,AppScanner,79.13,other,Table III,9,percent,higher,FIDET,Author manuscript,PDF,fingerprinting,no
+C550,729,USTC-TFC,macro F1,flow,98.08,XGBoost,94.34,other,Table III,9,percent,higher,FIDET,Author manuscript,PDF,tree,no
+C551,729,CIC-IoT,macro F1,flow,99.30,XGBoost,46.48,other,Table III,9,percent,higher,FIDET,Author manuscript,PDF,tree,yes
+C552,732,"ISCX-VPN, VoIP and video, 10 labeled samples per class",accuracy,flow,90.48,LightGBM on ASN and three packet statistics,76.50,other,Table II / Table I,5 / 4,percent,higher,Frozen,Workshop paper,PDF,tree,no
+C553,733,Dataset not named in the comparison,F1,host,98.7,random forest,94.4,unclear,Table 9,24,percent,higher,Proposed GTTN-HAMO,Journal article,PDF,tree,yes
+C554,736,AWF200-AWF100,accuracy,trace,95.02,k-FP (random forest and k-NN),77.72,other,Table II,10,percent,higher,WF-TFC,Journal article,PDF,fingerprinting,no
+C555,737,Darknet (15 host classes),macro F1,host,90,k-NN on engineered host features,83,other,Table 2,5,percent,higher,ML (darknet D),Workshop paper,PDF,other,no
+C556,737,Honeypot (15 host classes),macro F1,host,91,k-NN on engineered host features,73,other,Table 2,5,percent,higher,ML (honeypot H),Workshop paper,PDF,other,no
+C557,738,ISCX-VPN-Service,F1,packet,98.88,FlowPrint,78.20,other,Table 7,12,percent,higher,Proposed,Conference paper,PDF,fingerprinting,no
+C558,738,ISCX-VPN-App,F1,packet,99.05,FlowPrint,65.31,other,Table 7,12,percent,higher,Proposed,Conference paper,PDF,fingerprinting,no
+C559,738,USTC-TFC,F1,packet,98.93,AppScanner,88.92,other,Table 8,12,percent,higher,Proposed,Conference paper,PDF,fingerprinting,no
+C560,738,CSTNET-TLS 1.3,F1,packet,96.70,BIND,75.60,other,Table 8,12,percent,higher,Proposed,Conference paper,PDF,fingerprinting,no
+C561,741,CrossPlatform (Android),weighted F1,flow,99.12,FlowPrint,87.00,other,Table 1,13,percent,higher,ET-LDP,Journal article,PDF,fingerprinting,no
+C562,741,CrossPlatform (iOS),weighted F1,flow,99.08,FlowPrint,86.03,other,Table 1,13,percent,higher,ET-LDP,Journal article,PDF,fingerprinting,no
+C563,741,CICIoT2022,weighted F1,flow,99.95,AppScanner,69.38,other,Table 1,13,percent,higher,ET-LDP,Journal article,PDF,fingerprinting,yes
+C564,741,ISCXTor2016,weighted F1,flow,99.98,AppScanner,21.13,other,Table 2,13,percent,higher,ET-LDP,Journal article,PDF,fingerprinting,no
+C565,744,GÉANT backbone flows,F1,flow,70.6,"k-means on flow features, k = 6",59.0,other,Table IV / Sec. V-B3,6 / 5,percent,higher,"k-means on the embeddings, k = 3",Conference paper,PDF,other,no
+C566,746,CSE-CIC-IDS2018,macro F1,flow,94.26,Isolation Forest on original features,85.08,other,Table 2,16,percent,higher,"HBOS, Learned Embeddings",Conference paper,PDF,other,yes
+C567,746,UNSW-NB15,macro F1,flow,92.75,PCA on raw features,68.36,other,Table 3,16,percent,higher,"HBOS, Learned Embeddings",Conference paper,PDF,other,yes
+C568,748,"CIC-IDS2017, CW examples (DCN surrogate) against classical detectors",AUC,flow,99.5,Mahalanobis distance to k-means centroids,97.0,same,Fig. 8,18,percent,higher,Full framework,Conference paper,PDF,other,yes
+C569,748,"CIC-IDS2017, CW examples (DCN surrogate) against neural detectors",AUC,flow,98.9,Mahalanobis distance to k-means centroids,97.3,same,Fig. 8,18,percent,higher,Full framework,Conference paper,PDF,other,yes
+C570,749,CipherSpectrum,macro F1,flow,93.47,BIND,28.51,other,Table 1,4,percent,higher,BTDA,Conference paper,PDF,fingerprinting,no
+C571,749,CrossPlatform (Android),macro F1,flow,94.05,BIND,59.74,other,Table 1,4,percent,higher,BTDA,Conference paper,PDF,fingerprinting,no
+C572,749,CrossPlatform (iOS),macro F1,flow,95.66,AppScanner,51.33,other,Table 1,4,percent,higher,BTDA,Conference paper,PDF,fingerprinting,no
+C573,750,CIRACIC DoH2021 with custom malicious DoH samples,accuracy,flow,99.69,Gaussian naive Bayes,90.2,unclear,Table V / Table III,5,percent,higher,SimCLR + BERT,Conference paper,PDF,other,no
+C574,751,"Mon(IoT)r-uk, known devices, device type",macro F1,window,99.59,XGBoost,99.24,other,Table V,11,percent,higher,Ours,Journal article,PDF,tree,no
+C575,751,"Mon(IoT)r-uk, known devices, device manufacturer",macro F1,window,99.24,XGBoost,98.98,other,Table V,11,percent,higher,Ours,Journal article,PDF,tree,no
+C576,751,"Mon(IoT)r-uk, known devices, device model",macro F1,window,96.81,XGBoost,97.19,other,Table V,11,percent,higher,Ours,Journal article,PDF,tree,no
+C577,752,not named in the table (four datasets are used in the paper),F1,flow,92.0,random forest,90.4,other,Table II,5,percent,higher,XGBoost w/ ITE,Conference paper,PDF,tree,no
+C578,754,RealPlant,normalized mutual information,packet,54.69,PCA and HDBSCAN on the raw byte image,65.22,unclear,Table II,8,percent,higher,ET-BERT,"IEEE early access, issue not assigned",PDF,other,no
+C579,754,RT-Ethernet-State,normalized mutual information,packet,86.50,PCA and HDBSCAN on the raw byte image,89.90,unclear,Table II,8,percent,higher,ET-BERT,"IEEE early access, issue not assigned",PDF,other,no
+C580,754,Cyber4OT,normalized mutual information,packet,21.12,PCA and HDBSCAN on the raw byte image,19.94,unclear,Table II,8,percent,higher,ET-BERT,"IEEE early access, issue not assigned",PDF,other,no
+C581,754,Edge-IIoTset,normalized mutual information,packet,26.17,PCA and HDBSCAN on the raw byte image,43.76,unclear,Table II,8,percent,higher,ET-BERT,"IEEE early access, issue not assigned",PDF,other,yes
+C582,755,CTU-MalwareCapture,F1,flow,96.7,ETA (386 statistical features),84.7,other,Table 1,4,percent,higher,METRA,Conference paper,PDF,other,no
+C583,755,USTC-TFC2016,F1,flow,95.4,ETA (386 statistical features),82.3,other,Table 1,4,percent,higher,METRA,Conference paper,PDF,other,no
+C584,755,Datacon2020,F1,flow,94.1,ETA (386 statistical features),80.9,other,Table 1,4,percent,higher,METRA,Conference paper,PDF,other,no
+C585,757,DARPA OpTC,F1,flow,95.44,Whisper (frequency features and clustering),92.20,other,Table V,12,percent,higher,STAPT,Journal article,PDF,other,no
+C586,757,SJTU-APT23 against MTA malware,F1,flow,99.48,Whisper (frequency features and clustering),93.71,other,Table V,12,percent,higher,STAPT,Journal article,PDF,other,no
+C587,761,UNSW-NB15,F1,host,91,random forest,75,other,Table 1,21,percent,higher,CRAD-Defender,Journal article,PDF,tree,yes
+C588,761,CIC-DDoS2019,F1,host,89,random forest,72,other,Table 2,22,percent,higher,CRAD-Defender,Journal article,PDF,tree,yes
+C589,763,TON_IoT,macro F1,flow,97.8,XGBoost,98.3,other,Table 3,10 / 9,percent,higher,A5: EC-GT-full,Conference paper,PDF,tree,yes
+C590,763,Edge-IIoT,macro F1,flow,96.0,XGBoost,86.4,other,Table 3,10 / 9,percent,higher,A5: EC-GT-full,Conference paper,PDF,tree,yes
+C591,763,CICIoT2023,macro F1,flow,58.7,random forest,72.0,other,Table 3,10 / 9,percent,higher,A5: EC-GT-full,Conference paper,PDF,tree,yes
+C592,765,CSTNET-TLS1.3,macro F1,flow,82.31,AppScanner,1.55,other,Table 2,10,percent,higher,HPTF,Conference paper,PDF,fingerprinting,no
+C593,765,CrossPlatform (Android),macro F1,flow,75.27,AppScanner,15.41,other,Table 2,10,percent,higher,HPTF,Conference paper,PDF,fingerprinting,no
+C594,765,CrossPlatform (iOS),macro F1,flow,71.49,k-FP,14.60,other,Table 2,10,percent,higher,HPTF,Conference paper,PDF,fingerprinting,no
+C595,765,TOR (source unspecified),macro F1,flow,97.95,AppScanner,69.37,other,Table 3,10,percent,higher,HPTF,Conference paper,PDF,fingerprinting,no
+C596,769,"TLS-120 (imbalanced subset), with addresses and ports",macro F1,flow,88.42,LightGBM,84.86,unclear,Table 3,10,percent,higher,"PFMamba-Base, unfrozen",Conference paper,PDF,tree,no
+C597,769,"Tor-8HS, with addresses and ports",macro F1,flow,77.33,LightGBM,78.98,unclear,Table 3,10,percent,higher,"PFMamba-Base, unfrozen",Conference paper,PDF,tree,no
+C598,769,"TLS-120 (imbalanced subset), without addresses and ports",macro F1,flow,68.91,LightGBM,72.04,unclear,Table 3,10,percent,higher,"PFMamba-Base, unfrozen",Conference paper,PDF,tree,no
+C599,769,"Tor-8HS, without addresses and ports",macro F1,flow,62.66,XGBoost,63.00,unclear,Table 3,10,percent,higher,"PFMamba-Base, unfrozen",Conference paper,PDF,tree,no
+C600,771,CICIoT2023,weighted F1,flow,92.1,LightGBM,96.8,other,Table 1,7,percent,higher,Ours,Journal article,PDF,tree,yes
+C601,771,CIC-IDS2017,weighted F1,flow,97.4,LightGBM,99.9,other,Table 1,7,percent,higher,Ours,Journal article,PDF,tree,yes
+C602,771,Edge-IIoTset,weighted F1,flow,100,LightGBM,100,other,Table 1,7,percent,higher,Ours,Journal article,PDF,tree,yes
+C603,771,UNSW-NB15,weighted F1,flow,89.1,LightGBM,87.1,other,Table 1,7,percent,higher,Ours,Journal article,PDF,tree,yes
+C604,775,private industrial IoT testbed,F1,window,92,Mahalanobis distance on raw features,81,same,Table 10,26,percent,higher,Full model (proposed),Journal article,PDF,other,no
+C605,775,ToN-IoT,F1,window,88,isolation forest,78,same,Table 8,23,percent,higher,Proposed Method,Journal article,PDF,other,yes
+C606,776,"NC-UGM (Nanchang users, 24 to 72 steps)",RMSE (lower is better),window,16.12,ARIMA,47.91,other,Table II,10,native,lower,MobiFM,Journal article,PDF,other,no
+C607,776,"NC-TCM (Nanchang traffic, 24 to 72 steps)",RMSE (lower is better),window,1280,Holt-Winters,6279,other,Table II,10,native,lower,MobiFM,Journal article,PDF,other,no
+C608,776,"NN-TGH (Nanning traffic, 24 to 72 steps)",RMSE (lower is better),window,389,ARIMA,1093,other,Table II,10,native,lower,MobiFM,Journal article,PDF,other,no
+C609,776,"NN-UGH (Nanning users, 24 to 72 steps)",RMSE (lower is better),window,43.66,ARIMA,230,other,Table II,10,native,lower,MobiFM,Journal article,PDF,other,no
+C610,777,ISCX-VPN-Service,macro F1,flow,97.53,FlowPrint,78.20,other,Table 5,12,percent,higher,BGETC(flow),Conference paper,PDF,fingerprinting,no
+C611,777,ISCX-VPN-App,macro F1,flow,78.60,FlowPrint,65.31,other,Table 5,12,percent,higher,BGETC(flow),Conference paper,PDF,fingerprinting,no
+C612,777,USTC-TFC,macro F1,flow,99.40,AppScanner,88.92,other,Table 5,12,percent,higher,BGETC(flow),Conference paper,PDF,fingerprinting,no
+C613,778,"ISCX-VPN, services",F1,flow,98.97,FlowPrint,78.20,other,Table 4,8,percent,higher,CEFT,Journal article,PDF,fingerprinting,no
+C614,778,"ISCX-VPN, applications",F1,flow,99.57,FlowPrint,65.31,other,Table 5,8,percent,higher,CEFT,Journal article,PDF,fingerprinting,no
+C615,779,ISCX-BotNet2014,weighted F1,flow,99.81,AppScanner,95.36,other,Table 1,9,percent,higher,MACL,Conference paper,PDF,fingerprinting,no
+C616,779,USTC-TFC,weighted F1,flow,98.49,AppScanner,83.94,other,Table 1,9,percent,higher,MACL,Conference paper,PDF,fingerprinting,no
+C617,780,SJTU-AN21,F1,flow,96.20,Flowlens (multinomial naive Bayes),71.08,other,Table 2,10,percent,higher,Ours,Conference paper,PDF,other,no
+C618,780,"ISCX-Tor, long flows",F1,flow,82.26,Flowlens (multinomial naive Bayes),59.04,other,Table 2,10,percent,higher,Ours,Conference paper,PDF,other,no
+C619,780,"ISCX-VPN, long flows",F1,flow,88.60,decision tree (C4.5 decision tree),72.71,other,Table 2,10,percent,higher,Ours,Conference paper,PDF,tree,no
+C620,780,"USTC-TFC, long flows",F1,flow,96.93,AppScanner (random forest),86.61,other,Table 2,10,percent,higher,Ours,Conference paper,PDF,fingerprinting,no
+C621,784,DAPT2020,AUROC,flow,86.81,LOF,68.51,same,Table III,4,percent,higher,Ours,Conference paper,PDF,other,no
+C622,785,SR-BH 2020,F1,packet,84.6,random forest,98.19,unclear,Fig. 5 / Table IV,11 / 10,percent,higher,FWAF,Journal article,PDF,tree,no
+C623,786,"NUDT Mobile Traffic, 32 applications, 5 percent packet loss",accuracy,flow,94.64,"AppScanner on 54 length statistics, lost packets filled with 60 bytes",84.75,other,Table III,6,percent,higher,"FS-NET, TFMana",Conference paper,PDF,fingerprinting,no
+C624,787,N-BaIoT,F1,window,88.53,SVM,80.16,unclear,Table 3,13,percent,higher,ViT(CF-IDS),Journal article,PDF,other,yes
+C625,790,"UNSW-NB15 (T1, balanced)",F1,flow,96.99,MTH-IDS [12] (stacked tree models),76.45,other,Table V,9,percent,higher,MTRF(Ours)-ET,Journal article,PDF,other,yes
+C626,790,"UNSW-NB15 (T2, imbalanced)",F1,flow,95.06,XGBoost [12],53.52,same,Table VI,10,percent,higher,MTRF(Ours)-ET,Journal article,PDF,tree,yes
+C627,790,"UNSW-NB15 (T3, imbalanced, fewer labels)",F1,flow,84.96,decision tree [12],48.51,same,Table VI,10,percent,higher,MTRF(Ours)-ET,Journal article,PDF,tree,yes
+C628,790,"MQTT-IoT-IDS2020 (T4, imbalanced)",F1,flow,94.94,extra trees [12],82.77,same,Table VI,10,percent,higher,MTRF(Ours)-ET,Journal article,PDF,tree,no
+C629,791,CTU-13,accuracy,host,80.7,LP (label propagation),63.2,other,Table 1,6,percent,higher,EPS-DDGI (ours),Conference paper,PDF,other,no
+C630,792,PROTOCOL (own collection),macro F1,flow,99.81,"DIDEROT, a machine learning method on statistical features",98.83,other,Table 1,8,percent,higher,PHierT,Conference paper,PDF,other,no
+C631,792,4SICS,macro F1,flow,99.45,"DIDEROT, a machine learning method on statistical features",84.61,other,Table 1,8,percent,higher,PHierT,Conference paper,PDF,other,no
+C632,792,CIC Modbus 2023,macro F1,flow,31.17,"DIDEROT, a machine learning method on statistical features",44.57,other,Table 1,8,percent,higher,PHierT,Conference paper,PDF,other,no
+C633,792,2017QUT_DNP3,macro F1,flow,75.99,"DIDEROT, a machine learning method on statistical features",47.88,other,Table 1,8,percent,higher,PHierT,Conference paper,PDF,other,no
+C634,796,NF-UNSW-NB15-v2 (0% contamination),macro F1,flow,92.64,HBOS,71.34,other,Table 2,4,percent,higher,"HBOS, SID",Conference paper,PDF,other,yes
+C635,796,NF-UNSW-NB15-v2 (4% contamination),macro F1,flow,92.64,CBLOF,71.73,other,Table 3,4,percent,higher,"HBOS, SID",Conference paper,PDF,other,yes
+C636,798,ISCX-VPN,accuracy,flow,98.51,k-FP,79.66,other,Table 1,11,percent,higher,APMA,Conference paper,PDF,fingerprinting,no
+C637,798,ISCX-Tor,accuracy,flow,99.25,k-FP,75.20,other,Table 1,11,percent,higher,APMA,Conference paper,PDF,fingerprinting,no
+C638,798,USTC-TFC,accuracy,flow,96.07,AppScanner,70.41,other,Table 1,11,percent,higher,APMA,Conference paper,PDF,fingerprinting,no
+C639,798,CICIoT2022,accuracy,flow,95.55,k-FP,81.94,other,Table 1,11,percent,higher,APMA,Conference paper,PDF,fingerprinting,yes
+C640,799,NF-UNSW-NB15-v2,F1,flow,92.94,HBOS on raw features,68.30,other,Table 2,9,percent,higher,IF on embeddings (CoGN-IF),Conference paper,PDF,other,yes
+C641,799,NF-CSE-CIC-IDS2018-v2,F1,flow,93.30,HBOS on raw features,73.14,other,Table 2,9,percent,higher,IF on embeddings (CoGN-IF),Conference paper,PDF,other,yes
+C642,804,University DNS traffic,macro F1,host,90.66,FANCI (SVM or random forest on domain features),85.20,other,Table 2,9,percent,higher,DoDe-CL,Conference paper,PDF,other,no
+C643,805,CIC-DDoS2019,F1,flow,99.52,random forest,96.96,unclear,Fig. 5,9,percent,higher,Ours,Journal article,PDF,tree,yes
+C644,806,"UNSW IoT traces, IoT against non-IoT",F1,flow,99.02,random forest,95.02,other,Fig. 6,7,percent,higher,Ours,Conference paper,PDF,tree,no
+C645,806,"UNSW IoT traces, 20 IoT devices",macro F1,flow,98.91,random forest,86.98,other,Fig. 7,7,percent,higher,Ours,Conference paper,PDF,tree,no
+C646,807,NSL-KDD,F1,flow,97.3,LR,87,unclear,Table 5,11,percent,higher,Our Model,Conference paper,PDF,other,yes
+C647,808,NF-UNSW-NB15,accuracy,flow,99.71,extra trees,99.73,same,Table 2,9,percent,higher,SSAL,Conference paper,PDF,tree,yes
+C648,808,CIC-IDS2017,accuracy,flow,99.57,extra trees,97.46,same,Table 2,9,percent,higher,SSAL,Conference paper,PDF,tree,yes
+C649,808,CSE-CIC-IDS2018,accuracy,flow,99.89,extra trees,99.35,same,Table 2,9,percent,higher,SSAL,Conference paper,PDF,tree,yes
+C650,809,UNSW-NB15,F1,flow,96.9,XGBOD,96.83,same,Table 4,14,percent,higher,ODDITY,Conference paper,PDF,other,yes
+C651,809,KDD99,F1,flow,99.91,XGBOD,99.59,same,Table 4,14,percent,higher,ODDITY,Conference paper,PDF,other,yes
+C652,809,CSE-CIC-IDS2018,F1,flow,100,XGBOD,100,same,Table 4,14,percent,higher,ODDITY,Conference paper,PDF,other,yes
+C653,810,"CSE-CIC-IDS2018, all six attack types",F1,flow,38.33,Whisper,35.17,other,Table II,5,percent,higher,Multiple-clustering,Conference paper,PDF,other,yes
+C654,810,"CIC-IDS2017, all six attack types",F1,flow,29.87,Whisper,25.62,other,Table III,5,percent,higher,Multiple-clustering,Conference paper,PDF,other,yes
+C655,810,"CIC-IDS2017, fitted on CSE-CIC-IDS2018",F1,flow,20.64,Isolation Forest,18.89,unclear,Table IV,5,percent,higher,Multiple-clustering,Conference paper,PDF,other,yes
+C656,813,USTC-TFC,F1,flow,97.91,FlowPrint,87.51,other,Table 1,8,percent,higher,GSC-SAGE (ours),Conference paper,PDF,fingerprinting,no
+C657,813,DoHBrw,F1,flow,98.36,AppScanner,86.82,other,Table 2,9,percent,higher,GSC-SAGE (ours),Conference paper,PDF,fingerprinting,no
+C658,816,CICIDS2017,AUC,flow,96.51,MIDAS-F,93.10,other,Table I,4,percent,higher,ChiPOCCon,Author manuscript,PDF,other,yes
+C659,816,NF-CSE-CIC-IDS2018-v3,AUC,flow,94.61,MIDAS,92.11,other,Table I,4,percent,higher,ChiPOCCon,Author manuscript,PDF,other,yes
+C660,816,NF-UNSW-NB15-v3,AUC,flow,98.56,SVDD,84.18,other,Table I,4,percent,higher,ChiPOCCon,Author manuscript,PDF,other,yes
+C661,822,emulated IoT network,detection rate,host,94.1,rule-based IoT security (predefined policies and signatures),71.4,unclear,Table II,5,percent,higher,Proposed Architecture,Conference paper,PDF,other,no
+C662,823,"IoT-23, known attack families and benign traffic",macro F1,host,99.6,XGBoost,99.3,other,Table V,9,percent,higher,HeG-Defend (Ours),Journal article,PDF,tree,no
+C663,824,ISCX-VPN-service,macro F1,flow,94.22,FlowPrint,78.20,other,Table II,6,percent,higher,DiB-ETC (Student),Conference paper,PDF,fingerprinting,no
+C664,824,ISCX-VPN-app,macro F1,flow,90.52,FlowPrint,65.31,other,Table II,6,percent,higher,DiB-ETC (Student),Conference paper,PDF,fingerprinting,no
+C665,824,ISCX-Tor,macro F1,flow,98.61,AppScanner,39.13,other,Table II,6,percent,higher,DiB-ETC (Student),Conference paper,PDF,fingerprinting,no
+C666,824,CSTNET-TLS 1.3,macro F1,flow,95.49,AppScanner,62.01,other,Table II,6,percent,higher,DiB-ETC (Student),Conference paper,PDF,fingerprinting,no
+C667,825,"NSL-KDD, 10 percent contamination",F1,flow,99.93,Isolation Forest,85.22,unclear,Table 8,14,percent,higher,MS-IDS,Journal article,PDF,other,yes
+C668,825,"CIC-DDoS2019, 10 percent contamination",F1,flow,99.98,Isolation Forest,63.59,unclear,Table 9,14,percent,higher,MS-IDS,Journal article,PDF,other,yes
+C669,830,CICIDS2017,F1,flow,99.74,CIC-GMM,85.29,other,Table IV,12,percent,higher,BSTS-Net,Journal article,PDF,other,yes
+C670,830,CICIDS2018,F1,flow,99.63,CIC-GMM,50.44,other,Table IV,12,percent,higher,BSTS-Net,Journal article,PDF,other,yes
+C671,830,UNSW-NB15,F1,flow,99.88,CIC-GMM,51.67,other,Table IV,12,percent,higher,BSTS-Net,Journal article,PDF,other,yes
+C672,831,"Zoom streams, normal or abnormal",F1,flow,90.91,PCA,85.37,unclear,Table II,5,percent,higher,Ours,Conference paper,PDF,other,no
+C673,831,"Microsoft Teams streams, normal or abnormal",F1,flow,88.52,PCA,85.88,unclear,Table II,5,percent,higher,Ours,Conference paper,PDF,other,no
+C674,831,"Tencent Meeting streams, normal or abnormal",F1,flow,90.45,PCA,66.21,unclear,Table II,5,percent,higher,Ours,Conference paper,PDF,other,no
+C675,831,"Feishu streams, normal or abnormal",F1,flow,90.79,PCA,75.73,unclear,Table II,5,percent,higher,Ours,Conference paper,PDF,other,no
+C676,832,CIC-IDS2017 and UNSW-NB15 (one score for both),F1,window,92.4,OC-SVM,62.3,unclear,Table I,3,percent,higher,ZeroDayGuard,Conference paper,PDF,other,yes
+C677,835,"Malware-Traffic-Analysis, USTC-TFC2016 and EVERSEC-EMNT combined",F1,flow,99.8992,XGBoost,93.2246,other,Table 2 / Table 1,8,percent,higher,"EM-BERT, 1, 32, 256",Conference paper,PDF,tree,no
+C678,837,UNSW-NB15,accuracy,flow,96.7338,decision tree,93.7544,unclear,Table 2,5,percent,higher,Our Model,Journal article,PDF,tree,yes
+C679,838,CIC-IDS2017,F1,graph,71.68,OCSVM[15],69.1,unclear,Table IV,4,percent,higher,DyGCN,Conference paper,PDF,other,yes
+C680,838,CSE-CIC-IDS2018,F1,graph,95.29,OCSVM[15],80.38,unclear,Table IV,4,percent,higher,DyGCN,Conference paper,PDF,other,yes
+C681,842,DataCon2021,accuracy,host,96.2,random forest on the packet length histogram of the host,93.5,other,Table II,4,percent,higher,Fussion,Conference paper,PDF,tree,no
+C682,843,LANL (authentication events),AUC,authentication event,94,SedanSpot,94,other,Table II,6,percent,higher,PIKACHU,Conference paper,PDF,other,no
+C683,843,OpTC (flow start events),AUC,flow,99,SedanSpot,56,other,Table II,6,percent,higher,PIKACHU,Conference paper,PDF,other,no
+C684,844,"Kadi QUIC, Session C with 30% warm-up, HTTP GET flood",recall,flow,97.4,Isolation forest,28.1,other,Table 5,24,percent,higher,Graph-Full,"SSRN preprint, not peer reviewed",PDF,other,no
+C685,844,"Kadi QUIC, Session C with 30% warm-up, connection flood",recall,flow,99.9,Isolation forest,13.9,other,Table 5,24,percent,higher,Graph-Full,"SSRN preprint, not peer reviewed",PDF,other,no
+C686,844,"Kadi QUIC, Session C with 30% warm-up, HTTP scan",recall,flow,90.1,Isolation forest,50.0,other,Table 5,24,percent,higher,Graph-Full,"SSRN preprint, not peer reviewed",PDF,other,no
+C687,846,Internet Microscope household NetFlow,macro F1,flow,43.97,LightGBM,55.10,other,Table 4.1,53,percent,higher,NEGSC (Graph SSL),Thesis,PDF,tree,no
+C688,847,CIC-IDS2017,F1,flow,99.01,random forest,97.87,unclear,Table 1,5 / 4,percent,higher,Tuned Voting (RF+DT+XGB),Conference paper,PDF,tree,yes
+C689,852,"Trentino, SMS",MAE (lower is better),window,10.4367,SVR,11.1705,unclear,Table IV,8,native,lower,STOTT(OURS),Author's accepted version,PDF,other,no
+C690,852,"Trentino, Call",MAE (lower is better),window,9.8872,SVR,13.7653,unclear,Table IV,8,native,lower,STOTT(OURS),Author's accepted version,PDF,other,no
+C691,852,"Trentino, Internet",MAE (lower is better),window,49.6821,SVR,93.5246,unclear,Table IV,8,native,lower,STOTT(OURS),Author's accepted version,PDF,other,no
+C692,854,ISCX-VPN (Service),macro F1,flow,100.00,FlowPrint,92.92,other,Table 4,8,percent,higher,TrafficBT,Anonymous submission under double-blind review,PDF,fingerprinting,no
+C693,854,ISCX-NonVPN (Service),macro F1,flow,97.18,FlowPrint,82.43,other,Table 4,8,percent,higher,TrafficBT,Anonymous submission under double-blind review,PDF,fingerprinting,no
+C694,854,ISCX-VPN (App),macro F1,flow,99.30,AppScanner,80.90,other,Table 4,8,percent,higher,TrafficBT,Anonymous submission under double-blind review,PDF,fingerprinting,no
+C695,854,ISCX-NonVPN (App),macro F1,flow,98.29,FlowPrint,63.66,other,Table 4,8,percent,higher,TrafficBT,Anonymous submission under double-blind review,PDF,fingerprinting,no
+C696,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 1",F1,flow,99.96,XGBoost,99.76,other,Table 3,9,percent,higher,WEDoHTool,Journal article,PDF,tree,no
+C697,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 2",macro F1,flow,99.30,XGBoost,97.85,other,Table 4,9,percent,higher,WEDoHTool,Journal article,PDF,tree,no
+C698,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 1 with 5% packet loss",accuracy,flow,99.56,LightGBM,98.76,other,Table 5,9,percent,higher,WEDoHTool,Journal article,PDF,tree,no
+C699,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 1 with 10% packet loss",accuracy,flow,99.40,LightGBM,98.40,other,Table 5,9,percent,higher,WEDoHTool,Journal article,PDF,tree,no
+C700,857,NF-ToN-IoT-v3 (host-grouped split),macro F1,window,94.7,LightGBM,95.5,unclear,Fig. 2,11,percent,higher,SeqSwin-IDS,Journal article,PDF,tree,yes
+C701,857,NF-BoT-IoT-v3 (host-grouped split),macro F1,window,94.6,LightGBM,44.4,unclear,Fig. 2,11,percent,higher,SeqSwin-IDS,Journal article,PDF,tree,yes
+C702,857,NF-UNSW-NB15-v3 (host-grouped split),macro F1,window,100.0,LightGBM,99.9,unclear,Fig. 2,11,percent,higher,SeqSwin-IDS,Journal article,PDF,tree,yes
+C703,857,NF-CSE-CIC-IDS2018-v3 (host-grouped split),macro F1,window,92.7,LightGBM,91.7,unclear,Fig. 2,11,percent,higher,SeqSwin-IDS,Journal article,PDF,tree,yes
+C704,861,"T4, cyber defense exercise",F1,host link,20,random forest on graph measures,21,other,Table IV,6,percent,higher,Base model,Conference paper,PDF,tree,no
+C705,861,"MU, university campus",F1,host link,94,random forest on graph measures,95,other,Table IV,6,percent,higher,Base model,Conference paper,PDF,tree,no
+C706,862,CSE-CIC-IDS2018,F1,host,95.98,IIsy (in-network classifier without a neural stage),95.23,unclear,Table 1,11,percent,higher,"LLM-JDE, Task ALL",Conference paper,PDF,other,yes
+C707,862,ToN-IoT,F1,host,92.99,IIsy (in-network classifier without a neural stage),91.72,unclear,Table 1,11,percent,higher,"LLM-JDE, Task ALL",Conference paper,PDF,other,yes
+C708,862,UNSW-NB15,F1,host,94.19,IIsy (in-network classifier without a neural stage),91.83,unclear,Table 1,11,percent,higher,"LLM-JDE, Task ALL",Conference paper,PDF,other,yes
+C709,865,Malware Traffic Analysis 2024,detected malware instances of 23,window,16,Snort 3,14,other,Sec. 4.3,9,native,higher,Deep Packet,Conference paper,PDF,other,no
+C710,866,"UNSW IoT traces, 21 device types, 30% of the windows measured",macro F1,window,68.60,random forest,62.69,other,Table VIII / text of Sec. VII.B and Fig. 12,12 / 10,percent,higher,NoCombine,Journal article,PDF,tree,no
+C711,867,Own capture of 15 wireless cameras,F1,flow,99.45,SVM,53.90,unclear,Table I,5,percent,higher,FindSpy,Conference paper,PDF,other,no
+C712,868,"Own IoT testbed, Tasks 1-10 (DDoS)",macro F1,window,98.0,FlowPrint,74.3,other,Table 1,8,percent,higher,M-IDAS (ours),Anonymous submission under double-blind review,PDF,fingerprinting,no
+C713,868,"Own IoT testbed, Task 11 (password attack)",macro F1,window,98.1,FlowPrint,83.9,other,Table 1,8,percent,higher,M-IDAS (ours),Anonymous submission under double-blind review,PDF,fingerprinting,no
+C714,868,"Own IoT testbed, Task 12 (XSS)",macro F1,window,98.6,NMAD,80.8,unclear,Table 1,8,percent,higher,M-IDAS (ours),Anonymous submission under double-blind review,PDF,other,no
+C715,868,"Own IoT testbed, Task 13 (MITM)",macro F1,window,96.6,NMAD,75.2,unclear,Table 1,8,percent,higher,M-IDAS (ours),Anonymous submission under double-blind review,PDF,other,no
+C716,871,LANL 2015,AUC,host or user,92,PCA and k-means on statistical features,89,other,Table III,7,percent,higher,HLMD,Conference paper,PDF,other,no
+C717,875,"private campus traffic, 12 applications",average TPR weighted by flows,flow,94.4,MaMPF (Markov features with a random forest),81.9,other,Table 2,8,percent,higher,GeMDL,Journal article,PDF,other,no
+C718,876,"campus DNS sessions, closed world, 10 labeled sessions per user",accuracy,window,87.4,Bayesian classifier on pairs of domains (ba-bi),87.3,other,Table 1,7,percent,higher,DSCORR,Conference paper,PDF,other,no
+C719,876,"campus DNS sessions, open world, 20 labeled sessions per user",AUC,window,87,Bayesian classifier on pairs of domains (ba-bi),65.7,other,Fig. 3 and text,7,percent,higher,DSCORR,Conference paper,PDF,other,no
+C720,877,"Telecom Italia Milan, SMS",RMSE (lower is better),window,47.27,HA,150.1,other,Table 3 / Table 1,10 / 9,native,lower,inner-class transfer (10 epochs),Journal article,PDF,other,no
+C721,877,"Telecom Italia Milan, Call",RMSE (lower is better),window,24.01,VAR,40.2,other,Table 3 / Table 1,10 / 9,native,lower,inner-class transfer (10 epochs),Journal article,PDF,other,no
+C722,877,"Telecom Italia Milan, Internet",RMSE (lower is better),window,115.12,VAR,306.72,other,Table 3 / Table 1,10 / 9,native,lower,inner-class transfer (10 epochs),Journal article,PDF,other,no
+C723,878,"CIC-IDS2017, five logical tenants, forecasting",forecast accuracy,window,94.8,ARIMA,82.5,unclear,Table 13,17,percent,higher,PatchTST (Ours),Journal article,PDF,other,yes
+C724,882,UNSW-NB15,F1,flow,91.9,LoRAS oversampling with XGBoost,95.1,unclear,Table 3,12,percent,higher,Ours with XGBoost,Journal article,PDF,tree,yes
+C725,882,CIC-IDS2017,F1,flow,93.1,LoRAS oversampling with XGBoost,96.0,unclear,Table 3,12,percent,higher,Ours with XGBoost,Journal article,PDF,tree,yes
+C726,882,BHP,F1,flow,92.3,LoRAS oversampling with random forest,91.1,unclear,Table 3,12,percent,higher,Ours with XGBoost,Journal article,PDF,tree,no
+C727,882,NSL-KDD,F1,flow,98.7,MLOS oversampling with XGBoost,98.5,unclear,Table 3,12,percent,higher,Ours with XGBoost,Journal article,PDF,tree,yes
+C728,886,CTU-13,F1,flow,99.7,LR,89.5,unclear,Table I,7,percent,higher,Ours,Conference paper,PDF,other,no
+C729,887,"NSL-KDD (inferred, not named in the table)",F1,host,85,Isolation Forest,63,unclear,Table I,5,percent,higher,Proposed Model,Conference paper,PDF,other,yes
+C730,888,ToN-IoT,AUC,window,99.9,Isolation Forest,47.4,unclear,Table II,4,percent,higher,NeuroGuard,Conference paper,PDF,other,yes
+C731,889,"Synthetic 6G edge benchmark, all attacks",F1,window,89.5,Static multi-feature z-score threshold,85.7,unclear,Table I,4,percent,higher,Full PHOENIX,Conference paper,PDF,other,no
+C732,889,"Synthetic 6G edge benchmark, zero-day attacks",AUC,window,96.3,Shallow forest classifier (Supervised-Only),95.9,unclear,Table I,4,percent,higher,Full PHOENIX,Conference paper,PDF,tree,no
+C733,891,public throughput traces,QoE per video chunk,video chunk,1.68,Oboe,1.15,other,Fig. 7,9,native,higher,Astra,Preprint,PDF,other,no
+C734,891,private throughput traces,QoE per video chunk,video chunk,1.87,Oboe,1.59,other,Fig. 7,9,native,higher,Astra,Preprint,PDF,other,no
+C735,894,"DApp traffic, 100 applications",F1,flow,91.08,AppScanner [21] (random forest),79.48,other,Table 5,17,percent,higher,GNN+BERT,Conference paper,PDF,fingerprinting,no
+C736,895,"Average of USTC-TFC2016, Maple-IDS, CICAndMal2017 and E3-THEIA",F1,flow,94.52,AppScanner,68.93,other,Table 3,4,percent,higher,Proposed Model,Conference paper,PDF,fingerprinting,no
+C737,896,CICModbus2023,macro F1,flow,58.08,GMM,51.16,other,Table III,6,percent,higher,ProfilE(Ours),Conference paper,PDF,other,no
+C738,896,CIC-IDS2017,macro F1,flow,77.48,GMM,76.35,other,Table III,6,percent,higher,ProfilE(Ours),Conference paper,PDF,other,yes
+C739,897,CICIoMT2024 (ARP spoofing),F1,flow,63.99,Isolation Forest (hand-crafted features),37.48,other,Table II,4,percent,higher,Embeddings-based features,Conference paper,PDF,other,no
+C740,897,IoMT-TrafficData (ARP spoofing),F1,flow,51.75,Isolation Forest (hand-crafted features),24.49,other,Table III,5,percent,higher,Embeddings-based features,Conference paper,PDF,other,no
+C741,897,CICIoMT2024 (MQTT malformed data),F1,flow,62.55,Isolation Forest (hand-crafted features),32.16,other,Table IV,5,percent,higher,Embeddings-based features,Conference paper,PDF,other,no
+C742,897,CICIoMT2024 (reconnaissance),F1,flow,19.38,Isolation Forest (hand-crafted features),17.57,other,Table V,5,percent,higher,Embeddings-based features,Conference paper,PDF,other,no
+C743,898,LANL-2015,AUC,authentication event,98.3,SedanSpot,93.5,other,Table 2,7,percent,higher,DGATE-NAD,Journal article,PDF,other,no
+C744,898,OpTC,AUC,flow,99.9,SedanSpot,57.4,other,Table 2,7,percent,higher,DGATE-NAD,Journal article,PDF,other,no
+C745,901,passive DNS logs of three ISPs,F1,host,91.77,"G-resolution2, inference on the domain resolution graph",64.39,other,Table 4,17,percent,higher,Dom-BERT,Conference paper,PDF,other,no
+C746,903,CIC-AndMal2017,F1,flow,94.70,extra trees,94.11,other,Table III,5,percent,higher,NF-BERT,Conference paper,PDF,tree,no
+C747,903,CIC-InvesAndMal2019,F1,flow,98.15,random forest,97.73,other,Table IV,5,percent,higher,NF-BERT,Conference paper,PDF,tree,no
+C748,903,CIC-AndMal2017 and CIC-InvesAndMal2019 merged,F1,flow,98.30,random forest,97.63,other,Table V,5,percent,higher,NF-BERT,Conference paper,PDF,tree,no
+C749,906,ISCXVPN 2016,F1,flow,99.37,FlowPrint,96.81,other,Table 2,11,percent,higher,HetraNet,Conference paper,PDF,fingerprinting,no
+C750,906,ISCXTor 2016,F1,flow,99.35,AppScanner,21.13,other,Table 2,11,percent,higher,HetraNet,Conference paper,PDF,fingerprinting,no
+C751,906,CrossPlatform (Android),F1,flow,93.05,FlowPrint,87.00,other,Table 2,11,percent,higher,HetraNet,Conference paper,PDF,fingerprinting,no
+C752,906,CrossPlatform (iOS),F1,flow,89.81,FlowPrint,86.03,other,Table 2,11,percent,higher,HetraNet,Conference paper,PDF,fingerprinting,no
+C753,907,CrossPlatform (Android),F1,flow,98.61,FlowPrint,87.00,other,Table 1,11,percent,higher,TrafficConMamba,Conference paper,PDF,fingerprinting,no
+C754,907,CrossPlatform (iOS),F1,flow,98.17,FlowPrint,86.03,other,Table 1,11,percent,higher,TrafficConMamba,Conference paper,PDF,fingerprinting,no
+C755,907,ISCXTor2016,F1,flow,99.93,AppScanner,21.13,other,Table 1,11,percent,higher,TrafficConMamba,Conference paper,PDF,fingerprinting,no
+C756,907,CICIoT2022,F1,flow,99.93,AppScanner,69.38,other,Table 2,12,percent,higher,TrafficConMamba,Conference paper,PDF,fingerprinting,yes
+C757,909,DNS log of an Internet service provider (1% labels),macro F1,host,99.07,BotChase (decision tree on graph statistics),73.36,other,Table IV,9,percent,higher,Pattern2Bot,Journal article,PDF,other,no
+C758,910,"UNSW IoT, ICS PCAPs and CAIDA (ten protocols)",V-measure (beta 0.1),packet,93,HDBSCAN,86,other,Table 2,8,percent,higher,EHFC,Conference paper,PDF,other,no
+C759,911,UNSW-2016,macro F1,flow,94.77,DEFT,86.98,other,Table IV,10,percent,higher,LHDI,Journal article,PDF,other,no
+C760,911,USTC-TFC2016,macro F1,flow,99.09,DEFT,93.94,other,Table IV,10,percent,higher,LHDI,Journal article,PDF,other,no
+C761,913,"CrossNet2021, scenario A, 20 applications, 5% packet loss",F1,flow,88.67,MBTree,74.74,other,Table 1,10,percent,higher,NetTrans,Conference paper,PDF,other,no
+C762,913,"AndMal2017, 42 malware classes, 5% packet loss",F1,flow,95.10,MBTree,84.77,other,Table 2,11,percent,higher,NetTrans,Conference paper,PDF,other,no
+C763,913,"USTC2016, malware and benign software, 5% packet loss",F1,flow,97.62,MBTree,90.60,other,Table 3,12,percent,higher,NetTrans,Conference paper,PDF,other,no
+C764,914,ZE-CDT,F1,flow,96.98,random forest,80.26,unclear,Table III,4,percent,higher,SENTINEL,Conference paper,PDF,tree,no
+C765,917,Zeek logs,F1,flow,99.511,LightGBM,96.563,same,Table II,6,percent,higher,"Doc2Vec Embeddings, SVM",Conference paper,PDF,tree,no
+C766,919,CICIDS2017 (4 labels),macro F1,flow,96.49,"random forest, feature set B",96.53,other,Fig. 8,11,percent,higher,"MLP, feature set L",Journal article,PDF,tree,yes
+C767,919,CICIDS2017 (2 labels),F1,flow,99.86,"random forest, feature set B",99.925,other,Fig. 9,12,percent,higher,"MLP, feature set L",Journal article,PDF,tree,yes
+C768,919,CICDDoS2019 (4 labels),macro F1,flow,86.18,"random forest, feature set B",86.01,other,Fig. 13,14,percent,higher,"MLP, feature set L",Journal article,PDF,tree,yes
+C769,919,CICDDoS2019 (2 labels),F1,flow,100.00,"random forest, feature set A",100.00,other,Fig. 13,14,percent,higher,"MLP, feature set L",Journal article,PDF,tree,yes
+C770,921,ISCXVPN-APP,F1,flow,91.32,AppScanner,69.18,other,Table 3,7,percent,higher,Ours,Journal article,PDF,fingerprinting,no
+C771,921,ISCXVPN-Service,F1,flow,97.42,FlowPrint,78.20,other,Table 3,7,percent,higher,Ours,Journal article,PDF,fingerprinting,no
+C772,921,ISCXTor,F1,flow,97.01,AppScanner,39.13,other,Table 3,7,percent,higher,Ours,Journal article,PDF,fingerprinting,no
+C773,925,CTU-13,F1,flow,98.5,GMM,71.9,other,Table 6,15,percent,higher,MUBOT,SSRN preprint 5336687,PDF,other,no
+C774,925,ISCX_Botnet2014,F1,flow,97.7,GMM,79.2,other,Table 7,15,percent,higher,MUBOT,SSRN preprint 5336687,PDF,other,no
+C775,929,ISP flow graph,F1,host,69.1,logistic regression on the Jaccard index,54.6,other,Table II,5,percent,higher,Proposal,Conference paper,PDF,other,no
+C776,931,"MAWILab (100,000 packets of 3 June 2018)",F1,packet,97.7,Gaussian mixture model,83.3,unclear,Sec. V-D3 (text),6,percent,higher,STRAD,Conference paper,PDF,other,no
+C777,932,"CIC-IDS2017, Tuesday",AUC,flow,84.43,HMMPayl (hidden Markov models),82.96,other,Table I,3,percent,higher,WECAD,Conference paper,PDF,other,yes
+C778,932,"CIC-IDS2017, Wednesday",AUC,flow,97.23,HMMPayl (hidden Markov models),79.01,other,Table I,3,percent,higher,WECAD,Conference paper,PDF,other,yes
+C779,932,"CIC-IDS2017, Thursday",AUC,flow,89.09,HMMPayl (hidden Markov models),83.69,other,Table I,3,percent,higher,WECAD,Conference paper,PDF,other,yes
+C780,932,"CIC-IDS2017, Friday",AUC,flow,82.61,HMMPayl (hidden Markov models),80.86,other,Table I,3,percent,higher,WECAD,Conference paper,PDF,other,yes
+C781,933,"CIDDS-001, OpenStack, week 3",accuracy,host,100,GRAPH distance with DBSCAN,69.23,other,Table VI,5,percent,higher,NeVe,Conference paper,PDF,other,no
+C782,934,"YouTube video streams, 100 titles",cluster purity,flow,72,Spectral clustering on the set intersection of peak sizes,74,other,Table 4,7,percent,higher,"Word2Vec, GMM",Journal article,PDF,other,no
+C783,938,CSIC 2010,F1,packet,98.77,k-NN,93.14,other,Table VI / Table IV,5 / 4,percent,higher,CNN-GRU,Conference paper,PDF,other,no
+C784,939,passive DNS of ISP1,AUC,host,99.92,Khalil et al. [10] (path-based inference on a domain graph),90.77,other,Fig. 5,13,percent,higher,MalShoot,Conference paper,PDF,other,no
+C785,939,passive DNS of ISP2,AUC,host,99.91,Khalil et al. [10] (path-based inference on a domain graph),94.88,other,Fig. 5,13,percent,higher,MalShoot,Conference paper,PDF,other,no
+C786,939,passive DNS of ISP3,AUC,host,99.94,Khalil et al. [10] (path-based inference on a domain graph),94.74,other,Fig. 5,13,percent,higher,MalShoot,Conference paper,PDF,other,no
+C787,940,private campus DNS traffic,AUC,host,94,Exposure (J48 decision tree on statistical DNS features),88,other,text of Sec. 8.1 / text of Sec. 8.2,9,percent,higher,SVM on LINE vectors of three graphs,Conference paper,PDF,other,no
+C788,941,passive DNS of CSTNET,accuracy,host,94.1,random forest on character and passive DNS features,93.1,other,Table IV,7,percent,higher,"RandomForest, all (194 dim)",Conference paper,PDF,tree,no
+C789,944,"KDD99, two classes",F1,flow,97,Linear SVM on token counts,97,other,Table III,6,percent,higher,"SVM_w2v, 80% training data",Conference paper,PDF,other,yes
+C790,944,"KDD99, five classes",F1,flow,97,Linear SVM on token counts,97,other,Table IV,8,percent,higher,"SVM_w2v, 80% training data",Conference paper,PDF,other,yes
+C791,947,"Liberatore and Levine HTTPS traces, 20 websites, no defense",accuracy,trace,96.1,SVM of Panchenko et al. on handcrafted features,92.6,other,"Sec. IV.B, text to Fig. 5a",6,percent,higher,P2V,Conference paper,PDF,other,no
+C792,947,"Liberatore and Levine HTTPS traces, 60 websites, direct target sampling defense",accuracy,trace,71.5,SVM of Panchenko et al. on handcrafted features,57.9,other,"Sec. IV.B, text to Fig. 6a",7,percent,higher,P2V,Conference paper,PDF,other,no
+C793,948,BoT-IoT,F1,flow,52,Hybrid ridge classifier,67,other,Table I / Table IV,4 / 6,percent,higher,"BoT-IoT, Ridge, 64 features, denoising autoencoder",Conference paper,PDF,other,yes
+C794,950,"Telecom Italia Trentino, SMS",R2,window,95.06,ARIMA,93.38,other,Table I,7,percent,higher,CTLP (ours),Conference paper,PDF,other,no
+C795,950,"Telecom Italia Trentino, calls",R2,window,97.22,ARIMA,94.79,other,Table I,7,percent,higher,CTLP (ours),Conference paper,PDF,other,no
+C796,950,"Telecom Italia Trentino, internet",R2,window,98.52,ARIMA,97.81,other,Table I,7,percent,higher,CTLP (ours),Conference paper,PDF,other,no
+C797,960,"CN2018-5 (9 May, 09:00)",accuracy,host,97.82,C4.5 decision tree,96.50,unclear,Table IV,6,percent,higher,FENet,Conference paper,PDF,tree,no
+C798,960,"CN2018-5 (9 May, 17:00)",accuracy,host,88.52,C4.5 decision tree,86.83,unclear,Table V,6,percent,higher,FENet,Conference paper,PDF,tree,no
+C799,960,"CN2018-5 (30 May, 10:00)",accuracy,host,86.72,C4.5 decision tree,80.87,unclear,Table VI,6,percent,higher,FENet,Conference paper,PDF,tree,no
+C800,961,UGR'16,F1,window,78.69,XGBoost,70.16,other,Table 5.9,64,percent,higher,"XGBoost, Embedded",Thesis,PDF,tree,no
+C801,964,HTTPS domain names of 21 networks,recall at 80% precision,host,79,random forest on character 2-grams,76,other,Table 3,11,percent,higher,Neural,Conference paper,PDF,tree,no
+C802,966,"D3M and NCD, ten-fold cross-validation",F1,packet,93,linear SVM on word counts,41,same,Table 6,13,percent,higher,"1 line, Doc2vec, MLP",Conference paper,PDF,other,no
+C803,966,"BOS and NCD, ten-fold cross-validation",F1,packet,98,linear SVM on word counts,96,same,Table 7,13,percent,higher,"1 line, Doc2vec, MLP",Conference paper,PDF,other,no
+C804,966,"D3M and NCD, later half",F1,packet,93,linear SVM on word counts,34,same,Table 8,13,percent,higher,"1 line, Doc2vec, MLP",Conference paper,PDF,other,no
+C805,966,"BOS and NCD, later half",F1,packet,80,linear SVM on word counts,95,same,Table 9,14,percent,higher,"1 line, Doc2vec, MLP",Conference paper,PDF,other,no
+C806,968,CIC-IDS2017,macro F1,flow,97.1,LightGBM,91.6,same,Table 1,4,percent,higher,Proposed (AE + SMOTE + Tab Transformer + LightGBM),Conference paper,PDF,tree,yes
+C807,969,UNSW-NB15,macro F1,flow,86.24,XGBoost on 21 selected features,88.52,other,Table IV / Table I,5 / 4,percent,higher,Stacked,Conference paper,PDF,tree,yes
+C808,971,NSL-KDD,F1,flow,99.24,SVM,96.46,unclear,Table 7,23,percent,higher,Combined Model,Journal article,PDF,other,yes
+C809,972,CIC-IDS2017,F1,flow,90.7,random forest on engineered features,93.5,other,Table I,3,percent,higher,"Random Forest, DAE",Conference paper,PDF,tree,yes
+C813,975,CTCS-3 simulation,F1,flow,97.63,random forest,96.78,same,Fig. 12 / Table 3,9,percent,higher,SPR,Journal article,PDF,tree,no
+C814,975,NSL-KDD (20 percent subset),F1,flow,79.25,decision tree,77.46,same,Fig. 14a,10,percent,higher,SPR,Journal article,PDF,tree,yes
+C815,975,Water Storage Tank,F1,flow,86.45,decision tree,86.4,same,Fig. 14b,10,percent,higher,SPR,Journal article,PDF,tree,no
+C816,975,CIC-DDoS2019 (5% UDP-Lag),F1,flow,99.96,decision tree,99.86,same,Fig. 14c,10,percent,higher,SPR,Journal article,PDF,tree,yes
+C817,977,UNSW-NB15,F1,flow,82.63,SVM,75.79,same,Table II,4,percent,higher,SDAE-ABiGRU,Conference paper,PDF,other,yes
+C818,978,CSE-CIC-IDS2018,weighted F1,flow,99.57,random forest trained on CIC-IDS2017,76.04,same,Table II,6,percent,higher,OLIDA-IDS,Conference paper,PDF,tree,yes
+C819,985,AWF (CW100),accuracy,trace,97.05,CUMUL (SVM),95.43,other,Table 2,5,percent,higher,MHA-SDAE-GRU,Journal article,PDF,fingerprinting,no
+C820,986,NSL-KDD,F1,flow,88.30,Logistic regression,71.32,unclear,Table I,4,percent,higher,CS-SDAE,Conference paper,PDF,other,yes
+C821,987,"NSL-KDD, two classes",accuracy,flow,84.69,SVM,82.18,same,Text to Fig. 6 / Fig. 5 and text,4,percent,higher,SDAE and SVM,Conference paper,PDF,other,yes
+C822,987,"NSL-KDD, five classes",accuracy,flow,83.15,SVM,81.27,same,Fig. 7 (two figures) and text,5,percent,higher,SDAE and SVM,Conference paper,PDF,other,yes
+C823,988,"NSL-KDD (four test sets), two classes",macro F1,flow,98.71,XGBoost,98.13,same,Table IV,4,percent,higher,DAE-XGB,Conference paper,PDF,tree,yes
+C824,988,"NSL-KDD (four test sets), five classes",macro F1,flow,86.77,XGBoost,82.41,same,Table V,5,percent,higher,DAE-XGB,Conference paper,PDF,tree,yes
+C825,989,Telecom Italia Trentino,100 - MAPE,window,88.97,ARIMA,87.52,other,Table I,9,percent,higher,CCTP,Journal article,PDF,other,no
+C826,994,"NSL-KDD (test set of 18794 records), two classes",F1,flow,85.40,SVM,76.59,same,Table 3(a),3,percent,higher,SDAE+SVM,Conference paper,PDF,other,yes
+C827,994,"NSL-KDD (test set of 18794 records), five classes",F1,flow,80.88,SVM,71.15,same,Table 3(b),4,percent,higher,SDAE+SVM,Conference paper,PDF,other,yes
+C828,995,NSL-KDD,F1,flow,96.47,SVDD,80.49,same,Table I,4,percent,higher,SDA(ReLU)+SVDD,Conference paper,PDF,other,yes
+C829,996,NSL-KDD,F1,flow,95.31,SVM with SGD,89.30,same,Table I,3,percent,higher,SDSAE,Conference paper,PDF,other,yes
+C830,996,KDD99 (10 percent subset),F1,flow,95.37,SVM with SGD,82.13,same,Table I,3,percent,higher,SDSAE,Conference paper,PDF,other,yes
+C831,996,UNSW-NB15,F1,flow,95.69,SVM with SGD,91.61,same,Table I,3,percent,higher,SDSAE,Conference paper,PDF,other,yes
+C832,996,CIC-IDS2017,F1,flow,96.54,SVM with SGD,91.86,same,Table I,3,percent,higher,SDSAE,Conference paper,PDF,other,yes
+C833,1004,"Provincial access network, inflow, one step ahead",100 - MAPE,window,99.620,XGBoost,97.293,other,Table 4,10,percent,higher,Proposed (TL-VMD-LSTM),Journal article,PDF,tree,no
+C834,1004,"Provincial access network, outflow, one step ahead",100 - MAPE,window,99.431,XGBoost,96.250,other,Table 4,10,percent,higher,Proposed (TL-VMD-LSTM),Journal article,PDF,tree,no
+C835,1004,"Information region network, inflow, one step ahead",100 - MAPE,window,99.264,XGBoost,97.406,other,Table 7,12,percent,higher,Proposed (TL-VMD-LSTM),Journal article,PDF,tree,no
+C836,1004,"Information region network, outflow, one step ahead",100 - MAPE,window,99.197,XGBoost,97.437,other,Table 7,12,percent,higher,Proposed (TL-VMD-LSTM),Journal article,PDF,tree,no
+C837,1006,KDD99,accuracy,flow,99.77,Fast-MCD,99.34,unclear,Table IV,7,percent,higher,HTDLM-FSS,Conference paper,PDF,other,yes
+C838,1006,UNSW-NB15,accuracy,flow,99.80,GA-random forest,91.93,unclear,Table 5,7,percent,higher,HTDLM-FSS,Conference paper,PDF,tree,yes
+C839,1007,NSL-KDD,macro F1,flow,96.73,LightGBM,94.88,same,Table 5,9,percent,higher,SDAE,Journal article,PDF,tree,yes
+C840,1009,BC-pOct89,mean relative error (%) (lower is better),window,21.05,SVM,29.18,unclear,Table 1,9,native,lower,GRU,Journal article,PDF,other,no
+C841,1010,"NSL-KDD, mean of four random samples",accuracy,flow,99.01,MSVM,94.19,unclear,Table 12,8,percent,higher,ADASYN-SDA,Journal article,PDF,other,yes
+C842,1012,KDD99,accuracy,flow,96.85,CART decision tree,93.74,same,Table 3,11,percent,higher,SDAEs,Repository copy without a printed venue,PDF,tree,yes
+C843,1016,MQTT-IoT-IDS2020,F1,packet,99,SVM,94.35,other,Table 2 / Table 1,8,percent,higher,Proposed,Journal article,PDF,other,no

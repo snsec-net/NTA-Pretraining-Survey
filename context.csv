@@ -1,0 +1,321 @@
+study,unit,relation,mixed,no_context,random_context,window,inference_cost
+3,host,"other (address, port, and protocol occur in one flow)",no,no,no,none; one flow is one context,no
+24,host,"same service and same time window (senders reaching a service within an hour, possibly on different ports)",yes,no,no,"1 hour per sequence, 25 senders before and after; 30 days of training",no
+32,flow,"neighboring sessions in one feature column of the sample table, during embedding",yes,partial,no,"embedding window c, value not stated, fitted on Friday's traffic",no
+33,window,"same time window (packets of all senders at one bottleneck, in order of time)",yes,no,no,"1024 packets, aggregated to 48 elements",no
+34,flow,"same host (addresses are nodes, flows are edges)",yes,no,no,Separate training and test graphs. Duration unspecified.,no
+42,flow,consecutive flows from an unshuffled dataset,yes,no,no,segment length not stated,no
+49,window,same time window (volume of one router interface every five minutes),yes,no,no,Samples at 5 min intervals. The preprint illustrates three samples. CCNC does not specify a fixed length.,no
+60,host,"Senders reaching the same service within an hour form a sequence. One service can span ports, such as 23 and 992.",yes,no,no,1 hour,no
+63,host,same service (hosts and ports are the two sides of a graph) and earlier days of the same host,yes,no,no,"1 day per snapshot, 5 past days",no
+70,host,"same service and same time window (one service per top-n port, all other ports grouped together in the automatic scheme)",yes,no,no,"1 day per update, five senders on each side",no
+81,host,none between flows of several hosts; all packets of one source address until a pause of 7 days form one graph,no,no,no,"One probing activity per source address, separated by a gap of more than seven days.",no
+86,graph,same time window (32 records in a row),not described,no,no,32 flows,no
+87,flow,"same host (hosts are nodes, flows are edges), but the source addresses are replaced by random ones",yes,no,no,Graph duration and count unspecified.,no
+108,flow,same service and same time window (addresses that reach the same port or host),yes,no,no,Co-occurrence interval unspecified. The collection spans one month.,no
+110,host,same service and same time window (senders that reach the same darknet ports close in time),yes,no,no,daily batches over 31 days,no
+111,window,"learned vector of one address beside its time series, all flows of that address added up per minute; none between addresses",no,no,no,"512 minutes for the features, 30 time steps of one minute per example",no
+117,host,"same host (nodes are address, port, and protocol; edges are exchanged packets)",yes,no,no,"Duration unspecified. Eight disjoint graphs for Weasel, four per ISOT type.",no
+124,flow,same host and same time window (temporal edges between flows of one source or destination address),yes,no,no,"a few seconds, length not stated",no
+130,flow,same host (nodes and flows as edges),yes,no,no,Graph duration and count unspecified.,no
+131,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,Graph duration and count unspecified.,yes
+133,window,same time window of a variable number of flows (each hashed by its five-tuple into one matrix),not described,no,no,"variable number of flows, length not stated",no
+135,flow,"same destination host (addresses are nodes, flows are edges; positive pairs share the destination)",yes,no,no,Graph duration and count unspecified.,no
+136,window,same time window (records of previous time steps),not described,no,no,"tn time steps, value not stated",no
+160,packet,"destination address, device identifiers, host name and further fields of the same packet",no,no,no,one packet,no
+170,flow,same host (hosts are nodes),not described,no,no,not described,no
+171,host,same host (hosts are nodes) and snapshots in time,yes,no,no,"snapshots, length not stated",yes
+173,flow,"addresses, ports, protocol and flags of the same traffic record",no,no,no,one record; the pretext task on sessions joins two,no
+176,window,Consecutive packets of a stream form a window with one label. The paper names no boundary of a flow.,no,yes,no,5 packets with a stride of 1,yes
+179,host,"same host; edges for the same burst in time, the same destination, and similar packet sequences",no,no,no,300 s,yes
+192,window,same time window (traffic matrix of a whole network),yes,no,no,"5 min for Abilene and CERNET, 15 min for GEANT",yes
+203,flow,"same host and same time window (flows and addresses are nodes, further edges link one address across windows)",yes,no,no,"5 s, five windows in memory",no
+205,window,"same host (records grouped by source address, sliding window in time)",not described,no,no,"sliding window, length not stated",yes
+206,flow,Adjacent bursts from one client using one application.,no,yes,no,1 s threshold for grouping. Graph size unspecified.,yes
+207,host,"other (state of the access devices above one user: ONU, OLT, BRAS)",yes,no,no,Current record with upstream context. Equations 11 and 12 differ in which step supplies it.,no
+213,flow,"same host and port (sockets are nodes, flows are edges)",yes,no,no,Graph duration and count unspecified.,no
+216,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,Graph duration and count unspecified.,no
+239,not described,"Graph of traffic records. Source and destination columns are named, but the endpoints of an edge are unclear.",not described,no,no,not described,no
+242,flow,"consecutive normal flow samples for temporal prediction, with a conceptual graph of addresses and ports",not described,no,no,"T samples, T not given",no
+246,graph,"same time window (200 flows of one capture in a row); hosts are nodes, flows are edges",yes,no,no,200 flows,no
+254,window,Hourly traffic volumes of an institution or a city cell.,yes,no,no,"Hourly series with forecast horizons of 1, 4 and 24 h.",yes
+260,window,"same time window; hosts are nodes, flows are edges",yes,no,no,"Five snapshots of 30 s by default, 5 s per snapshot for SCVIC-APT.",yes
+262,host,same host (DNS queries of one host in order of time),no,yes,no,"sequence of queries, cut by number, time, or density",yes
+266,host,"same host (hosts are nodes, flows are edges)",yes,no,no,One graph per dataset. Duration unspecified.,no
+267,flow,"same host and port (endpoints are nodes, flows are edges)",yes,no,no,Graph duration unspecified. Split 6/2/2.,yes
+268,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,not described,no
+274,flow,same time window (each flow is linked to the flows 1 to 3 places before it),yes,no,no,"mini-batch or sliding window of flows, size of the window not stated; links reach 3 flows",yes
+275,window,same time window (100 consecutive time steps),not described,no,no,100 time steps,no
+277,host,same service and same time window (senders that reach the same port),yes,no,no,1 day per update,no
+282,window,other (neighbouring records in the table),not described,no,no,9 flow records,no
+288,flow,not described (the text stores an edge list but never says what an edge links),yes,no,no,Graph duration and count unspecified.,no
+289,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,Separate training and test graphs. Duration unspecified.,no
+295,flow,same client and same service within a time window,yes,yes,no,"Observation window duration unspecified. Figure 10(a) varies the number of historical references, with best K = 8.",yes
+298,host,same host (sessions of one IPv6 address),no,no,no,all sessions of an address over the observation period,no
+304,window,same host (all flows of one sandbox run),no,no,no,30 minutes of sandbox traffic,yes
+309,host,same service (flows of one domain are summarized),no,no,no,at least 50 valid flows per domain in the main data,no
+312,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,"One global graph split into training subgraphs at a threshold of 25,000 edges. Duration and exact number of subgraphs unspecified.",yes
+324,window,same time window (five flows of one capture in a row),no,yes,yes,"5 flows, stride 1",yes
+325,flow,"same host and same time window (session), and a graph of hosts, ports, and services",yes,yes,no,"60 s for CICIDS, 45 s for CICIoT, 90 s for VPN and 75 s for USTC. Buffer of five flows for the alert.",yes
+327,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,Graph duration and count unspecified. The train/test ratio is 7/3.,no
+336,flow,"same host (addresses are nodes, sessions are edges) in a queue of sessions",yes,partial,no,queue of 200 to 2000 sessions,yes
+340,flow,"Each session graph links two flow nodes, one per direction. The edge carries distribution similarities and packet and byte count ratios.",no,no,no,One session per graph. Ten consecutive 0.1 s windows combine both directions. Each flow node uses up to 20 sampled packets.,yes
+343,window,same time window,not described,no,no,"time windows, length not stated",no
+347,flow,"same host and port (sockets are nodes, flows are edges)",yes,no,no,"Graph duration unspecified. Batches of 2,016 to 22,517 nodes.",yes
+350,window,same host (32 flows of one source address in a row),no,no,no,"32 flows, stride 16",yes
+352,flow,Same host and port. Flows are ordered by timestamp where reliable and in a fixed random order otherwise.,yes,no,no,none; stream of flows,yes
+353,window,other (records grouped into sequences of fixed length),not described,no,no,"fixed length, value not stated",no
+354,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,none; one graph over all flows,yes
+358,flow,One flow ends at the address and port where another begins.,yes,no,no,One graph tabulated per dataset. Temporal span unspecified.,no
+361,flow,"sequence of finite differences between flow records, with correlations over a time window",not described,partial,no,"correlation window L and difference offset Δ, values and sequence length not given",yes
+362,host,"same host (hosts are nodes, flows are edges) in daily snapshots ordered by time",yes,no,no,1 day per snapshot,yes
+364,graph,"same time window; hosts are nodes, flows are edges",yes,no,no,"fixed-size sliding window, size not stated",no
+371,window,"same time window (cells of a city grid, or records in a row)",yes,no,no,100 time steps for detection (elapsed duration unspecified). The 10-minute sampling interval applies to the mobile data.,yes
+377,window,same time window (100 packets in a row),not described,no,no,"100 packets, overlapping",yes
+380,flow,"same host, with a time stamp on every flow",yes,no,no,none; stream of flows,yes
+398,window,IP pairs define channels. CBSeq clusters them by similarity.,yes,no,no,"4 h for clustering, 24 h traffic partitions, 16 flows per sequence.",no
+406,flow,similarity of features (k nearest neighbours by cosine similarity of flow statistics),yes,partial,no,One training graph. Test construction and duration unspecified.,no
+409,flow,flows close in time in the original dataset order,yes,no,no,"128 flows in training, 1024 in testing",no
+420,host,same host and same time window (ports that one source address reaches),no,no,no,"4 hours, step of 1 hour",yes
+421,host,same host (successive DNS queries of one device),no,no,no,"32 successive domain names (8, 16, 32, or 64 in pretraining)",no
+422,host,same service and same time window (hosts that contact the same ports nearby in time),yes,no,no,daily batches; embeddings from 32 days (provider) and 1 or 32 days (customer). Both update embeddings daily for up to 42 days in the longitudinal experiment.,no
+424,trace,"connections to servers during the same website visit, identified by a flow index on each packet",yes,no,no,"one visit, 5000 packet positions and 80 resource positions, connection count not stated",no
+438,window,same host and same time window (session: flows of one source or destination address),no,no,no,"2,000 tokens, about 30 flows; 15 minutes of traffic of one address as an example",yes
+443,host,"same host (all TLS sessions of one client address form a graph of client, servers, and TLS fingerprints; successive servers are linked in order of time)",no,no,no,Window t unspecified. The CSTNET logs cover five months.,no
+445,window,same process (packets of one PID in order of time) offline; same time window (all packets of the router) online,yes,no,no,70 packets of eight tokens each,no
+447,flow,successive traffic segments in smart port communication logs,not described,no,no,"n segments, n not specified",no
+449,host,same service and same time window (senders whose packets hit the same protocol and port set on the same day),yes,no,no,"one day per batch, 20 test days after 30 days of bootstrapping",no
+450,flow,"same host (hosts are nodes, flows are edges)",yes,no,no,graph window not described (70/30 train/test),no
+451,window,same time window (traffic volume of the base stations of one region),yes,no,no,64 time steps of 15 minutes to 1 hour (48 past steps for 16 future steps),yes
+452,window,same capture (802.11 packets in order of time),no,no,no,"2,048 tokens, about 6 packets",yes
+453,window,same host (flow records of one source address in order of time),no,no,no,128 flow records,yes
+454,graph,"same host (addresses are nodes, flows are edges) in a sequence of snapshots",yes,no,no,"1000 flows per snapshot, five snapshots",no
+456,not described,network and system telemetry in time order at one client node,not described,no,no,sequence length not stated,no
+464,window,same time window (112 indicators of one Wi-Fi access point),no,no,no,"10 samples (30 s), overlapping",yes
+465,flow,Feature similarity links each NetFlow record to its nearest neighbors in a graph of flows.,yes,no,no,Five nearest neighbors per flow (K = 5). No time window specified.,no
+466,host,same host (control events of one user device in order of time),no,no,no,"one hour per stream, up to 500 events",no
+473,window,other (successive flow records of a dataset; a grouping by host is not described),not described,no,no,"128 flow records, 50% overlap",no
+474,flow,"same host (hosts are nodes, communication events are edges); random walk that ends at the source of the tested edge",yes,yes,no,"random walk of fixed length, 1 to 16 or 32 nodes in Fig. 7, value of the main results not stated",no
+475,host,"same host (devices are nodes, information flows between them are edges) and same time window",yes,no,no,5 s (320 windows from 1600 s),no
+478,flow,The multi-flow models read captures whose packets of several flows interleave.,no,partial,no,"100,000 tokens of one capture",yes
+479,window,same time window (telemetry of one cell or device in order of time),not described,no,no,512 samples (5.12 s in the testbed),yes
+482,flow,"addresses, ports, protocol and further header fields of the packets of the same flow",no,no,no,10 packets of one flow,no
+484,host,Time-indexed edges connect IP and port endpoints.,yes,partial,no,300 s.,yes
+485,window,none between flows; one time series per client device of an access point,no,no,no,"60 minutes, averaged to 60 points and split into two series of 30",no
+488,host,same host (domains that map to the same destination address are linked),yes,no,no,two days,no
+489,host,same host (domains visited by one device in order of time),no,no,no,9 domains; one week of logs of 50 million users,no
+491,flow,Domain names co-occur across consecutive flows from simultaneous page visits. AP2vec links successive access points visited by one terminal.,yes,no,no,Domain2vec uses a 200-flow context in synthetic multisessions of 3–10 simultaneous page visits. AP2vec trains on sequences of 10 APs per user. The downstream CNN takes 10 RSSI readings and the last AP vector.,no
+492,window,One access point per series after aggregation over servers and VLANs.,no,no,no,Up to 128 patches of 16 steps at 30 min per step by default.,yes
+493,window,none between flows of different users; one hourly time series per user (all flows of one phone added up per hour),no,no,no,48 hours of hourly features,no
+496,window,One cell per series of performance indicators.,no,no,no,72 h with 50% overlap in preprocessing. Model lengths vary.,no
+502,host,same host (32 responses of one domain to test requests),no,no,no,"32 requests, 16 per port",no
+503,packet,Packets from concurrent flows of one sender share a time-ordered history. Flow IDs distinguish streams and receiver IDs link packets sent to the same peer.,no,no,no,Sliding packet history matched to the maximum link bandwidth-delay product (BDP). The 1–2 × BDP history is an example. No fixed packet count or stride is given.,yes
+504,window,same time window (records in order of time),not described,no,no,16 records in the best setting,no
+506,graph,"same time window (packets of one host pair form an edge, edges are summed per node and for the network)",yes,no,no,30 s,no
+510,window,same time window; four neighboring cells of one base station,yes,no,no,"12 observation windows per cell (3 hours at 15-minute samples in pretraining, 1 hour at 5-minute samples on the testbed)",no
+511,window,same time window (hourly traffic of one cell of the Milan grid; channel and angle series of one user),yes,no,no,"up to 64 hourly samples for traffic, 32 samples for channel and angle",no
+512,flow,"traffic features and patient sensor readings in the same IoMT flow record, each feature a word",yes,no,no,"one EHMS-2020 record, number of sensors and word window not stated",yes
+513,window,"same host pair (flows between the same two addresses form a channel), then clusters inside a time window",no,no,no,"a sliding window of fixed length, value not printed",yes
+517,window,same time window (counters of one server port in consecutive intervals),yes,no,no,five intervals of 50 ms for forecasting,no
+518,flow,"same host (IP addresses are nodes, flows are edges)",yes,no,no,Separate training and test graphs. Duration unspecified.,no
+519,flow,same time window (connection records in order of the log),yes,no,no,"10,000 log lines, stride 5,000 during training.",no
+522,window,other (base stations within 3.5 km) and same time window,yes,yes,no,12 steps of 15 minutes (3 hours),no
+524,packet,The packet representation explicitly embeds the source and destination as a host pair alongside the individual fields. The same endpoint can recur in other packets.,no,no,no,"One packet per context, with one source. No wait for neighboring packets. The 1,000 to 3,500 packet bounds apply to later model updates.",yes
+528,window,same host (flows are grouped by destination address in order of time),no,no,no,"variable length, no value given",no
+529,window,"same host or same service (the series of one service, address, or subnet; its bursts in order of time)",yes,no,no,"sequence of bursts of one entity, context length 512; capture windows of 15 minutes",yes
+530,window,same time window (messages of all users through one mix node in order of time),yes,no,no,2048 or 4096 observed messages,no
+535,host,"same host or same server (hosts and servers are nodes, streams are edges; order of the connections of a host)",yes,no,no,5 minutes of traffic in the deployment and per sandbox run,yes
+536,flow,"words of an HTTP or TCP flow (source and destination address, port, URL, totals)",not described,no,no,"sequence cut or padded to a preset length, length and word window not stated",no
+537,host,same host and same time window (queries of one address),no,no,no,"10 minutes given as an example, final value not stated",no
+539,window,"The adapted encoders process bags of flows. Membership depends on time, device or interaction.",not described,no,no,Nonoverlapping 5 s traces for UAV. Other tasks use device activation or session boundaries.,yes
+545,flow,"adjacent sample tokens in the concatenated datasets of one client, with classes already shuffled",yes,partial,no,Word2Vec window of 1 token on each side,no
+546,host,same host and same time window (random walks over addresses whose successive flows meet conditions on time),yes,no,no,"5 minutes, 10 minutes, or the whole exercise of two days; walks of 5 addresses with a context of 4",yes
+548,flow,"other (address, port, protocol, and DNP3 fields that occur in one flow)",no,no,no,One flow for IP2Vec. Default captures 1 h and 0.5 h. The feature SVM varies its own window.,no
+550,packet,"similarity of features (cosine similarity of packet bytes, edges below 0.86 removed)",yes,no,no,Training packets form a similarity graph. Walk length varies. No time window specified.,no
+551,window,"The flows of one observation window form a set, and the model takes the maximum of each response over them.",yes,partial,no,"All flows of one to five visits to monitored websites, in the open world with one to five further visits",no
+557,host,none; the context of a label is the other labels of the same domain name,no,no,no,3 labels; one name padded to 120 labels,no
+558,packet,"addresses, ports, protocol and type of service of the same packet header",no,no,no,"one packet header, word window not stated",no
+559,window,same time window (hourly volume of one grid cell); cells with similar features share a model,yes,no,no,"three hourly, two daily, and one weekly sample",no
+564,window,volume series of one gNB (all users added up); cells grouped by the correlation of their traffic,yes,no,no,K = 4 or 5 time steps after the hyperparameter search from 1 to 10; 16 days of 1000 cells,no
+565,window,Same flow within a second. The busiest flow by volume supplies the point.,no,no,no,"One point per second, series length unspecified.",no
+566,window,same time window (measurements of one base station in order of time),yes,no,no,"10, 15, or 20 samples of 2 minutes, i.e., 20, 30, or 40 minutes",no
+567,window,same host (hostnames requested by one user in order of time),no,no,no,"5 hostnames in training, the last 20 minutes for a profile, one day of data per model",no
+569,window,consecutive packet summary lines of one capture,no,no,no,100 summary lines (fundamental experiment); 50 (practical experiment),yes
+570,host,Skip-gram pairs related fields of a single NetFlow four-tuple to learn address vectors.,no,no,no,One flow per sentence.,no
+572,host,same host (hostnames requested by one source address in order of time),no,no,no,"queue of n hostnames per user, n not stated; profiles compared after 10, 100, and 1000 requests",yes
+575,window,One receiver per sequence of flows.,no,no,no,30 flows.,no
+577,window,same time window (all packets that a middlebox sends from one address),yes,no,no,1 second,yes
+578,window,"same user of one organization, consecutive five-minute intervals with at least one network event",no,no,no,21 nonempty five-minute intervals by default. Empty intervals are omitted.,no
+579,flow,"Source, destination, port and other fields co-occur in a single flow.",no,no,no,"One record per context, with 13 field pairs.",no
+589,window,same time window (volume of one interface or one node pair),yes,no,no,"forecast of 6, 9, or 12 steps of 5 minutes; number of past steps not printed",no
+595,flow,"other (address, application, and region that occur in one firewall log entry)",no,no,no,One record per context in three weeks of logs.,no
+596,window,One host per clean sequence. Noisy conditions inject randomly sampled benign flows.,yes,no,no,"10, 20, 30, or 40 malicious flows (tiers 1 to 4) plus the inserted benign flows",no
+599,flow,"addresses, ports, protocol and totals of the same flow",no,no,no,13 bigrams from eight attributes of one flow,no
+604,window,The playback state includes recent throughput for one client.,no,no,no,"6 consecutive representation-selection steps (4 context, 2 prediction), stride 3. The number of throughput observations per playback state is unspecified.",no
+607,flow,"Within one NetFlow record, source and destination addresses belong to the set of entities whose co-occurrence is learned.",no,no,no,One flow with ten fields. Each observed context pair comes from that record. No multi-flow window.,no
+608,window,same time window (packets are grouped into windows of fixed length),not described,no,no,"fixed length, no value given",no
+610,host,"same host (DNS queries of one user in order of time, before and after a query to a known malicious domain)",no,no,no,10 to 100 domains; logs of one day per model,no
+611,flow,same host (mean of the neighbours in the communication graph) and order of time in the flow sequence,yes,no,no,up to 10^6 flows per sequence,yes
+613,window,same time window (successive records in order of time),not described,no,no,"20 records, stride 1",no
+616,window,A window holds consecutive flow records with 19 features each.,not described,no,no,"T records, duration unspecified.",yes
+622,host,"same host and same time window (hosts and users are nodes, connections are edges of a graph per window); earlier windows through a recurrent layer",yes,no,no,"1,800 s (30 minutes) on LANL; 0.125 h or 0.5 h for the best models on OpTC",yes
+625,window,"same network topology (switches and hosts are nodes, physical links are edges) in the same time window",yes,no,no,"T time steps of 1 ms, T not stated",no
+626,flow,"Consecutive requests of one client, i.e., one address with one user agent, form a session.",no,no,no,A session ends after 30 minutes without a request.,yes
+629,flow,Hosts are nodes and flows are edges in the augmentation study.,yes,no,no,Graph window unspecified.,no
+637,flow,"Remote authentication or flow starts link hosts on LANL or OpTC, respectively.",yes,no,no,40 days without red-team activity on LANL and the first 6 days of OpTC.,no
+648,flow,"Flow edges. Address and port preprocessing is described, node identity is unclear.",not described,no,no,Duration and number of graphs unspecified.,no
+649,window,same place and same time window (traffic of four services in one region); regions linked by distance and by similarity of their traffic,yes,no,no,"previous P samples of 15 minutes, P not stated",no
+651,host,same host (addresses and ports that occur in the same flows form one graph),yes,no,no,Graph duration and count unspecified.,no
+655,window,same time window; neighboring cells of a city grid of 100 x 100 cells,yes,no,no,3 hourly steps,no
+657,flow,"sensor and actuator readings in one HAI record, grouped by process for parallel encoding",yes,no,no,"79 process variables at one time point in HAI, one flow at a time in WUSTL",yes
+660,host,"domains that share a resolved address or an alias, and domains that one host queries within a short time",yes,no,no,5 s before and after a query,no
+661,host,"same host (users, addresses, and services linked by authentication events)",yes,no,no,40 days of training data on LANL; walks of length 10 with a context of 2 or 5,no
+663,host,same host (connection types that one system starts),no,no,no,the whole training period; 2 or 4 connections per training step,no
+664,host,"same host (domains that one host queries, in order of time); for hosts: failed queries of the same domain suffix",yes,no,no,"list closed after a timeout of 1 hour or 1,000 records, data split by 24 hours; skip-gram window 8",no
+665,window,same time window (volume of one backbone link in the previous intervals),yes,no,no,10 samples of 5 minutes,no
+666,host,none; one domain name per sample,no,no,no,first 63 characters of the second-level domain,no
+667,window,same time window (hourly volume of all cells of a city grid); cells with similar features form a cluster,yes,no,no,3 hourly steps,no
+668,host,same source address and same time window (all DNS lookups of one address),no,no,no,20 minutes; Word2vec window 7,no
+672,window,"consecutive flows of one trace in order of time, tied by the app usage sequence (dataset: labeled flows of a campus network section; how flows are grouped into users is not stated)",yes,no,no,"n app uses, value not stated",no
+676,window,The curated sequence uses one host. The mixed variant adds flows from a random background host.,yes,partial,no,"1 second, at most 1,000 flows",no
+678,not described,"consecutive records in a sliding window, ordered by time if available",yes,no,no,5 records (Figs. 1 and 3),no
+686,window,"same measurement point, consecutive counter values (packets and bytes per interval)",yes,no,no,"counters of 1 s, refined by a factor of 10 per stage down to 1 ns; number of counters per input not stated",yes
+695,window,"Origin, destination and time indices link entries of a traffic tensor.",yes,no,no,One cell per slot. Slots last 5 min on Abilene and 15 min on GÉANT and WS-DREAM.,yes
+696,window,History comprises traffic matrices covering multiple origin and destination pairs.,yes,no,no,L matrices with 5 min intervals on Abilene and 15 min on GÉANT.,yes
+699,host,"Hosts are nodes. The graph links them through interactions, including matching destination and port.",yes,no,no,"A task graph, duration unspecified.",no
+700,flow,Flow attributes on edges connect endpoint devices.,yes,no,no,"Flow graph, temporal span unspecified.",no
+702,host,"Resolution, shared parent and similarity relations link domain and address nodes.",yes,no,no,"Full unlabeled graph, no temporal span specified.",no
+706,packet,"addresses and further fields of the same message, with the mean of similar messages from the training data",yes,no,no,one message and its three nearest neighbors in the training data,no
+712,window,Counters summarize the distribution of multiple flows in a packet block.,yes,no,no,One million packets per window in the amortized experiment (p. 27).,yes
+713,flow,Endpoints act as nodes and flows as edges in the adapted Anomal-E baseline.,yes,no,no,"Global flow graph, duration unspecified.",no
+714,window,Traffic between node pairs is grouped into matrices. Each batch can cover several pairs.,yes,no,no,"50 steps at 5 min on Abilene, 15 min on GÉANT and WS-DREAM.",yes
+716,flow,Events link endpoints within snapshots.,yes,partial,no,"Varies by system, including 6 and 150 min in the sensitivity study.",no
+719,flow,"The prompt of the training holds three other flow records of the same class, which are near neighbors of the target.",no,no,no,Three flow records per prompt,yes
+732,flow,"neighboring autonomous systems on the paths of BGP, whose learned vector is joined to the vector of one flow",yes,yes,no,not described,no
+733,host,"Message passing, connections and data transfers between processes on hosts within a time window, in a sequence of graph snapshots",yes,yes,no,"fixed-length time windows, length not reported",yes
+734,window,a flow record and the records before it in the dataset,yes,no,no,"10 flow records, open whether the current record is one of them",no
+737,host,"same service and same time (senders that reach the same port), and links between hosts and ports of a daily graph",yes,yes,no,"1 day per snapshot, first 20 days for the initial training",no
+740,window,consecutive time steps of eight traffic rates in one window,not described,no,no,10 time steps,no
+744,flow,flows are edges between the autonomous systems of their source and destination,yes,partial,no,"one graph for the training part and one for the test part of 5 hours of traffic, one GraphSAGE layer",no
+746,flow,"directed edges between communicating IP addresses, neighbors weighted by traffic volume and node degree",yes,partial,no,"measurement time window, size not reported",no
+747,window,consecutive entries in the firewall log of one host,yes,no,no,"50 log entries, 20 and 100 also tried",no
+751,window,packets of one device in a 3-minute idle window or in one capture of an interaction,no,no,no,"3 min with a 1 min step for idle traffic, one capture for behavior traffic, at most 128 or 256 packets",yes
+752,flow,"traffic collection nodes linked by shared IP address sets, traffic trends and directional traffic statistics",not described,yes,no,"one time window t, length not given",yes
+759,flow,nearest neighbors in feature space and temporal neighbors among flow records,yes,no,no,"256 sampled records per batch, 5 neighbors, temporal window of 3",no
+760,flow,"flows with similar features are linked, and flows grouped by IP address or service form sequences",yes,no,no,5 nearest neighbors per flow and 15 flows per sequence,no
+761,host,"learned vectors of addresses and devices in pretraining, and afterwards a graph network over users, devices and addresses that share an address or a frequent connection",not described,yes,no,20 neighbors at one hop and 10 at two hops; graph refreshed every five minutes,yes
+762,window,consecutive flows of one class in order of time,no,no,no,"15 flows, step 5",no
+763,flow,"same host and same time window (devices are nodes, flows are edges of a snapshot), and earlier snapshots of the same device through a gated recurrent unit",yes,partial,no,"snapshots of 30 s in sequences of 10 on TON_IoT and Edge-IIoT, windows of 500 flows on CICIoT2023",yes
+767,host,"communication between hosts in a time slice, and the state of the same host over time slices",yes,partial,no,"5 slices of 5 s, 15 neighbors by random walks of length 2",yes
+770,window,flow records that follow each other in a sliding window,not described,no,no,8 records,no
+772,window,tabular traffic records grouped into one image,yes,no,no,"one image of 46 x 46 x 3 values, number of records not stated",no
+773,host,"flows between endpoints (address and port) in one snapshot, and the same endpoint in the next snapshot",yes,no,no,"one time slot, set by quantiles of the timestamps, number of slots not stated",yes
+774,host,"same host (addresses are nodes, flows within a time window are directed edges)",yes,no,no,"a specific time window, length not described",yes
+775,window,"packets and flows of one observation window on the monitored gateway, aggregated into one feature vector",not described,no,no,"fixed length, value not stated",yes
+776,window,"consecutive time steps of one cell, grid or trajectory",no,no,no,"96 time steps of 30 minutes or 1 hour (72 past steps for 24 future steps, or 24 for 72)",yes
+781,flow,IP addresses or devices linked by network connections,yes,no,no,"25 neighbors per node in the setup, the examples in Table 8 use 10, 6 and 15, duration not given",no
+791,host,"edges between network entities, their construction from CTU-13 is not described",not described,partial,no,not described,no
+793,flow,"addresses, ports, protocol, connection state and totals of the same connection record",no,no,no,one record,no
+794,host,"resolution between domains and addresses, shared parent domain, and similarity of domain names",yes,no,no,"full unlabeled graph of up to 373,475 domains and 73,593 addresses, no time span stated",no
+796,flow,"flows are edges of one traffic graph built as in Anomal-E, the nodes are not defined",yes,partial,no,not described,no
+799,flow,"flows are edges between hosts, and hosts are also joined by meta-paths",yes,partial,no,graphs of the training and test parts of a 1 percent sample,no
+801,window,"all demands between the nodes of a network at one time, i.e., one traffic matrix",yes,no,no,"one traffic matrix, interval not reported",no
+804,host,"domains queried by the same client, resolved to the same IP address, or linked by a CNAME record",yes,no,no,two weeks of DNS traffic in one graph,no
+811,flow,"flows that share an endpoint of address and port, in subgraphs around sampled central nodes",yes,yes,no,"subgraph of a central node and its neighbors, best neighbor sampling size 2",no
+812,flow,communication edges between cyber entities in a session graph,not described,yes,no,not described,yes
+813,flow,flows that share an IP address and port as an endpoint,yes,no,no,"not described, two layers of neighbors",yes
+814,window,consecutive time steps of the traffic features in one sample,not described,no,no,10 time steps,no
+817,flow,"flows of one fixed-length sequence, order not stated",not described,no,no,"fixed number of flows, length not stated",no
+820,not described,"links of an IoT data graph that the paper does not define, with random walks from each node",not described,no,no,not described,no
+821,window,consecutive time steps of aggregated traffic,not described,no,no,"10 time steps of 8 features, length of a step not stated",yes
+822,host,"communication between devices within one time window, and the past state of the same device",not described,no,no,"sliding time window, length not stated",no
+823,host,"devices, flows, services and protocols that are linked by the flows of one time window",yes,partial,no,60 s snapshots with a stride of 10 s (another passage gives an interval of 30 s),yes
+826,graph,flow events between source and destination computers in one segment of the log,not described,no,no,"one segment of flow events, size not given",no
+832,window,"consecutive events in a window, and adjacent windows as positive pairs",not described,no,no,"fixed length, value not given",yes
+833,host,"destination ports that one source address reaches, in order of time",no,no,no,five ports on each side within the full session of a source address,no
+834,graph,"sessions between user processes, each identified by address, port and protocol, form the edges of one graph",not described,no,no,not described,no
+836,host,"an authentication request links the source computer, the user and the destination computer",yes,no,no,10 random walks of length 3 per node,yes
+837,not described,nodes near each other on random walks over a graph whose nodes and edges are not defined,not described,no,no,not described,no
+838,graph,"flows between hosts of one snapshot, with host states carried over from earlier snapshots",yes,partial,no,"1000 flows per graph, sequences of 5 graphs",no
+839,flow,traffic tuples adjacent in time in a bidirectional LSTM,yes,no,no,window of 5 for five-tuples and greater than 10 in the triple experiment,no
+841,flow,flows that share the value of a statistical feature are joined through a common feature node,yes,partial,no,"two-hop neighborhood in one graph of all training flows, extended by the test flows",yes
+843,host,hosts and users linked by successive authentication or flow events on time-ordered walks,yes,no,no,"graph snapshots of 1 hour, walks of length 500, 10 sampled neighbors for the edge score",no
+844,flow,"flows that share a source or a destination address in a time window, in a bipartite graph of addresses",yes,partial,no,"10 s by source, 30 s by destination",yes
+846,host,flows as edges between source and destination IP addresses,yes,partial,no,"whole capture, 70,823 flows and 3,056 nodes",no
+850,window,consecutive packet or flow records of a capture,not described,yes,no,"64 records, stride of one",no
+852,window,"cells of one city joined by a learned adjacency and by distance, over recent, daily and weekly segments",yes,no,no,"recent, daily and weekly segments of hourly values, lengths not given",yes
+857,window,"consecutive flows of the same source address, ordered by start time",yes,yes,no,"32 flows, attention over 8 flows",yes
+859,window,spatial relations between the cell towers of one subgraph,yes,no,no,not described,no
+860,window,"hourly volumes of one base station, with source stations chosen by clustering of similar series",no,no,no,72 hourly steps,no
+861,host,random walks over addresses whose successive flows meet conditions on time,yes,no,no,"walks of 5 addresses with a context of 4, and at most 1000 ms between related flows in the labels",yes
+862,host,"random walks over domains and addresses linked by resolution, by shared hosts, addresses or domains, and by similar names",yes,no,no,"one time window, length not stated",yes
+864,flow,"source and destination ID, protocol, sizes and delay of a transmission",not described,no,no,word window not stated,no
+866,window,device instances joined through shared nodes of time windows in a bipartite graph,yes,no,no,"10 packets per time window, 100 packets per measurement period",yes
+868,window,"consecutive intervals of 10 ms of traffic, host and device data from one testbed",not described,no,no,"one window of tokens, each token covers 10 ms, at most 512 tokens",no
+871,host,"users and hosts linked by email, authentication, process, DNS and flow records",yes,no,no,"58 days in one graph, 20 sampled neighbors per layer, 2 layers",no
+873,host,"traffic size, addresses, destination port and protocol of the same record",no,partial,no,"none, one record is one context",no
+875,flow,"flows that share an IP address, visited by random walks",yes,no,no,walk length and CBOW window not reported,no
+876,host,domain names queried one after another by the same source address,no,no,no,at most 10 domain names before and after,no
+877,window,cells of one subgraph with similar traffic (Spearman correlation above 0.96) over the same past hours,yes,no,no,6 past hours of 20 x 20 cells,no
+878,window,traffic of one logical tenant in the same or neighboring time windows,yes,partial,no,"5 minutes per window, 96 windows as input of the forecaster",yes
+879,host,communication between a source and a destination IP address,yes,partial,no,"graph of the whole dataset, neighbors within 3 hops, 7 selected neighbors",yes
+885,flow,"flows with similar features are linked as nearest neighbors, one graph per group of features and client",yes,no,no,"nearest neighbors, their number not stated, two layers",no
+886,flow,K nearest flow records in the space of flow statistics,yes,no,no,not described (K not given),no
+887,host,"interaction between hosts (nodes are entities, edges their relations), used by the graph network after pretraining",yes,yes,no,not described,no
+888,window,consecutive flows of one device,no,no,no,50 flows with a stride of 25,no
+889,window,consecutive telemetry vectors of one simulated edge node,yes,no,no,10 time steps with stride 3,no
+891,window,throughput samples of one connection in order of time,no,no,no,"20 s, 40 samples",yes
+893,flow,"addresses, ports and further header fields of the packets of one burst",no,no,no,packets of one flow in one direction,no
+896,flow,flows between IP addresses in one hour and the states of the addresses in the preceding hours,yes,partial,no,"one graph per hour, window of three graphs",no
+898,host,hosts or users linked by successive events on time-ordered walks within hourly graphs,yes,no,no,"graph snapshots of 1 hour, walks of length 500, 15 sampled neighbors for the edge score",no
+900,window,same time window (average packet delay of one probe path in consecutive intervals of 0.5 s),no,no,no,"length of the input series not described, forecast of 12 to 96 steps",no
+901,host,"domains linked by shared clients, shared resolved addresses and CNAME records",yes,yes,no,50 sampled neighbors per walk list on each of three meta-paths; DNS logs of 10 minutes on each of two days,no
+902,flow,flows that share an endpoint (IP address and port) in one graph,yes,no,no,"all sampled flows of the training or test part, two layers of neighbors",no
+904,host,domain names queried one after the other by the same client address,yes,no,no,context size of the embedding not stated; 5 or 10 preceding queries for the prediction,no
+905,host,destination ports probed by the same source address,no,no,no,"all ports of one source in a day, vectors fitted on one week",no
+909,host,"DNS records that link client IPs, requested domains and resolved server IPs, read through two meta-paths and random walks",yes,partial,no,one month of DNS records,yes
+916,flow,edges join flows with the smallest Euclidean distance between their statistical features,yes,no,no,"2-hop neighborhood, number of edges per flow not given",no
+918,trace,domain names requested during one visit of a website,no,no,no,"the names of one visit, context window of doc2vec not stated",no
+919,flow,source and destination address of one connection,no,yes,no,one connection,no
+920,host,domains that one user visits one after another within a day,yes,no,no,9 domains in sequences of 24 hours,no
+923,window,same time window (device counts of all access points of one floor in consecutive intervals of 3 hours),yes,no,no,"24 steps of 3 hours, forecast of 8 steps",no
+926,host,domains queried by the same client address in chronological order,yes,no,no,"c domains before and after the target, c not given",no
+929,host,"IP addresses linked by flows, with neighbors at one to five hops taken from random walks",yes,no,no,"one graph of 19,571,554 addresses, duration not stated",no
+930,host,"hosts joined by IP flows, reached by random walks",yes,no,no,window of 5 hosts in 10 walks of length 40 per host,no
+931,packet,"addresses, destination port and protocol of the same packet",no,yes,no,"one packet, statistics at three decay rates (1, 0.1, 0.01)",yes
+933,host,"addresses, port and protocol that occur in one flow or log line",no,no,no,one flow or log line,no
+935,host,"logins that share a pair of user and host, a user or a host",yes,no,no,7 days of logins (days 26 to 32),no
+936,host,domain names queried by one client address within the same five minutes,yes,no,no,"three domains on each side for the best skip-gram model, within traces of 5 min",no
+939,host,domains that share resolution data such as IP addresses and canonical names,yes,no,no,two months of DNS records per provider,no
+940,host,"domains queried by the same hosts, resolved to the same IP addresses or queried in the same minutes",yes,no,no,one month of DNS traffic,no
+941,host,"domains that resolve to at least one common IP address, weighted by the Jaccard coefficient of their address sets",yes,yes,no,one week of passive DNS records,no
+943,host,"domain names that one user queries with less than 2, 3 or 5 s between neighboring queries",yes,no,no,one to three domains on each side,no
+945,window,ten consecutive lines of a proxy log,no,no,no,10 log lines,no
+946,host,domain names of flows of one device that overlap in time,yes,no,no,the flows that overlap with one flow (neighborhood of one step in the graph),yes
+949,window,consecutive packets of a capture across the interfaces of a 5G core,yes,no,no,14 packets,no
+950,window,"cells of one region, joined by spatial attention, over the past hours",yes,no,no,3 past hours of 20 x 20 cells,no
+951,window,consecutive time steps of the traffic counters of one base station,yes,no,no,learning windows of 10 to 40 time steps,no
+952,window,consecutive video frame sizes of one cloud gaming session,no,no,no,"sliding window of past frame sizes, length not given",no
+953,window,flows in a time slice whose hosts match a frequent topology,yes,no,no,up to 19 flows from slices of 5 s,no
+954,window,consecutive time steps of the traffic volume of one type of user activity,not described,no,no,not described,no
+956,host,"logon, use, create, belong and access edges between computers, users, processes and files, followed by random walks along meta-paths",yes,no,no,"walks of length 100, 8 per node, window size 10",yes
+957,host,"all requests of one IP address, and IP addresses linked through the domains they attacked",yes,yes,no,one period with 491026 requests of 179 IP addresses to 3045 domains,no
+958,host,the flow records of one source IP address,no,no,no,one week of flow records,no
+959,host,the flow records of one IP address,not described,no,no,15 minutes of flow records,no
+960,host,the flow records of one IP address,not described,no,no,15 minutes of flow records,no
+961,window,"source address, destination address, destination port and protocol of the same flow record",no,partial,no,"none, one record is one context, and 100 flows form one classified sample",no
+963,window,"host pairs with a common host, whose counts are aggregated in three rounds",yes,no,no,one day of logs,no
+964,host,adjacent character n-grams of one domain name,no,no,no,4 adjacent character 6-grams,no
+965,host,adjacent character n-grams of one domain name,no,no,no,4 adjacent character 6-grams,no
+966,packet,"consecutive proxy log lines, each pairing an HTTP request and response",yes,yes,no,"10 lines compared with one, Doc2vec word window 15",no
+973,window,"flows between the same two IP addresses form one edge, and edges share hosts within one time window",yes,partial,no,"2 minutes, with 1, 5 and 10 minutes also tried",yes
+980,window,round-trip times between all pairs of hosts in one time slot,yes,no,no,"one time slot, 15.7 s for Seattle, 14.7 h for PlanetLab and 5 min for Harvard226",yes
+989,window,"cells of one city with similar traffic series (dynamic time warping), joined in a graph, over the past time slots",yes,partial,no,"P past slots of 10 minutes, P not given; at least 15 similar cells",yes
+993,flow,"three session records joined for embedding, selection rule not stated",not described,no,no,three records per embedding sample,yes
+997,window,consecutive 15-minute traffic volumes of one network port,no,no,no,8 input intervals of 15 minutes and 8 forecast intervals (16 in total),no
+1003,flow,"addresses, ports and protocol that occur in the same flow",no,no,no,"the five-tuple of one flow, window size 2",no
+1004,window,consecutive hourly traffic volumes of one network,no,no,no,not described,no
+1005,window,consecutive traffic volumes of one network in steps of five minutes,no,no,no,not described,no
+1009,window,consecutive traffic values of one trace,not described,no,no,"m values, size not given",no
+1013,flow,"addresses, ports and protocol of the same flow",no,no,no,one flow,no
+1017,window,consecutive traffic volumes of one terminal,not described,no,no,"8 time steps for artificial data, 25 for real data",no

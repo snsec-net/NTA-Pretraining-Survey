@@ -1,0 +1,162 @@
+study,token,rule,share,loss,hidden,measure,plain,corrupted,points,place
+14,vector,not stated,0.03 (tested 0 to 0.05),not stated,yes,accuracy,86.89,87.5,0.61,"p. 5, Fig. 5 (curve)"
+42,record,whole records,not stated,not stated,yes,-,-,-,-,-
+52,vector,several kinds,"input dropout 0.5 for SDDA-OLS-SVM, level of the added noise not stated",cross-entropy,yes,accuracy,86.78; 95.98; 92.87; 99.00; 85.27; 93.87; 94.01; 99.01,84.91; 96.91; 94.89; 99.30; 94.68; 98.21; 96.57; 99.35,1.475,"pp. 9-11, Tables 1-4"
+56,vector,added noise,10%,cross-entropy,yes,-,-,-,-,-
+69,vector,not stated,20%,not stated,yes,-,-,-,-,-
+79,text,not stated,not stated,not stated,yes,-,-,-,-,-
+145,vector,random columns,"probability p, value not stated",squared error,yes,-,-,-,-,-
+149,image,random columns,75%,squared error,yes,-,-,-,-,-
+152,vector,selected values,10 to 50%,squared error,yes,-,-,-,-,-
+164,unclear,selected values,not stated,squared error,unclear,-,-,-,-,-
+170,graph,not stated,not stated,not stated,unclear,-,-,-,-,-
+173,text,random tokens,15%,cross-entropy,yes,-,-,-,-,-
+181,image,random tokens,"called a high ratio, value not stated",squared error,yes,-,-,-,-,-
+196,image,random tokens,0.8,not stated,no,-,-,-,-,-
+207,record,several kinds,not stated,squared error,yes,-,-,-,-,-
+210,image,random columns,75%,squared error,yes,-,-,-,-,-
+214,unclear,other,not stated,not stated,no,-,-,-,-,-
+215,vector,selected values,"fixed set: 20 columns (UNSW-NB15), 15 (CSE-CIC-IDS2018)",squared error,yes,-,-,-,-,-
+228,other,not stated,not stated,not stated,unclear,-,-,-,-,-
+229,record,selected values,"15% of time steps, starting with 2 of 28 dimensions and adding 2 every 4 epochs",not stated,yes,-,-,-,-,-
+239,graph,not stated,not stated,squared error,yes,-,-,-,-,-
+242,unclear,several kinds,not stated,squared error,yes,-,-,-,-,-
+248,column,several kinds,not stated,not stated,yes,-,-,-,-,-
+274,vector,random columns,20%,other,yes,-,-,-,-,-
+279,text,random tokens,0.15,not stated,yes,-,-,-,-,-
+287,column,random columns,0.30,squared error,yes,-,-,-,-,-
+315,vector,random columns,15%,squared error,yes,-,-,-,-,-
+317,other,random tokens,30% of tokens; burst metadata masked with probability 0.3,separate losses,yes,-,-,-,-,-
+321,other,not stated,not stated,not stated,unclear,-,-,-,-,-
+325,other,not stated,not stated,cross-entropy,no,-,-,-,-,-
+338,unclear,not stated,not stated,not stated,unclear,-,-,-,-,-
+339,column,random columns,35% (tested 0.05 to 0.6),separate losses,yes,-,-,-,-,-
+340,graph,several kinds,40% (tested from 20% upward),squared error,yes,-,-,-,-,-
+346,unclear,selected values,0.7,squared error,yes,-,-,-,-,-
+349,vector,random columns,not stated,squared error,yes,-,-,-,-,-
+350,record,several kinds,time steps 10% rising to 30-35%; spectrum 0% rising to 8-10%,other,yes,-,-,-,-,-
+353,unclear,random columns,"called a random percentage, value not stated",not stated,yes,-,-,-,-,-
+364,graph,random columns,not stated,not stated,yes,-,-,-,-,-
+371,time series,random columns,0.25,squared error,yes,-,-,-,-,-
+373,other,selected values,"15% general, 30% critical field tokens",cross-entropy,no,-,-,-,-,-
+377,record,random tokens,not stated,cross-entropy,yes,-,-,-,-,-
+379,time series,random tokens,0.15,cross-entropy,yes,-,-,-,-,-
+403,other,not stated,not stated,not stated,no,-,-,-,-,-
+407,text,random tokens,0.2,cross-entropy,yes,-,-,-,-,-
+409,record,whole records,not stated,cross-entropy,yes,-,-,-,-,-
+410,text,random tokens,15%,cross-entropy,yes,-,-,-,-,-
+411,vector,random columns,0.35; also 0.20 and 0.50,squared error,yes,-,-,-,-,-
+429,text,selected values,"20% of value tokens (tested 15, 20, 25, 30%)",not stated,yes,-,-,-,-,-
+438,column,random tokens,40% (tested 15 to 60%),cross-entropy,yes,-,-,-,-,-
+447,unclear,random tokens,not stated,squared error,unclear,-,-,-,-,-
+451,time series,several kinds,"a short or long span of time, or all of it at a location, share of the random mask not stated",squared error,yes,-,-,-,-,-
+456,unclear,not stated,not stated,not stated,yes,-,-,-,-,-
+473,record,whole records,15%,cross-entropy,yes,-,-,-,-,-
+474,graph,random tokens,scheduled from 70% down to 15%,cross-entropy,yes,-,-,-,-,-
+479,time series,random tokens,30%,squared error,yes,-,-,-,-,-
+480,vector,not stated,not stated,not stated,unclear,-,-,-,-,-
+493,time series,whole records,1 of 48 hours,squared error,yes,-,-,-,-,-
+497,image,random tokens,not stated,squared error,yes,-,-,-,-,-
+519,text,not stated,not stated,cross-entropy,unclear,-,-,-,-,-
+554,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+561,vector,added noise,sigma 0.05,squared error,yes,-,-,-,-,-
+565,time series,several kinds,one of: Gaussian noise with sigma 0.1; under 20% of the points; spans under 10% of the length,absolute error,yes,-,-,-,-,-
+580,vector,added noise,"sigma, value not stated",squared error,yes,-,-,-,-,-
+581,vector,added noise,noise factor searched 0.05 to 0.20,squared error,yes,-,-,-,-,-
+583,vector,not stated,not stated,squared error,yes,F1,98.0,98.2,0.2,"p. 12, Table 2"
+584,vector,added noise,sigma 0.1,squared error,yes,F1,95.7,96.4,0.7,"p. 6, Table 2"
+586,vector,values set to zero,not stated,squared error,yes,-,-,-,-,-
+587,vector,not stated,not stated,absolute error,yes,-,-,-,-,-
+590,vector,not stated,not stated,not stated,yes,-,-,-,-,-
+591,vector,several kinds,"dropout 0.2 in MDSAE, levels of the other noise and of DAE and MDAE not stated",other,yes,accuracy,76.9; 97.8,77.3; 98.5,0.55,"p. 17, Figs. 11 and 12 (bars)"
+594,vector,added noise,30% (also 35%),squared error,yes,-,-,-,-,-
+596,vector,other,benign flows 0.2 to 8 times the malicious flows,not stated,yes,-,-,-,-,-
+597,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+608,unclear,random columns,not stated,not stated,yes,-,-,-,-,-
+611,record,whole records,15%,squared error,yes,-,-,-,-,-
+613,record,random columns,not stated,squared error,yes,-,-,-,-,-
+614,text,selected values,15% (tested 5 to 40%),cross-entropy,yes,-,-,-,-,-
+616,vector,random columns,"30% in training, 15% at scoring",squared error,yes,F1,90.0,99.2,9.2,"p. 16, Table 7"
+649,graph,selected values,"30, 40, 50% in training",squared error,yes,-,-,-,-,-
+657,vector,added noise,"sigma 0.15 or 0.08 times the column std, by group",squared error,yes,-,-,-,-,-
+669,vector,added noise,sigma 0.1,absolute error,yes,-,-,-,-,-
+670,vector,added noise,not stated,squared error,yes,-,-,-,-,-
+671,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+676,vector,other,one window of background flows added to each labeled window,squared error,yes,-,-,-,-,-
+682,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+683,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+686,time series,random columns,not stated,not stated,no,-,-,-,-,-
+696,other,other,40% (tested 10 to 90%),absolute error,yes,-,-,-,-,-
+704,other,other,"15%, in spans of adjacent tokens",cross-entropy,unclear,-,-,-,-,-
+707,vector,other,"not applicable, natural network noise",other,yes,-,-,-,-,-
+708,other,not stated,not stated,not stated,unclear,-,-,-,-,-
+714,time series,selected values,"98% (2% observed, doubled each step)",other,yes,-,-,-,-,-
+718,vector,values set to zero,10%,squared error,yes,-,-,-,-,-
+731,other,random tokens,15%,cross-entropy,no,-,-,-,-,-
+734,record,added noise,"N(0,1) on the embeddings",separate losses,yes,-,-,-,-,-
+740,time series,random tokens,60%; also 40% and 80%,squared error,yes,-,-,-,-,-
+750,record,random columns,0.15,not stated,yes,-,-,-,-,-
+758,other,random tokens,15%,cross-entropy,yes,-,-,-,-,-
+762,record,not stated,0.15,squared error,yes,-,-,-,-,-
+763,graph,whole records,30%,squared error,yes,-,-,-,-,-
+766,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+776,time series,selected values,"short span, long span or 100% (fractions not stated)",squared error,yes,-,-,-,-,-
+783,vector,selected values,"40%, 30%, 50% by dataset (tested 10 to 90%)",squared error,yes,-,-,-,-,-
+786,other,random tokens,"5 to 25% of the packets, in five levels",cross-entropy,no,-,-,-,-,-
+793,text,random tokens,15%,not stated,yes,-,-,-,-,-
+805,other,random columns,15%,squared error,yes,-,-,-,-,-
+807,image,selected values,1 categorical column,cross-entropy,yes,-,-,-,-,-
+814,time series,not stated,not stated,not stated,yes,-,-,-,-,-
+821,time series,random tokens,60%,not stated,yes,-,-,-,-,-
+825,vector,selected values,not stated,squared error,yes,-,-,-,-,-
+845,image,random tokens,"15% of the header tokens, none of the image",cross-entropy,yes,-,-,-,-,-
+850,record,added noise,not stated,not stated,yes,-,-,-,-,-
+857,record,several kinds,30% of fields and 15% of whole flows,separate losses,yes,-,-,-,-,-
+868,record,whole records,15%,cross-entropy,yes,-,-,-,-,-
+881,record,random tokens,0.5 (tested 0.15 to 0.75),cross-entropy,no,-,-,-,-,-
+882,column,random columns,"Bernoulli, rate not stated",squared error,yes,-,-,-,-,-
+890,text,random tokens,15%,not stated,yes,-,-,-,-,-
+895,other,random tokens,15%,cross-entropy,no,-,-,-,-,-
+906,other,several kinds,30% of the metadata items outside the packets that the contrastive task alters,separate losses,yes,-,-,-,-,-
+913,unclear,other,2.5 to 7.5% of packets,squared error,no,-,-,-,-,-
+914,vector,added noise,not stated,not stated,yes,-,-,-,-,-
+922,column,random columns,30%,squared error,yes,-,-,-,-,-
+948,vector,added noise,not stated,not stated,yes,-,-,-,-,-
+953,image,not stated,not stated,not stated,yes,-,-,-,-,-
+963,vector,added noise,"mean 0.5, variance 0.5",not stated,yes,-,-,-,-,-
+967,vector,added noise,sigma 0.1; also 0.2 to 0.5,squared error,yes,-,-,-,-,-
+968,vector,other,not stated,squared error,yes,-,-,-,-,-
+969,vector,not stated,not stated,not stated,yes,-,-,-,-,-
+970,vector,added noise,"sigma, value not stated",squared error,yes,-,-,-,-,-
+971,vector,values set to zero,not stated,squared error,yes,-,-,-,-,-
+972,vector,added noise,not stated,not stated,yes,-,-,-,-,-
+973,graph,several kinds,"noise of 0.2, 0.5, 0.7 standard deviations of the feature; edges 5%; nodes 3%",squared error,yes,ROC-AUC,96.17; 96.17; 96.17; 96.17,96.21; 96.41; 96.38; 96.31,0.175,"p. 17, Table A.1"
+975,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+977,vector,not stated,not stated,squared error,yes,F1,81.12,82.35,1.23,"p. 4, Fig. 2"
+978,vector,other,not stated,not stated,yes,-,-,-,-,-
+979,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+980,other,other,10 to 90% of the entries missing,squared error,yes,-,-,-,-,-
+981,vector,swapped values,15%,squared error,yes,-,-,-,-,-
+982,vector,not stated,not stated,not stated,yes,-,-,-,-,-
+983,vector,added noise,"sigma 0.1 for GDAE, not stated for GNLVAE",squared error,yes,F1,98.93; 98.93,98.95; 98.96,0.025,"p. 5, Table I"
+984,vector,swapped values,15%,separate losses,yes,-,-,-,-,-
+986,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+987,vector,not stated,not stated,not stated,yes,-,-,-,-,-
+988,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+990,vector,not stated,not stated,not stated,yes,-,-,-,-,-
+991,vector,not stated,not stated,squared error,yes,accuracy,93.13,94.59,1.46,"p. 5, text on Fig. 5"
+992,vector,values set to zero,0.1,squared error,yes,accuracy,81.27; 64.28,82.73; 65.89,1.535,"p. 5, Fig. 7"
+993,vector,values set to zero,"10%, 20%, 30% (layers 1 to 3)",cross-entropy,no,-,-,-,-,-
+994,vector,added noise,0.3,not stated,yes,accuracy,85.09; 81.71,85.61; 84.04,1.425,"pp. 3-4, Table 3"
+995,vector,values set to zero,0.1,cross-entropy,yes,-,-,-,-,-
+996,vector,not stated,0.3,squared error,yes,-,-,-,-,-
+997,time series,several kinds,"Gaussian at 30 dB SNR; zeros 1, 2, 3, 4% by layer",not stated,yes,-,-,-,-,-
+998,vector,added noise,sigma 0.1,squared error,yes,-,-,-,-,-
+1000,vector,added noise,not stated,squared error,yes,-,-,-,-,-
+1006,vector,not stated,not stated,other,yes,-,-,-,-,-
+1007,vector,not stated,not stated,squared error,yes,-,-,-,-,-
+1008,vector,values set to zero,not stated,squared error,yes,-,-,-,-,-
+1010,vector,values set to zero,"0.7, 0.4, 0.4, 0.2 by layer",squared error,yes,-,-,-,-,-
+1011,vector,other,about one third of the values perturbed,not stated,yes,-,-,-,-,-
+1012,vector,values set to zero,50% (tested 0 to 85%),not stated,yes,accuracy,94.71,96.85,2.14,"p. 11, Table 3"
+1014,vector,swapped values,not stated,squared error,yes,-,-,-,-,-

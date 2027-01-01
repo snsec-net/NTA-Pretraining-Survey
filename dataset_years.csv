@@ -1,0 +1,25 @@
+family,reference_year,basis,evidence,alternative_year,alternative_basis
+ISCX-VPN,2016,Draper-Gil et al. and collection name,https://doi.org/10.5220/0005740704070414,,
+ISCX-Tor,2017,Lashkari et al.,https://doi.org/10.5220/0006105602530262,2016,ISCXTor2016 collection name
+USTC-TFC,2017,Wang et al.,https://doi.org/10.1109/ICOIN.2017.7899588,2016,USTC-TFC2016 collection name
+CIC-IDS2017,2017,CIC collection name,https://www.unb.ca/cic/datasets/ids-2017.html,2018,Sharafaldin et al.
+CSE-CIC-IDS2018,2018,CSE and CIC collection name,https://www.unb.ca/cic/datasets/ids-2018.html,,
+UNSW-NB15,2015,Moustafa and Slay,https://doi.org/10.1109/MilCIS.2015.7348942,,
+ToN-IoT,2020,Alsaedi et al.,https://doi.org/10.1109/ACCESS.2020.3022862,,
+BoT-IoT,2019,Koroniotis et al.,https://doi.org/10.1016/j.future.2019.05.041,,
+DoHBrw,2020,MontazeriShatoori et al.,https://doi.org/10.1109/DASC-PICom-CBDCom-CyberSciTech49142.2020.00026,,
+CICIoT2022,2022,Dadkhah et al.,https://doi.org/10.1109/PST55820.2022.9851966,,
+CICIoT2023,2023,Neto et al.,https://doi.org/10.3390/s23135941,,
+NSL-KDD,2009,Tavallaee et al.,https://doi.org/10.1109/CISDA.2009.5356528,,
+CSTNET-TLS1.3,2022,Lin et al.,https://doi.org/10.1145/3485447.3512217,2021,Traffic collection in the ET-BERT study
+Edge-IIoTset,2022,Ferrag et al.,https://doi.org/10.1109/ACCESS.2022.3165809,,
+CTU-13,2014,García et al.,https://doi.org/10.1016/j.cose.2014.05.011,2011,CTU capture year
+CrossPlatform,2017,Capture dates in FlowPrint Table I,https://vm-thijs.ewi.utwente.nl/static/homepage/papers/flowprint.pdf#page=3,2020,FlowPrint paper
+CIC-DDoS2019,2019,CIC collection name,https://www.unb.ca/cic/datasets/ddos-2019.html,,
+IoT-23,2020,Stratosphere release,https://zenodo.org/records/4743746,,
+KDD99,1999,KDD Cup year,https://kdd.org/kdd-cup/view/kdd-cup-1999/Data,,
+ISCX-IDS2012,2012,ISCX collection name,https://www.unb.ca/cic/datasets/ids.html,,
+CSIC 2010,2010,CSIC collection name,https://impactcybertrust.org/dataset_view?idDataset=940,,
+CIDDS-001,2017,Coburg technical report,https://forschung.hs-coburg.de/de/publikationen/2833-technical-report-cidds-001-data-set,,
+MAWI,,Continuing archive,https://mawi.wide.ad.jp/mawi/,,
+CESNET,,Multiple collections,https://www.cesnet.cz/en/,,

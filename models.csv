@@ -1,0 +1,45 @@
+study,model,parameters_millions,pretraining_time,time_covers,code_link,weights_mentioned,public_weights
+3,IP2Vec,-,-,-,-,no,none known
+9,Rezaei and Liu,-,-,-,https://github.com/shrezaei/Semi-supervised-Learning-QUIC-,no,none known
+20,PERT,-,-,-,-,no,none known
+24,DarkVec,-,"about 1.2 hours for 30 days, about 14 min for 5 days, two Xeon Gold 6130",all,https://github.com/SmartData-Polito/darkvec,no,none known
+33,NTT,-,-,-,https://doi.org/10.5281/zenodo.7186893,no,none known
+34,Anomal-E,-,-,-,-,no,none known
+40,ET-BERT,-,-,-,https://github.com/linwhitehat/ET-BERT,no,yes
+78,NetCLR,-,-,-,https://github.com/SPIN-UMass/Realistic-Website-Fingerprinting-By-Augmenting-Network-Traces,no,none known
+80,Rosetta,-,-,-,https://github.com/sunskyXX/Rosetta.git,no,none known
+84,YaTC,-,-,-,https://github.com/NSSL-SJTU/YaTC,no,yes
+105,SwapCon,-,-,-,-,no,none known
+111,NetFlowGen,1.9,-,-,-,no,none known
+113,NetMamba,"2.2 (pretraining), 1.9 (fine-tuning)",-,-,https://github.com/wangtz19/NetMamba,no,yes
+119,ReCDA,-,-,-,-,no,none known
+122,SSCL-IDS,-,-,-,-,no,none known
+126,TrafficGPT,-,-,-,-,no,none known
+152,CorrMADA,-,-,-,-,no,none known
+167,FlowletFormer,110,42 h for 200K steps on 6 Tesla V100,all,-,no,none known
+183,MM4flow,174.40,about 350 hours for two epochs on 4 GPUs of an RTX 6000 Ada server,all,https://github.com/Shangshu-LAB/MM4flow,no,none known
+188,NetGPT,100 (printed as 0.1B),-,-,https://github.com/ict-net/NetGPT,no,yes
+203,PPT-GNN,-,-,-,https://github.com/CBA-UPC/PPT-GNN,no,none known
+209,BERT-ps,88.1602,-,-,https://github.com/Shangshu-LAB/BERT-ps,no,none known
+222,Swallow,-,"79.51 s per epoch on DF95, RTX 3080, number of epochs not stated",part,https://github.com/wujinhe0814/Swallow,no,yes
+232,TrafficFormer,-,-,-,https://github.com/IDP-code/TrafficFormer,no,yes
+235,tFusion,-,10.43 minutes on one Tesla V100,all,https://github.com/fuchuanpu/TFusion,no,none known
+247,AURORA-ETC,-,-,-,https://github.com/encrypt-traffic-class/aurora-etc-pytorch,no,none known
+280,FlowCLIP,-,"121,127.13 s including the linear probe, one A6000",all,-,no,none known
+292,HiLo-MAE,1.80,-,-,-,no,none known
+303,Lens,250 (printed as roughly 0.25B),-,-,announced,no,yes
+306,LongFlowFormer,134,-,-,announced,no,none known
+317,netFound,"53, 225, 663 (small, base, large)","about 5,000 GPU-hours for all three sizes, about 12 to 36 h per checkpoint, 128 then 80 A100 40GB",all,https://github.com/SNL-UCSB/netFound,yes,yes
+324,Odysseus,"1.87 (tuned, 1,865,503)",-,-,-,no,none known
+372,Luxemburk et al.,1 (printed as one million trainable parameters),"approximately two hours per trial on a computing grid, device not stated",all,https://github.com/CESNET/cesnet-models,yes,yes
+376,ProtoTab,13.14,-,-,https://anonymous.4open.science/status/table_transformer-530B,no,none known
+407,TraVerse,8000 (Llama3-8B by name),"about 65 RTX 4090 GPU-hours, 21 GB peak memory",all,-,no,none known
+408,mini-FlowPic,-,-,-,-,no,none known
+421,NorBERT,-,-,-,-,no,none known
+452,PLUME,140 (Small); also 225 and 450,"about 6 h (Small), 10 h (Medium), 16 h (Large) on one A10G",all,-,no,none known
+474,CyberGFM,2.57 (LANL),"100 s (OpTC, UNSW-NB15) and 12,000 s (LANL), one Tesla V100 32GB",all,https://github.com/cybermonic/CyberGFM,no,none known
+622,Euler,-,"129.51 s (LANL) and 184.11 s (OpTC) with GCN and GRU, 0.5-hour snapshots, two Xeon E5-2683 v3, four workers",all,https://github.com/iHeartGraph/Euler,no,none known
+709,GRIDS,1.69,-,-,-,no,none known
+729,FIDET,"131 (FIDET-768, the default); also 43, 18, 8","110,483.30 s (94.89% of the training time), server with eight H800",all,https://github.com/lincgcg/FIDET,no,none known
+736,WF-TFC,-,-,-,-,no,none known
+783,Khan and Mian,-,"271.69 s (WUSTL-IIoT), 268.78 s (BoT-IoT), and 128.16 s (ToN-IoT) including the classifier, device: Intel Core i5-7400 with 32 GB of memory",all,-,no,none known

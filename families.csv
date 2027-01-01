@@ -1,0 +1,851 @@
+study,encoder,language_model,task,task_main,subtask
+3,shallow embedding,no,"devices, hosts and domains; intrusions and malware",intrusions and malware,-
+7,dense,no,website visits,website visits,-
+9,convolutional,no,"applications and services; devices, hosts and domains",applications and services,-
+13,transformer,yes,intrusions and malware,intrusions and malware,-
+14,dense,no,applications and services,applications and services,-
+17,transformer,no,applications and services; traffic generation,applications and services,-
+20,transformer,no,applications and services,applications and services,-
+23,transformer; convolutional,no,applications and services,applications and services,-
+24,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+27,transformer,no,applications and services,applications and services,-
+28,transformer,no,applications and services; traffic generation,applications and services,-
+29,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+32,shallow embedding,no,intrusions and malware,intrusions and malware,-
+33,transformer,no,performance and demand,performance and demand,delay
+34,graph network,no,intrusions and malware,intrusions and malware,-
+37,convolutional,no,applications and services; intrusions and malware,applications and services,-
+38,not described,no,applications and services,applications and services,-
+39,convolutional,no,applications and services,applications and services,-
+40,transformer,no,applications and services; intrusions and malware,applications and services,-
+41,convolutional,no,applications and services; intrusions and malware,applications and services,-
+42,transformer,no,intrusions and malware,intrusions and malware,-
+44,recurrent,no,intrusions and malware,intrusions and malware,-
+45,transformer,no,applications and services,applications and services,-
+46,convolutional,no,intrusions and malware,intrusions and malware,-
+47,not described,no,applications and services; intrusions and malware,intrusions and malware,-
+48,transformer,no,intrusions and malware,intrusions and malware,-
+49,recurrent,no,performance and demand,performance and demand,link or flow volumes
+52,dense,no,intrusions and malware,intrusions and malware,-
+54,transformer,no,applications and services,applications and services,-
+55,transformer,no,intrusions and malware,intrusions and malware,-
+56,dense,no,applications and services; intrusions and malware,intrusions and malware,-
+58,transformer,no,applications and services,applications and services,-
+59,transformer,no,applications and services,applications and services,-
+60,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+62,convolutional,no,intrusions and malware,intrusions and malware,-
+63,recurrent; graph network,no,"devices, hosts and domains","devices, hosts and domains",-
+67,transformer,no,applications and services; intrusions and malware,applications and services,-
+68,transformer,no,applications and services; intrusions and malware,applications and services,-
+69,dense,no,intrusions and malware,intrusions and malware,-
+70,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+72,convolutional,no,intrusions and malware,intrusions and malware,-
+74,transformer; recurrent; convolutional,no,applications and services; intrusions and malware,applications and services,-
+75,transformer,yes,intrusions and malware,intrusions and malware,-
+76,transformer; recurrent,no,intrusions and malware,intrusions and malware,-
+78,convolutional,no,website visits,website visits,-
+79,transformer,no,intrusions and malware,intrusions and malware,-
+80,not described,no,applications and services; intrusions and malware,applications and services,-
+81,graph network,no,intrusions and malware,intrusions and malware,-
+82,shallow embedding,no,intrusions and malware,intrusions and malware,-
+83,transformer,no,intrusions and malware,intrusions and malware,-
+84,transformer,no,applications and services; intrusions and malware,applications and services,-
+85,transformer,no,intrusions and malware,intrusions and malware,-
+86,graph network,no,intrusions and malware,intrusions and malware,-
+87,graph network,no,intrusions and malware,intrusions and malware,-
+88,transformer,no,intrusions and malware,intrusions and malware,-
+89,transformer,no,applications and services,applications and services,-
+90,transformer,no,applications and services; intrusions and malware,applications and services,-
+93,convolutional,no,intrusions and malware,intrusions and malware,-
+94,transformer; recurrent; convolutional,no,applications and services; intrusions and malware,applications and services,-
+95,transformer,no,applications and services; intrusions and malware,applications and services,-
+96,transformer,no,intrusions and malware,intrusions and malware,-
+98,transformer,no,applications and services; intrusions and malware,applications and services,-
+99,transformer,no,applications and services,applications and services,-
+100,transformer,no,applications and services,applications and services,-
+101,transformer,no,applications and services; intrusions and malware,applications and services,-
+102,transformer; convolutional,no,applications and services,applications and services,-
+105,dense,no,intrusions and malware,intrusions and malware,-
+107,not described,no,applications and services,applications and services,-
+108,recurrent; convolutional; shallow embedding,no,"applications and services; devices, hosts and domains",applications and services,-
+109,transformer,no,applications and services; intrusions and malware,applications and services,-
+110,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+111,transformer,no,intrusions and malware,intrusions and malware,-
+112,transformer,no,applications and services; intrusions and malware,applications and services,-
+113,state space,no,applications and services; intrusions and malware,applications and services,-
+115,transformer,no,intrusions and malware,intrusions and malware,-
+117,graph network; shallow embedding,no,intrusions and malware,intrusions and malware,-
+118,transformer,no,applications and services; intrusions and malware; performance and demand,applications and services,-
+119,dense,no,intrusions and malware,intrusions and malware,-
+120,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+121,convolutional,no,applications and services,applications and services,-
+122,dense,no,intrusions and malware,intrusions and malware,-
+123,transformer,no,applications and services; intrusions and malware,applications and services,-
+124,graph network,no,applications and services; intrusions and malware,intrusions and malware,-
+125,transformer,no,intrusions and malware,intrusions and malware,-
+126,transformer,no,applications and services; intrusions and malware; traffic generation,applications and services,-
+127,convolutional,no,website visits,website visits,-
+128,transformer,no,applications and services,applications and services,-
+130,graph network,no,intrusions and malware,intrusions and malware,-
+131,graph network,no,intrusions and malware,intrusions and malware,-
+133,convolutional,no,intrusions and malware,intrusions and malware,-
+135,graph network,no,intrusions and malware,intrusions and malware,-
+136,recurrent; convolutional,no,intrusions and malware,intrusions and malware,-
+137,transformer,no,intrusions and malware,intrusions and malware,-
+138,transformer,yes,intrusions and malware,intrusions and malware,-
+139,not described,no,intrusions and malware,intrusions and malware,-
+141,convolutional,no,intrusions and malware,intrusions and malware,-
+143,transformer,no,applications and services; intrusions and malware,applications and services,-
+144,not described,no,applications and services,applications and services,-
+145,dense,no,intrusions and malware,intrusions and malware,-
+146,transformer,yes,applications and services; intrusions and malware,intrusions and malware,-
+147,transformer,no,applications and services; intrusions and malware,applications and services,-
+148,transformer,yes,other,other,-
+149,convolutional,no,intrusions and malware,intrusions and malware,-
+150,dense,no,intrusions and malware,intrusions and malware,-
+151,dense,no,intrusions and malware,intrusions and malware,-
+152,dense,no,intrusions and malware,intrusions and malware,-
+153,transformer,no,intrusions and malware,intrusions and malware,-
+154,transformer,no,applications and services; intrusions and malware,applications and services,-
+156,transformer,no,applications and services; intrusions and malware,applications and services,-
+157,transformer,no,applications and services; intrusions and malware,applications and services,-
+158,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+159,transformer,no,applications and services; intrusions and malware,applications and services,-
+160,transformer; dense,yes,other,other,-
+162,transformer,no,applications and services; intrusions and malware,applications and services,-
+163,transformer,no,applications and services; intrusions and malware,applications and services,-
+164,not described,no,intrusions and malware,intrusions and malware,-
+165,transformer,no,intrusions and malware,intrusions and malware,-
+166,dense,no,applications and services,applications and services,-
+167,transformer,no,applications and services; intrusions and malware; other,applications and services,-
+168,dense,no,intrusions and malware,intrusions and malware,-
+169,transformer,no,applications and services,applications and services,-
+170,graph network,no,intrusions and malware,intrusions and malware,-
+171,graph network,no,intrusions and malware,intrusions and malware,-
+173,transformer,no,intrusions and malware,intrusions and malware,-
+174,convolutional,no,"devices, hosts and domains","devices, hosts and domains",-
+175,transformer,no,intrusions and malware,intrusions and malware,-
+176,transformer,no,intrusions and malware,intrusions and malware,-
+177,transformer,no,applications and services; intrusions and malware; traffic generation,applications and services,-
+178,transformer,no,applications and services; intrusions and malware; traffic generation,traffic generation,-
+179,graph network,no,intrusions and malware,intrusions and malware,-
+180,transformer,no,intrusions and malware,intrusions and malware,-
+181,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+182,transformer,no,applications and services; intrusions and malware,applications and services,-
+183,transformer,no,applications and services; intrusions and malware,applications and services,-
+184,transformer,no,applications and services; intrusions and malware,applications and services,-
+185,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+186,transformer,no,intrusions and malware,intrusions and malware,-
+187,transformer,no,applications and services; intrusions and malware,applications and services,-
+188,transformer,no,applications and services; intrusions and malware; traffic generation,applications and services,-
+191,dense,no,applications and services,applications and services,-
+192,convolutional,no,performance and demand,performance and demand,control
+195,transformer,no,intrusions and malware,intrusions and malware,-
+196,transformer; state space,no,intrusions and malware,intrusions and malware,-
+197,transformer,no,intrusions and malware; other,intrusions and malware,-
+198,transformer,yes,intrusions and malware,intrusions and malware,-
+200,transformer,yes,intrusions and malware,intrusions and malware,-
+201,transformer,no,intrusions and malware,intrusions and malware,-
+202,transformer,no,traffic generation,traffic generation,-
+203,graph network,no,intrusions and malware,intrusions and malware,-
+204,state space,no,applications and services; intrusions and malware,intrusions and malware,-
+205,convolutional,no,intrusions and malware,intrusions and malware,-
+206,transformer; graph network,yes,applications and services; intrusions and malware,applications and services,-
+207,transformer,no,performance and demand,performance and demand,user experience
+208,transformer; convolutional; shallow embedding,no,intrusions and malware,intrusions and malware,-
+209,transformer,no,applications and services; intrusions and malware,applications and services,-
+210,convolutional,no,intrusions and malware,intrusions and malware,-
+211,transformer,no,applications and services,applications and services,-
+212,dense,no,intrusions and malware,intrusions and malware,-
+213,graph network,no,intrusions and malware,intrusions and malware,-
+214,transformer; recurrent; convolutional,no,intrusions and malware,intrusions and malware,-
+215,dense,no,intrusions and malware,intrusions and malware,-
+216,graph network,no,intrusions and malware,intrusions and malware,-
+217,convolutional,no,intrusions and malware,intrusions and malware,-
+218,transformer,no,intrusions and malware,intrusions and malware,-
+221,convolutional,no,other,other,-
+222,convolutional,no,website visits,website visits,-
+223,not described,no,applications and services,applications and services,-
+226,graph network,no,intrusions and malware,intrusions and malware,-
+227,dense,no,intrusions and malware,intrusions and malware,-
+228,transformer,no,performance and demand,performance and demand,link or flow volumes
+229,transformer; state space,no,"applications and services; devices, hosts and domains; intrusions and malware",applications and services,-
+230,transformer,no,applications and services; intrusions and malware,applications and services,-
+232,transformer,no,applications and services; intrusions and malware; other,applications and services,-
+233,transformer,no,applications and services; intrusions and malware,applications and services,-
+234,transformer,no,applications and services,applications and services,-
+235,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+236,convolutional,no,applications and services; intrusions and malware,applications and services,-
+237,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+238,transformer,no,intrusions and malware,intrusions and malware,-
+239,graph network,no,intrusions and malware,intrusions and malware,-
+240,recurrent; convolutional,no,applications and services,applications and services,-
+241,transformer,no,"applications and services; devices, hosts and domains; intrusions and malware",applications and services,-
+242,not described,no,intrusions and malware,intrusions and malware,-
+243,state space,no,intrusions and malware,intrusions and malware,-
+244,transformer,no,applications and services; intrusions and malware,applications and services,-
+245,transformer,no,intrusions and malware,intrusions and malware,-
+246,graph network,no,intrusions and malware,intrusions and malware,-
+247,transformer,no,applications and services,applications and services,-
+248,transformer,no,intrusions and malware,intrusions and malware,-
+249,convolutional,no,intrusions and malware,intrusions and malware,-
+250,transformer,no,applications and services,applications and services,-
+251,dense,no,intrusions and malware,intrusions and malware,-
+252,convolutional,no,website visits,website visits,-
+253,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+254,transformer,no,performance and demand,performance and demand,link or flow volumes
+255,transformer,no,applications and services,applications and services,-
+256,transformer,no,website visits,website visits,-
+257,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+258,not described,no,intrusions and malware,intrusions and malware,-
+259,transformer; recurrent,no,applications and services; intrusions and malware,intrusions and malware,-
+260,transformer; graph network,no,intrusions and malware,intrusions and malware,-
+262,transformer; graph network,no,intrusions and malware,intrusions and malware,-
+263,transformer,no,applications and services; intrusions and malware,applications and services,-
+264,dense,no,intrusions and malware,intrusions and malware,-
+265,transformer; convolutional,no,applications and services; intrusions and malware,applications and services,-
+266,graph network,no,intrusions and malware,intrusions and malware,-
+267,graph network,no,intrusions and malware,intrusions and malware,-
+268,graph network,no,intrusions and malware,intrusions and malware,-
+269,transformer; convolutional,no,applications and services,applications and services,-
+270,convolutional,yes,applications and services; intrusions and malware,intrusions and malware,-
+272,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+274,dense; graph network,no,intrusions and malware,intrusions and malware,-
+275,convolutional,no,intrusions and malware,intrusions and malware,-
+277,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+278,convolutional,no,intrusions and malware,intrusions and malware,-
+279,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+280,transformer; shallow embedding,no,applications and services,applications and services,-
+281,recurrent; convolutional,no,applications and services,applications and services,-
+282,transformer; convolutional,yes,intrusions and malware,intrusions and malware,-
+284,transformer; convolutional,no,website visits,website visits,-
+285,transformer; state space,no,"devices, hosts and domains","devices, hosts and domains",-
+286,transformer,no,applications and services; intrusions and malware,applications and services,-
+287,transformer,no,intrusions and malware,intrusions and malware,-
+288,graph network,no,intrusions and malware,intrusions and malware,-
+289,graph network,no,intrusions and malware,intrusions and malware,-
+290,transformer,no,applications and services; intrusions and malware,applications and services,-
+291,transformer,no,applications and services,applications and services,-
+292,transformer,no,applications and services; intrusions and malware,applications and services,-
+294,transformer; state space,no,applications and services; intrusions and malware,applications and services,-
+295,convolutional; graph network,no,intrusions and malware,intrusions and malware,-
+296,transformer,no,applications and services,applications and services,-
+297,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+298,transformer; graph network,yes,"devices, hosts and domains","devices, hosts and domains",-
+299,transformer; recurrent,no,applications and services; intrusions and malware,applications and services,-
+300,transformer,no,intrusions and malware,intrusions and malware,-
+301,transformer,no,applications and services; intrusions and malware; other,applications and services,-
+302,transformer,no,applications and services,applications and services,-
+303,transformer,no,applications and services; intrusions and malware; traffic generation; other,applications and services,-
+304,transformer,yes,intrusions and malware,intrusions and malware,-
+305,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+306,transformer,no,applications and services; intrusions and malware,applications and services,-
+307,not described,no,intrusions and malware,intrusions and malware,-
+308,state space; graph network,no,intrusions and malware,intrusions and malware,-
+309,transformer,yes,intrusions and malware,intrusions and malware,-
+310,transformer,no,applications and services; intrusions and malware,applications and services,-
+311,state space,yes,intrusions and malware; other,intrusions and malware,-
+312,graph network,no,intrusions and malware,intrusions and malware,-
+313,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+314,convolutional,no,intrusions and malware,intrusions and malware,-
+315,dense,no,intrusions and malware,intrusions and malware,-
+317,transformer,no,applications and services; intrusions and malware,applications and services,-
+318,transformer,no,applications and services; intrusions and malware,applications and services,-
+319,transformer,no,applications and services; intrusions and malware,applications and services,-
+320,transformer; state space,no,applications and services; intrusions and malware,applications and services,-
+321,transformer,no,intrusions and malware,intrusions and malware,-
+322,transformer; state space,no,applications and services; intrusions and malware,applications and services,-
+324,transformer,no,applications and services; intrusions and malware,applications and services,-
+325,transformer; convolutional; graph network,no,applications and services; intrusions and malware,intrusions and malware,-
+326,state space,no,intrusions and malware,intrusions and malware,-
+327,graph network,no,intrusions and malware,intrusions and malware,-
+328,state space,no,applications and services; intrusions and malware,applications and services,-
+329,transformer,no,applications and services; intrusions and malware,applications and services,-
+330,transformer; state space,no,"applications and services; devices, hosts and domains; intrusions and malware; other",intrusions and malware,-
+332,transformer; recurrent; shallow embedding,no,other,other,-
+333,not described,no,intrusions and malware,intrusions and malware,-
+334,transformer; convolutional,no,applications and services,applications and services,-
+335,graph network,no,applications and services,applications and services,-
+336,graph network,no,intrusions and malware,intrusions and malware,-
+337,transformer,no,applications and services; intrusions and malware,applications and services,-
+338,transformer,no,performance and demand,performance and demand,other
+339,transformer,no,intrusions and malware,intrusions and malware,-
+340,graph network,no,applications and services; intrusions and malware,applications and services,-
+341,convolutional,no,intrusions and malware,intrusions and malware,-
+342,state space; convolutional,no,website visits,website visits,-
+343,not described,no,intrusions and malware,intrusions and malware,-
+344,not described,no,intrusions and malware,intrusions and malware,-
+345,not described,no,intrusions and malware,intrusions and malware,-
+346,transformer,no,applications and services; intrusions and malware,applications and services,-
+347,graph network,no,intrusions and malware,intrusions and malware,-
+349,dense,no,intrusions and malware,intrusions and malware,-
+350,transformer,no,intrusions and malware,intrusions and malware,-
+351,dense,no,intrusions and malware,intrusions and malware,-
+352,recurrent; graph network,no,intrusions and malware,intrusions and malware,-
+353,transformer,no,intrusions and malware,intrusions and malware,-
+354,graph network,no,intrusions and malware,intrusions and malware,-
+355,transformer,no,applications and services; intrusions and malware,applications and services,-
+356,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+357,transformer,no,applications and services; performance and demand,applications and services,-
+358,graph network,no,intrusions and malware,intrusions and malware,-
+360,transformer; state space,no,applications and services; intrusions and malware,applications and services,-
+361,transformer; other,no,intrusions and malware,intrusions and malware,-
+362,recurrent; graph network,no,intrusions and malware,intrusions and malware,-
+363,transformer,no,applications and services; intrusions and malware,applications and services,-
+364,graph network,no,intrusions and malware,intrusions and malware,-
+365,convolutional; dense,no,applications and services; intrusions and malware,intrusions and malware,-
+366,transformer,no,applications and services; intrusions and malware,applications and services,-
+367,graph network,no,applications and services,applications and services,-
+368,transformer,no,applications and services; intrusions and malware,applications and services,-
+369,transformer; convolutional,no,applications and services,applications and services,-
+370,transformer; state space,no,applications and services,applications and services,-
+371,transformer; convolutional,yes,intrusions and malware; performance and demand,performance and demand,mobile demand
+372,convolutional,no,"applications and services; devices, hosts and domains",applications and services,-
+373,transformer; recurrent,no,intrusions and malware,intrusions and malware,-
+374,transformer,no,applications and services; intrusions and malware,applications and services,-
+375,transformer,no,applications and services; intrusions and malware,applications and services,-
+376,transformer,no,applications and services; intrusions and malware,applications and services,-
+377,transformer,yes,intrusions and malware,intrusions and malware,-
+378,shallow embedding,no,applications and services,applications and services,-
+379,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+380,graph network,no,intrusions and malware,intrusions and malware,-
+397,shallow embedding,no,intrusions and malware,intrusions and malware,-
+398,shallow embedding,no,intrusions and malware,intrusions and malware,-
+399,transformer; convolutional,no,applications and services,applications and services,-
+400,transformer,no,intrusions and malware,intrusions and malware,-
+401,transformer,no,applications and services; intrusions and malware,applications and services,-
+402,transformer,no,applications and services; intrusions and malware,applications and services,-
+403,transformer,no,applications and services; intrusions and malware,applications and services,-
+404,transformer,no,intrusions and malware; traffic generation,traffic generation,-
+405,transformer,no,applications and services; intrusions and malware,applications and services,-
+406,graph network,no,applications and services,applications and services,-
+407,transformer,yes,website visits,website visits,-
+408,convolutional,no,applications and services,applications and services,-
+409,transformer,no,intrusions and malware,intrusions and malware,-
+410,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+411,dense,no,intrusions and malware,intrusions and malware,-
+420,shallow embedding,no,intrusions and malware,intrusions and malware,-
+421,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+422,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+424,transformer; convolutional,no,website visits,website visits,-
+426,transformer,no,intrusions and malware,intrusions and malware,-
+427,convolutional,no,intrusions and malware,intrusions and malware,-
+428,transformer; convolutional,no,applications and services,applications and services,-
+429,transformer,no,intrusions and malware,intrusions and malware,-
+430,dense,no,intrusions and malware,intrusions and malware,-
+431,transformer,no,intrusions and malware,intrusions and malware,-
+432,transformer,no,intrusions and malware,intrusions and malware,-
+433,transformer,no,intrusions and malware,intrusions and malware,-
+434,convolutional,no,applications and services,applications and services,-
+435,not described,no,intrusions and malware,intrusions and malware,-
+437,transformer,no,applications and services; intrusions and malware,applications and services,-
+438,transformer,no,"website visits; devices, hosts and domains; intrusions and malware",intrusions and malware,-
+439,convolutional,no,intrusions and malware,intrusions and malware,-
+440,state space,no,other,other,-
+441,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+442,dense,no,intrusions and malware,intrusions and malware,-
+443,transformer; graph network,yes,"devices, hosts and domains","devices, hosts and domains",-
+445,transformer; shallow embedding,no,intrusions and malware,intrusions and malware,-
+446,not described,no,intrusions and malware,intrusions and malware,-
+447,transformer,no,intrusions and malware,intrusions and malware,-
+449,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+450,graph network,no,intrusions and malware,intrusions and malware,-
+451,transformer,no,performance and demand,performance and demand,mobile demand
+452,transformer,no,performance and demand; other,performance and demand,faults
+453,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+454,recurrent; graph network,no,intrusions and malware,intrusions and malware,-
+456,not described,no,intrusions and malware,intrusions and malware,-
+458,transformer,no,applications and services,applications and services,-
+459,state space,no,applications and services; intrusions and malware,applications and services,-
+460,transformer,no,applications and services; intrusions and malware; other,intrusions and malware,-
+462,transformer,no,intrusions and malware,intrusions and malware,-
+464,convolutional,no,performance and demand,performance and demand,faults
+465,graph network,no,intrusions and malware,intrusions and malware,-
+466,transformer,no,traffic generation,traffic generation,-
+468,shallow embedding,no,intrusions and malware,intrusions and malware,-
+469,shallow embedding,no,intrusions and malware,intrusions and malware,-
+470,transformer,no,other,other,-
+472,dense,no,intrusions and malware,intrusions and malware,-
+473,transformer,no,intrusions and malware,intrusions and malware,-
+474,transformer,no,intrusions and malware,intrusions and malware,-
+475,shallow embedding,no,intrusions and malware,intrusions and malware,-
+478,state space,no,applications and services; traffic generation,traffic generation,-
+479,transformer,no,applications and services; intrusions and malware; performance and demand; other,performance and demand,faults
+480,not described,no,intrusions and malware,intrusions and malware,-
+481,other,no,intrusions and malware,intrusions and malware,-
+482,transformer,no,applications and services,applications and services,-
+484,transformer; recurrent; graph network,no,intrusions and malware,intrusions and malware,-
+485,convolutional,no,performance and demand,performance and demand,faults
+486,convolutional,no,intrusions and malware,intrusions and malware,-
+488,graph network,no,intrusions and malware,intrusions and malware,-
+489,shallow embedding,no,"devices, hosts and domains; other",other,-
+490,transformer; shallow embedding,no,intrusions and malware,intrusions and malware,-
+491,shallow embedding,no,applications and services; performance and demand,applications and services,-
+492,transformer,no,performance and demand,performance and demand,faults
+493,transformer,no,other,other,-
+494,dense,no,intrusions and malware,intrusions and malware,-
+495,transformer,yes,intrusions and malware,intrusions and malware,-
+496,transformer; convolutional,no,performance and demand,performance and demand,faults
+497,transformer,no,applications and services,applications and services,-
+499,not described,no,intrusions and malware,intrusions and malware,-
+501,transformer,no,applications and services; intrusions and malware,applications and services,-
+502,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+503,transformer,no,performance and demand,performance and demand,delay
+504,transformer,no,intrusions and malware,intrusions and malware,-
+506,transformer,no,intrusions and malware,intrusions and malware,-
+510,dense,no,performance and demand,performance and demand,control
+511,transformer,no,performance and demand; other,performance and demand,mobile demand
+512,shallow embedding,no,intrusions and malware,intrusions and malware,-
+513,shallow embedding,no,intrusions and malware,intrusions and malware,-
+514,shallow embedding,no,intrusions and malware,intrusions and malware,-
+517,transformer,yes,performance and demand; traffic generation,traffic generation,-
+518,graph network; shallow embedding,no,intrusions and malware,intrusions and malware,-
+519,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+520,transformer,yes,intrusions and malware,intrusions and malware,-
+521,transformer,yes,intrusions and malware,intrusions and malware,-
+522,convolutional; graph network,no,performance and demand,performance and demand,mobile demand
+523,convolutional,no,applications and services,applications and services,-
+524,shallow embedding,no,intrusions and malware,intrusions and malware,-
+525,transformer,yes,intrusions and malware,intrusions and malware,-
+527,shallow embedding,no,intrusions and malware,intrusions and malware,-
+528,recurrent,no,intrusions and malware,intrusions and malware,-
+529,transformer,no,performance and demand; other,performance and demand,link or flow volumes
+530,transformer,no,other,other,-
+532,transformer,yes,applications and services; website visits,applications and services,-
+535,shallow embedding,no,intrusions and malware,intrusions and malware,-
+536,shallow embedding,no,intrusions and malware,intrusions and malware,-
+537,shallow embedding,no,intrusions and malware,intrusions and malware,-
+539,transformer,no,"applications and services; devices, hosts and domains; intrusions and malware; other",applications and services,-
+541,shallow embedding,no,intrusions and malware,intrusions and malware,-
+542,transformer,no,applications and services; intrusions and malware,applications and services,-
+545,shallow embedding,no,intrusions and malware,intrusions and malware,-
+546,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+547,shallow embedding,no,intrusions and malware,intrusions and malware,-
+548,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+549,shallow embedding,no,intrusions and malware,intrusions and malware,-
+550,shallow embedding,no,intrusions and malware,intrusions and malware,-
+551,not described,no,website visits,website visits,-
+552,transformer; state space,no,applications and services; intrusions and malware,applications and services,-
+554,dense,no,intrusions and malware,intrusions and malware,-
+557,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+558,graph network; shallow embedding,no,traffic generation,traffic generation,-
+559,recurrent; dense,no,performance and demand,performance and demand,mobile demand
+560,shallow embedding,no,intrusions and malware,intrusions and malware,-
+561,dense,no,intrusions and malware,intrusions and malware,-
+564,recurrent,no,performance and demand,performance and demand,mobile demand
+565,recurrent; convolutional,no,applications and services; other,other,-
+566,recurrent; convolutional,no,performance and demand,performance and demand,mobile demand
+567,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+569,shallow embedding,no,intrusions and malware,intrusions and malware,-
+570,shallow embedding,no,intrusions and malware,intrusions and malware,-
+571,recurrent,no,intrusions and malware,intrusions and malware,-
+572,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+575,recurrent,no,intrusions and malware,intrusions and malware,-
+577,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+578,transformer; recurrent; convolutional,no,intrusions and malware,intrusions and malware,-
+579,shallow embedding,no,traffic generation,traffic generation,-
+580,dense,no,intrusions and malware,intrusions and malware,-
+581,dense,no,intrusions and malware,intrusions and malware,-
+583,convolutional; dense,no,intrusions and malware,intrusions and malware,-
+584,dense,no,intrusions and malware,intrusions and malware,-
+586,dense,no,intrusions and malware,intrusions and malware,-
+587,dense,no,intrusions and malware,intrusions and malware,-
+589,recurrent,no,performance and demand,performance and demand,link or flow volumes
+590,dense,no,intrusions and malware,intrusions and malware,-
+591,transformer; dense,no,intrusions and malware,intrusions and malware,-
+593,transformer,no,intrusions and malware,intrusions and malware,-
+594,dense,no,intrusions and malware,intrusions and malware,-
+595,shallow embedding,no,other,other,-
+596,dense,no,intrusions and malware,intrusions and malware,-
+597,dense,no,intrusions and malware,intrusions and malware,-
+598,dense,no,intrusions and malware,intrusions and malware,-
+599,shallow embedding,no,traffic generation,traffic generation,-
+600,dense,no,"devices, hosts and domains; intrusions and malware",intrusions and malware,-
+601,dense,no,intrusions and malware,intrusions and malware,-
+604,not described,no,performance and demand,performance and demand,user experience
+607,shallow embedding,no,intrusions and malware,intrusions and malware,-
+608,transformer,no,intrusions and malware,intrusions and malware,-
+609,shallow embedding,yes,intrusions and malware,intrusions and malware,-
+610,shallow embedding,no,intrusions and malware,intrusions and malware,-
+611,transformer; state space,yes,intrusions and malware; other,intrusions and malware,-
+612,transformer,no,intrusions and malware,intrusions and malware,-
+613,transformer,no,intrusions and malware,intrusions and malware,-
+614,transformer,yes,intrusions and malware,intrusions and malware,-
+616,recurrent,no,intrusions and malware,intrusions and malware,-
+617,transformer; recurrent,no,applications and services,applications and services,-
+618,transformer,no,applications and services,applications and services,-
+619,transformer,no,intrusions and malware,intrusions and malware,-
+621,transformer,no,intrusions and malware,intrusions and malware,-
+622,recurrent; graph network,no,intrusions and malware,intrusions and malware,-
+623,dense,no,intrusions and malware,intrusions and malware,-
+624,transformer,no,intrusions and malware,intrusions and malware,-
+625,recurrent; graph network,no,performance and demand,performance and demand,link or flow volumes
+626,transformer; convolutional,yes,intrusions and malware,intrusions and malware,-
+629,graph network,no,intrusions and malware,intrusions and malware,-
+632,shallow embedding,no,intrusions and malware,intrusions and malware,-
+633,shallow embedding,no,intrusions and malware,intrusions and malware,-
+636,transformer,no,intrusions and malware,intrusions and malware,-
+637,graph network,no,intrusions and malware,intrusions and malware,-
+639,transformer; recurrent,no,intrusions and malware,intrusions and malware,-
+648,graph network,no,intrusions and malware,intrusions and malware,-
+649,transformer; convolutional; graph network,no,performance and demand,performance and demand,mobile demand
+651,shallow embedding,no,"devices, hosts and domains; intrusions and malware",intrusions and malware,-
+652,shallow embedding,no,applications and services,applications and services,-
+653,transformer,yes,"devices, hosts and domains","devices, hosts and domains",-
+654,state space,no,intrusions and malware,intrusions and malware,-
+655,recurrent; convolutional,no,performance and demand,performance and demand,mobile demand
+656,shallow embedding,no,intrusions and malware,intrusions and malware,-
+657,dense,no,intrusions and malware,intrusions and malware,-
+658,dense,no,intrusions and malware,intrusions and malware,-
+660,shallow embedding,no,intrusions and malware,intrusions and malware,-
+661,shallow embedding,no,intrusions and malware,intrusions and malware,-
+663,shallow embedding,no,intrusions and malware,intrusions and malware,-
+664,shallow embedding,no,"devices, hosts and domains; intrusions and malware","devices, hosts and domains",-
+665,recurrent,no,performance and demand,performance and demand,link or flow volumes
+666,recurrent; convolutional,no,intrusions and malware,intrusions and malware,-
+667,recurrent; convolutional,no,performance and demand,performance and demand,mobile demand
+668,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+669,dense,no,intrusions and malware,intrusions and malware,-
+670,dense,no,intrusions and malware,intrusions and malware,-
+671,dense,no,intrusions and malware,intrusions and malware,-
+672,shallow embedding,no,applications and services; performance and demand; traffic generation,traffic generation,-
+673,dense,no,website visits,website visits,-
+676,dense,no,intrusions and malware,intrusions and malware,-
+678,dense,no,intrusions and malware,intrusions and malware,-
+681,transformer,no,intrusions and malware,intrusions and malware,-
+682,dense,no,intrusions and malware,intrusions and malware,-
+683,dense,no,intrusions and malware,intrusions and malware,-
+685,recurrent; shallow embedding,no,intrusions and malware,intrusions and malware,-
+686,transformer; recurrent,no,applications and services; intrusions and malware; traffic generation; other,traffic generation,-
+687,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+688,shallow embedding,no,intrusions and malware,intrusions and malware,-
+689,convolutional,no,website visits,website visits,-
+690,recurrent; graph network,no,other,other,-
+691,transformer; convolutional,no,applications and services; intrusions and malware,applications and services,-
+692,not described,no,"applications and services; devices, hosts and domains; intrusions and malware",applications and services,-
+693,transformer,no,intrusions and malware; other,intrusions and malware,-
+694,transformer,no,applications and services; intrusions and malware,applications and services,-
+695,convolutional,no,performance and demand,performance and demand,link or flow volumes
+696,convolutional,no,performance and demand,performance and demand,link or flow volumes
+697,other,no,intrusions and malware,intrusions and malware,-
+698,convolutional,no,intrusions and malware,intrusions and malware,-
+699,graph network,no,intrusions and malware,intrusions and malware,-
+700,graph network,no,intrusions and malware,intrusions and malware,-
+701,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+702,graph network,no,intrusions and malware,intrusions and malware,-
+703,transformer,no,applications and services; intrusions and malware,applications and services,-
+704,transformer,no,intrusions and malware,intrusions and malware,-
+705,transformer,no,applications and services; intrusions and malware,applications and services,-
+706,transformer,yes,intrusions and malware,intrusions and malware,-
+707,dense,no,other,other,-
+708,transformer,yes,intrusions and malware; performance and demand; traffic generation,intrusions and malware,-
+709,transformer,no,intrusions and malware,intrusions and malware,-
+710,state space; other,no,"applications and services; devices, hosts and domains; performance and demand; traffic generation; other",traffic generation,-
+711,state space,no,applications and services; intrusions and malware,applications and services,-
+712,transformer,no,other,other,-
+713,graph network,no,intrusions and malware,intrusions and malware,-
+714,transformer; recurrent,yes,performance and demand,performance and demand,link or flow volumes
+715,convolutional; shallow embedding,no,intrusions and malware,intrusions and malware,-
+716,recurrent; graph network; shallow embedding,no,intrusions and malware,intrusions and malware,-
+717,transformer,yes,applications and services; website visits; intrusions and malware,intrusions and malware,-
+718,dense,no,intrusions and malware,intrusions and malware,-
+719,transformer,yes,intrusions and malware; traffic generation,intrusions and malware,-
+720,transformer,no,intrusions and malware,intrusions and malware,-
+721,convolutional,no,applications and services,applications and services,-
+722,convolutional,no,website visits,website visits,-
+723,recurrent; convolutional,no,other,other,-
+724,transformer,yes,applications and services; website visits; intrusions and malware,intrusions and malware,-
+725,shallow embedding,yes,intrusions and malware,intrusions and malware,-
+726,convolutional,no,website visits,website visits,-
+727,transformer,no,intrusions and malware,intrusions and malware,-
+728,convolutional; transformer,no,website visits,website visits,-
+729,transformer,no,"applications and services; devices, hosts and domains; intrusions and malware",applications and services,-
+730,dense,no,intrusions and malware,intrusions and malware,-
+731,transformer,no,intrusions and malware,intrusions and malware,-
+732,convolutional; shallow embedding,no,applications and services,applications and services,-
+733,graph network; transformer,no,intrusions and malware,intrusions and malware,-
+734,transformer,no,intrusions and malware,intrusions and malware,-
+735,convolutional,no,website visits,website visits,-
+736,convolutional,no,website visits,website visits,-
+737,shallow embedding; graph network; recurrent,no,"devices, hosts and domains","devices, hosts and domains",-
+738,transformer,no,applications and services; intrusions and malware,applications and services,-
+739,transformer,no,intrusions and malware,intrusions and malware,-
+740,transformer,no,intrusions and malware,intrusions and malware,-
+741,state space; transformer; convolutional,no,applications and services; intrusions and malware,applications and services,-
+742,graph network,no,applications and services,applications and services,-
+743,dense,no,intrusions and malware,intrusions and malware,-
+744,graph network,no,applications and services,applications and services,-
+745,transformer,no,intrusions and malware; applications and services,intrusions and malware,-
+746,graph network,no,intrusions and malware,intrusions and malware,-
+747,not described,no,intrusions and malware,intrusions and malware,-
+748,dense,no,intrusions and malware,intrusions and malware,-
+749,transformer,no,applications and services,applications and services,-
+750,transformer,no,intrusions and malware,intrusions and malware,-
+751,transformer; convolutional,no,"devices, hosts and domains","devices, hosts and domains",-
+752,dense; graph network,no,applications and services; intrusions and malware,intrusions and malware,-
+753,transformer,no,intrusions and malware,intrusions and malware,-
+754,transformer; state space,no,applications and services; intrusions and malware; other,applications and services,-
+755,transformer,no,intrusions and malware,intrusions and malware,-
+756,transformer,no,intrusions and malware,intrusions and malware,-
+757,transformer,no,intrusions and malware,intrusions and malware,-
+758,transformer,no,applications and services; intrusions and malware,applications and services,-
+759,graph network,no,intrusions and malware,intrusions and malware,-
+760,graph network,no,intrusions and malware,intrusions and malware,-
+761,not described,no,intrusions and malware,intrusions and malware,-
+762,recurrent,no,intrusions and malware,intrusions and malware,-
+763,graph network,no,intrusions and malware,intrusions and malware,-
+764,not described,no,intrusions and malware,intrusions and malware,-
+765,transformer,no,applications and services,applications and services,-
+766,dense,no,applications and services,applications and services,-
+767,graph network; recurrent,no,intrusions and malware,intrusions and malware,-
+768,transformer,no,intrusions and malware,intrusions and malware,-
+769,state space,no,applications and services,applications and services,-
+770,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+771,convolutional,yes,intrusions and malware,intrusions and malware,-
+772,convolutional,no,intrusions and malware,intrusions and malware,-
+773,graph network,no,intrusions and malware,intrusions and malware,-
+774,graph network,no,intrusions and malware,intrusions and malware,-
+775,dense,no,intrusions and malware,intrusions and malware,-
+776,transformer,no,performance and demand; traffic generation; other,performance and demand,mobile demand
+777,transformer,no,applications and services; intrusions and malware,applications and services,-
+778,transformer,no,applications and services,applications and services,-
+779,transformer,no,intrusions and malware,intrusions and malware,-
+780,state space,no,applications and services; intrusions and malware,applications and services,-
+781,not described,no,intrusions and malware,intrusions and malware,-
+782,transformer,no,intrusions and malware; applications and services,intrusions and malware,-
+783,dense,no,intrusions and malware,intrusions and malware,-
+784,dense,no,intrusions and malware,intrusions and malware,-
+785,transformer,yes,intrusions and malware,intrusions and malware,-
+786,transformer,no,applications and services; other,applications and services,-
+787,transformer,no,intrusions and malware,intrusions and malware,-
+788,transformer,yes,intrusions and malware,intrusions and malware,-
+789,transformer; recurrent; convolutional,no,intrusions and malware,intrusions and malware,-
+790,convolutional,no,intrusions and malware,intrusions and malware,-
+791,graph network,no,intrusions and malware,intrusions and malware,-
+792,transformer,no,"applications and services; devices, hosts and domains; intrusions and malware",intrusions and malware,-
+793,transformer,no,intrusions and malware,intrusions and malware,-
+794,graph network,no,intrusions and malware,intrusions and malware,-
+795,recurrent,no,applications and services,applications and services,-
+796,graph network,no,intrusions and malware,intrusions and malware,-
+797,not described,no,intrusions and malware,intrusions and malware,-
+798,transformer,no,"applications and services; intrusions and malware; devices, hosts and domains",applications and services,-
+799,graph network,no,intrusions and malware,intrusions and malware,-
+800,transformer,no,applications and services,applications and services,-
+801,dense,no,other,other,-
+802,transformer,no,applications and services,applications and services,-
+803,transformer,no,intrusions and malware,intrusions and malware,-
+804,graph network,no,intrusions and malware,intrusions and malware,-
+805,transformer,no,intrusions and malware,intrusions and malware,-
+806,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+807,convolutional,no,intrusions and malware,intrusions and malware,-
+808,dense; convolutional,no,intrusions and malware,intrusions and malware,-
+809,dense,no,intrusions and malware,intrusions and malware,-
+810,dense; recurrent,no,intrusions and malware,intrusions and malware,-
+811,graph network,no,intrusions and malware,intrusions and malware,-
+812,graph network; recurrent,no,intrusions and malware,intrusions and malware,-
+813,graph network,no,intrusions and malware,intrusions and malware,-
+814,transformer,no,intrusions and malware,intrusions and malware,-
+815,not described,no,intrusions and malware,intrusions and malware,-
+816,not described,no,intrusions and malware,intrusions and malware,-
+817,transformer,no,intrusions and malware,intrusions and malware,-
+818,dense,no,intrusions and malware,intrusions and malware,-
+819,not described,no,intrusions and malware,intrusions and malware,-
+820,graph network,no,intrusions and malware,intrusions and malware,-
+821,transformer,no,intrusions and malware,intrusions and malware,-
+822,graph network,no,intrusions and malware,intrusions and malware,-
+823,graph network,no,intrusions and malware,intrusions and malware,-
+824,transformer,no,applications and services,applications and services,-
+825,dense,no,intrusions and malware,intrusions and malware,-
+826,shallow embedding,no,intrusions and malware,intrusions and malware,-
+827,shallow embedding,no,intrusions and malware,intrusions and malware,-
+828,shallow embedding,no,applications and services,applications and services,-
+829,convolutional; transformer,no,intrusions and malware,intrusions and malware,-
+830,dense,no,intrusions and malware,intrusions and malware,-
+831,dense,no,performance and demand,performance and demand,faults
+832,transformer,no,intrusions and malware,intrusions and malware,-
+833,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+834,graph network,no,applications and services; intrusions and malware,applications and services,-
+835,transformer,no,intrusions and malware,intrusions and malware,-
+836,shallow embedding,no,intrusions and malware,intrusions and malware,-
+837,shallow embedding,no,intrusions and malware,intrusions and malware,-
+838,graph network; recurrent,no,intrusions and malware,intrusions and malware,-
+839,shallow embedding; recurrent; transformer,yes,traffic generation,traffic generation,-
+840,transformer,no,applications and services,applications and services,-
+841,graph network,no,applications and services,applications and services,-
+842,shallow embedding,no,website visits,website visits,-
+843,shallow embedding; recurrent,no,intrusions and malware,intrusions and malware,-
+844,graph network,no,intrusions and malware,intrusions and malware,-
+845,transformer,yes,applications and services,applications and services,-
+846,graph network,no,applications and services,applications and services,-
+847,shallow embedding,no,intrusions and malware,intrusions and malware,-
+849,shallow embedding,no,intrusions and malware,intrusions and malware,-
+850,transformer,no,intrusions and malware; traffic generation,traffic generation,-
+851,graph network,no,intrusions and malware,intrusions and malware,-
+852,convolutional; graph network,no,performance and demand,performance and demand,mobile demand
+853,transformer; convolutional; shallow embedding,no,intrusions and malware,intrusions and malware,-
+854,transformer,no,"applications and services; devices, hosts and domains; intrusions and malware",applications and services,-
+855,transformer; convolutional; shallow embedding,no,intrusions and malware,intrusions and malware,-
+856,shallow embedding,no,applications and services; intrusions and malware,intrusions and malware,-
+857,transformer,no,intrusions and malware,intrusions and malware,-
+858,shallow embedding,no,intrusions and malware,intrusions and malware,-
+859,convolutional; graph network,no,performance and demand,performance and demand,mobile demand
+860,transformer,no,performance and demand,performance and demand,mobile demand
+861,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+862,shallow embedding,yes,intrusions and malware,intrusions and malware,-
+863,transformer,no,applications and services,applications and services,-
+864,shallow embedding,no,intrusions and malware,intrusions and malware,-
+865,shallow embedding,no,intrusions and malware,intrusions and malware,-
+866,graph network; transformer,no,"devices, hosts and domains; other","devices, hosts and domains",-
+867,transformer,no,"devices, hosts and domains","devices, hosts and domains",-
+868,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+869,shallow embedding,no,intrusions and malware,intrusions and malware,-
+870,shallow embedding,no,intrusions and malware,intrusions and malware,-
+871,graph network; shallow embedding,no,intrusions and malware,intrusions and malware,-
+872,shallow embedding,no,intrusions and malware,intrusions and malware,-
+873,shallow embedding,no,traffic generation,traffic generation,-
+874,shallow embedding,no,intrusions and malware,intrusions and malware,-
+875,shallow embedding,no,applications and services,applications and services,-
+876,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+877,convolutional; graph network; shallow embedding,no,performance and demand,performance and demand,mobile demand
+878,transformer,no,intrusions and malware,intrusions and malware,-
+879,shallow embedding,no,intrusions and malware,intrusions and malware,-
+880,convolutional,no,intrusions and malware,intrusions and malware,-
+881,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+882,transformer,no,intrusions and malware; traffic generation,intrusions and malware,-
+883,convolutional,no,intrusions and malware,intrusions and malware,-
+884,dense,no,intrusions and malware,intrusions and malware,-
+885,graph network,no,intrusions and malware,intrusions and malware,-
+886,graph network,no,intrusions and malware,intrusions and malware,-
+887,not described,no,intrusions and malware,intrusions and malware,-
+888,transformer,no,intrusions and malware,intrusions and malware,-
+889,other,no,intrusions and malware,intrusions and malware,-
+890,transformer,yes,intrusions and malware,intrusions and malware,-
+891,transformer,no,performance and demand,performance and demand,user experience
+892,transformer; convolutional,no,applications and services; intrusions and malware,applications and services,-
+893,transformer,no,applications and services,applications and services,-
+894,transformer; graph network,no,applications and services; intrusions and malware,applications and services,-
+895,transformer; convolutional,no,intrusions and malware,intrusions and malware,-
+896,graph network; recurrent,no,intrusions and malware,intrusions and malware,-
+897,transformer,yes,intrusions and malware,intrusions and malware,-
+898,shallow embedding; transformer,no,intrusions and malware,intrusions and malware,-
+899,dense,no,intrusions and malware,intrusions and malware,-
+900,convolutional,no,performance and demand,performance and demand,delay
+901,transformer,yes,intrusions and malware,intrusions and malware,-
+902,graph network,no,intrusions and malware,intrusions and malware,-
+903,transformer,no,intrusions and malware,intrusions and malware,-
+904,shallow embedding,no,performance and demand,performance and demand,other
+905,shallow embedding,no,"intrusions and malware; devices, hosts and domains",intrusions and malware,-
+906,transformer,no,applications and services; intrusions and malware,applications and services,-
+907,state space; convolutional,no,applications and services; intrusions and malware,applications and services,-
+908,state space,no,"applications and services; devices, hosts and domains",applications and services,-
+909,graph network; convolutional; recurrent,no,intrusions and malware,intrusions and malware,-
+910,transformer,no,other,other,-
+911,transformer,no,"devices, hosts and domains; intrusions and malware","devices, hosts and domains",-
+912,state space; transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+913,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+914,dense,yes,intrusions and malware,intrusions and malware,-
+915,transformer,no,intrusions and malware,intrusions and malware,-
+916,graph network,no,intrusions and malware,intrusions and malware,-
+917,shallow embedding,no,intrusions and malware,intrusions and malware,-
+918,shallow embedding,no,website visits,website visits,-
+919,shallow embedding,no,intrusions and malware,intrusions and malware,-
+920,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+921,convolutional; state space,no,applications and services; intrusions and malware,applications and services,-
+922,transformer,no,intrusions and malware,intrusions and malware,-
+923,recurrent,no,performance and demand,performance and demand,mobile demand
+924,recurrent,no,intrusions and malware; other,other,-
+925,shallow embedding; dense,no,intrusions and malware,intrusions and malware,-
+926,shallow embedding,no,intrusions and malware,intrusions and malware,-
+927,shallow embedding,no,other,other,-
+928,convolutional,no,intrusions and malware,intrusions and malware,-
+929,shallow embedding,no,intrusions and malware,intrusions and malware,-
+930,shallow embedding,no,applications and services; intrusions and malware,intrusions and malware,-
+931,shallow embedding; dense,no,intrusions and malware,intrusions and malware,-
+932,shallow embedding,no,intrusions and malware,intrusions and malware,-
+933,shallow embedding,no,"devices, hosts and domains; intrusions and malware","devices, hosts and domains",-
+934,shallow embedding,no,applications and services,applications and services,-
+935,shallow embedding,no,intrusions and malware,intrusions and malware,-
+936,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+937,convolutional,no,"applications and services; devices, hosts and domains",applications and services,-
+938,shallow embedding,no,intrusions and malware,intrusions and malware,-
+939,shallow embedding,no,intrusions and malware,intrusions and malware,-
+940,shallow embedding,no,intrusions and malware,intrusions and malware,-
+941,shallow embedding,no,intrusions and malware,intrusions and malware,-
+942,shallow embedding,no,intrusions and malware,intrusions and malware,-
+943,shallow embedding,no,intrusions and malware,intrusions and malware,-
+944,shallow embedding,no,intrusions and malware,intrusions and malware,-
+945,shallow embedding,no,intrusions and malware,intrusions and malware,-
+946,shallow embedding,yes,"devices, hosts and domains","devices, hosts and domains",-
+947,shallow embedding,no,website visits,website visits,-
+948,not described,no,intrusions and malware,intrusions and malware,-
+949,transformer,yes,intrusions and malware,intrusions and malware,-
+950,transformer,no,performance and demand,performance and demand,mobile demand
+951,recurrent; convolutional,no,performance and demand; applications and services,performance and demand,mobile demand
+952,recurrent,no,performance and demand,performance and demand,link or flow volumes
+953,convolutional,no,applications and services,applications and services,-
+954,transformer,no,performance and demand,performance and demand,link or flow volumes
+955,shallow embedding,yes,intrusions and malware,intrusions and malware,-
+956,shallow embedding,no,intrusions and malware,intrusions and malware,-
+957,shallow embedding; graph network,no,intrusions and malware,intrusions and malware,-
+958,shallow embedding,no,intrusions and malware,intrusions and malware,-
+959,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+960,shallow embedding,no,"devices, hosts and domains","devices, hosts and domains",-
+961,shallow embedding,no,intrusions and malware,intrusions and malware,-
+962,shallow embedding,no,intrusions and malware,intrusions and malware,-
+963,dense,no,intrusions and malware,intrusions and malware,-
+964,shallow embedding,no,intrusions and malware,intrusions and malware,-
+965,shallow embedding,no,intrusions and malware,intrusions and malware,-
+966,shallow embedding,no,intrusions and malware,intrusions and malware,-
+967,dense,no,intrusions and malware,intrusions and malware,-
+968,dense,no,intrusions and malware,intrusions and malware,-
+969,not described,no,intrusions and malware,intrusions and malware,-
+970,dense,no,intrusions and malware,intrusions and malware,-
+971,dense,no,intrusions and malware,intrusions and malware,-
+972,not described,no,intrusions and malware,intrusions and malware,-
+973,graph network,no,intrusions and malware,intrusions and malware,-
+974,transformer,no,applications and services; intrusions and malware,applications and services,-
+975,dense,no,intrusions and malware,intrusions and malware,-
+976,transformer,no,applications and services; intrusions and malware,intrusions and malware,-
+977,dense,no,intrusions and malware; other,intrusions and malware,-
+978,dense,no,intrusions and malware,intrusions and malware,-
+979,dense,no,intrusions and malware,intrusions and malware,-
+980,dense; convolutional; recurrent; transformer,no,performance and demand,performance and demand,delay
+981,dense,no,intrusions and malware,intrusions and malware,-
+982,convolutional,no,intrusions and malware,intrusions and malware,-
+983,dense,no,intrusions and malware,intrusions and malware,-
+984,dense,no,intrusions and malware,intrusions and malware,-
+985,transformer; dense,no,website visits,website visits,-
+986,dense,no,intrusions and malware,intrusions and malware,-
+987,dense,no,intrusions and malware,intrusions and malware,-
+988,dense,no,intrusions and malware,intrusions and malware,-
+989,recurrent; graph network,no,performance and demand,performance and demand,mobile demand
+990,dense,no,intrusions and malware,intrusions and malware,-
+991,dense,no,intrusions and malware,intrusions and malware,-
+992,dense,no,intrusions and malware,intrusions and malware,-
+993,convolutional; dense; shallow embedding,no,intrusions and malware,intrusions and malware,-
+994,dense,no,intrusions and malware,intrusions and malware,-
+995,dense,no,intrusions and malware,intrusions and malware,-
+996,dense,no,intrusions and malware,intrusions and malware,-
+997,dense,no,performance and demand,performance and demand,link or flow volumes
+998,dense,no,intrusions and malware,intrusions and malware,-
+999,shallow embedding,no,intrusions and malware,intrusions and malware,-
+1000,dense,no,intrusions and malware,intrusions and malware,-
+1001,state space; transformer,no,applications and services; intrusions and malware,applications and services,-
+1002,recurrent,no,applications and services,applications and services,-
+1003,shallow embedding,no,traffic generation,traffic generation,-
+1004,recurrent,no,performance and demand,performance and demand,link or flow volumes
+1005,recurrent,no,performance and demand,performance and demand,link or flow volumes
+1006,dense,no,intrusions and malware,intrusions and malware,-
+1007,dense,no,intrusions and malware,intrusions and malware,-
+1008,dense,no,intrusions and malware,intrusions and malware,-
+1009,recurrent,no,performance and demand,performance and demand,link or flow volumes
+1010,dense,no,intrusions and malware,intrusions and malware,-
+1011,dense,no,intrusions and malware,intrusions and malware,-
+1012,dense,no,intrusions and malware,intrusions and malware,-
+1013,shallow embedding,no,intrusions and malware,intrusions and malware,-
+1014,dense,no,intrusions and malware,intrusions and malware,-
+1015,transformer; dense; convolutional,no,intrusions and malware,intrusions and malware,-
+1016,shallow embedding,no,intrusions and malware,intrusions and malware,-
+1017,recurrent,no,performance and demand,performance and demand,link or flow volumes
+1018,dense,no,"devices, hosts and domains","devices, hosts and domains",-
+1019,shallow embedding,no,intrusions and malware,intrusions and malware,-

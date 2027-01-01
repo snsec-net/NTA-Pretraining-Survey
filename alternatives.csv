@@ -1,0 +1,101 @@
+scenario,key,study,condition,place,metric,fields,first_pct,second_pct
+smaller budget,C226,215,"100 benign and 10 malicious examples (abstract budget), same columns of both tasks","Table 5, PDF p. 10",accuracy,same,83.51,71.39
+smaller budget,C227,215,"100 benign and 10 malicious examples (abstract budget), same columns of both tasks","Table 5, PDF p. 10",accuracy,same,87.43,74.15
+VPN task,C241,163,VPN replaces APP. ET-FS and AppScanner tie at printed precision,"Table IV, PDF p. 9",F1,other,100,100
+train tokenizer,C332,490,"Train the tokenizer on the training fold only. Compare RoBERTa and BoW, both with RF","Table 7, PDF p. 8",F1,same,93,99
+train tokenizer,C333,490,"Train the tokenizer on the training fold only. Compare RoBERTa and BoW, both with RF","Table 7, PDF p. 8",F1,same,98,98
+balanced training,C269,409,"Use balanced training. Compare with EFC and RF, respectively","Tables VIII and IX, proceedings p. 3010",F1,other,90.02,89.85
+balanced training,C270,409,"Use balanced training. Compare with EFC and RF, respectively","Tables VIII and IX, proceedings p. 3010",F1,other,77.17,78.91
+100 epochs,C319,411,Use 100 epochs for the representation. The strongest non-neural control is CatBoost for both tests,"Tables 5 and 7, PDF pp. 7 and 13",macro F1,same,89.3,89.5
+100 epochs,C320,411,Use 100 epochs for the representation. The strongest non-neural control is CatBoost for both tests,"Tables 5 and 7, PDF pp. 7 and 13",macro F1,same,80.4,73.4
+binary tasks,C82,312,"Use the binary tasks. Take the highest F1 among ExtraTree, RandomForest and Xgboost","Table II, PDF p. 10",F1,other,98.52,99.39
+binary tasks,C83,312,"Use the binary tasks. Take the highest F1 among ExtraTree, RandomForest and Xgboost","Table II, PDF p. 10",F1,other,99.47,99.99
+binary tasks,C84,312,"Use the binary tasks. Take the highest F1 among ExtraTree, RandomForest and Xgboost","Table II, PDF p. 10",F1,other,96.97,91.57
+binary tasks,C85,312,"Use the binary tasks. Take the highest F1 among ExtraTree, RandomForest and Xgboost","Table II, PDF p. 10",F1,other,97.82,98.00
+recall,C417,491,Median session recall for both models,"Table 1, PDF p. 5",median recall,other,77,16
+internal F2,C407,626,"Use the full model and the rule features G_R only, both at P99. The change of input also changes the group","Table 5, PDF p. 20",F2,other,71.56,80.07
+retrieval baseline,C416,485,Use CLSR-10 without the scaling augmentation. L2Retriever is unchanged,"Table 3, PDF p. 9",mean average precision,same,88.3,53.3
+other trace encoder,C463,539,Use TrafficFormer* against K-Means + RF. Retain the printed F1 under the same aggregation caveat,"Table 2, proceedings p. 6134",F1,other,96.48,96.82
+other trace encoder,C464,539,Use TrafficFormer* against K-Means + RF. Retain the printed F1 under the same aggregation caveat,"Table 2, proceedings p. 6134",F1,other,97.23,51.84
+other trace encoder,C465,539,Use TrafficFormer* against K-Means + RF. Retain the printed F1 under the same aggregation caveat,"Table 2, proceedings p. 6134",F1,other,99.12,74.58
+other trace encoder,C466,539,Use TrafficFormer* against K-Means + RF. Retain the printed F1 under the same aggregation caveat,"Table 2, proceedings p. 6134",F1,other,99.05,90.57
+other adapted model,C537,724,"ET-BERT in place of TrafficFormer, same four controls","Table 8, PDF p. 19",F1,unclear,65.56,98.07
+other adapted model,C538,724,"ET-BERT in place of TrafficFormer, same four controls","Table 8, PDF p. 19",F1,unclear,72.09,99.20
+other adapted model,C539,724,"ET-BERT in place of TrafficFormer, same four controls","Table 8, PDF p. 19",F1,unclear,84.43,99.99
+other adapted model,C540,724,"ET-BERT in place of TrafficFormer, same four controls","Table 8, PDF p. 19",F1,unclear,60.99,93.98
+classical rows only,C537,724,"Use only the Classical ML group for controls. Choose Gradient Boosting and Random Forest, respectively","Table 8, PDF p. 19",F1,unclear,81.44,97.22
+classical rows only,C538,724,"Use only the Classical ML group for controls. Choose Gradient Boosting and Random Forest, respectively","Table 8, PDF p. 19",F1,unclear,85.58,97.95
+condition 2,C345,600,Condition (2) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,79.16,25
+condition 2,C346,600,Condition (2) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,33.41,36.24
+condition 3,C345,600,Condition (3) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,87.99,87.19
+condition 3,C346,600,Condition (3) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,33.41,90.33
+condition 4,C345,600,Condition (4) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,67.4,55.2
+condition 4,C346,600,Condition (4) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,43.79,80.1
+condition 5,C345,600,Condition (5) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,20.09,25.06
+condition 5,C346,600,Condition (5) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,63.12,36.21
+condition 6,C345,600,Condition (6) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,56.12,25.06
+condition 6,C346,600,Condition (6) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,36.99,62.94
+condition 7,C345,600,Condition (7) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,77.69,85.6
+condition 7,C346,600,Condition (7) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,33.41,19.63
+condition 8,C345,600,Condition (8) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,62.99,81.92
+condition 8,C346,600,Condition (8) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,62.05,15.96
+condition 9,C345,600,Condition (9) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,20.09,82.35
+condition 9,C346,600,Condition (9) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,62.76,39.64
+condition 10,C345,600,Condition (10) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,78.43,28.18
+condition 10,C346,600,Condition (10) instead of (1). CNN after recovery against RF before recovery,"Table 2, PDF p. 14",accuracy,other,60.6,25.65
+Ultra4g,C533,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,other,14.2,16.0
+Ultra4g,C534,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,other,4.6,10.7
+Ultra4g,C535,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,unclear,13.4,25.2
+Ultra4g,C536,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,unclear,13.3,18.9
+Ultra4g,G343,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,,14.2,25.6
+Ultra4g,G344,637,"Use Ultra4g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,,13.4,18.7
+Ultra50g,C533,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,other,7.7,16.0
+Ultra50g,C534,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,other,2.9,10.7
+Ultra50g,C535,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,unclear,13.1,25.2
+Ultra50g,C536,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,unclear,12.3,18.9
+Ultra50g,G343,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,,7.7,2.9
+Ultra50g,G344,637,"Use Ultra50g in place of Ultra3g, retaining the same test and adaptation contrast","Tables 1 and 2, pp. 390 and 391",average precision,,13.1,15.7
+frozen linear head,F51,372,Replace frozen k-NN by the linear probe. Keep the third score where reported,"Table VI, PDF p. 13",accuracy,,77.44,72.81
+frozen linear head,F52,372,Replace frozen k-NN by the linear probe. Keep the third score where reported,"Table VI, PDF p. 13",accuracy,,85.31,72.51
+frozen linear head,F53,372,Replace frozen k-NN by the linear probe. Keep the third score where reported,"Table VI, PDF p. 13",accuracy,,98.67,95.89
+frozen linear head,F54,372,Replace frozen k-NN by the linear probe. Keep the third score where reported,"Table VI, PDF p. 13",accuracy,,89.64,87.47
+labels 5,G246,345,5% labels instead of 1%,"Table 4, PDF p. 12",F1-score,,75.21,68.82
+labels 10,G246,345,10% labels instead of 1%,"Table 4, PDF p. 12",F1-score,,80.29,73.65
+labels 20,G246,345,20% labels instead of 1%,"Table 4, PDF p. 12",F1-score,,84.54,78.31
+five rounds,G339,718,"Contrastive warm-up without DP in the first five rounds, DP-SGD fine-tuning on labeled data, same FedAvg+DP reference","Table 7, PDF p. 14",ROC-AUC,,86.53,86.69
+five rounds,G340,718,"Contrastive warm-up without DP in the first five rounds, DP-SGD fine-tuning on labeled data, same FedAvg+DP reference","Table 7, PDF p. 14",ROC-AUC,,96.61,96.84
+five rounds,G341,718,"Contrastive warm-up without DP in the first five rounds, DP-SGD fine-tuning on labeled data, same FedAvg+DP reference","Table 7, PDF p. 14",ROC-AUC,,98.72,98.78
+open-world recall,G550,78,Five labels per monitored site with both classifiers tuned for recall,"ACM CCS 2023, Table 7, printed p. 1047",F1,,72.2,55.2
+corrected F1,G341,718,"Bot-IoT, ten-seed corrected F1 at 20% labels for both models","Table A2, PDF p. 32",F1,,92.6,95.0
+1500 bytes,G345,725,"Truncate to 1,500 bytes. Both models use Hex2Int","Table 7, p. 5:20",macro F1-score,,95.5002,95.2268
+3000 bytes,G345,725,"Truncate to 3,000 bytes. Both models use Hex2Int","Table 7, p. 5:20",macro F1-score,,98.2754,97.2811
+both at 250,G13,49,Use 250 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.08,83.50
+both at 250,G14,49,Use 250 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,76.77,70.94
+both at 250,G15,49,Use 250 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,76.24,73.54
+both at 250,G16,49,Use 250 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.43,82.68
+both at 200,G13,49,Use 200 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.26,82.72
+both at 200,G14,49,Use 200 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,76.97,72.88
+both at 200,G15,49,Use 200 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,78.43,74.32
+both at 200,G16,49,Use 200 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.13,82.95
+both at 150,G13,49,Use 150 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.36,84.19
+both at 150,G14,49,Use 150 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,77.00,77.24
+both at 150,G15,49,Use 150 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,80.25,74.59
+both at 150,G16,49,Use 150 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,84.39,84.17
+both at 100,G13,49,Use 100 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,82.41,83.37
+both at 100,G14,49,Use 100 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,75.60,77.25
+both at 100,G15,49,Use 100 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,82.91,68.89
+both at 100,G16,49,Use 100 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,82.13,84.38
+both at 50,G13,49,Use 50 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,81.06,86.42
+both at 50,G14,49,Use 50 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,73.17,77.47
+both at 50,G15,49,Use 50 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,79.39,79.42
+both at 50,G16,49,Use 50 epochs in both arms instead of independent maxima,"Table II, proceedings p. 480",100 - MAPE,,80.91,84.58
+rich graphs,G343,637,Use the rich graph for Ultra3g in both tasks,"Tables 1 and 2, pp. 390 and 391",average precision,,1.5,5.7
+rich graphs,G344,637,Use the rich graph for Ultra3g in both tasks,"Tables 1 and 2, pp. 390 and 391",average precision,,12.3,11.2
+more labels,G322,141,"Use 40,000 labels in place of 200 for FL SSL and centralized supervision","Publisher XML, Tables 4 and 5, row 40000",accuracy,,99.3,99.35
+more labels,G323,141,"Use 40,000 labels in place of 200 for FL SSL and centralized supervision","Publisher XML, Tables 4 and 5, row 40000",accuracy,,99.28,99.35
+prose F1,C379,159,Replace the flow F1 by the value in the prose which equals recall,"Section III.C and Table III, PDF p. 6",F1,other,97.35,79.97
+clustering prose,G220,307,"Conflicting prose at ratio 1, possibly a different metric. Table 2 supports Table 5","§5.7.2, printed p. 1022",clustering accuracy,,75.73,60.21
+clustering prose,G221,307,"Conflicting prose at ratio 1, possibly a different metric. Table 2 supports Table 5","§5.7.2, printed p. 1022",clustering accuracy,,68.27,52.18
+clustering prose,G222,307,"Conflicting prose at ratio 1, possibly a different metric. Table 2 supports Table 5","§5.7.2, printed p. 1022",clustering accuracy,,72.86,58.34
+augmentation held fixed,G473,80,"All five augmentations with or without TIE. Network unspecified, endpoint scores match the third replay","Appendix B, Table 11, printed p. 641",F1,,85.83,78.41
+alternate frozen control,G523,304,"Family classification, Random, F-pp. Use the other frozen encoder result","Table 6, PDF p. 20",F1,,90.7,90.3

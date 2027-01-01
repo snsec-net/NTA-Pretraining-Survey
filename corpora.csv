@@ -1,0 +1,803 @@
+study,year,known,names,newest_reference_year,alternative_year
+3,2017,CTU-13; CIDDS-001,"ctu-13 (scenario 50); cidds-001 (openstack, week 3)",2017,2017
+7,2018,,"CW900 (including CW100, CW200 and CW500 subsets of the authors’ Tor crawl)",,
+9,2019,,private (uc davis quic); waikato viii; ariel,,
+13,2020,,laboratory traffic,,
+14,2020,,universidad del cauca ip flow dataset (87 features),,
+17,2020,ISCX-VPN; UNSW-NB15,UNSW-NB15; ISCX-VPN; UNSW IoT; Local,2016,2016
+20,2020,,separate packet captures used for PERT,,
+23,2021,ISCX-VPN,ISCXVPN2016,2016,2016
+24,2021,,30 days of darknet traffic,,
+27,2021,ISCX-VPN,iscx vpn-nonvpn 2016,2016,2016
+28,2021,ISCX-VPN; UNSW-NB15,UNSWB [14] (UNSW-NB15); ICSX [15] (ISCX-VPN); IoT [16] (Sivanathan et al.); Local [17] (campus),2016,2016
+29,2021,UNSW-NB15,UNSW-NB15,2015,2015
+32,2021,CIC-IDS2017; CSE-CIC-IDS2018,CIC-IDS2017; CSE-CIC-IDS2018,2018,2018
+33,2022,,ns-3 pretraining simulation,,
+34,2022,CSE-CIC-IDS2018; UNSW-NB15,nf-unsw-nb15-v2; nf-cse-cic-ids2018-v2,2018,2018
+37,2022,USTC-TFC,USTC-TFC2016 (TFB and TFM); THC (campus network),2017,2016
+38,2022,,generated flows (70 per class for pretraining),,
+39,2022,ISCX-VPN,QUIC (Rezaei and Liu); Orange'20; ISCX VPN-nonVPN,2016,2016
+40,2022,ISCX-VPN; CIC-IDS2017,ISCX-VPN [9]; CIC-IDS2017 [32]; passively collected CSTNET traffic,2017,2018
+41,2022,ISCX-VPN; ISCX-Tor,iscxtor2016; iscxvpn2016,2017,2016
+42,2022,CIDDS-001,CIDDS-001,2017,2017
+44,2022,UNSW-NB15; ToN-IoT,TON-IoT; UNSW-NB15,2020,2020
+45,2022,ISCX-VPN; CIC-IDS2017,ISCX-VPN; CIC-IDS2017; private (CSTNET); CSTNET-300,2017,2018
+46,2023,UNSW-NB15,UNSW-NB15,2015,2015
+47,2022,ISCX-VPN; USTC-TFC,USTC-TFC2016; ISCXVPN2016,2017,2016
+48,2022,USTC-TFC,mta; stra (stratosphere); ustc-tfc2016,2017,2016
+49,2023,,Dataset A,,
+52,2024,UNSW-NB15; NSL-KDD; KDD99,kddcup99; nsl-kdd; unsw-nb15; nmitids,2015,2015
+54,2023,,private data center traffic (one week in 2018),,
+55,2023,USTC-TFC,ustc-tfc2016,2017,2016
+56,2023,ISCX-Tor; CIC-IDS2017; UNSW-NB15; BoT-IoT; CIDDS-001,cidds-001; cidds-002; iscx-url2016; unsw-nb15; cic-ids-2017; iscx-tor2016; bot-iot; iotid20; kyoto 2006+,2019,2019
+58,2023,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+59,2023,ISCX-VPN,iscx-vpn,2016,2016
+60,2023,,NICT darknet sensor H,,
+62,2023,BoT-IoT,bot-iot; latam-ddos-iot,2019,2019
+63,2023,,"University darknet, December 2021 (first 20 days for initial training, incremental updates on the next 11 daily graphs)",,
+68,2023,CSE-CIC-IDS2018,cic-ids2018,2018,2018
+69,2023,BoT-IoT,wustl-ehms; wustl-iiot; bot-iot,2019,2019
+70,2023,,darknet traffic (March 2021),,
+72,2023,,Mississippi State University natural gas pipeline; SWaT,,
+74,2023,ISCX-VPN; CSTNET-TLS1.3; CrossPlatform,Cross-Platform215 (C-P215); ISCX-17; CST-TLS1.3 (C-TLS1.3); CICInvesAndMal2019 (CIC2019),2022,2021
+75,2023,ISCX-VPN; USTC-TFC,ustc-tfc2016; iscx-vpn,2017,2016
+76,2023,BoT-IoT,Bot-IoT,2019,2019
+78,2023,,AWF,,
+79,2024,Edge-IIoTset,Edge-IIoTset,2022,2022
+80,2023,,third-party security company TLS traces,,
+81,2023,,French darknet (D_FR); Japanese darknet (D_JP); network telescope (port embeddings),,
+82,2023,CIC-IDS2017; CSE-CIC-IDS2018,cicids2017; cicids2018,2018,2018
+84,2023,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; ISCXTor2016; USTC-TFC2016; CICIoT2022,2022,2022
+85,2024,CIC-IDS2017; CSE-CIC-IDS2018,cic-ids2017; cse-cic-ids2018,2018,2018
+86,2024,,gas pipeline dataset (morris),,
+87,2024,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,ton-iot; nf-uq-nids-v2,2020,2020
+88,2024,USTC-TFC,CICInvesAndMal2019; USTC-TFC,2017,2016
+89,2024,ISCX-VPN,iscx vpn-nonvpn,2016,2016
+90,2024,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; ISCXTor2016; USTC-TFC2016; CICIoT2022,2022,2022
+93,2024,UNSW-NB15,UNSW-NB15,2015,2015
+94,2024,ISCX-VPN; CSTNET-TLS1.3; CrossPlatform,Cross-Platform-Android; Cross-Platform-iOS; CICInvesAndMal2019; ISCX-VPN-App; CSTNET-TLS 1.3; Netflow-QUIC,2022,2021
+95,2024,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; ISCXTor2016; USTC-TFC2016; CICIoT2022,2022,2022
+96,2024,,stratosphere,,
+98,2024,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+99,2024,,public traffic (collections unspecified); authors’ captures,,
+100,2024,CSTNET-TLS1.3,CSTNET-TLS 1.3,2022,2021
+101,2024,ISCX-VPN,DataCon2020; ISCX-VPN2016; CIC-AAGM2017; private (30 GB),2016,2016
+102,2024,ISCX-VPN,ISCX VPN-nonVPN; Self-dataset (A3C),2016,2016
+105,2024,,Kyoto2006+,,
+107,2024,,tls traffic dataset of a security company (from rosetta),,
+108,2024,ISCX-VPN,MIRAGE-2019; DARKNET; ISCXVPN2016,2016,2016
+109,2024,ISCX-VPN; ToN-IoT,ToN-IoT; ISCX-VPN,2020,2020
+110,2024,,network telescope traffic (May 2021),,
+111,2024,,private ISP NetFlow,,
+112,2024,ISCX-VPN; CIC-IDS2017,ISCX-VPN [20]; CIC-IDS2017 [19],2017,2018
+115,2024,,online social network bot and user traces,,
+117,2024,CTU-13,ISCX-2014; ISOT; CTU-13,2014,2011
+118,2024,CIC-IDS2017; CIC-DDoS2019,CIC-IDS2017 [34]; CIC-DDoS2019 [35],2019,2019
+119,2024,CIC-IDS2017; UNSW-NB15,UNSW-NB15; CICIDS-2017,2017,2018
+120,2024,USTC-TFC; BoT-IoT; Edge-IIoTset,Edge-IIoTset; Bot-IoT; USTC2016-10B (benign USTC-TFC2016),2022,2022
+121,2024,ISCX-VPN; ISCX-Tor,uc davis quic; iscx-vpn; iscx-tor,2017,2016
+122,2024,CIC-IDS2017; UNSW-NB15; CTU-13,cicids2017; unsw-nb15; ctu-13; cicdos; botnet,2017,2018
+123,2024,,national university of defense technology traffic dataset,,
+124,2024,UNSW-NB15; ToN-IoT,unsw-nb15; ton-iot,2020,2020
+125,2024,DoHBrw,CIC-DoHBrw-2020,2020,2020
+126,2024,ISCX-VPN; ISCX-Tor; USTC-TFC; DoHBrw; CICIoT2022,iscxtor2016; ustc-tfc2016; iscxvpn2016; dohbrw2020; ciciot2022,2022,2022
+127,2024,,AWF; DF,,
+130,2024,CSE-CIC-IDS2018; UNSW-NB15,nf-unsw-nb15-v2; nf-cse-cic-ids2018-v2,2018,2018
+131,2025,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,ToN-IoT; NF-BoT-IoT; NF-CSE-CIC-IDS2018-v2; NF-UNSW-NB15-v2,2020,2020
+133,2025,CSE-CIC-IDS2018,cse-cic-ids2018,2018,2018
+135,2025,CSE-CIC-IDS2018; UNSW-NB15,NF-CSE-CIC-IDS2018-v2; NF-UNSW-NB15-v2,2018,2018
+136,2025,CIC-IDS2017,cicids2017,2017,2018
+137,2025,,datacon2020,,
+138,2025,CSIC 2010,CSIC-2010; traffic from deployed IoT devices,2010,2010
+139,2025,ISCX-VPN; UNSW-NB15,CIC-Darknet2020; ISCX VPN-nonVPN; UNSW-NB15,2016,2016
+141,2025,CIC-IDS2017,cic-ids2017,2017,2018
+143,2025,CrossPlatform,DAPT2020; CICAndMal2017; XD-TLS (self-collected); Crossplatform,2017,2020
+144,2025,ISCX-VPN; ISCX-Tor,iscx vpn-nonvpn; iscx tor-nontor; shu-et (private),2017,2016
+145,2025,CICIoT2023,aci iot network traffic dataset 2023; ciciot 2023,2023,2023
+146,2025,ISCX-VPN; USTC-TFC; DoHBrw,ISXW-2016; DoHBrw-2020; USTC-TFC-2016; multi-lingual code corpora (32 languages); high-quality instructions and precisely annotated corpus,2020,2020
+147,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; ISCXTor2016; CICIoT2022; USTC-TFC2016,2022,2022
+148,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; DoHBrw; CICIoT2022,ISCX-Tor2016; USTCTFC2016; ISCXVPN2016; DoHBrw2020; CICIoT2022; mc4-en,2022,2022
+149,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,MQTTset; WUSTL-IIoT; X-IIoTID; UNSW-NB15; CIC-IDS2017; CSE-CIC-IDS2018,2018,2018
+150,2025,UNSW-NB15,ACI IoT Network Traffic Dataset 2023; UNSW-NB15,2015,2015
+151,2025,CIC-IDS2017,lycos2017,2017,2018
+152,2025,UNSW-NB15; NSL-KDD,nsl-kdd; unsw-nb15,2015,2015
+153,2025,CIC-IDS2017; ToN-IoT,CIC-IDS2017; ToN_IoT,2020,2020
+154,2025,ISCX-VPN; CSE-CIC-IDS2018; CIC-DDoS2019,iscx-nonvpn; cse-cic-ids2018; cic-ddos2019; browser,2019,2019
+156,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCX-NonVPN (TrafficFormer); CICMalAnal2017 (TrafficFormer); Browser (TrafficFormer); ISCX-VPN (YaTC); ISCX-Tor (YaTC); USTC-TFC (YaTC); CICIoT2022 (YaTC),2022,2022
+157,2025,CSTNET-TLS1.3,cstnet-tls1.3,2022,2021
+158,2025,USTC-TFC,ustc-tfc2016,2017,2016
+159,2025,ISCX-VPN,ISCX-VPN; CSTNET,2016,2016
+160,2025,,recon; antshield,,
+162,2025,ISCX-VPN,ISCX-VPN,2016,2016
+163,2025,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+164,2025,,synthetic encrypted traffic; public TLS and QUIC traces; controlled malware captures,,
+165,2025,,Proposed Synthetic (S1–S5),,
+166,2025,,self-generated NetFlow; UCDavis-QUIC,,
+167,2025,ISCX-VPN; CIC-IDS2017; MAWI,ISCX-VPN2016-NonVPN; CIC-IDS2017-Monday; WIDE,2017,2018
+168,2026,CIC-IDS2017; UNSW-NB15; MAWI,MAWI; CIC-IDS2017; UNSW-NB15,2017,2018
+170,2025,UNSW-NB15,unsw-nb15,2015,2015
+171,2025,CSE-CIC-IDS2018; UNSW-NB15,nf-cse-cic-ids2018-v2; nf-unsw-nb15-v2,2018,2018
+173,2025,CSE-CIC-IDS2018,CICIDS2018; network behavior samples simulated in experimental environments,2018,2018
+174,2025,CICIoT2022,UNSW IoT; YourThings; CIC IoT,2022,2022
+175,2025,,router-mirrored mobile traffic,,
+176,2025,ToN-IoT; Edge-IIoTset,Edge-IIoTset; IoMT2024; TON-IoT,2022,2022
+177,2025,ISCX-VPN; CSTNET-TLS1.3,ctu-normal; datacon; cstnet-tls 1.3; iscxvpn2016; malwaretraffic,2022,2021
+178,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; CICIoT2022; ISCXTor2016; USTC-TFC2016,2022,2022
+179,2025,MAWI,cicinvesandmal2019; mta (malware-traffic-analysis.net and wide/mawi); btu,,
+180,2025,USTC-TFC; UNSW-NB15,USTC-TFC2016; CICIDS2019; UNSW-NB15,2017,2016
+181,2025,USTC-TFC,USTC-TFC2016,2017,2016
+182,2025,ISCX-VPN; ISCX-Tor; CIC-IDS2017; CICIoT2023; CrossPlatform,ISCXVPN 2016; ISCXTor 2016; CrossPlatform (Android); CrossPlatform (iOS); CICIoT Dataset 2023; CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2023,2023
+183,2025,,Real-world Traffic from a Network Gateway,,
+184,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2023; CrossPlatform,Cross-Platform (Android); Cross-Platform (iOS); NUDT-Mobile-Traffic; USTC-TFC-2016; ISCX-VPN-2016; ISCX-Tor-2016; CIC-IoT-2023,2023,2023
+185,2025,USTC-TFC; BoT-IoT; Edge-IIoTset,ustc-tfc2016b; edge-iiotset; bot-iot,2022,2022
+187,2025,,mirrored campus traffic (Korea University),,
+188,2025,ISCX-VPN; USTC-TFC; DoHBrw,ISXW 2016 (ISCX-VPN2016); DoHBrw 2020; USTCTFC 2016 (USTC-TFC2016); PrivII 2021,2020,2020
+191,2025,,self-generated GNS3 NetFlow; UCDavis-QUIC,,
+192,2025,,abilene; cernet; géant,,
+195,2025,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15,2017,2018
+196,2025,CIC-IDS2017,cic-ids-2017,2017,2018
+197,2025,USTC-TFC; DoHBrw; CICIoT2023,CIC-AndAdw-2017; CIRA-CIC-DoHBrw-2020; CICIoT2023; USTC-TFC,2023,2023
+198,2025,,"5G simulation (3,028 training cases)",,
+200,2025,ISCX-VPN; CIC-IDS2017,aci-iot-2023; ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+201,2025,UNSW-NB15; CICIoT2023,unsw-nb15; cic-iot23,2023,2023
+202,2025,,"proprietary protocol traffic (500,000 pretraining cases)",,
+203,2025,UNSW-NB15; ToN-IoT; BoT-IoT,unsw-nb15; ton-iot; bot-iot,2020,2020
+205,2025,CSE-CIC-IDS2018; DoHBrw,CIC-IDS-2018 (DDoS attacks-LOIC-HTTP); CIRA-CIC-DoHBrw-2020 (DoH),2020,2020
+207,2025,,Live Stream Quality of Experience (LSQE),,
+208,2025,CIC-IDS2017,campus gateway; CIC-IDS2017,2017,2018
+209,2025,,private gateway (one week),,
+210,2025,Edge-IIoTset,mqttset; wustl-iiot; x-iiotid; edge-iiotset,2022,2022
+211,2025,ISCX-VPN; USTC-TFC,USTC_TFC; ISCX-VPN,2017,2016
+212,2025,CIC-IDS2017; UNSW-NB15,unsw-nb15; cicids-2017; kyoto-2006+,2017,2018
+213,2025,ToN-IoT; BoT-IoT,nf-bot-iot; nf-bot-iot-v2; nf-ton-iot,2020,2020
+215,2025,CSE-CIC-IDS2018; UNSW-NB15,UNSW-NB15; CSE-CIC-IDS2018,2018,2018
+216,2025,CSE-CIC-IDS2018; UNSW-NB15; BoT-IoT,nf-bot-iot-v2; nf-cse-cic-ids2018-v2; nf-unsw-nb15-v2,2019,2019
+217,2025,,encrypted traffic collections A and B,,
+218,2025,CIC-IDS2017; UNSW-NB15; CTU-13; CIC-DDoS2019,CICIDS2017; UNSW-NB15; CTU-13; CIC-DDoS2019,2019,2019
+221,2025,,DCF (DeepCoFFEA); SC set (self-collected),,
+222,2025,,D1 (Chicago); Wang100; DF95,,
+223,2025,DoHBrw,cira-cic-dohbrw-2020,2020,2020
+226,2025,CIC-IDS2017,cic-ids2017,2017,2018
+228,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,University of California network traffic; ISCX-VPN (YaTC); ISCX-Tor (YaTC); USTC-TFC (YaTC); CICIoT2022 (YaTC),2022,2022
+229,2025,ISCX-VPN; ISCX-Tor; DoHBrw,nudt-mobile; iscx-vpn (nonvpn part); iscx-tor (nontor part); cira-cic-dohbrw-2020,2020,2020
+232,2025,ISCX-VPN,ISCX-NonVPN; CICMalAnal2017; Browser,2016,2016
+234,2025,ISCX-VPN; USTC-TFC; CICIoT2022,ISCX-VPN; USTC-TFC; CIC-IoT,2022,2022
+235,2025,MAWI,mawi,,
+236,2026,,Bottlenet-HTTPS; ISCX-SlowDoS,,
+237,2026,ISCX-VPN; ToN-IoT; CSTNET-TLS1.3,CIC-ISCX2016 (NonVPN); ToN-IoT; CSTNET-TLS1.3,2022,2021
+238,2026,CIC-IDS2017; UNSW-NB15,cic-ids2017; unsw-nb15,2017,2018
+239,2026,CSE-CIC-IDS2018; UNSW-NB15; BoT-IoT,nf-unsw-nb15-v2; nf-cse-cic-ids2018-v2; nf-bot-iot,2019,2019
+240,2026,ISCX-VPN,vpn-16; mirage-19; mirage-24,2016,2016
+241,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCXVPN2016; ISCXTor2016; USTC-TFC2016; CICIoT2022; UPIoT,2022,2022
+242,2026,CSE-CIC-IDS2018,cse-cic-ids2018,2018,2018
+243,2026,CIC-IDS2017,CIC-IDS-2017,2017,2018
+244,2026,ISCX-VPN; USTC-TFC,ISCX-VPN; USTC-TFC,2017,2016
+245,2026,ToN-IoT,MQTT-IoT-IDS2020 (inferred); ToN-IoT (inferred),2020,2020
+246,2026,USTC-TFC; CIC-IDS2017; CTU-13,ustc-tfc2016; ctu-13; cic-ids2017,2017,2018
+248,2026,CIC-IDS2017,CICIDS2017,2017,2018
+249,2026,ToN-IoT,IoTID20; TON-IoT,2020,2020
+250,2026,,Private-3,,
+251,2026,CIC-IDS2017,cicids2017,2017,2018
+252,2026,,"DF dataset (monitored source partition, Undefence, WTF-PAD and Front)",,
+254,2026,CESNET,CESNET-TimeSeries24; Telecom Italia Milano; Azure VM traces and F-DATA (nontraffic components),,
+255,2026,ISCX-VPN; ISCX-Tor; CSTNET-TLS1.3,CSTNET-TLS1.3; CipherSpectrum; ISCXVPN2016; ISCXTor2016,2022,2021
+257,2026,MAWI,mawi,,
+258,2026,IoT-23,n-baiot; iot-23,2020,2020
+259,2026,DoHBrw,CIRA-CIC-DoHBrw-2020; DoH-Tunnel-Traffic-HKD; DoH-DGA-Malware-Traffic-HKD,2020,2020
+260,2026,UNSW-NB15,UNSW-NB15,2015,2015
+262,2026,,ti-2016,,
+263,2026,ISCX-VPN; USTC-TFC; CSTNET-TLS1.3,CSTNET-TLS 1.3; ISCX-VPN-App; ISCX-VPN-Service; USTC-TFC 2016,2022,2021
+264,2026,CIC-IDS2017; MAWI,MAWI; CICIDS2017; DAPT2020; Malware Traffic Analysis archive; ANY.RUN sandbox; rule-filtered benign-reference traffic from an ISP,2017,2018
+265,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CrossPlatform,cross-platform; iscx-tor; ustc-tfc2016; iscxvpn2016,2017,2020
+266,2026,ToN-IoT; BoT-IoT,NF-BoT-IoT-v3; NF-ToN-IoT-v3,2020,2020
+267,2026,CSE-CIC-IDS2018; UNSW-NB15; BoT-IoT,NF-BoT-IoT-v2; NF-UNSW-NB15-v2; NF-CSE-CIC-IDS2018-v2,2019,2019
+268,2026,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,ToN-IoT; NF-UQ-NIDS-V2,2020,2020
+269,2026,ISCX-VPN,QUIC (Rezaei and Liu); Orange’20; ISCXVPN2016; AppClassNet,2016,2016
+270,2026,ISCX-VPN; USTC-TFC; Edge-IIoTset,ustc-tfc; iscx-vpn; edge-iiotset,2022,2022
+272,2026,CICIoT2022,CICIoT2022-Active; CICIoT2022-Idle,2022,2022
+274,2026,CIC-IDS2017,cicids2017,2017,2018
+275,2026,CSE-CIC-IDS2018; ToN-IoT,cse-cic-ids2018; ton_iot,2020,2020
+277,2026,,"Dataset (a), campus /24 and Brazilian /19; Dataset (b), seven Italian and Brazilian telescopes",,
+278,2026,Edge-IIoTset,edge-iiotset,2022,2022
+279,2026,,UNSW IoT Traces; MonIoTr; IoT Sentinel,,
+280,2026,CESNET,cesnet-quic22,,
+281,2026,,sma40; mirage19; ucdavis19,,
+282,2026,ToN-IoT,nf-ton-iot-v2,2020,2020
+284,2026,,DF95; DF40000,,
+285,2026,,DATA16 (smart home),,
+286,2026,CIC-IDS2017,CIC-IDS2017; CICAPT-IIoT; Browser,2017,2018
+287,2026,CIC-IDS2017; UNSW-NB15,unsw-nb15; cic-ids-2017,2017,2018
+288,2026,CIC-IDS2017; UNSW-NB15; DoHBrw,cicids2017; unsw-nb15; cira-cic-dohbrw-2020 (doh-combined),2020,2020
+289,2026,CSE-CIC-IDS2018; ToN-IoT; BoT-IoT,nf-bot-iot; nf-bot-iot-v2; nf-ton-iot; nf-cse-cic-ids2018-v2,2020,2020
+290,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+291,2026,USTC-TFC,USTC-TFC2016; CICAndMal2017,2017,2016
+294,2026,ISCX-VPN; CICIoT2023,ISCX-NonVPN; CICAndMal2017; Browser; CICIOT2023,2023,2023
+295,2026,MAWI,mawi,,
+296,2026,CSTNET-TLS1.3,CICAndMal2017; CSTNET-TLS1.3,2022,2021
+297,2026,,cloud mixture of backbone traces and synthetic application flows,,
+298,2026,,IPv6 traffic dataset of SiamHAN [9],,
+299,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CIC-IDS2017; CICIoT2022,iscx-vpn; iscx-tor; ustc-tfc; privii (private); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT); CICIoT2022 (YaTC),2022,2022
+300,2026,ISCX-VPN; USTC-TFC; UNSW-NB15; CIC-DDoS2019,ISCXVPN2016; CIC-DDoS2019; CIC-UNSW-NB15; USTC-TFC2016,2019,2019
+301,2026,ISCX-VPN; USTC-TFC; CICIoT2022; CrossPlatform,CrossPlat2020; USTC-TFC2016; ISCXVPN2016; CIC IoT 2022,2022,2022
+302,2027,CSTNET-TLS1.3,CSTNET-TLS 1.3,2022,2021
+303,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; DoHBrw; CICIoT2023,iscx-vpn; iscx-tor; ustc-tfc-2016; cic-dohbrw-2020; cic-iot-2023,2023,2023
+304,2026,,paired sandbox malware runs,,
+305,2026,USTC-TFC; CICIoT2022,USTC-TFC2016; CIC-IoT-2022,2022,2022
+306,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN; CIC-IDS-2017; CipherSpectrum,2017,2018
+307,2026,ISCX-VPN; ToN-IoT,CTU-MALWARE-CAPTURE; VNAT; ISCX-VPN-2016; Ton-IoT,2020,2020
+308,2026,USTC-TFC; CIC-IDS2017; CIC-DDoS2019; IoT-23,ustc-tfc2016; cicids2017; cicddos2019; iot-23,2020,2020
+309,2026,,paired summaries of domains with at least 50 valid flows,,
+310,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022; CrossPlatform,ISCX-VPN; ISCX-Tor; CrossPlatform Android and iOS; USTC-TFC; CICIoT2022,2022,2022
+311,2026,ToN-IoT; CICIoT2023; Edge-IIoTset,CICIoT2023; Edge-IIoTset; X-IIoTID; TON-IoT; CICAPT-IIoT2024,2023,2023
+312,2026,CSE-CIC-IDS2018; BoT-IoT,nf-bot-iot; nf-bot-iot-v2; nf-cse-cic-ids2018; nf-cse-cic-ids2018-v2,2019,2019
+313,2026,,mobileapptrace,,
+314,2026,Edge-IIoTset,edge-iiot,2022,2022
+315,2026,CIC-IDS2017; DoHBrw,CIC-IDS2017; CIRA-CIC-DoHBrw-2020,2020,2020
+317,2026,,campus production network,,
+318,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+319,2026,MAWI,MAWI; VisQUIC,,
+320,2026,,Browser; Kitsune,,
+321,2026,,campus production network (netFound),,
+322,2026,ISCX-VPN; USTC-TFC,ISCX-VPN; USTC-TFC,2017,2016
+324,2026,CIC-IDS2017,APP51; APP53 (source training portion); CIC-IDS2017,2017,2018
+325,2026,ISCX-Tor; CSE-CIC-IDS2018,ISCX Tor 2016; CIC-IDS-2018; benign portion of CIC-Darknet 2020,2018,2018
+326,2026,USTC-TFC,USTC-TFC,2017,2016
+327,2026,CSE-CIC-IDS2018; UNSW-NB15,NF-UNSW-NB15-v2; NF-CSE-CIC-IDS2018-v2,2018,2018
+328,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022; CrossPlatform,CrossPlatform (Android); CrossPlatform (iOS); ISCXTor2016; ISCXVPN2016; USTC-TFC2016; CICIoT2022,2022,2022
+329,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CIC-IDS2017; CICIoT2022,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT); ISCX-VPN (YaTC); ISCX-Tor (YaTC); USTC-TFC (YaTC); CICIoT2022 (YaTC),2022,2022
+330,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CIC-IDS2017; CICIoT2022,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT); ISCX-NonVPN (TrafficFormer); CICMalAnal2017 (TrafficFormer); Browser (TrafficFormer); ISCX-VPN (YaTC); ISCX-Tor (YaTC); USTC-TFC (YaTC); CICIoT2022 (YaTC),2022,2022
+332,2026,,SMB; Modbus Trace (ITI/ICS-Security-Tools); DNP3 Trace (DNP3-Dataset-Plus-SnortRules); S7Comm Trace (jeasonlee/ICS-Security-Tools); BOTIM; Zoom; Skype; Youku,,
+333,2026,,ecu-ioft,,
+334,2026,MAWI,mawi,,
+335,2026,CSTNET-TLS1.3,cstnet-tls1.3; cipherspectrum,2022,2021
+336,2026,CIC-IDS2017; UNSW-NB15,cicids2017; aciiot2023; unsw-nb15; cicapt2024; private,2017,2018
+337,2026,ISCX-VPN; ISCX-Tor; CSTNET-TLS1.3; MAWI,CSTNET-TLS 1.3; ISCX-VPN-2016; ISCX-Tor-2016; MAWI WIDE Backbone,2022,2021
+338,2026,,"campus border router (up to 500,000 flows)",,
+339,2026,CSE-CIC-IDS2018; UNSW-NB15; CIC-DDoS2019,cse-cic-ids2018; cic-ddos2019; cic-unsw-nb15; malicious_tls,2019,2019
+340,2026,USTC-TFC; BoT-IoT; Edge-IIoTset,edge-iiotset; bot-iot; ustc-tfc2016-10b,2022,2022
+341,2026,,stin (sat20); sti,,
+342,2026,,GTT23; Swallow D1,,
+343,2026,CIC-IDS2017; UNSW-NB15,cicids2017; unsw-nb15,2017,2018
+344,2026,CIC-IDS2017,cicids2017,2017,2018
+345,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+346,2026,USTC-TFC; BoT-IoT; Edge-IIoTset,edge-iiotset; bot-iot; ustc-tfc2016-10b,2022,2022
+347,2026,ToN-IoT; BoT-IoT,nf-bot-iot; nf-bot-iot-v2; nf-ton-iot,2020,2020
+349,2026,ToN-IoT; NSL-KDD,NSL-KDD; ToN-IoT,2020,2020
+350,2026,CSE-CIC-IDS2018; UNSW-NB15,nf-cicids2018-v3; nf-unsw-nb15-v3,2018,2018
+351,2026,CIC-IDS2017; CSE-CIC-IDS2018; ToN-IoT,CICIDS2017; CICIDS2018; TON IoT,2020,2020
+352,2026,UNSW-NB15; ToN-IoT,ciciomt2024; iomt-trafficdata; nf-unsw-nb15-v2; cic-ton-iot,2020,2020
+353,2026,CIC-DDoS2019,cic-ddos2019,2019,2019
+354,2026,CSE-CIC-IDS2018; BoT-IoT,NF-BoT-IoT-v2; NF-CSE-CIC-IDS2018-v2; M2M using OPC UA; InSDN,2019,2019
+355,2026,,private 30 GB network capture,,
+356,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,iscxvpn2016; iscxtor2016; ustc-tfc2016; ciciot2022,2022,2022
+358,2026,CIC-IDS2017; CSE-CIC-IDS2018,CICIDS2017; CICIDS2018; HIKARI2021,2018,2018
+361,2026,ToN-IoT; IoT-23,iot-23; ton_iot,2020,2020
+362,2026,UNSW-NB15; ToN-IoT; BoT-IoT,bot-iot; ton-iot; unsw-nb15; nf-unsw-nb15-v3,2020,2020
+363,2026,CrossPlatform,CrossPlatform Android,2017,2020
+364,2026,,synthetically generated IoT network flow data,,
+365,2026,ISCX-VPN; USTC-TFC; CIC-IDS2017; DoHBrw,cic-ids2017; ustc-tfc2016; iscx-vpn2016; dohbrw-2020,2020,2020
+367,2026,ISCX-VPN; ISCX-Tor,iscx-vpn; iscx-nonvpn; iscx-tor; iscx-nontor,2017,2016
+368,2026,ISCX-VPN; USTC-TFC; UNSW-NB15; CICIoT2023,USTC-TFC2016; UNSW-NB15; CICIoT2023; CICIoMT2024; ISCXVPN2016(NonVPN),2023,2023
+369,2026,CSTNET-TLS1.3,cstnet-tls 1.3,2022,2021
+371,2026,UNSW-NB15,milan; shanghai; 5g nidd; unsw-nb15,2015,2015
+372,2026,CESNET,CESNET-QUIC22,,
+373,2026,USTC-TFC; CESNET,CTU-MalwareCapture; USTC-TFC2016; Datacon-2020; CESNET-TLS22; additional TLS traffic from the same collection environment,2017,2016
+374,2027,ISCX-VPN; DoHBrw; CICIoT2022,iscx-nonvpn; cira-cic-dohbrw-2020; cic-iot-2022,2022,2022
+375,2026,ISCX-VPN,ISCX-VPN,2016,2016
+376,2026,MAWI,MAWI,,
+377,2026,,uav-nidd,,
+378,2026,ISCX-VPN,iscx vpn-nonvpn scenario b,2016,2016
+379,2027,USTC-TFC; CIC-IDS2017; DoHBrw,CIC-IDS-2017 (corrected and reconstructed); DoHBrw-2020; USTC-TFC-2016,2020,2020
+380,2027,UNSW-NB15; ToN-IoT; CICIoT2023,nf-unsw-nb15-v3; nf-ton-iot-v2; cic-iot2023,2023,2023
+397,2019,,darpa 2009,,
+398,2023,MAWI,mawi; malware-traffic-analysis.net (from 2013 to now),,
+399,2022,ISCX-VPN,iscxvpn2016,2016,2016
+400,2023,CSTNET-TLS1.3,CSTNET-TLS1.3,2022,2021
+401,2024,CIC-IDS2017; CICIoT2023,browser2020; cic-ids2017; cic iot2023,2023,2023
+402,2024,ISCX-VPN; CIC-IDS2017; CSE-CIC-IDS2018; CSTNET-TLS1.3,iscx-vpn-service; iscx-vpn-app; cicids2017; cicids2018; cstnet-tls 1.3,2022,2021
+403,2024,ISCX-VPN; CIC-IDS2017,public datasets [18] (iscx vpn-nonvpn) and [19] (cic-ids2017); china science and technology network (cstnet),2017,2018
+404,2024,CIC-IDS2017,kitsune dataset; cicids-2017 dataset,2017,2018
+405,2025,ISCX-VPN; ISCX-Tor; USTC-TFC,iscx-vpn2016; ustc-tfc2016; iscxtor,2017,2016
+406,2026,ISCX-VPN; ISCX-Tor,ISCX VPN-nonVPN; ISCX Tor-nonTor,2017,2016
+407,2026,,GTT23,,
+408,2022,ISCX-VPN; ISCX-Tor,UC-Davis QUIC (QUIC Google Services); ISCX VPN-nonVPN traffic dataset (ISCX-VPN); ISCX Tor-nonTor dataset (ISCX-Tor),2017,2016
+409,2023,CIDDS-001,cidds-001,2017,2017
+410,2025,,UNSW IoT Traces; MonIoTr; IoT Sentinel,,
+411,2026,CICIoT2023,aci iot network traffic dataset 2023; ciciot 2023,2023,2023
+420,2020,,"private (darknet traffic of a network provider, 1,126 unused ip addresses, batch 1 to 3)",,
+421,2022,,smart lab - unsw; smart lab - private; large enterprise network,,
+422,2024,,private: two /24 darknets (1 December 2022 to 11 January 2023); private: university /24 honeypots (42 days),,
+424,2026,,"STAR-200K (150,000 training pairs); H&W (auxiliary sites outside the 1,600 evaluation sites)",,
+426,2021,CSIC 2010,"csic2010; drupal (private, public website of a university)",2010,2010
+427,2026,CIC-IDS2017,malware capture family project (ctu-malware); cicids2017,2017,2018
+428,2026,ISCX-VPN,iscx-vpn,2016,2016
+429,2026,ToN-IoT; CICIoT2023,ciciot2023; ton-iot,2023,2023
+430,2026,CSE-CIC-IDS2018; UNSW-NB15,CICIDS2018; UNSW-NB15,2018,2018
+431,2026,,Malware in Smart Factory,,
+432,2025,,Serbian national ISP 24h DNS request log with controlled and synthetic DNS exfiltration traces; Duck’s Party monthly web-crawl subdomains,,
+434,2022,ISCX-VPN,iscx-vpn,2016,2016
+435,2026,ISCX-Tor; CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,ISCX-Tor 2016; CIC-IDS2017; NF3-CSE-CIC-IDS2018; NF3-UNSW-NB15,2018,2018
+438,2026,CSE-CIC-IDS2018,cse-cic-ids2018,2018,2018
+439,2025,CIC-IDS2017,own kubernetes traffic; cic-ids2017,2017,2018
+440,2026,,larger trace collection for masked training (different conditions),,
+441,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+442,2026,CIC-IDS2017,CICIDS2017; Mininet SDN simulation,2017,2018
+443,2026,,CSTNET (address linkage),,
+445,2026,,IoTOwl benign-75min packet capture,,
+446,2026,,bccc-cpacket-cloud-ddos-2024,,
+449,2024,,own /24 network telescope; 50 days,,
+450,2024,CSE-CIC-IDS2018; UNSW-NB15,nf-cse-cic-ids2018-v2; nf-unsw-nb15-v2,2018,2018
+451,2025,,mobile traffic volume of 7 chinese cities,,
+452,2026,,own enterprise 802.11 captures,,
+453,2026,,ucsd network telescope; one hour of 2024-07-03,,
+454,2026,CIC-IDS2017; CSE-CIC-IDS2018,cic-ids2017; cse-cic-ids2018,2018,2018
+456,2026,,simulated infrastructure data of four clients,,
+458,2025,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+460,2025,ISCX-VPN; CIC-IDS2017,cic-ids2017; iscx-vpn,2017,2018
+462,2025,CIC-IDS2017,cic-ids2017,2017,2018
+464,2025,,Cloud VR Wi-Fi testbed (Livebox),,
+465,2024,CTU-13,ctu-13,2014,2011
+466,2024,,own lte control-plane events of one operator,,
+468,2023,CIC-IDS2017,cic-ids2017; own ecsc threat data,2017,2018
+469,2022,,ctu-malware-capture; malware samples of j. stroschein,,
+470,2026,MAWI,WIDE MAWI Samplepoint-F,,
+472,2026,CICIoT2023,CICIoT2023,2023,2023
+473,2026,CIC-IDS2017; UNSW-NB15; IoT-23; MAWI,cic-ids2017; iot-23; unsw-nb15; mawi,2020,2020
+474,2026,UNSW-NB15,darpa optc; unsw-nb15; lanl,2015,2015
+475,2026,,ereno iec 61850,,
+478,2026,,multimedia traffic; netflix streaming; youtube streaming,,
+479,2026,,"TimeRAN DataPile (including AERPAW 20, 24 and 25, Irish, Spotlight, TelecomTS, Tractor, QoE Aware, Queens, Open Ireland, WINS and NOK)",,
+480,2025,UNSW-NB15; NSL-KDD,nsl-kdd; unsw-nb15,2015,2015
+481,2025,UNSW-NB15; BoT-IoT,UNSW-NB15; BoT-IoT; Gas Pipeline,2019,2019
+482,2025,,FinApps,,
+484,2025,CIC-IDS2017; UNSW-NB15; NSL-KDD,CIC-IDS2017; UNSW-NB15; NSL-KDD,2017,2018
+485,2025,,private wlan access point telemetry,,
+486,2025,CIC-IDS2017; BoT-IoT,CIC-IDS2017; BoT-IoT,2019,2019
+488,2024,,ENTN1_subset,,
+489,2024,,private dns logs of a telecom operator,,
+490,2023,UNSW-NB15; CSIC 2010,csic2010; unsw-nb15; maliciousurl; iscxurl2016,2015,2015
+491,2022,,"private flow logs from the top 1,000 Alexa pages; private WLAN access point sequences",,
+492,2026,,"production wireless telemetry (about 4,500 networks)",,
+493,2026,,University smartphone WireGuard VPN collection,,
+494,2026,CIC-IDS2017,cic-ids2017,2017,2018
+495,2026,,"Web Application Attack Dataset (Kaggle, SQL, XSS, CMD Injection Raw Dataset)",,
+496,2026,,live cellular KPI time series,,
+499,2024,,wsn-ds,,
+501,2024,ISCX-VPN; CIC-IDS2017; CSTNET-TLS1.3,ISCX-VPN; CIC-IDS2017; CSTNET-TLS1.3; CIC-IoT (release unspecified),2022,2021
+502,2024,,HTTP responses to web-server tests,,
+503,2026,,private netflix and facebook traces,,
+504,2023,UNSW-NB15; NSL-KDD; ISCX-IDS2012,nsl-kdd; iscx ids 2012; unsw-nb15,2015,2015
+506,2025,,ICS testbed operated by POWER Engineers Inc. (INL packet captures),,
+510,2026,,cetin dataset_03; private 4-cell testbed,,
+511,2026,,Telecom Italia mobile Internet usage (Milan),,
+512,2025,UNSW-NB15,wustl-ehms-2020; unsw-nb15,2015,2015
+513,2025,ISCX-IDS2012,iscx-ids2012,2012,2012
+514,2025,CIC-DDoS2019,insdn; cic-ddos2019,2019,2019
+518,2025,CSE-CIC-IDS2018; UNSW-NB15,nf-unsw-nb15-v2; nf-cse-cic-ids2018-v2,2018,2018
+519,2024,,PNNL VPN; ACI IoT Network Traffic Dataset 2023,,
+520,2024,CICIoT2023,CICIoT2023,2023,2023
+521,2024,CICIoT2023,CICIoT2023,2023,2023
+522,2024,,NetMob 2023,,
+523,2023,,"QUIC dataset (UC Davis, Rezaei and Liu)",,
+524,2022,CIC-IDS2017; MAWI,CICIDS2017; Kitsune; RWDIDS; MAWILab,2017,2018
+525,2026,,private http payloads with vulnerability descriptions,,
+527,2026,,awid,,
+528,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT,pairs of cic-ids2017; cse-cic-ids2018; unsw-nb15; ton-iot; aci-iot-2023; wustl-iiot-2021,2020,2020
+529,2026,MAWI,campus gateway packet counts; mawi; research backbone netflow; latency probes,,
+530,2025,,simulated single-node mix network traces,,
+532,2024,ISCX-VPN; CIC-IDS2017; CSTNET-TLS1.3,CSTNET-TLS1.3 (ET-BERT as attributed by the study); ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT),2022,2021
+535,2022,,encmal2021; andmal2019,,
+536,2022,,CIC-AAGM2017; CICMalDroid 2020,,
+537,2020,,tsinghua campus dns queries,,
+541,2026,CSIC 2010,drupal web traffic; csic 2010; sr-bh 2020,2010,2010
+542,2026,ISCX-VPN; CIC-IDS2017; MAWI,ISCX-VPN2016 (NonVPN portion); CICIDS2017 (Monday subset); WIDE,2017,2018
+545,2025,UNSW-NB15; NSL-KDD,nsl-kdd; unsw-nb15,2015,2015
+546,2024,,cyber defense exercise ip flows; university campus ip flows,,
+547,2022,CIC-IDS2017; UNSW-NB15; CTU-13; ISCX-IDS2012; CSIC 2010,Botnet; CIC DoS; CICIDS-2017; CSIC HTTP 2010; CTU-13; ECML/PKDD 2007; ISCX 2012; ISOT; NDSec-1; UNSW-NB15,2017,2018
+548,2021,,Site A (industrial electrical distribution system); Site B (cyber-physical testbed),,
+549,2020,UNSW-NB15; CSIC 2010,CSIC 2010; UNSW-NB15; Malicious-URLs,2015,2015
+550,2019,ISCX-IDS2012,ISCX 2012,2012,2012
+551,2026,MAWI,mawi,,
+552,2026,,Browser; Kitsune,,
+554,2025,CIC-IDS2017; UNSW-NB15,CICIDS2017; UNSW-NB15,2017,2018
+557,2025,Edge-IIoTset,DNS names in public IoT captures including Edge-IIoTset; Cisco Umbrella; Tranco,2022,2022
+559,2022,,Telecom Italia Milan (MI); Telecom Italia Trentino (TN),,
+560,2020,,"ISCX-URL-2016; web attack payloads generated with Sqlmap, commix and XSStrike",,
+561,2026,Edge-IIoTset,edge-iiotset,2022,2022
+564,2025,,telecom italia milan; aggregated traffic of three cells,,
+565,2024,,Dataset 3 (Application data),,
+566,2024,,lte control channel of a base station in barcelona; poble-sec,,
+567,2021,,previous-day hostname sequences,,
+569,2019,,malware-traffic-analysis.net captures 2014-2017; d3m 2010-2015; ncd benign traffic 2014,,
+570,2019,CTU-13,ctu-13,2014,2011
+571,2017,CSIC 2010,csic 2010; WAF logs dataset (URLs),2010,2010
+572,2017,,mobile network operator HTTP(S) traces,,
+575,2025,,WUSTL-IIoT-2021,,
+577,2024,MAWI,private testbed; NEU; ICL; UNSW IoT; MAWI background,,
+578,2021,,own network events from web proxy logs of 348 companies,,
+579,2019,CIDDS-001,cidds-001,2017,2017
+580,2026,BoT-IoT,bot-iot,2019,2019
+581,2026,Edge-IIoTset,Edge-IIoTset; WUSTL-IIoT-2021,2022,2022
+583,2026,CIC-IDS2017,cic-ids2017,2017,2018
+584,2026,UNSW-NB15,unsw-nb15,2015,2015
+586,2025,NSL-KDD,nsl-kdd,2009,2009
+587,2025,NSL-KDD; KDD99,nsl-kdd; kdd cup 99,2009,2009
+589,2025,,source link Ds,,
+590,2023,NSL-KDD,nsl-kdd,2009,2009
+591,2023,NSL-KDD,NSL-KDD; N-BaIoT,2009,2009
+593,2021,CSE-CIC-IDS2018; CSIC 2010,csic 2010; cse-cic-ids2018; UMP,2018,2018
+594,2021,,Water Storage Tank SCADA dataset; Gas Pipeline SCADA dataset,,
+595,2021,,three weeks of internal office firewall traffic,,
+596,2021,,VirusTotal pcaps; CTU normal captures; Research Server A; Research Server B,,
+597,2020,NSL-KDD,NSL-KDD,2009,2009
+598,2019,,mississippi state university gas pipeline,,
+599,2021,CIDDS-001,cidds-001,2017,2017
+600,2020,BoT-IoT,private; bot-iot,2019,2019
+601,2019,,private http requests to dvwa; private http requests to a wordpress application,,
+604,2026,,simulated ABR trajectories from MERINA benchmark traces and UCC 4G and 5G traces,,
+607,2021,UNSW-NB15,unsw-nb15,2015,2015
+608,2025,CIC-IDS2017; NSL-KDD,nsl-kdd; cic-ids2017,2017,2018
+609,2024,CICIoT2022; CICIoT2023; Edge-IIoTset,CICIoT2022; CICIoT2023; Edge-IIoTset,2023,2023
+610,2022,,daily DNS query logs,,
+611,2026,CSE-CIC-IDS2018; UNSW-NB15; CICIoT2023; Edge-IIoTset,cse-cic-ids2018; ciciot2023; unsw-nb15; edge-iiotset; azure cloud flows; kubernetes and docker flows; synthetic flows; synthetic threat texts,2023,2023
+612,2026,,China Electric Power Research Institute cloud platform,,
+613,2026,CICIoT2023; Edge-IIoTset,Edge-IIoTset; CIC-IoT 2023,2023,2023
+614,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,cic-ids2017; cse-cic-ids2018; unsw-nb15,2018,2018
+616,2026,NSL-KDD,UAVIDS-2025; NSL-KDD,2009,2009
+617,2025,ISCX-VPN,iscx-vpn,2016,2016
+618,2025,ISCX-Tor,ISCXTor2016,2017,2016
+619,2025,,University of Minho Simulated VANETs Datasets; Car-Hacking,,
+621,2024,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+622,2023,,lanl 2015; optc,,
+623,2022,CSE-CIC-IDS2018,cse-cic-ids2018,2018,2018
+624,2022,,ECML/PKDD 2007 Web Traffic; internal web traffic and generated attacks,,
+625,2026,,ns3-rdma Fat-Tree; ns3-rdma Spine-Leaf-v1; ns3-rdma Spine-Leaf-v2,,
+626,2026,,kaggle web server access logs of zanbil.ir; organization y web server logs,,
+629,2023,CSE-CIC-IDS2018; UNSW-NB15,NF-CSE-CIC-IDS2018-v2; NF-UNSW-NB15-v2,2018,2018
+632,2026,UNSW-NB15,unsw-nb15,2015,2015
+633,2026,UNSW-NB15,unsw-nb15,2015,2015
+637,2024,,LANL; OpTC,,
+639,2022,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15,2017,2018
+648,2024,UNSW-NB15; ToN-IoT,NF-UNSW-NB15; NF-UNSW-NB15-v2; NF-ToN-IoT; NF-ToN-IoT-v2,2020,2020
+649,2024,,netmob23,,
+651,2020,CIC-IDS2017; CIDDS-001,cidds-001; cic-ids2017,2017,2018
+652,2019,,YouTube video streams,,
+653,2027,,UNSW IoT,,
+655,2020,,Milan wireless cellular traffic (Call); Milan wireless cellular traffic (Sms),,
+656,2018,ISCX-IDS2012,iscx-ids2012,2012,2012
+657,2026,,WUSTL-IIoT-2021,,
+658,2022,,Electra,,
+660,2021,,dns traffic of the malware capture facility project,,
+661,2020,,lanl; picodomain,,
+663,2018,UNSW-NB15,unsw-nb15,2015,2015
+664,2016,,pku_dns; bit_dns,,
+665,2022,,uk academic backbone traffic,,
+666,2020,,private dns queries of an isp; amritadga,,
+667,2019,,telecom italia milan,,
+668,2019,,dns queries of an isp,,
+669,2026,Edge-IIoTset,roketsan mqtt; roketsan tcp; cic-iomt2024; edge-iiotset,2022,2022
+670,2026,NSL-KDD,nsl-kdd with synthetic records of a conditional gan,2009,2009
+671,2025,CIC-IDS2017; UNSW-NB15,UNSW-NB15; CICIDS 2017,2017,2018
+672,2024,,labeledflows 2017; labeledflows 2019,,
+673,2023,,website fingerprinting traces of rimmer et al.,,
+676,2018,CTU-13,ctu-13,2014,2011
+678,2026,,Smart-grid IED records (bhartiahujaexm-cyber/Sage),,
+681,2025,ISCX-VPN; ToN-IoT,CTU-MAL-CAP; VNAT; ISCX-VPN-2016; Ton-IoT,2020,2020
+682,2024,CIC-IDS2017; NSL-KDD,cic-ids2017; nsl-kdd,2017,2018
+683,2024,UNSW-NB15; NSL-KDD; CIC-DDoS2019; KDD99,cicddos2019; nsl-kdd; unsw-nb15; kdd cup 99,2019,2019
+685,2023,,Online Video (OV); Social Network Service (SNS); Sports Forum (SF); Identity Management (IdM),,
+686,2025,ToN-IoT; MAWI,TON; CA; CIDDS (edition unspecified); DC; UGR16; CAIDA; MAWI,2020,2020
+687,2026,USTC-TFC; CIC-IDS2017,DataCon2020; CIC-IDS2017; USTC-TFC2016,2017,2018
+688,2025,CSIC 2010,CSIC 2010; CSIC TORPEDA 2012; ECML/PKDD 2007; School 2023,2010,2010
+689,2026,,temporal drift traces from Deng et al.,,
+690,2026,,"Sepolia (Infura, Alchemy and QuickNode)",,
+691,2026,USTC-TFC; CICIoT2023,USTC-TFC; CIC-IoT-2023; LLM-Services,2023,2023
+692,2026,,CipherSpectrum,,
+693,2024,,"private mobile app, DoH, IoT and PC traffic (d1–d4)",,
+694,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CSTNET-TLS1.3,ISCX-Tor; ISCX-VPN; USTC-TFC; CSTNET-TLS1.3,2022,2021
+695,2025,,Abilene; GÉANT; WS-DREAM,,
+696,2024,,Abilene,,
+697,2025,CSE-CIC-IDS2018; UNSW-NB15; NSL-KDD; CIC-DDoS2019,NSL-KDD; UNSW-NB15; CIC-IDS-2018; CSE-DDoS-2019,2019,2019
+698,2026,CIC-IDS2017; CTU-13,MCFP (including CTU-13); CIC-IDS2017,2017,2018
+699,2026,CIC-IDS2017; ToN-IoT; DoHBrw,ToN-IoT; DoHBrw; CICIDS,2020,2020
+700,2023,UNSW-NB15; ToN-IoT; BoT-IoT,NF-UNSW-NB15-v2; NF-ToN-IoT; NF-BoT-IoT,2020,2020
+701,2025,CIC-IDS2017; UNSW-NB15; ToN-IoT,CIC-IDS2017; UNSW-NB15; ToN-IoT,2020,2020
+702,2024,,PDNS-Net (DNS and mDNS),,
+704,2025,USTC-TFC; CIC-IDS2017,CTU-Malware; CIC-IDS2017; USTC-TFC 2016,2017,2018
+706,2025,,PowerDuck,,
+707,2020,,DeepCorr,,
+708,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022,ISCX-VPN (YaTC); ISCX-Tor (YaTC); USTC-TFC (YaTC); CICIoT2022 (YaTC); campus production network (netFound),2022,2022
+709,2027,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,NF-CSE-CIC-IDS2018; NF-UNSW-NB15; NF-ToN-IoT; NF-BoT-IoT,2020,2020
+710,2026,CIC-IDS2017,CIC-IDS2017; VCA,2017,2018
+711,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022; CrossPlatform,CICIoT2022; CrossPlatform Android and iOS; ISCX-VPN; USTC-TFC; ISCX-Tor,2022,2022
+712,2026,,simulated flows from skewed size distributions,,
+713,2025,CSE-CIC-IDS2018; ToN-IoT; BoT-IoT,NF-BoT-IoT-v2; NF-ToN-IoT-v2; NF-CSE-CIC-IDS2018-v2,2020,2020
+714,2026,,Abilene; GÉANT; WS-DREAM,,
+715,2026,CIC-IDS2017; DoHBrw; MAWI,CIRA-CIC-DoHBrw2020; CIC-IDS2017; MAWILab; CSD,2020,2020
+716,2026,CIC-IDS2017,Campus; LANL; OpTC; CI-2017,2017,2018
+717,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+718,2026,ToN-IoT; BoT-IoT; Edge-IIoTset,ToN-IoT; BoT-IoT; Edge-IIoTset,2022,2022
+719,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,CSE-CIC-IDS2018; NF-UNSW-NB15-v3; CIC-IDS2017,2018,2018
+720,2026,CIC-IDS2017; NSL-KDD; CIC-DDoS2019,CIC-IDS2017; NSL-KDD; CIC-DDoS2019,2019,2019
+721,2023,,MIRAGE19; AppClassNet,,
+723,2026,,paired Tor connections D1–D3,,
+725,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+726,2026,,Tor traces collected by the authors,,
+727,2027,CIC-IDS2017; UNSW-NB15; Edge-IIoTset,UNSW-NB15; CIC-IDS2017; Edge-IIoTset; ctu-normal,2022,2022
+728,2026,,meng et al. multi-tab tor traces,,
+729,2026,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+730,2026,CICIoT2022; CICIoT2023; IoT-23,CICIoT2022; CICIoT2023; IoT-23,2023,2023
+731,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CSTNET-TLS1.3,cicmalanal2017; CSTNET-TLS1.3; ISCX-VPN; ISCX-Tor; USTC-TFC; xd-tls-2025 campus gateway traffic,2022,2021
+732,2026,ISCX-VPN,ISCX-VPN; routeviews bgp paths,2016,2016
+733,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15; NSL-KDD,CSE-CIC-IDS2018; lanl; NSL-KDD; CIC-IDS2017; UNSW-NB15,2018,2018
+734,2025,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT,ToN-IoT; UNSW-NB15; CSE-CIC-IDS2018,2020,2020
+735,2025,,awf,,
+736,2025,,awf,,
+737,2024,,"darknet traffic (/24, october 2022); honeypot traffic (t-pot, october 2022)",,
+738,2027,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+739,2027,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15,2017,2018
+740,2026,CIC-DDoS2019,CIC-DDoS2019,2019,2019
+741,2026,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022; CrossPlatform,ISCX-VPN; ISCX-Tor; CrossPlatform; USTC-TFC; CICIoT2022,2022,2022
+742,2026,,graphdapp,,
+743,2026,ToN-IoT; BoT-IoT; CICIoT2023,ToN-IoT; BoT-IoT; CICIoT2023,2023,2023
+744,2026,,private ipfix flow records of the géant backbone,,
+746,2027,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT,unsw-nb15; cse-cic-ids2018; ton-iot,2020,2020
+747,2026,,private windows firewall log of one host over 60 days,,
+748,2026,CIC-IDS2017; CSE-CIC-IDS2018; NSL-KDD,NSL-KDD; CIC-IDS2017; CSE-CIC-IDS2018,2018,2018
+749,2026,,"private (corporate gateway, 40 GB)",,
+750,2026,DoHBrw,DoHBrw; own capture,2020,2020
+751,2026,CICIoT2022,mon(iot)r; CICIoT2022,2022,2022
+752,2026,ISCX-VPN; CSE-CIC-IDS2018; UNSW-NB15,ISCX-VPN; mirage-2019; CSE-CIC-IDS2018; UNSW-NB15,2018,2018
+753,2026,CIC-IDS2017; CSE-CIC-IDS2018; CSTNET-TLS1.3,CSTNET-TLS1.3; CSE-CIC-IDS2018; CIC-IDS2017,2022,2021
+754,2026,,Browser (NetMamba+); Kitsune (NetMamba+),,
+756,2027,,"smartthings (france, spain, united states); argus smart home data (germany)",,
+757,2026,,campus network traffic (534 gb); malware-traffic-analysis.net,,
+758,2026,MAWI,mawi,,
+759,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+760,2026,UNSW-NB15,UNSW-NB15,2015,2015
+761,2026,UNSW-NB15; CIC-DDoS2019,UNSW-NB15; CIC-DDoS2019,2019,2019
+762,2026,CSE-CIC-IDS2018,nf-cse-cic-ids2018-v2,2018,2018
+763,2027,ToN-IoT; CICIoT2023; Edge-IIoTset,ToN-IoT; Edge-IIoTset; CICIoT2023,2023,2023
+764,2026,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,UNSW-NB15; BoT-IoT; ToN-IoT; CSE-CIC-IDS2018,2020,2020
+766,2027,,instant messaging dataset of erdenebaatar et al.,,
+767,2026,CIC-IDS2017; UNSW-NB15,UNSW-NB15; CIC-IDS2017; NF-UNSW,2017,2018
+768,2026,CICIoT2023,CICIoT2023,2023,2023
+769,2027,UNSW-NB15; MAWI,MAWI (Pcap-Encoder); UNSW-NB15 (Pcap-Encoder); campus traffic (Pcap-Encoder),2015,2015
+770,2027,CSE-CIC-IDS2018; UNSW-NB15; NSL-KDD,NSL-KDD; UNSW-NB15; CSE-CIC-IDS2018,2018,2018
+771,2026,CIC-IDS2017; CICIoT2023,CIC-IDS2017; CICIoT2023,2023,2023
+772,2026,Edge-IIoTset,Edge-IIoTset,2022,2022
+773,2026,CSE-CIC-IDS2018; UNSW-NB15,CSE-CIC-IDS2018; UNSW-NB15,2018,2018
+774,2026,CSE-CIC-IDS2018; BoT-IoT,BoT-IoT; CSE-CIC-IDS2018,2019,2019
+775,2026,ToN-IoT,private industrial iot testbed traffic; ToN-IoT,2020,2020
+776,2026,,mobile traffic and user counts of 3 chinese cities; rsrp1 and rsrp2 signal power data,,
+777,2025,ISCX-VPN; CIC-IDS2017,ISCX-VPN; CIC-IDS2017; CSTNET traffic,2017,2018
+778,2025,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+780,2026,ISCX-VPN; ISCX-Tor; USTC-TFC,sjtu-an21; ISCX-Tor; ISCX-VPN; USTC-TFC; ciciot,2017,2016
+781,2025,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15; logs of a simulated enterprise network,2017,2018
+782,2025,ISCX-VPN; USTC-TFC; CSE-CIC-IDS2018,CSE-CIC-IDS2018; USTC-TFC; ISCX-VPN,2018,2018
+783,2025,ToN-IoT; BoT-IoT,wustl-iiot-2021; BoT-IoT; ToN-IoT,2020,2020
+784,2025,,dapt2020,,
+785,2025,CSIC 2010,CSIC 2010; fwaf,2010,2010
+786,2025,,nudt mobile traffic,,
+787,2025,,n-baiot,,
+788,2025,,private http packets from honeypots at three internet service providers,,
+789,2025,,gotham dataset 2025,,
+790,2026,USTC-TFC; UNSW-NB15; ToN-IoT; CIC-DDoS2019,mqtt-iot-ids2020; UNSW-NB15; USTC-TFC; CIC-DDoS2019; ToN-IoT,2020,2020
+791,2025,CTU-13,CTU-13,2014,2011
+792,2025,,s4x15; epic; blaq_0; swat; modbus scada #1,,
+793,2025,,uwf-zeekdata22,,
+794,2025,,pdns-net (passive dns records of dnsdb),,
+795,2026,CESNET,CESNET-TLS22; CESNET-QUIC22,,
+796,2025,UNSW-NB15,UNSW-NB15,2015,2015
+797,2025,CIC-IDS2017,CIC-IDS2017,2017,2018
+798,2024,CSE-CIC-IDS2018,CSE-CIC-IDS2018; app60,2018,2018
+799,2024,CSE-CIC-IDS2018; UNSW-NB15,UNSW-NB15; CSE-CIC-IDS2018,2018,2018
+801,2024,,abilene; cernet; geant,,
+802,2024,ISCX-VPN,ISCX-VPN,2016,2016
+803,2024,CSIC 2010,CSIC 2010; httpparams; fwaf; sr-bh 2020; own iot capture,2010,2010
+804,2023,,university dns traffic,,
+805,2023,CIC-DDoS2019,CIC-DDoS2019,2019,2019
+806,2023,,unsw iot traces,,
+807,2022,UNSW-NB15; NSL-KDD,NSL-KDD; UNSW-NB15,2015,2015
+808,2022,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,UNSW-NB15; CIC-IDS2017; CSE-CIC-IDS2018,2018,2018
+809,2022,CSE-CIC-IDS2018; UNSW-NB15; KDD99,KDD99; UNSW-NB15; CSE-CIC-IDS2018,2018,2018
+810,2022,CIC-IDS2017; CSE-CIC-IDS2018,CSE-CIC-IDS2018; CIC-IDS2017,2018,2018
+811,2027,UNSW-NB15; ToN-IoT; BoT-IoT,BoT-IoT; ToN-IoT; UNSW-NB15,2020,2020
+812,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+813,2026,USTC-TFC; DoHBrw,ustc-tfc; dohbrw,2020,2020
+815,2026,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15,2017,2018
+816,2026,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,2018,2018
+817,2026,,n-baiot,,
+818,2026,NSL-KDD,NSL-KDD,2009,2009
+819,2026,NSL-KDD,NSL-KDD,2009,2009
+820,2026,CIC-IDS2017; CSE-CIC-IDS2018; CICIoT2023,CIC-IDS2017; CSE-CIC-IDS2018; CICIoT2023,2023,2023
+821,2026,CIC-DDoS2019,CIC-DDoS2019,2019,2019
+823,2026,IoT-23,IoT-23,2020,2020
+824,2025,ISCX-VPN; ISCX-Tor; CSTNET-TLS1.3,ISCX-VPN; ISCX-Tor; CSTNET-TLS1.3,2022,2021
+825,2025,CIC-IDS2017; ToN-IoT; NSL-KDD; CIC-DDoS2019,NSL-KDD; CIC-IDS2017; ToN-IoT; CIC-DDoS2019,2020,2020
+826,2025,,lanl,,
+827,2025,,private mms capture from a testbed with intelligent electronic devices,,
+828,2025,,cic-darknet2020,,
+829,2025,UNSW-NB15,UNSW-NB15,2015,2015
+830,2025,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15,2018,2018
+831,2025,,"own testbed captures of zoom, microsoft teams, tencent meeting, feishu",,
+832,2025,CIC-IDS2017; UNSW-NB15,CIC-IDS2017; UNSW-NB15,2017,2018
+833,2025,,caida annotated anonymized telescope packets; nicter darknet sensor d,,
+834,2025,USTC-TFC,unb-iscx; USTC-TFC,2017,2016
+836,2024,,lanl authentication events,,
+837,2024,UNSW-NB15,UNSW-NB15,2015,2015
+838,2024,CIC-IDS2017; CSE-CIC-IDS2018,CIC-IDS2017; CSE-CIC-IDS2018,2018,2018
+839,2023,CIDDS-001,CIDDS-001,2017,2017
+840,2023,,chinese ics ctf; prosoft lab,,
+841,2023,,cic-darknet2020,,
+842,2022,,datacon2021,,
+843,2022,,lanl; optc,,
+844,2026,CESNET,CESNET-QUIC22,,
+845,2026,,nudt-mobile,,
+846,2026,,internet microscope,,
+847,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+849,2026,UNSW-NB15,UNSW-NB15,2015,2015
+850,2026,MAWI,MAWI,,
+851,2026,UNSW-NB15,UNSW-NB15,2015,2015
+852,2026,,telecom italia milan,,
+853,2025,,sr-bh 2020,,
+854,2025,ISCX-VPN; ISCX-Tor; DoHBrw,NUDT-Mobile; ISCX-VPN; ISCX-Tor; DoHBrw,2020,2020
+855,2025,,sr-bh 2020,,
+856,2025,DoHBrw,DoHBrw; doh-tunnel-traffic-hkd,2020,2020
+857,2026,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT,ToN-IoT; BoT-IoT; UNSW-NB15; CSE-CIC-IDS2018,2020,2020
+858,2025,UNSW-NB15; KDD99,UNSW-NB15; KDD99,2015,2015
+859,2025,,jiangsu mobile traffic,,
+860,2025,,telecom italia milan,,
+861,2025,,cyber defense exercise ip flows; university campus ip flows,,
+862,2026,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT,CSE-CIC-IDS2018; ToN-IoT; UNSW-NB15; campus dns traffic; isp recursive dns traffic,2020,2020
+863,2025,ISCX-VPN; ISCX-Tor,ISCX-VPN; ISCX-Tor,2017,2016
+864,2024,UNSW-NB15,UNSW-NB15,2015,2015
+865,2024,USTC-TFC,malware-traffic-analysis.net; USTC-TFC; tii-ssrc-23,2017,2016
+866,2024,,unsw iot traces,,
+867,2023,,own wi-fi air interface capture,,
+868,2023,,self-collected iot attack data,,
+870,2023,UNSW-NB15; NSL-KDD; KDD99,KDD99; NSL-KDD; UNSW-NB15,2015,2015
+871,2023,,lanl 2015,,
+872,2023,CSIC 2010,CSIC 2010; github payload lists; private (campus web logs and security alerts),2010,2010
+873,2023,,labayen et al. user activity traffic,,
+874,2023,ISCX-IDS2012,ISCX-IDS2012,2012,2012
+875,2022,,private campus traffic,,
+876,2022,,"campus resolver dns queries of 61,870 addresses",,
+877,2022,,telecom italia milan,,
+878,2027,CIC-IDS2017,cic-ids2017,2017,2018
+879,2027,ToN-IoT,ToN-IoT; im-iot,2020,2020
+880,2026,USTC-TFC; CTU-13,CTU-13; USTC-TFC; isac,2017,2016
+882,2026,CIC-IDS2017; UNSW-NB15; NSL-KDD,UNSW-NB15; NSL-KDD; CIC-IDS2017; bhp optical burst switching; x-iiotid; uavattack; cp-uav,2017,2018
+883,2026,,"pisces (municipal network, 2025)",,
+884,2027,CIC-IDS2017,CIC-IDS2017,2017,2018
+885,2026,UNSW-NB15; ToN-IoT,UNSW-NB15; ToN-IoT,2020,2020
+886,2026,CTU-13,CTU-13,2014,2011
+887,2026,NSL-KDD,NSL-KDD,2009,2009
+888,2026,ToN-IoT; IoT-23,ToN-IoT; IoT-23,2020,2020
+889,2026,,synthetic 6g edge telemetry,,
+890,2026,CSE-CIC-IDS2018; ToN-IoT,private 5g testbed traffic; CSE-CIC-IDS2018; ToN-IoT,2020,2020
+891,2026,,fcc broadband; norway 3g/hsdpa; belgium 4g/lte; oboe; acm multimedia grand challenge; private traces of a video platform,,
+894,2025,,unnamed public datasets; private gateway traffic,,
+895,2025,,e3-theia,,
+896,2025,CIC-IDS2017,CIC-IDS2017; cic modbus 2023,2017,2018
+897,2025,,CICIoMT2024,,
+898,2025,,lanl; optc,,
+899,2024,,5g-nidd; kitsune,,
+900,2024,,"own 5g urllc delay traces (pctcp, pcudp, wsludp)",,
+901,2024,,passive dns logs of three isps in china,,
+902,2025,CSE-CIC-IDS2018; ToN-IoT; BoT-IoT,BoT-IoT; ToN-IoT; CSE-CIC-IDS2018,2020,2020
+903,2023,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+904,2022,,private dns logs of an internet service provider,,
+905,2020,,nict darknet sensor,,
+906,2027,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+908,2026,CICIoT2022,browser (flowprint); seu-quic2022; CICIoT2022,2022,2022
+909,2026,,own capture (one-month dns log of an internet service provider),,
+910,2025,ISCX-VPN; CIC-IDS2017,ISCX-VPN (ET-BERT); CIC-IDS2017 (ET-BERT); CSTNET traffic (ET-BERT),2017,2018
+911,2025,,own capture (iot traffic of five smart gateways),,
+912,2025,ISCX-VPN; ISCX-Tor; USTC-TFC; CICIoT2022; CrossPlatform,CrossPlatform; ISCX-Tor; ISCX-VPN; CICIoT2022; USTC-TFC,2022,2022
+913,2025,,own campus network traffic (50 GB),,
+914,2025,,ze-cdt,,
+915,2026,,private laboratory office network traffic (20 gb),,
+916,2024,CIC-IDS2017; UNSW-NB15; BoT-IoT; NSL-KDD,CIC-IDS2017; UNSW-NB15; NSL-KDD; BoT-IoT; nf-unsw-nb15-v1; nf-unsw-nb15-v2; nf-bot-iot-v1,2019,2019
+917,2024,,uwf-zeekdata22,,
+918,2021,,dns queries of automated visits to the alexa top 100 and top 2500 sites,,
+919,2021,CIC-IDS2017; CIC-DDoS2019,CIC-IDS2017; CIC-DDoS2019,2019,2019
+920,2018,,private http flow records from the mobile core network of an internet service provider,,
+921,2027,ISCX-VPN; ISCX-Tor,iscx-bot2014; vnat; ISCX-VPN; ISCX-Tor,2017,2016
+922,2026,CIC-DDoS2019,CIC-DDoS2019,2019,2019
+923,2026,,own wi-fi access point device counts (university of the witwatersrand),,
+924,2025,CIC-IDS2017; DoHBrw,DoHBrw; CIC-IDS2017,2020,2020
+925,2025,CTU-13,CTU-13; ISCX-Botnet2014,2014,2011
+926,2024,,own passive dns data,,
+927,2023,,4sics,,
+928,2022,,ss7 traffic of a european telecom operator; jss7 attack simulator,,
+929,2021,,own capture (IP flows of an internet service provider),,
+930,2021,,own isp flow data,,
+931,2021,MAWI,MAWI; kitsune,,
+932,2021,CIC-IDS2017,CIC-IDS2017,2017,2018
+933,2021,CIDDS-001,CIDDS-001; nkd-01,2017,2017
+934,2020,,youtube video streams,,
+935,2020,,lanl,,
+936,2020,,private dns logs of an internet service provider,,
+937,2020,,uc davis quic,,
+938,2020,CSIC 2010,CSIC 2010,2010,2010
+939,2019,,private passive dns traffic of three internet service providers in china,,
+940,2019,,private dns traffic of a campus network,,
+941,2019,,passive dns traffic of cstnet,,
+942,2019,CSIC 2010,CSIC 2010,2010,2010
+943,2019,,private dns traffic of an enterprise network,,
+944,2017,KDD99,KDD99,1999,1999
+945,2017,,malware-traffic-analysis.net captures 2014-2017; d3m 2010-2015; ncd benign traffic 2014,,
+946,2016,,"private ipfix, dns and dhcp records of routers; wikipedia",,
+947,2015,,https traces of liberatore and levine,,
+948,2026,CSE-CIC-IDS2018; UNSW-NB15; ToN-IoT; BoT-IoT; Edge-IIoTset,insdn; UNSW-NB15; BoT-IoT; ToN-IoT; CSE-CIC-IDS2018; Edge-IIoTset,2022,2022
+949,2026,,5gad-2022,,
+950,2025,,telecom italia (milan and trentino),,
+951,2025,,private traffic of an amarisoft 5g testbed,,
+952,2023,,cloud vr gaming traces of zhao et al.,,
+953,2022,,private traffic of the core switch of a power cloud data center,,
+954,2022,,labayen et al. user activity traffic,,
+955,2021,,wikipedia; awid,,
+956,2022,,lanl 2015; cert 6.2 (synthetic),,
+957,2021,,datacon 2019,,
+958,2020,CIDDS-001,CIDDS-001,2017,2017
+959,2019,,cn2018-5,,
+960,2019,CTU-13,CTU-13; cn2018-5,2014,2011
+961,2019,CTU-13,CTU-13; ugr'16,2014,2011
+962,2018,ISCX-IDS2012,ISCX-IDS2012,2012,2012
+963,2018,,lanl,,
+964,2017,,own https traffic of 21 networks; alexa top domains,,
+965,2017,,own https traffic of 21 networks; alexa top domains,,
+966,2017,,d3m 2010-2015; bos 2014-2016; ncd benign traffic 2014,,
+967,2026,CIC-IDS2017,insdn; CIC-IDS2017,2017,2018
+968,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+969,2026,CIC-IDS2017; UNSW-NB15,UNSW-NB15; CIC-IDS2017,2017,2018
+971,2027,NSL-KDD,NSL-KDD,2009,2009
+972,2026,CIC-IDS2017,CIC-IDS2017,2017,2018
+973,2027,CIC-IDS2017; CSE-CIC-IDS2018; UNSW-NB15; DoHBrw; Edge-IIoTset,CIC-IDS2017; CSE-CIC-IDS2018; Edge-IIoTset; UNSW-NB15; jeřábek doh corpus; DoHBrw; tqh-c2,2022,2022
+974,2026,,campus 1 border gateway traffic (netfound corpus),,
+975,2025,UNSW-NB15; NSL-KDD; CIC-DDoS2019,CTCS-3 simulation; NSL-KDD; Water Storage Tank; CIC-DDoS2019; UNSW-NB15,2019,2019
+976,2025,ISCX-VPN; USTC-TFC; CSE-CIC-IDS2018,CSE-CIC-IDS2018 (T-Sanitation); USTC-TFC (T-Sanitation); ISCX-VPN (T-Sanitation),2018,2018
+977,2025,UNSW-NB15,UNSW-NB15,2015,2015
+978,2025,CSE-CIC-IDS2018,CSE-CIC-IDS2018,2018,2018
+979,2025,CIC-IDS2017; UNSW-NB15; NSL-KDD,CIC-IDS2017; NSL-KDD; UNSW-NB15,2017,2018
+980,2025,,seattle; planetlab; harvard226,,
+981,2024,CIC-IDS2017,CIC-IDS2017; hai,2017,2018
+982,2024,NSL-KDD,NSL-KDD,2009,2009
+983,2024,CIC-IDS2017,CIC-IDS2017,2017,2018
+984,2022,CSE-CIC-IDS2018,CSE-CIC-IDS2018,2018,2018
+985,2022,,awf,,
+986,2022,NSL-KDD,NSL-KDD,2009,2009
+987,2022,NSL-KDD,NSL-KDD,2009,2009
+988,2022,NSL-KDD,NSL-KDD,2009,2009
+989,2022,,telecom italia (milan and trentino),,
+990,2021,CIC-IDS2017,CIC-IDS2017,2017,2018
+991,2020,NSL-KDD,NSL-KDD,2009,2009
+992,2020,NSL-KDD,NSL-KDD,2009,2009
+993,2022,CTU-13; ISCX-IDS2012,CTU-13; ISCX-IDS2012,2014,2012
+994,2019,NSL-KDD,NSL-KDD,2009,2009
+995,2019,NSL-KDD,NSL-KDD,2009,2009
+996,2019,CIC-IDS2017; UNSW-NB15; NSL-KDD; KDD99,KDD99; NSL-KDD; UNSW-NB15; CIC-IDS2017,2017,2018
+997,2018,,china unicom tianjin,,
+998,2018,UNSW-NB15,UNSW-NB15,2015,2015
+999,2016,KDD99,KDD99,1999,1999
+1000,2026,CTU-13,CTU-13,2014,2011
+1001,2027,ISCX-VPN; DoHBrw,ISCX-VPN; androidvpn; DoHBrw,2020,2020
+1002,2025,,uc davis quic,,
+1003,2025,,universidad del cauca flows of 75 applications,,
+1004,2026,,state grid power plant network; state grid backbone network 1,,
+1005,2025,,cortez internet traffic (2004-2005); simulated leo satellite traffic,,
+1006,2023,UNSW-NB15; KDD99,KDD99; UNSW-NB15,2015,2015
+1007,2022,NSL-KDD,NSL-KDD,2009,2009
+1008,2022,KDD99,KDD99,1999,1999
+1009,2021,,bc-poct89,,
+1010,2020,NSL-KDD,NSL-KDD,2009,2009
+1011,2020,NSL-KDD,NSL-KDD,2009,2009
+1012,2022,KDD99,KDD99,1999,1999
+1013,2019,CTU-13,ctu-13,2014,2011
+1014,2027,UNSW-NB15,UNSW-NB15,2015,2015
+1015,2025,UNSW-NB15,UNSW-NB15; 5g-nidd,2015,2015
+1016,2025,,mqtt-iot-ids2020,,
+1017,2024,MAWI,"WIDE Project; artificial traffic from poisson, uniform and beta distributions",,
+1018,2022,,own capture (zoom video packets from three rooms),,
+1019,2021,NSL-KDD; CSIC 2010,CSIC 2010; malicious url list of faizan ahmad; NSL-KDD,2010,2010

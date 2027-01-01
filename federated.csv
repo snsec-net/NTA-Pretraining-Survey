@@ -1,0 +1,27 @@
+study,compared,measure,unit,central,federated,place,remark
+110,yes,macro F1,fraction,0.89; 0.90; 0.66; 0.73,0.89; 0.90; 0.61; 0.66,"p. 3, Sec. B; scores: p. 4, Tables I and II",The last two pairs leave out earlier days.
+141,yes,accuracy; balanced accuracy,percent,96.92; 62.09; 98.68; 97.83,97.34; 56.5; 97.07; 95.06,"Sec. 7.1; comparison: Sec. 7.2, Tables 4 and 5","Averages over 11 numbers of labeled flows from 200 to 40,000, both measures for eight classes, then for two."
+150,no,-,-,-,-,"p. 3, Eq. 2",-
+164,no,-,-,-,-,"p. 3, Sec. D",-
+165,no,-,-,-,-,"p. 3, Sec. C",-
+166,yes,accuracy,percent,96.29; 98.76,95.88; 98.24,pp. 1 and 14,The central scores come from an earlier paper of the authors.
+249,no,-,-,-,-,"pp. 3-4, Sec. A",-
+275,no,-,-,-,-,p. 10,Only the shared encoder is exchanged.
+277,yes,average F1,fraction,0.89,0.89,"p. 3, Sec. B; scores: p. 7, text",All senders.
+341,no,-,-,-,-,p. 7,-
+364,no,-,-,-,-,p. 3,-
+456,no,-,-,-,-,p. 5,-
+523,yes,accuracy,percent,97.93; 94.04,97.81; 91.08,"p. 5, Sec. 4; scores: p. 11, Table 3","Incremental sampling, then simple sampling."
+545,no,-,-,-,-,pp. 7 and 10,-
+559,no,-,-,-,-,pp. 5 and 9,Pretrains on the forecast itself. The sites also send features of their traffic.
+565,yes,F1,percent,82.07; 72.91; 94.51; 91.58,79.54; 72.38; 94.35; 91.44,"p. 147, Table 7.1, and p. 131, Table 6.1","Applications from traffic with all and with 20% of the labels, then environment from radio measurements with 30% of the labels and two encoders."
+612,no,-,-,-,-,"pp. 5 and 8, Eq. 8",-
+709,yes,macro F1,percent,82.6,82.7,"p. 4; scores: p. 10, Table VI",The contrastive loss uses class labels.
+713,no,-,-,-,-,pp. 5 and 7,The contrastive loss uses class labels.
+718,no,-,-,-,-,"p. 6, Algorithm 1, and p. 10, Fig. 1 (setup A)",Pretraining without and tuning with differential privacy.
+759,yes,F1,percent,99.93; 99.93,99.93; 45.94,"p. 6, Table II","Five similar sites, then five sites that divide the data by the type of attack. With two and ten similar sites, the federated score is 98.94 and 99.51."
+764,no,-,-,-,-,pp. 6 and 8,-
+797,no,-,-,-,-,"p. 3, Algorithm","Only the two heads are trained at the sites, and the vectors go to the server."
+822,no,-,-,-,-,"p. 4, Sec. 3.8",-
+878,no,-,-,-,-,p. 9,-
+885,yes,NMI; ARI; accuracy; F1,-,-,-,"pp. 5-7, Sec. 4.1 to 4.3; comparison: p. 12, Sec. 5.3.6, and p. 13, Fig. 9","The bars of Fig. 9 have no numbers, and pooled training is slightly ahead on most measures. Each site holds other links between the same flows."

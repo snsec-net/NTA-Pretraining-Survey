@@ -1,0 +1,974 @@
+pretraining_left,random_start_stated,label,page,key,study,dataset,table,metric,with_pretraining,from_scratch,edition,page_basis,pretrained_model
+none,no,No,11,G1,9,QUIC,Table 3,accuracy,81.5,74.51,arXiv 1812.09761v2,PDF,Yes
+none,no,-,12,G2,9,Ariel (OS labels),Table 4,accuracy,81.66,53.37,arXiv 1812.09761v2,PDF,W+A
+not clear,no,BoTNet (supervised),16,G3,29,UNSW-NB15,Table 8,F1-score,92.41,95.32,Journal article,PDF,Linear evaluation
+not clear,no,BoTNet (supervised),19,G4,29,NSL-KDD,Table 15,F1-score,92.27,99.34,Journal article,PDF,Our model
+not clear,no,BoTNet (supervised),19,G5,29,CIC IDS2017 (Wednesday-workingHours.csv),Table 16,F1-score,95.50,98.44,Journal article,PDF,Our model
+not clear,no,BoTNet (supervised),18,G6,29,KDD CUP99,Table 13,F1-score,99.53,99.94,Journal article,PDF,Our model
+not clear,no,BoTNet (supervised),19,G7,29,CIDDS_001,Table 14,F1-score,98.46,99.87,Journal article,PDF,Our model
+none,no,w/o pre-training(packet),7,G8,40,ISCX-VPN-App,Table 4,F1-score,93.95,56.38,arXiv 2202.06335v2,PDF,ET-BERT(packet)(full model)
+none,no,GRU,4,G9,44,UNSW-NB15 (1%),Table II,F1-score,79.36,77.07,Conference paper,PDF,GRU+Pretraining
+none,no,GRU,4,G10,44,CICIDS-2017 (0.1%),Table II,F1-score,97.74,96.4,Conference paper,PDF,GRU+Pretraining
+none,no,GRU,4,G11,44,TON-IoT (0.1%),Table II,F1-score,98.28,97.77,Conference paper,PDF,GRU+Pretraining
+none,no,4 | w/o pre-training,7,G12,45,CSTNET-300,Table III,F1-score,94.09,77.88,Conference paper,PDF,METC-MVAE(full model)
+none,no,Standard Learning,480,G13,49,Dataset B,Table II,100 - MAPE,84.36,86.42,IEEE CCNC 2023,printed,Transfer Learning
+none,no,Standard Learning,480,G14,49,Dataset C,Table II,100 - MAPE,77,77.47,IEEE CCNC 2023,printed,Transfer Learning
+none,no,Standard Learning,480,G15,49,Dataset D,Table II,100 - MAPE,82.91,79.42,IEEE CCNC 2023,printed,Transfer Learning
+none,no,Standard Learning,480,G16,49,Dataset E,Table II,100 - MAPE,84.43,84.58,IEEE CCNC 2023,printed,Transfer Learning
+none,no,w/o pre-train,17,G17,68,CIC-IDS-2018,Table 6,F1-score,99.958,99.833,Conference paper,PDF,Flow-MAE (full)
+none,no,w/o pre-train,17,G18,68,USTC-TFC-2016,Table 6,F1-score,99.86,98.756,Conference paper,PDF,Flow-MAE (full)
+none,no,w/o pre-train,17,G19,68,ISCX-VPN-App,Table 6,F1-score,99.90,98.78,Conference paper,PDF,Flow-MAE (full)
+none,no,w/o pre-train,17,G20,68,ISCX-VPN-Service,Table 7,F1-score,99.17,97.62,Conference paper,PDF,Flow-MAE (full)
+none,no,w/o pre-train,17,G21,68,ISCX-Tor-2016,Table 7,F1-score,99.45,17.218,Conference paper,PDF,Flow-MAE (full)
+none,no,w/o pre-train,17,G22,68,Cross-Platform (Android),Table 7,F1-score,99.21,96.439,Conference paper,PDF,Flow-MAE (full)
+none,no,ResNet,16,G23,72,Natural gas pipeline (Mississippi State University),Table 4,F1-score,96,93,Journal article,PDF,Our Model
+none,no,w/o PLI+CPT,7,G24,74,C-P215,Table IV,F1-score,93.73,92.01,IEEE SECON 2023 proceedings PDF,PDF,w/o PLI
+none,no,w/o CPT,8,G25,74,ISCX-17,Table VI,F1-score,83.09,78.54,IEEE SECON 2023 proceedings PDF,PDF,PLI+CPT
+none,no,w/o PLI+CPT,7,G26,74,C-TLS1.3,Table IV,F1-score,93.62,92.4,IEEE SECON 2023 proceedings PDF,PDF,w/o PLI
+none,no,w/o CPT,8,G27,74,CIC2019,Table VI,F1-score,93.19,91.24,IEEE SECON 2023 proceedings PDF,PDF,PLI+CPT
+none,no,Without pretraining,13,G28,76,Bot-IoT,Table 4,F1-score,99.46,88.68,"Sensors 23(16), 7215. PDF version of record 2023-08-17",PDF,With pretraining (ours)
+none,no,DF [33],11,G29,78,AWF1 (5 labeled traces per site),Table 2,accuracy,89.7,60.9,ACM CCS 2023,PDF,NetCLR
+some,no,Baseline GCN,12,G30,81,Darknet probing flows (French and Japanese darknets),Table 4,F1-score,79,80,"IEEE Access issue PDF, current 2023-08-30",PDF,VGAE
+none,no,Ours w/o PT,7,G31,84,ISCXVPN2016,Table 2,F1-score,98.04,87.22,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC)
+none,no,Ours w/o PT,7,G32,84,ISCXTor2016,Table 2,F1-score,99.72,91.9,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC)
+none,no,Ours w/o PT,7,G33,84,USTC-TFC2016,Table 2,F1-score,97.86,95.25,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC)
+none,no,Ours w/o PT,7,G34,84,CICIoT2022,Table 2,F1-score,96.58,92.65,"AAAI-23 proceedings PDF, 2023",PDF,Ours (YaTC)
+none,no,w/o pre-training,7,G35,84,Cross-Platform,Figure 5 and text,F1-score,82.35,69.93,"AAAI-23 proceedings PDF, 2023",PDF,with pre-training
+none,no,w/o CPT,4,G36,88,CICInvesAndMal2019,Table II,F1-score,89.36,88.76,Conference paper,PDF,PMETC
+none,no,w/o CPT,4,G37,88,USTC-TFC,Table II,F1-score,99.51,94.37,Conference paper,PDF,PMETC
+none,no,w/o PT,10,G38,90,NordVPN,Table IV,F1-score,91.95,73.77,Journal article,PDF,YaTC (Ours)
+none,no,w/o PT,10,G39,90,TurboVPN,Table IV,F1-score,96.45,85.61,Journal article,PDF,YaTC (Ours)
+none,no,w/o PT,10,G40,90,SuperVPN,Table IV,F1-score,98.32,77.58,Journal article,PDF,YaTC (Ours)
+none,no,w/o PLI+CLM+MSM,8,G46,94,CP-iOS,Table 5,F1-score,94.33,91.67,Journal article,PDF,w/o PLI
+none,no,w/o PLI+CLM+MSM,8,G47,94,CIC-2019 (CICInvesAndMal2019),Table 5,F1-score,90.94,89.31,Journal article,PDF,w/o PLI
+none,no,w/o PLI+CLM+MSM,8,G49,94,C-TLS1.3 (CSTNET-TLS 1.3),Table 5,F1-score,94.54,92.4,Journal article,PDF,w/o PLI
+none,no,CMAE-MTC w/o PT,7,G50,95,ISCXVPN2016,Table II,F1-score,95.36,85.74,Conference paper,PDF,CMAE-MTC(ours)
+none,no,CMAE-MTC w/o PT,7,G51,95,ISCXTor2016,Table II,F1-score,96.48,89.03,Conference paper,PDF,CMAE-MTC(ours)
+none,no,CMAE-MTC w/o PT,7,G52,95,USTC-TFC2016,Table II,F1-score,97.95,95.35,Conference paper,PDF,CMAE-MTC(ours)
+none,no,CMAE-MTC w/o PT,7,G53,95,CICIoT2022,Table II,F1-score,96.80,92.90,Conference paper,PDF,CMAE-MTC(ours)
+none,no,w/o PT,8,G54,101,ISCX-VPN App (TLS),Table IV,F1-score,89.67,80.35,Conference paper,PDF,Ours (SAFE)
+none,no,w/o PT,8,G55,101,ISCX-VPN Service (TLS),Table IV,F1-score,92.45,86.41,Conference paper,PDF,Ours (SAFE)
+none,no,w/o PT,8,G56,101,CIC-AAGM2017 (TLS),Table IV,F1-score,91.24,82.61,Conference paper,PDF,Ours (SAFE)
+none,yes,"SwapCon (2+1)*, Without Pretrain, No-Fix",6,G57,105,Kyoto2006+ (IID split),Table III,AUC,98.99,97.53,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix
+none,yes,"SwapCon (2+1)*, Without Pretrain, No-Fix",6,G58,105,Kyoto2006+ (NEAR split),Table III,AUC,98.12,95.14,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix
+none,yes,"SwapCon (2+1)*, Without Pretrain, No-Fix",6,G59,105,Kyoto2006+ (FAR split),Table III,AUC,70.99,64.78,Conference paper,PDF,SwapCon (2+1)* / With Pretrain* / No-Fix
+none,no,w/o pre-training,13,G60,109,ToN-IoT,Table IX,F1-score,98.80,61.06,"IEEE issue PDF, current 2024-12-06",PDF,full model
+none,yes,TF,11,G61,111,EarlyDetect (all attack types),Table 5,F1-score,96,88,arXiv 2412.20635v1,PDF,NetFlowGen
+not clear,no,w/o Pre-train,6,G62,112,CSTNET-TLS 1.3,Table IV,F1-score,94.9,91.2,"IEEE CSCWD 2024 proceedings, pp. 3011–3016",PDF,"Proposed, β=0.5"
+none,no,w/o Pre-training,10,G63,113,CrossPlatform(Android),Table VI,weighted F1-score,98.69,98.10,IEEE ICNP 2024,PDF,NetMamba (default)
+none,no,w/o Pre-training,10,G64,113,CrossPlatform(iOS),Table VI,weighted F1-score,98.81,97.61,IEEE ICNP 2024,PDF,NetMamba (default)
+none,no,w/o Pre-training,10,G65,113,CICIoT2022,Table VI,weighted F1-score,99.85,99.49,IEEE ICNP 2024,PDF,NetMamba (default)
+none,no,w/o Pre-training,10,G66,113,ISCXTor2016,Table VI,weighted F1-score,99.93,99.59,IEEE ICNP 2024,PDF,NetMamba (default)
+none,no,w/o Pre-training,10,G67,113,ISCXVPN2016,Table VI,weighted F1-score,98.99,97.97,IEEE ICNP 2024,PDF,NetMamba (default)
+none,no,w/o Pre-training,10,G68,113,USTC-TFC2016,Table VI,weighted F1-score,99.90,99.84,IEEE ICNP 2024,PDF,NetMamba (default)
+not clear,no,GCN,12,G69,117,ISCX-2014,Table 4 / Table 7,F1-score,94.47,83.58,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG
+not clear,no,GCN,12,G70,117,CTU-13-12,Table 4 / Table 7,F1-score,82.07,76.68,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG
+not clear,no,GCN,12,G71,117,ISOT,Table 4 / Table 7,F1-score,90.46,83.70,"Elsevier issue PDF, Computers & Security 140, May 2024",PDF,PeerG
+none,yes,w/o pre-training,8,G72,118,CSTNET-TLS-1.3,Table V,F1-score,99.45,91.36,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model)
+none,yes,w/o pre-training,8,G73,118,CIC-IoT-2022,Table V,F1-score,99.42,98.14,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model)
+none,yes,w/o pre-training,8,G74,118,CC-YouTube-QoE-2018 (CC-Buffer),Table V,F1-score,92.73,84.95,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model)
+none,yes,w/o pre-training,8,G75,118,CC-YouTube-QoE-2018 (CC-State),Table V,F1-score,85.93,78.75,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model)
+none,yes,w/o pre-training,8,G76,118,CC-YouTube-QoE-2018 (CC-Resolution),Table V,F1-score,94.96,91.23,"IEEE ICNP 2024 proceedings PDF, 12 pp",PDF,PTU(full model)
+none,no,"ReCDA w/o IS, CT, RA",8,G77,119,UNSW-NB15,Table 6,F1-score,86.9,71.6,Conference paper,PDF,"ReCDA w/o IS, CT"
+none,no,"ReCDA w/o IS, CT, RA",8,G78,119,CICIDS-2017,Table 6,F1-score,84.8,74.7,Conference paper,PDF,"ReCDA w/o IS, CT"
+none,no,TrafCL-noCL,9,G79,125,RAT-PN,Table 3,F1-score,86.18,77.65,Conference paper,PDF,TrafCL
+none,no,TrafCL-noCL,9,G80,125,USTC-VPN,Table 3,F1-score,93.48,89.47,Conference paper,PDF,TrafCL
+none,no,DF [10],5,G81,127,AWF100 (20-shot),Table III / Table II,accuracy,92.32,81.96,Conference paper,PDF,TrafficSiam
+none,no,w/o pre-training,7,G82,128,ISCX-VPN,Table V,F1-score,98.92,87.69,Conference paper,PDF,TF-Net (full model)
+none,no,EE-GraphSAGE,8,G83,131,ToN-IoT,Table 4,F1-score,97.71,90.15,Journal article,PDF,our
+none,no,×,5,G84,137,DataCon2020,Table 2,F1-score,96.28,94.52,IEEE AEMCSE 2025 proceedings,PDF,Ours
+none,yes,without pre-training,9,G85,147,ISCXVPN2016,Table I / Table II,F1-score,93.85,81.58,Conference paper,PDF,BTRFormer (Our)
+none,yes,without pre-training,9,G86,147,ISCXTor2016,Table I / Table II,F1-score,100,82.09,Conference paper,PDF,BTRFormer (Our)
+none,yes,without pre-training,9,G87,147,USTC-TFC2016,Table I / Table II,F1-score,98.4,96.85,Conference paper,PDF,BTRFormer (Our)
+none,yes,without pre-training,9,G88,147,CICIoT2022,Table I / Table II,F1-score,99.13,97.06,Conference paper,PDF,BTRFormer (Our)
+none,no,FedAvg,5,G89,150,ACI IoT,Table I,F1-score,80.73,50.55,Conference paper,PDF,ClusterFed
+none,no,FedAvg,5,G90,150,UNSW-NB15,Table I,F1-score,33,28.73,Conference paper,PDF,ClusterFed
+none,no,Ablation-1,9,G91,153,CIC-IDS2017,Table 4,F1-score,99.8,99.18,Journal article,PDF,Our model
+none,no,Ablation-1,9,G92,153,ToN_IoT,Table 4,F1-score,99.62,99.51,Journal article,PDF,Our model
+none,no,w/o SSL,16,G93,154,CSTNET-TLS 1.3,Table 12,F1-score,85.97,0.19,Journal article,PDF,w SSL
+none,no,w/o SSL,16,G94,154,ISCX-VPN,Table 12,F1-score,89.24,2.86,Journal article,PDF,w SSL
+none,no,Transformer Only,5,G95,162,ISCX-VPN (App or Service not stated),Table IV,F1-score,99.18,61.81,Conference paper,PDF,ET-Former(full model)
+none,no,w/o PT,15,G96,167,ISCX-VPN (Service),Table 12,F1-score,93.64,39.49,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G97,167,ISCX-VPN (App),Table 12,F1-score,77.12,23.65,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G98,167,CSTNET-TLS 1.3,Table 12,F1-score,84.73,73.58,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G99,167,Browser,Table 13,F1-score,66.84,13.87,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G100,167,CIC-IoT2022,Table 13,F1-score,88.59,80.89,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G101,167,USTC-TFC,Table 13,F1-score,96.75,95.71,arXiv 2508.19924v1,PDF,FlowletFormer
+none,no,w/o PT,15,G102,167,ISCX-Tor2016,Table 12,F1-score,91.16,3.64,arXiv 2508.19924v1,PDF,FlowletFormer
+not clear,no,w/o PT,8,G103,176,Edge-IIoTset,Table V,F1-score,97.95,89.65,Journal article,PDF,Student
+not clear,no,MADE w/o PT,5,G104,178,ISCXVPN2016,Table II,accuracy of YaTC on the output,94.6,82.1,Conference paper,PDF,Ours (MADE)
+not clear,no,MADE w/o PT,5,G105,178,CICIoT2022,Table II,accuracy of YaTC on the output,94.8,93.7,Conference paper,PDF,Ours (MADE)
+not clear,no,MADE w/o PT,5,G106,178,ISCXTor2016,Table II,accuracy of YaTC on the output,99.7,84.6,Conference paper,PDF,Ours (MADE)
+not clear,no,MADE w/o PT,5,G107,178,USTC-TFC2016,Table II,accuracy of YaTC on the output,97.5,94,Conference paper,PDF,Ours (MADE)
+not clear,no,MADE w/o PT,5,G108,178,CAMPUS2024,Table II,accuracy of YaTC on the output,99.9,97.9,Conference paper,PDF,Ours (MADE)
+not clear,yes,from scratch,7,G109,182,CrossPlatform (Android),Table 3,F1-score,82.36,73.62,AAAI Conference paper,PDF,Ours
+not clear,yes,from scratch,7,G110,182,CrossPlatform (iOS),Table 3,F1-score,75.03,63.43,AAAI Conference paper,PDF,Ours
+none,yes,TFS,12,G111,183,DataCon2020,Table 3,F1-score,97.24,94.16,Conference paper,PDF,MM4flow SFT
+none,yes,TFS,12,G112,183,DataCon2021-p1,Table 3,F1-score,96.76,96.10,Conference paper,PDF,MM4flow SFT
+none,yes,TFS,12,G113,183,DataCon2021-p2,Table 3,F1-score,89.76,86.50,Conference paper,PDF,MM4flow SFT
+none,yes,TFS,12,G114,183,NUDT_MobileTraffic,Table 3,F1-score,91.10,76.07,Conference paper,PDF,MM4flow SFT
+none,yes,TFS,12,G115,183,Browser,Table 3,F1-score,99.26,97.76,Conference paper,PDF,MM4flow SFT
+none,yes,TFS,12,G116,183,CSTNET-TLS1.3,Table 3,F1-score,98.17,95.24,Conference paper,PDF,MM4flow SFT
+none,no,w/o Pre-train,16,G117,184,Cross-Platform (iOS),Table 4,F1-score,99.34,95.1,Journal article,PDF,MS-PreTE
+none,no,w/o Pre-train,16,G118,184,Cross-Platform (Android),Table 4,F1-score,98.61,95.49,Journal article,PDF,MS-PreTE
+none,no,w/o Pre-train,16,G119,184,NUDT-Mobile-Traffic,Table 4,F1-score,87.7,83.15,Journal article,PDF,MS-PreTE
+none,no,w/o pre-training,18,G120,184,ISCXTor2016,Fig. 8,F1-score,99.29,84.62,Journal article,PDF,MS-PreTE with pre-training
+none,no,Only CL (no SSL pretraining),16,G121,191,self-generated + ISCX VPN-nonVPN,Table 10,F1-score,96.43,85.7,"IEEE OJCOMS vol. 6, current version 2025-11-03",PDF,SSL + CL (ours)
+none,no,Only CL (no SSL pretraining),18,G122,191,UCDavis-QUIC,Table 15,F1-score,98.85,93.00,"IEEE OJCOMS vol. 6, current version 2025-11-03",PDF,SSL + CL (ours)
+none,no,TTN-GAH w/o SSL,3,G123,195,UNSW-NB15,Table II,detection rate,94.3,90.1,"IEEE ICNCIS 2025 proceedings article, pp. 123–127",PDF,Full TTN-GAH
+none,no,MT w/o DMP,11,G124,207,"LSQE, ONU layer",Table 5,F1-score,79.2,77.8,Journal article,PDF,MT w/ DMP
+none,no,MT w/o DMP,11,G125,207,"LSQE, OLT layer",Table 5,F1-score,73.2,72.5,Journal article,PDF,MT w/ DMP
+none,no,MT w/o DMP,11,G126,207,"LSQE, BRAS layer",Table 5,F1-score,82.2,79.8,Journal article,PDF,MT w/ DMP
+none,yes,TFS,9,G127,209,DataCon2020,Table III,F1-score,94.72,93.92,Journal article,PDF,SFT
+none,yes,TFS,9,G128,209,DataCon2021-p1,Table III,F1-score,96.42,94.95,Journal article,PDF,SFT
+none,yes,TFS,9,G129,209,DataCon2021-p2,Table III,F1-score,89.93,87.09,Journal article,PDF,SFT
+none,yes,TFS,9,G130,209,EBSNN-dataset,Table III,F1-score,91.15,88.69,Journal article,PDF,SFT
+none,yes,TFS,9,G131,209,CSTNET-TLS1.3,Table III,F1-score,97.31,95.73,Journal article,PDF,SFT
+none,no,2) w/o Pre-training,5,G132,211,ISCX-Tor,Table III,F1-score,88.62,78.19,Conference paper,PDF,SEAM(full model)
+none,yes,Random weights,336,G133,218,CICIDS,Table V,AUC,99.4,96.9,IFIP Networking 2025,printed,Pretrained
+none,yes,Random weights,336,G134,218,UNSW-NB,Table V,AUC,99.2,98.3,IFIP Networking 2025,printed,Pretrained
+none,yes,Random weights,336,G135,218,CTU,Table V,AUC,96.3,94.2,IFIP Networking 2025,printed,Pretrained
+none,yes,Random weights,336,G136,218,CICDDOS,Table V,AUC,93.4,91,IFIP Networking 2025,printed,Pretrained
+none,yes,model without pre-training,12,G137,232,ISCX-VPN(Service),Table 6 / Table 10,F1-score,92.05,6.88,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,yes,model without pre-training,12,G138,232,ISCX-VPN(App),Table 6 / Table 10,F1-score,69.59,3.54,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,yes,model without pre-training,12,G139,232,Cross-Platform(Android),Table 5 / Table 10,F1-score,56.44,21.84,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,yes,model without pre-training,12,G140,232,CSTNET-TLS 1.3,Table 5 / Table 10,F1-score,80.14,65.86,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,yes,model without pre-training,12,G141,232,USTC-TFC,Table 7 / Table 10,F1-score,97.84,91.09,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,yes,model without pre-training,12,G142,232,Cross-Platform(iOS),Table 5 / Table 10,F1-score,36.99,0.03,Unpaginated 17-page conference copy with the 2025 IEEE S&P meta-review,PDF,TrafficFormer
+none,no,w/o hybrid pre-training,15,G143,237,CIC-ISCX2016 (VPN),Table 6,F1-score,99.33,49.99,Journal article,PDF,full CDTF
+none,no,W/o pre-training,22,G144,241,"Cross-Platform (Android, 215 apps)",Table 3,F1-score,83.57,71.92,Journal article,PDF,with pre-training
+none,no,w/o Stage A (SSL),10,G145,248,CICIDS2017,Table III,F1-score,84.2,81.2,"IEEE Internet of Things Journal accepted author version, 2026",PDF,Full AURORA-IDS
+none,no,w/o SSL pretraining,5,G146,249,IoTID20,Table V,F1-score,97.8,89.6,Conference paper,PDF,BASFL-IDS (Full)
+none,no,w/o SSL pretraining,5,G147,249,TON-IoT,Table V,F1-score,95.9,93.2,Conference paper,PDF,BASFL-IDS (Full)
+none,no,None,16,G148,250,ISCX VPN 2016,Table 7,accuracy,90,89.5,Journal article,PDF,F + L + P (Proposed)
+none,no,None,16,G149,250,CSTNET-TLS 1.3,Table 7,accuracy,95,94.4,Journal article,PDF,F + L + P (Proposed)
+none,no,None,16,G150,250,Private-3,Table 7,accuracy,79.2,52,Journal article,PDF,F + L + P (Proposed)
+none,yes,Variant B,17,G151,252,"DF dataset, undefended",Table 5,accuracy,91.2,62.1,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,yes,Variant B,17,G152,252,"DF dataset, WTF-PAD defense",Table 5,accuracy,68.5,45.6,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,yes,Variant B,17,G153,252,"DF dataset, Front defense",Table 5,accuracy,64.2,41.8,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,no,w/o CLIP,20,G154,255,CSTNET-TLS1.3,Table 11,F1-score,95.52,87.14,"Electronics PDF, published 2026-07-23",PDF,CGF-Net
+none,no,w/o CLIP,20,G155,255,ISCXVPN2016,Table 11,F1-score,96.10,85.15,"Electronics PDF, published 2026-07-23",PDF,CGF-Net
+none,no,w/o CLIP,20,G156,255,ISCXTor2016,Table 11,F1-score,95.37,89.24,"Electronics PDF, published 2026-07-23",PDF,CGF-Net
+none,no,BiGRU,10,G157,259,DoH-DGA-Malware-Traffic-HKD,Table 6,F1-score,95.18,92.79,"MDPI updated version of record, PDF modified 2026-09-17 08:59 CEST",PDF,CL + BiGRU
+none,yes,w/o Pre-training,XML,G158,263,CSTNET-TLS 1.3,Table 7,F1-score,93.1,83.11,Publisher XML,XML,Full Model
+none,yes,w/o Pre-training,XML,G159,263,USTC-TFC 2016,Table 7,F1-score,98.87,91.9,Publisher XML,XML,Full Model
+none,yes,w/o Pre-training,XML,G160,263,ISCX-VPN-App,Table 8,F1-score,97.92,93.6,Publisher XML,XML,Full Model
+none,yes,w/o Pre-training,XML,G161,263,ISCX-VPN-Service,Table 8,F1-score,95.65,91.23,Publisher XML,XML,Full Model
+none,no,Without DGI,17,G162,266,NF-ToN-IoT-v3,Table 6,F1-score,42.6,39.6,Journal article,PDF,E-FGAD
+none,no,D (Dense Representation GNN),6,G163,268,ToN-IoT,Table I,F1-score,95.62,92.83,Conference paper,PDF,D-SSL (Proposed)
+none,no,D (Dense Representation GNN),6,G164,268,NF-UQ-NIDS-V2,Table I,F1-score,96.05,93.22,Conference paper,PDF,D-SSL (Proposed)
+none,no,SB,12,G165,269,QUIC,Table V,F1-score,97.87,96.69,Journal article,PDF,CSSL (Ours)
+none,no,SB,12,G166,269,Orange'20,Table V,F1-score,81.39,79.00,Journal article,PDF,CSSL (Ours)
+none,no,SB,12,G167,269,ISCX,Table V,F1-score,84.52,84.86,Journal article,PDF,CSSL (Ours)
+none,no,SB,12,G168,269,AppClassNet,Table V,F1-score,67.17,66.57,Journal article,PDF,CSSL (Ours)
+none,yes,w/o PT,6,G169,272,CICIoT2022-Active,Table V,F1-score,98.23,93.56,Conference paper,PDF,Full Model
+none,yes,w/o PT,6,G170,272,CICIoT2022-Idle,Table V,F1-score,97.28,91.87,Conference paper,PDF,Full Model
+none,yes,CNN without pretraining,4,G172,279,average over IoT datasets and tasks,Table III,F1-score,92.86,80.64,"IEEE ICOCO 2026 proceedings, 5 pp",PDF,Flow2Token + pretraining (full)
+none,no,Transformer,6,G173,280,CESNET-QUIC22 (Week 2),Table IV,F1-score,44.85,51.02,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head
+none,yes,Transformer,6,G174,280,UC Davis (human-triggered),Table V,F1-score,82.09,70.61,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head
+none,yes,Transformer,6,G175,280,UC Davis (script-triggered),Table V,F1-score,91.89,94.87,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head
+none,no,"Feature Embedding ✓, Pre-training ✗",6,G176,284,DF95 (10 samples per class),Table V,accuracy,78.61,59.91,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓"
+none,no,"Feature Embedding ✓, Pre-training ✗",6,G177,284,Wang100 (10 samples per class),Table V,accuracy,81.36,62.81,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓"
+none,no,"Feature Embedding ✓, Pre-training ✗",6,G178,284,D100 (10 samples per class),Table V,accuracy,83.4,71.22,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓"
+none,no,"Feature Embedding ✓, Pre-training ✗",6,G179,284,SJTU50 (10 samples per class),Table V,accuracy,75.05,56.1,"IEEE CSCWD proceedings PDF, May 2026",PDF,"Feature Embedding ✓, Pre-training ✓"
+none,yes,without pre-training,12,G180,286,CIC-AndMal,Table V / Table VII,F1-score,82.6,74.24,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,without pre-training,12,G181,286,CIC-IoT2023,Table V / Table VII,F1-score,93.41,86.55,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,without pre-training,12,G182,286,ISCX-VPN (App),Table IV / Table VII,F1-score,94.78,91.39,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,without pre-training,12,G183,286,ISCX-VPN (Service),Table IV / Table VII,F1-score,99.27,98.25,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,without pre-training,12,G184,286,CSTNET-TLS 1.3,Table V / Table VII,F1-score,95.91,94.49,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,without pre-training,12,G185,286,ISCX-Tor,Table IV / Table VII,F1-score,98.66,98,"IEEE Xplore accepted author version, 16 pp., distributed by 2026-12-22",PDF,GenETC(Ours)
+none,yes,HF trained from scratch,14,G186,291,CSTNET-TLS 1.3 (10% of labels),Sec. 4.3,F1-score,63.55,52.42,Journal article,PDF,HF with pretraining
+none,yes,HiLo-MAE w/o Pre-training,8,G187,292,Cross-Platform (IOS),Table V,accuracy,95.77,89.62,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G188,292,CICMalAnal2017,Table V,accuracy,99.26,97.43,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G189,292,ISCX-VPN-Service,Table V,accuracy,99.19,97.84,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G190,292,USTC-TFC2016,Table V,accuracy,99.98,99.91,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G191,292,CICIoT2022,Table V,accuracy,99.95,99.89,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G192,292,ISCX-VPN-App,Table V,accuracy,98.52,96.65,Conference paper,PDF,HiLo-MAE (Full Model)
+none,yes,HiLo-MAE w/o Pre-training,8,G193,292,Cross-Platform (Android),Table V,accuracy,99.04,98.02,Conference paper,PDF,HiLo-MAE (Full Model)
+none,no,w/o,14,G194,294,MedBIoT (300 samples per class),Table X,macro F1-score,97.82,65.15,Journal article,PDF,HyTMTC
+none,no,w/o,14,G195,294,CICIoMT2024 (300 samples per class),Table X,macro F1-score,92.60,73.19,Journal article,PDF,HyTMTC
+none,no,w/o,14,G196,294,USTC-TFC (300 samples per class),Table X,macro F1-score,99.23,95.98,Journal article,PDF,HyTMTC
+none,no,w/o,14,G197,294,ISCX-VPN-service (300 samples per class),Table X,macro F1-score,98.00,94.95,Journal article,PDF,HyTMTC
+none,no,w/o,14,G198,294,ISCX-VPN-application (300 samples per class),Table X,macro F1-score,87.33,70.49,Journal article,PDF,HyTMTC
+some,yes,6Falcon w/o Pre-training,12,G199,298,D2,Table VII,F1-score,91.41,66.10,Journal article,PDF,6Falcon (Full Model)
+some,yes,6Falcon w/o Pre-training,12,G200,298,D3,Table VII,F1-score,91.66,67.86,Journal article,PDF,6Falcon (Full Model)
+some,yes,6Falcon w/o Pre-training,12,G201,298,D4,Table VII,F1-score,89.57,64.77,Journal article,PDF,6Falcon (Full Model)
+some,yes,6Falcon w/o Pre-training,12,G202,298,D5,Table VII,F1-score,92.01,64.29,Journal article,PDF,6Falcon (Full Model)
+none,no,Janus w/o Pre-training,15,G203,300,CIC-IoT-2022,Table V,F1-score,96.87,73.29,Journal article,PDF,Janus
+none,no,w/o PE,12,G204,301,ISCXVPN2016,Table VI,F1-score,94.46,81.52,Journal article,PDF,TaCo
+none,no,w/o PE,12,G205,301,CrossPlat2020 (iOS),Table VI,F1-score,96.24,70.75,Journal article,PDF,TaCo
+none,no,w/o PE,12,G206,301,CrossNet2022,Table VI,F1-score,86.41,52.21,Journal article,PDF,TaCo
+none,no,w/o PE,12,G207,301,CICEVSE2024,Table VI,F1-score,88.13,68.37,Journal article,PDF,TaCo
+none,yes,w/o Pre-training,XML,G208,302,CSTNET-TLS 1.3,"Table 6, rows 8 and 1",F1-score,92.99,79.1,Publisher XML,XML,LORENT-S
+none,yes,w/o Pre-training,XML,G209,302,NUDT_MobileTraffic,"Table 6, rows 8 and 1",F1-score,89.78,74.22,Publisher XML,XML,LORENT-S
+none,yes,w/o Pre-training,XML,G210,302,MApps,"Table 6, rows 8 and 1",F1-score,96.29,67.72,Publisher XML,XML,LORENT-S
+not clear,no,w/o KG-MSP,11,G211,303,ISCX-Tor and USTC-TFC-2016,Table 8,F1-score,81.2,76.21,arXiv 2402.03646v5,PDF,Lens (Full model)
+not clear,no,w/o KG-MSP,11,G212,303,ISCX-VPN,Table 8,F1-score,81.37,76.22,arXiv 2402.03646v5,PDF,Lens (Full model)
+none,no,w/o Pre-training,11,G213,305,USTC-TFC2016,Table V,F1-score,98.32,94.78,Journal article,PDF,LitCVit ( PT + WA)
+none,no,w/o Pre-training,11,G214,305,CICIOT-2022,Table V,F1-score,99.11,95.57,Journal article,PDF,LitCVit ( PT + WA)
+none,no,w/o Pre-training,11,G215,305,5GAD,Table V,F1-score,98.23,95.58,Journal article,PDF,LitCVit ( PT + WA)
+none,no,w/o Pre-training,11,G216,305,MCFP,Table V,F1-score,97.65,91.04,Journal article,PDF,LitCVit ( PT + WA)
+none,no,w/o Pre-training,11,G217,305,IOT-23,Table V,F1-score,98.11,92.83,Journal article,PDF,LitCVit ( PT + WA)
+none,no,w/o Pre-training,11,G218,305,TII-SSRC-23,Table V,F1-score,98.05,94.81,Journal article,PDF,LitCVit ( PT + WA)
+none,yes,w/o pretraining,9,G219,306,CipherSpectrum,Table V,F1-score,98.73,94.08,"IEEE ICNP 2026 proceedings, 12 pp",PDF,LongFlowFormer(4096)
+none,no,w/o Pre-train,11,G220,307,IoT-23,Table 5,clustering accuracy,88.2,74.21,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train
+none,no,w/o Pre-train,11,G221,307,ISCX-2014,Table 5,clustering accuracy,82.55,72.18,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train
+none,no,w/o Pre-train,11,G222,307,CTU-13,Table 5,clustering accuracy,80.05,68.34,"ACM ASIA CCS 2026 proceedings article, pp. 1013–1027",PDF,w/ Pre-train
+none,no,Variant A,16,G223,311,Edge-IIoTset,Table 4,F1-score,98.34,94.12,"Electronics updated version of record, 2026-03-04, 22 pp",PDF,MeeDet (Ours)
+none,no,w/o PRE,7,G224,319,CSTNET,Figure 5,F1-score,86.4,74.3,arXiv 2609.37672v1,PDF,Full Model
+none,no,w/o PRE,7,G225,319,CipherSpectrum,Figure 5,F1-score,90,80.8,arXiv 2609.37672v1,PDF,Full Model
+none,no,w/o Pre-training,7372,G226,320,CipherSpectrum,Table VI,weighted F1-score,87.83,85.20,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default)
+none,no,w/o Pre-training,7372,G227,320,CSTNET-TLS1.3,Table VI,weighted F1-score,77.28,70.51,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default)
+none,no,w/o Pre-training,7372,G228,320,CICIoT2022,Table VI,weighted F1-score,97.79,95.48,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default)
+none,no,w/o Pre-training,7372,G229,320,ISCXVPN2016,Table VI,weighted F1-score,94.01,88.68,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default)
+none,no,w/o Pre-training,7372,G230,320,USTC-TFC2016,Table VI,weighted F1-score,97.40,97.71,IEEE Transactions on Networking 34 (2026),printed,NetMamba (default)
+none,yes,from scratch with random weight initialisation,46,G231,321,ToN-IoT,"Table II / Section V.D, RQ2",macro F1-score,95.9,19,IEEE ISI 2026,printed,NetVAD
+none,yes,from scratch with random weight initialisation,46,G232,321,IoT-23,"Table II / Section V.D, RQ2",macro F1-score,47.6,16.7,IEEE ISI 2026,printed,NetVAD
+none,yes,w/o Pretrain,8,G233,324,APP53-Time (Cross-Time),Table III,F1-score,90.05,81.4,Conference paper,PDF,Full model
+not clear,no,Remove pre training tasks,18,G234,325,CICIDS2017,Table 7,F1-score,93.4,89.9,PLOS ONE article,PDF,Complete model
+none,yes,w/o Pretraining,11,G235,328,CrossPlatform (Android),Table 7,accuracy,92.58,88.85,Journal article,PDF,PaTᵃ
+none,yes,w/o Pretraining,11,G236,328,ISCXVPN2016,Table 7,accuracy,98.69,94.64,Journal article,PDF,PaTᵃ
+none,yes,w/o Pretraining,11,G237,328,ISCXTor2016,Table 7,accuracy,99.93,99.93,Journal article,PDF,PaTᵃ
+none,yes,w/o Pretraining,11,G238,328,CrossPlatform (iOS),Table 7,accuracy,96.50,91.60,Journal article,PDF,PaTᵃ
+none,yes,w/o Pretraining,11,G239,328,CICIoT2022,Table 7,accuracy,99.95,99.07,Journal article,PDF,PaTᵃ
+none,yes,w/o Pretraining,11,G240,328,USTC-TFC2016,Table 7,accuracy,99.87,99.50,Journal article,PDF,PaTᵃ
+none,no,D2,8,G241,335,CSTNET-TLS1.3,Table II,F1-score,95.19,94.15,arXiv 2608.21874v1,PDF,D3
+none,no,D2,8,G242,335,CipherSpectrum,Table II,F1-score,94.16,94.02,arXiv 2608.21874v1,PDF,D3
+none,yes,"Contrastive learning ✗, temporal scaling ✓, multi-scale ensemble ✓",12,G243,342,GTT23,Table V(b),top-3 accuracy,79.25,65.08,arXiv 2610.07776v1,PDF,"Contrastive learning ✓, temporal scaling ✓, multi-scale ensemble ✓"
+none,yes,"Contrastive learning ✗, temporal scaling ✓, multi-scale ensemble ✓",12,G244,342,Swallow,Table V(b),F1-score,92.21,88.82,arXiv 2610.07776v1,PDF,"Contrastive learning ✓, temporal scaling ✓, multi-scale ensemble ✓"
+none,no,Without Self-Supervised Pretraining,9,G245,344,CICIDS2017,Table 2,F1-score,98.84,95.01,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,Complete Proposed SSCL-NID
+none,no,Supervised Encoder,12,G246,345,CIC-IDS2017 (1% labels),Table 4,F1-score,69.31,61.47,"Paginated article for vol. 17(4), assigned by the cutoff and dated 30 December 2026",PDF,Contrastive Pretrained Encoder
+not clear,no,U-TabNet + OC,6,G247,349,NSL-KDD,Table 3,F1-score,87.67,82.82,Journal article,PDF,Proposed
+none,no,Without Contrastive Learning,6,G248,351,"not stated for the table (paper uses CICIDS2017, CICIDS2018, TON_IoT)",Table VII,F1-score,98.99,96.75,Conference paper,PDF,Full SSRL
+none,no,w/o Pre-training,7,G252,366,CipherSpectrum (AES128),"Table 4, full model / Table 4, row 7",F1-score,96.01,93.99,arXiv 2606.29909v2,PDF,Traffic-CBM (full model)
+none,no,w/o Pre-training,7,G253,366,CSTNET-TLS 1.3,"Table 4, full model / Table 4, row 7",F1-score,72.2,68.21,arXiv 2606.29909v2,PDF,Traffic-CBM (full model)
+none,no,w/o PT,10,G254,368,ISCXTor2016 (NonTor),Table III,F1-score,89,74.81,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,10,G255,368,ISCXVPN2016 (Mixed),Table III,F1-score,83.32,68.54,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,10,G256,368,CICIoMT2024,Table III,F1-score,88.39,81.54,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,10,G257,368,CipherSpectrum,Table III,F1-score,93.07,66.35,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,16,G258,368,ISCXTor2016 (Tor),Table VI,F1-score,80.72,63.11,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,16,G259,368,ISCXVPN2016 (NonVPN),Table VI,F1-score,80.05,61.53,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,no,w/o PT,16,G260,368,CICIoT2023,Table VI,F1-score,78.24,66.4,arXiv 2601.00357v2,PDF,Traffic-MoE(Ours)
+none,yes,From Scratch,13,G261,372,ISCXVPN2016 (application),Table VI,accuracy,77.44,75.71,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G262,372,ISCXVPN2016 (traffic type),Table VI,accuracy,80.19,78.35,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G263,372,ISCXVPN2016 (encapsulation),Table VI,accuracy,94.37,93.96,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G264,372,MIRAGE19,Table VI,accuracy,85.31,82.49,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G265,372,MIRAGE22,Table VI,accuracy,98.67,98.48,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G266,372,UTMOBILENET21,Table VI,accuracy,88.9,85.3,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G267,372,UCDAVIS19 (script test),Table VI,accuracy,98.13,98.73,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G268,372,UCDAVIS19 (human test),Table VI,accuracy,89.64,78.07,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G269,372,CESNET-TLS22,Table VI,accuracy,98.25,98.03,Journal article,PDF,Fine-Tuned Model
+none,yes,From Scratch,13,G270,372,AppClassNet,Table VI,accuracy,92.11,92.42,Journal article,PDF,Fine-Tuned Model
+none,no,No pretrain (field arch),7,G271,376,CipherSpectrum,Table II,F1-score,89.3,81.7,arXiv 2603.10051v3,PDF,ProtoTab
+none,no,No pretrain (field arch),7,G272,376,TLS-120,Table II,F1-score,83.8,79.1,arXiv 2603.10051v3,PDF,ProtoTab
+none,no,No pretrain (field arch),7,G273,376,ISCX-VPN,Table II,F1-score,68.5,54.6,arXiv 2603.10051v3,PDF,ProtoTab
+none,no,No pretrain (field arch),7,G274,376,USTC-TFC,Table II,F1-score,98.4,95.9,arXiv 2603.10051v3,PDF,ProtoTab
+not clear,no,Our model without Transfer Learning,6,G275,400,BoT-IoT,Table 1,F1-score,99.89,97.94,"ICCBDAI-2022 proceedings, Journal of Physics: Conference Series 2504 (2023), 012061",PDF,our model
+none,yes,w/o Warm-up,12,G276,406,ISCX-VPN,Table 3,F1-score,92.5,86.5,Journal article,PDF,PGCL-CG
+none,yes,w/o Warm-up,12,G277,406,ISCX-nonVPN,Table 3,F1-score,87.2,79,Journal article,PDF,PGCL-CG
+none,yes,w/o Contrastive Pretraining,10,G278,430,CSE-CIC-IDS2018 + UNSW-NB15 (merged),Table 7,F1-score,98.07,95.88,"DJES August 2026 issue PDF, 3(3), 246-259",PDF,Full EXSCAD (all components)
+none,no,Трансформер (без предобучения),14,G279,431,Malware in Smart Factory,Table 1,F1-score,99.3,96.3,"Bilingual journal issue PDF, 2026, vol. 12 no. 2, pp. 74–91",PDF,Трансформер (предобучение)
+none,yes,Randomly Initialized,3,G280,432,DNS log of a Serbian ISP,Table I,normalized pAUC at 0.1% FPR,98.3,97.9,IEEE TELFOR 2025,PDF,PT-37.5k
+not clear,yes,w/o PT,9,G281,443,CSTNET (address linkage),Table 5,Hits@1,70.23,52.58,Conference paper,PDF,SLATE (base)
+not clear,yes,w/o PT,9,G282,443,P-SERVICE,Table 5,Hits@1,74.84,62.75,Conference paper,PDF,SLATE (base)
+none,no,No SSL,23,G283,472,CICIoT2023 (ablation subset),Table 16,F1-score,99.45,97.4,Journal article,PDF,Full model
+none,no,KAN (end-to-end),15,G284,481,UNSW-NB15,Table 7,F1-score,93.66,86.78,arXiv 2507.10808v4,PDF,KAN (contrastive)
+none,no,KAN (end-to-end),15,G285,481,BoT-IoT,Table 8,F1-score,93.11,90.01,arXiv 2507.10808v4,PDF,KAN (contrastive)
+none,no,KAN (end-to-end),15,G286,481,Gas Pipeline,Table 9,F1-score,86.7,83.23,arXiv 2507.10808v4,PDF,KAN (contrastive)
+none,no,TARDIS w/o Pre-training,6,G287,482,FinApps,Table 2,F1-score,85.96,73.74,ACM NGNO 2025 workshop proceedings,PDF,TARDIS (default)
+none,no,w/o Pre-training,11,G288,542,not stated (Table V),Table V,F1 (weighted),97.65,73.25,arXiv 2603.29520v1,PDF,TrafficMoE
+none,no,SL,147,G289,565,"private (phone traffic, 5 application classes)",Table 7.1,F1-score,82.07,76.12,HAL tel-05052059v1,PDF,C-SSL
+none,yes,Scratch,12,G290,578,own network events (threat ID),Table 5,accuracy,77.6,76.9,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.
+none,yes,Scratch,12,G291,578,own network events (malware category),Table 5,accuracy,80.2,77.1,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.
+none,yes,Scratch,12,G292,578,own network events (malware family),Table 5,accuracy,99.2,95.4,arXiv 2106.12328v1,PDF,Transformer / Pre-tr.
+some,no,No SSL,14,G293,613,Edge-IIoTset,Table 3,accuracy,99.8265,99.2145,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,Full Model
+some,no,No SSL,14,G294,613,CICIoT2023,Table 3,accuracy,99.8904,99.3218,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,Full Model
+none,no,本文方法-DM-PT,11,G295,618,ISCX-Tor,Table 6,F1-score,98.56,96.26,"Chinese Journal of Network and Information Security issue PDF, Dec 2025, 11(6), pp. 131–143",PDF,本文方法
+none,no,本文方法-DM-PT,12,G296,618,Obfs4,Table 7,F1-score,92.49,77.83,"Chinese Journal of Network and Information Security issue PDF, Dec 2025, 11(6), pp. 131–143",PDF,本文方法（完整模型）
+none,no,No-transfer,9,G299,655,Milan SMS,Table 2,R2,86.77,82.53,Journal article,PDF,Fusion-transfer
+none,no,No-transfer,9,G300,655,Milan call,Table 2,R2,91.74,89.04,Journal article,PDF,Fusion-transfer
+none,no,No-transfer,9,G301,655,Milan Internet,Table 2,R2,95.1,94.85,Journal article,PDF,Fusion-transfer
+none,no,Ours w/o K.S.,1029,G302,685,OV,Table 7,F1-score,91.300,75.800,ACM CCS 2023,printed,Ours
+none,no,Ours w/o K.S.,1029,G303,685,SNS,Table 7,F1-score,77.00,45.200,ACM CCS 2023,printed,Ours
+none,no,Ours w/o K.S.,1029,G304,685,SF,Table 7,F1-score,80.200,63.700,ACM CCS 2023,printed,Ours
+none,no,Ours w/o K.S.,1029,G305,685,IdM,Table 7,F1-score,92.900,89.100,ACM CCS 2023,printed,Ours
+none,yes,Transformer,13,G306,111,EarlyDetect (DNS),Table 6,F1-score,99,93,arXiv 2412.20635v1,PDF,NetFlowGen
+none,yes,Transformer,13,G307,111,EarlyDetect (UDP),Table 6,F1-score,80,79,arXiv 2412.20635v1,PDF,NetFlowGen
+none,yes,Transformer,13,G308,111,EarlyDetect (NTP),Table 6,F1-score,95,98,arXiv 2412.20635v1,PDF,NetFlowGen
+not clear,no,w/o MTL,XML,G309,373,Datacon-2020,Table 8,F1-score,99.03,89.39,Publisher XML,XML,BLOCK-BERT (Complete Model)
+none,no,w/o pretrain,XML,G310,233,ISCX-VPN-App,Table 3,F1-score,99.76,88.15,Publisher XML,XML,TrafficMAE
+none,no,OPTICS (joint),8,G311,691,LLM-Services 1,Table V,F1-score,90.9,96.0,Conference paper,PDF,Staged (independent)
+none,no,无预训练 (PTNet without pretraining),49,G312,703,CSTNET-TLS1.3,"Fig. 5, round 5",accuracy,97.28,95.32,Journal article,printed,PTNet
+none,no,实验 7 (no pretraining),199,G313,705,ISCX-VPN-App,Table 4,F1-score,94.56,56.87,Journal article,printed,实验 1
+none,no,netFound-NoPT,13,G314,317,"Campus, 11 services",Table 5,F1-score,88.33,83.09,arXiv 2310.17025v1,PDF,Full netFound
+none,no,w/o PT,XML,G315,356,ISCXVPN2016,Table 3,F1-score,98.45,87.74,Publisher XML,XML,SepCo-R (Ours)
+none,no,w/o PT,XML,G316,356,ISCXTor2016,Table 3,F1-score,96.42,79.25,Publisher XML,XML,SepCo-R (Ours)
+none,no,w/o PT,XML,G317,356,USTC-TFC2016,Table 3,F1-score,98.99,91.15,Publisher XML,XML,SepCo-R (Ours)
+none,no,w/o PT,XML,G318,356,CICIoT2022,Table 3,F1-score,98.18,92.78,Publisher XML,XML,SepCo-R (Ours)
+none,no,"SepCo-R (Ours), without pre-training",XML,G319,356,MTA,Table 4 / Table 5,F1-score,93.51,88.03,Publisher XML,XML,SepCo-R (Ours)
+none,no,"SepCo-R (Ours), without pre-training",XML,G320,356,MCFP,Table 4 / Table 5,F1-score,95.12,83.42,Publisher XML,XML,SepCo-R (Ours)
+none,no,"SepCo-R (Ours), without pre-training",XML,G321,356,CICIoT2023,Table 4 / Table 5,F1-score,95.24,86.06,Publisher XML,XML,SepCo-R (Ours)
+none,no,Cent.,XML,G322,141,CIC-IDS2017,"Table 4, row 200",accuracy,94.4,84.69,Publisher XML,XML,FL SSL (DINO CNN)
+none,no,Cent.,XML,G323,141,CIC-IDS2017,"Table 5, row 200",accuracy,94.19,87.97,Publisher XML,XML,FL SSL (DINO CNN)
+not clear,no,Remove pre training tasks,18,G324,325,CICIDS2017,Table 7,AUROC,93.8,90.3,PLOS ONE article,PDF,Complete model
+some,no,MOMENTLP,8,G325,479,AERPAW 18,Table 2,adjusted F1,93,83,arXiv 2604.04271v1,PDF,TimeRANLP
+some,no,MOMENTLP,8,G326,479,AERPAW 23,Table 2,adjusted F1,99,98,arXiv 2604.04271v1,PDF,TimeRANLP
+some,no,MOMENTFF,8,G327,479,TelecomTS,Table 3,F1-score,99,98,arXiv 2604.04271v1,PDF,TimeRANFF
+some,no,MOMENTFF,8,G328,479,Tractor,Table 3,F1-score,97,98,arXiv 2604.04271v1,PDF,TimeRANFF
+some,no,MOMENTFF,8,G329,479,Tractor,Table 3,F1-score,99,98,arXiv 2604.04271v1,PDF,TimeRANFF
+none,no,DF [33],12,G330,78,"Drift90 (lower throughput, 5 labeled traces per site)",Table 5,accuracy,56.2,25.2,ACM CCS 2023,PDF,NetCLR
+none,no,DF [33],12,G331,78,"Drift90 (higher throughput, 5 labeled traces per site)",Table 5,accuracy,84.4,40.4,ACM CCS 2023,PDF,NetCLR
+none,no,DF [33],12,G332,78,"Drift-guard (same guards, 5 labeled traces per site)",Table 6,accuracy,71.5,43.5,ACM CCS 2023,PDF,NetCLR
+none,no,DF [33],12,G333,78,"Drift-guard (different guards, 5 labeled traces per site)",Table 6,accuracy,61.3,36.9,ACM CCS 2023,PDF,NetCLR
+some,no,SecureBERT,132,G334,614,CIC-IDS2017,Table 7,macro F1-score,99.89,98.94,"Journal on Communications issue PDF, November 2026",printed,LSADA
+some,no,SecureBERT,132,G335,614,CSE-CIC-IDS2018,Table 9,macro F1-score,99.51,99.06,"Journal on Communications issue PDF, November 2026",printed,LSADA
+none,yes,Variant B,17,G336,252,"DF dataset, undefended",Table 5,TPR at 1% FPR,86.9,72.5,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,yes,Variant B,17,G337,252,"DF dataset, WTF-PAD defense",Table 5,TPR at 1% FPR,74.8,54.2,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,yes,Variant B,17,G338,252,"DF dataset, Front defense",Table 5,TPR at 1% FPR,71.5,48.6,"Springer journal article 38, 367 (2026), 22 pp",PDF,Full (Ours)
+none,yes,FedAvg+DP,14,G339,718,Edge-IIoTset,Table 7,ROC-AUC,84.75,86.69,Journal article,PDF,"Contrastive + DP, every round"
+none,yes,FedAvg+DP,14,G340,718,TON-IoT,Table 7,ROC-AUC,95.52,96.84,Journal article,PDF,"Contrastive + DP, every round"
+none,yes,FedAvg+DP,14,G341,718,Bot-IoT,Table 7,ROC-AUC,97.44,98.78,Journal article,PDF,"Contrastive + DP, every round"
+not clear,no,w/o Pre-training,10,G342,303,USTC-TFC-2016,Table 7,macro F1-score,99.37,97.98,arXiv 2402.03646v4,PDF,Lens (Full model)
+some,no,Ultra3g,390,G343,637,LANL,Table 1,average precision,11.6,2.2,"ESANN 2024 proceedings PDF, pp. 387–392",printed,Ultra3g fine-tuned on LANL
+some,no,Ultra3g,391,G344,637,OpTC,Table 2,average precision,10.9,10.4,"ESANN 2024 proceedings PDF, pp. 387–392",printed,Ultra3g fine-tuned on OpTC
+none,yes,Xavier-CMAE,5:20,G345,725,CIC-IDS2017,Table 7,macro F1-score,98.8068,99.2082,ACM TOPS article 5,printed,CMAE [42]
+some,no,"UT-PAB (1), no local losses",11,G346,244,"ISCX-VPN, V-b (25% unknown classes)",Table 5,H-score,27.22,21.56,"Computer Networks 277 (2026), 112062",PDF,"UT-PAB (2), MixTMM only"
+none,no,"Fractal + CNN, all three augmentations without FSD",7,G347,107,"ISCX-VPN, replay ID19",Table II,F1,81.02,65.04,IEEE SMC 2024,PDF,"Fractal + CNN, all three augmentations with FSD"
+none,no,RF-1,7,G348,656,ISCX2012,Table 5,accuracy,99.13,97.21,"Security and Communication Networks (2018), 4943509",PDF,TR-IDS
+none,no,"LSTM baseline, Wi-Fi",8,G349,223,"ISCX-VPN2016, Wi-Fi replay",Table IV / Table III,F1,69.83,61.45,IEEE TrustCom 2025,PDF,"LSTM with TIE, Wi-Fi"
+none,yes,"Device Type, Random, Testing Subset",5,G350,421,Smart Lab - Private,Table III,F1,99.8,99.7,IEEE MASCOTS 2022,PDF,"Device Type, NorBERT, Testing Subset"
+none,yes,"Device Type, Random, Independent Validation Dataset",5,G351,421,Smart Lab - UNSW,Table III,F1,96.5,59.2,IEEE MASCOTS 2022,PDF,"Device Type, NorBERT, Independent Validation Dataset"
+none,yes,"Manufacturer, Random, Testing Subset",5,G352,421,Smart Lab - Private,Table III,F1,98.1,99.6,IEEE MASCOTS 2022,PDF,"Manufacturer, NorBERT, Testing Subset"
+none,yes,"Manufacturer, Random, Independent Validation Dataset",5,G353,421,Smart Lab - UNSW,Table III,F1,90.6,58.8,IEEE MASCOTS 2022,PDF,"Manufacturer, NorBERT, Independent Validation Dataset"
+none,no,"Our AE, 100 benign and 10 malicious",10,G354,215,UNSW-NB15,Table 5,accuracy,83.51,78.96,IEEE Access 13 (2025),PDF,"Our SSL-AE ↑, 100 benign and 10 malicious"
+none,no,"Our AE, 100 benign and 10 malicious",10,G355,215,CSE-CIC-IDS2018,Table 5,accuracy,87.43,82.35,IEEE Access 13 (2025),PDF,"Our SSL-AE ↑, 100 benign and 10 malicious"
+none,no,HMM-CSCD-1,13,G356,612,China Electric Power Research Institute cloud platform,Table 4,F1,99.92,99.79,"Journal of Cloud Computing 15 (2026), 135",PDF,HMM-CSCD
+some,no,MUFFIN w/o Feature Extractor,11,G357,313,IoTDeviceTrace-I (UNSW),Table VI(b),F1,97.31,95.66,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model)
+some,no,MUFFIN w/o Feature Extractor,11,G358,313,IoTDeviceTrace-II (CIC),Table VI(b),F1,96.61,91.04,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model)
+some,no,MUFFIN w/o Feature Extractor,11,G359,313,IoTDeviceTrace-III (Mon(IoT)r),Table VI(b),F1,93.31,92.41,"IEEE Transactions on Networking 34 (2026), version of 30 December 2025",PDF,MUFFIN (full model)
+none,no,Base K-NN,5,G360,60,"NICT darknet sensor G, October 2018",Table IV / Table V,accuracy,90.37,67.51,IEEE CSCWD 2023 proceedings,PDF,DarkFT
+none,no,E-GraphSAGE,14,G361,450,NF-CSE-CIC-IDS2018-v2,Table 2,F1,94.46,96.02,"IWSEC author version, arXiv 2501.16964v1",PDF,Anomal-E (IF)
+none,no,E-GraphSAGE,14,G362,450,NF-UNSW-NB15-v2,Table 2,F1,91.14,95.35,"IWSEC author version, arXiv 2501.16964v1",PDF,Anomal-E (IF)
+none,no,DP-DNN + SMOTE,6,G363,333,"ECU-IoFT, noise multiplier 0.5, SMOTE",Table II,F1,99,95,IEEE ICC 2026 proceedings,PDF,PrivFly (SMOTE+VIME)
+none,no,Non-TLS2Vec LSTM,7,G364,469,"CTU-Malware-Capture and Stroschein samples, one payload",Fig. 3,F1,99.7,96.6,"Electronics 11 (2022), 679",PDF,CBOW-LSTM
+none,no,Quantities,5,G365,491,"Alexa multisessions, 100 unseen pages",Table 1,median precision,100,75,ACM HotNets 2022 proceedings,PDF,Word + Char emb.
+not clear,no,Without Self-Supervised Learning,9,G366,484,"GraphSecNet component experiment, reported average",Table 5,F1,90.5,87.4,"International Journal of Applied Mathematics 38(4s), 2025",PDF,Full GraphSecNet
+none,yes,w/o All encoders,12,G367,690,"Sepolia, chronological final fifth, positive-to-negative ratio 1:10",Fig. 10,F1,69.15,18.18,"IEEE TDSC accepted author version, 2026",PDF,Full model
+none,yes,"Adv. Trained MLP, Clean",18,G368,561,Edge-IIoTset (clean),Table 3,F1,99.01,99.60,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), Clean"
+none,no,simpler FFT,13,G369,363,CrossPlatform-Android,Fig. 10(c),F1,96.7,79.5,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,no,simpler FFT,13,G370,363,CrossPlatform-IOS,Fig. 10(c),F1,97.5,79,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,no,simpler FFT,13,G371,363,CICIoT2022,Fig. 10(c),F1,99.5,78.1,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,no,simpler FFT,13,G372,363,USTCTFC2016,Fig. 10(c),F1,99.9,77.5,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,no,simpler FFT,13,G373,363,ISCXTor2016,Fig. 10(c),F1,99.9,52.4,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,no,simpler FFT,13,G374,363,ISCXVPN2016,Fig. 10(c),F1,98.7,66.5,"IEEE Transactions on Networking 34 (2026), pp. 2271–2286",PDF,LiMTA-all (LiMTa-all in §IV.G)
+none,yes,PEAN-light,13,G375,54,Private TLS application flows (complete handshake with SNI),Table VII,F1,98.63,97.36,"IEEE/ACM issue PDF, current version 2023-06-16",PDF,PEAN
+none,no,"6 PT(DataStreamlet), direct supervised Transformer",784,G376,99,ISCX VPN-nonVPN (ISX-VPN-APP in Table 4),Table 4,F1,97.95,60.38,"IEEE MSN 2024 proceedings, pp. 778–785",printed,ELEMTC(full model)
+none,no,A1 Transformer,3182,G377,428,ISCX VPN-nonVPN (Service lockbox),Table 8,F1,97.853,97.934,"JoWUA 17(3), September 2026, pp. 3168–3186",printed,A4 EAPT-style
+none,no,A1 Transformer,3182,G378,428,ISCX VPN-nonVPN (Application lockbox),Table 8,F1,98.605,98.225,"JoWUA 17(3), September 2026, pp. 3168–3186",printed,A4 EAPT-style
+none,yes,"Random-init encoder, Joint",183,G379,709,"NF-UNSW-NB15, NF-ToN-IoT, NF-BoT-IoT and NF-CSE-CIC-IDS2018 (Joint aggregate)",Table IV,F1,81.1,80.1,"IEEE TNSM 24 (2027), pp. 177–191",printed,"SimCLR (unsupervised), Joint"
+none,no,"Fine-tuned ByT5-small (Finetuned Value), BMLM",361,G380,148,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",Table III / Table II,byte accuracy,59.24,1.78,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), BMLM"
+none,no,"Fine-tuned ByT5-small (Finetuned Value), Next-byte",361,G381,148,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",Table III / Table II,byte accuracy,58.29,12.30,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Next-byte"
+none,no,"Fine-tuned ByT5-small (Finetuned Value), Parse",361,G382,148,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",Table III / Table II,JSON accuracy,81.25,75.95,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Parse"
+none,no,"Fine-tuned ByT5-small (Finetuned Value), QA",361,G383,148,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",Table III / Table II,F1,48.00,22.66,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), QA"
+none,no,"Fine-tuned ByT5-small (Finetuned Value), Find-byte",361,G384,148,"Pooled PCAP (ISCX-Tor2016, USTCTFC2016, ISCXVPN2016, DoHBrw2020 and CICIoT2022)",Table III / Table II,exact match,47.00,0.00,"IEEE ACSAC Workshops 2025, pp. 357–365",printed,"ByteFlow (Full) (+ 2D-PE Value), Find-byte"
+not clear,no,Our model without RNN,84,G385,571,CSIC 2010 (trimmed GET URLs),Table 3,accuracy,98.42,85.15,"ACM ICNCC 2017, pp. 80–85",printed,Our model with LSTM
+not clear,no,Our model without RNN,84,G386,571,WAF logs (URLs),Table 4,accuracy,98.56,94.75,"ACM ICNCC 2017, pp. 80–85",printed,Our model with GRU
+none,no,K-means (raw BPP),4–5,G387,652,"YouTube (100 clusters, in sample)",Section 5 and Figs. 4 and 8,single-title clusters (%),72,1,Author manuscript,PDF,Word2vec with K-means (window size 82)
+none,no,CatBoost (SL),5,G388,145,ACI IoT 2023,Table II,F1,97,98,"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,CatBoost (SSL)
+none,no,CatBoost (SL),5,G389,145,CICIoT 2023,Table III,F1,82,98,"IEEE ICMLCN 2025 proceedings PDF, 7 pp",PDF,CatBoost (SSL)
+none,no,"Original Node Feature (DNN, SrcIP + UserAgent + DstPort)",7,G390,488,ENTN1_subset (HTTP logs of an enterprise),Table 8,AUC,97.14,95.32,Conference paper,PDF,"Node representation learning with Deep Graph Infomax (DNN, SrcIP + UserAgent + DstPort)"
+none,no,"No-PT (EMC, closed world)",4491,G391,375,"USTC-TFC (EMC, closed world)",Table VII,F1,97.4,74.4,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,"Ours (EMC, closed world)"
+none,no,"No-PT (EMC, open world)",4491,G392,375,"USTC-TFC (EMC, open world)",Table VII,F1,92.1,72.5,"IEEE Transactions on Networking vol. 34 PDF, current version 2026-04-01",printed,"Ours (EMC, open world)"
+some,no,w/o Embedding (N = 3),4239,G393,208,"CIC-IDS-2017 (D1, three labels per type)",Table VIII,F1,95.77,63.95,IEEE TIFS 20 (2025),printed,SmartDetector (N = 3)
+none,no,(3) w/o MDSAE (KGSMOTE + SVEDM),21,G394,591,NSL-KDD (KDDTest+),"Table 11, Proposed method / Table 11, row (3)",F1,71.49,61.75,Journal article,PDF,Proposed method (KGMS-IDS)
+none,no,(3) w/o MDSAE (KGSMOTE + SVEDM),22,G395,591,N-BaIoT (Provision PT-737E),"Table 12, Proposed method / Table 12, row (3)",F1,99.92,99.60,Journal article,PDF,Proposed method (KGMS-IDS)
+none,no,HBOS (raw features),8,G396,34,NF-UNSW-NB15-v2 (0% contamination),Table 3,F1,88.45,71.34,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,"Anomal-E-HBOS (Ours, embeddings)"
+none,no,IF (raw features),8,G397,34,NF-CSE-CIC-IDS2018-v2 (0% contamination),Table 5,F1,95.39,81.77,"Elsevier journal article 258 (2022) 110030, 11 pp",PDF,"Anomal-E-IF (Ours, embeddings)"
+none,no,TCMal-WT,1638,G398,48,MTA (MAT in Fig. 7),"Section IV.E, text for Fig. 7",F1,91.71,82.78,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal
+none,no,TCMal-WT,1639,G399,48,STRA,"Section IV.E, text for Fig. 8",F1,95.56,85.86,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal
+none,no,TCMal-WT,1639,G400,48,USTC,"Section IV.E, text for Fig. 9",F1,91.92,80.09,"IEEE ICCC 2022 proceedings, pp. 1634–1640",printed,TCMal
+none,no,Original Raw Features (LightGBM),5,G401,580,BoT-IoT (Mirai and benign flows),Table 3,F1,99.4,99.2,"ACM SDDT 2026 proceedings PDF, 6 pp",PDF,DAE Dimensionality Reduction (LightGBM)
+none,yes,Random (ProtoNet),10,G402,365,CIC-IDS2017 (five-shot),Table 4,accuracy,88.85,75.71,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet
+none,yes,Random (ProtoNet),10,G403,365,USTC-TFC2016 (five-shot),Table 4,accuracy,69.18,61.42,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet
+none,yes,Random (ProtoNet),10,G404,365,ISCX-VPN2016 (five-shot),Table 4,accuracy,69.21,65.10,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,SimCLR + ProtoNet
+none,yes,Random (no pretrain),13,G405,365,DoHBrw-2020 (encrypted only) (five-shot),Table 6,accuracy,83.80,55.14,"Sensors 26(21), 6861, version of record 2026-10-30",PDF,TP-Net (SimCLR ProtoNet)
+not clear,no,BERT-base(Only Finetuned),230,G406,624,ECML/PKDD 2007 (PKDD 07),Table 4,F1,92.3,89.4,"ACK 2022 proceedings, vol. 29, no. 2",printed,Variable Selected + Numeric
+not clear,no,BERT-base(Only Finetuned),230,G407,624,"Private web traffic, June 2022",Table 4,F1,97.9,87.6,"ACK 2022 proceedings, vol. 29, no. 2",printed,Variable Selected + Numeric
+none,no,Base Model,7,G408,489,"Airtel, life insurance clicks",Table 5,ROC-AUC,54.5,53.3,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings
+none,no,Base Model,7,G409,489,"Airtel, banking clicks",Table 5,ROC-AUC,56.9,55.9,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings
+none,no,Base Model,7,G410,489,"Airtel, gaming clicks",Table 5,ROC-AUC,62.3,55.9,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings
+none,no,Base model,8,G411,489,"Airtel, age under 25",Table 6,ROC-AUC,88.5,86.5,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings
+none,no,Base model,8,G412,489,"Airtel, gender",Table 6,ROC-AUC,88.7,87.1,"ACM CODS-COMAD 2024 proceedings, pp. 359–367",PDF,Base Model + Customer Embeddings
+none,no,EGraphSAGE,XML,G413,700,NF-BoT-IoT (binary),Table 4,F1,94.40,78.22,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,EGraphSAGE,XML,G414,700,NF-ToN-IoT (binary),Table 4,F1,85.31,96.56,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,EGraphSAGE,XML,G415,700,NF-UNSW-NB15-v2 (binary),Table 4,F1,99.50,99.54,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,EGraphSAGE,XML,G416,700,NF-BoT-IoT (5 classes),Table 5,F1,78.47,80.74,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,EGraphSAGE,XML,G417,700,NF-ToN-IoT (10 classes),Table 5,F1,33.78,23.89,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,EGraphSAGE,XML,G418,700,NF-UNSW-NB15-v2 (10 classes),Table 5,F1,98.14,98.27,Publisher XML,XML,AnomalE (XGBoost on graph embeddings)
+none,no,RF with Standalone CTGAN,15,G419,670,NSL-KDD (KDDTest+),Table 5,F1,83.49,72.56,"Engineered Science vol. 42 PDF, 2026, article 2417",PDF,RF with CTGAN-DAE (1000 epochs)
+none,no,Statistical Features Only,12,G420,330,UAV,Table 12,F1,89.17,71.64,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)"
+none,no,Statistical Features Only,12,G421,330,USTC-TFC,Table 12,F1,97.31,61.85,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)"
+none,no,Statistical Features Only,12,G422,330,ISCX-Tor,Table 12,F1,52.04,15.38,"Computer Networks 279 (2026), 112122",PDF,"Ours (Trafficformer, full fusion)"
+none,no,GNN-Sup,9,G423,288,CICIDS2017 (binary),Table 4,F1,97.64,99.69,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,9,G424,288,UNSW-NB15 (binary),Table 4,F1,99.32,62.02,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,9,G425,288,DoH-Combined L1 (binary),Table 4,F1,93.75,85.87,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,9,G426,288,DoH-Combined L2 (binary),Table 4,F1,85.82,47.92,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,11,G427,288,"CICIDS2017 (y_multi, 5 observed classes)",Table 5,F1,94.11,97.82,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,11,G428,288,"UNSW-NB15 (y_multi, 4 observed classes)",Table 5,F1,29.40,25.58,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,11,G429,288,"DoH-Combined L1 (y_multi, 2 observed classes)",Table 5,F1,93.82,88.98,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,11,G430,288,"DoH-Combined L2 (y_multi, 2 observed classes)",Table 5,F1,86.68,47.92,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,GNN-Sup,11,G431,288,"DoH-Combined L3 (y_multi, 6 observed classes)",Table 5,F1,81.30,68.91,"MDPI updated version of record, PDF modified 2026-05-25 12:03 CEST",PDF,GCP (ours)
+none,no,baseline transformer with no SSL or adversarial training,14,G432,608,Unspecified evaluation in §5.4,Section 5.4,accuracy,94.6,89.2,"International Journal of Advance Research Publication and Reviews 2(6), June 2025",PDF,SSL-only variant
+none,no,"Site A (Baseline), SVM on PCAP fields",10,G433,548,"Site A, within-site flows",Table 4,F1,97.4,0,LLNL-JRNL-819535 manuscript,PDF,"Site A (IP2Vec), SVM"
+none,no,"Site B (Baseline), SVM on PCAP fields",10,G434,548,"Site B, within-site flows",Table 4,F1,91,18,LLNL-JRNL-819535 manuscript,PDF,"Site B (IP2Vec), SVM"
+none,no,"Baseline, linear SVM on 40 DNP3 fields",13,G435,548,"Site B, ICS devices","Sec. 7.3, Fig. 14",accuracy,100,77,LLNL-JRNL-819535 manuscript,PDF,"DNP2Vec, linear SVM"
+none,no,"Baseline, linear SVM on 40 DNP3 fields",13–14,G436,548,"Site A, ICS devices","Sec. 7.3, Fig. 15",accuracy,100,70,LLNL-JRNL-819535 manuscript,PDF,"DNP2Vec, linear SVM"
+none,no,AdaBoost (SL),7,G437,411,ACI IoT 2023,Table 5,F1,74.4,70.8,"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,"AdaBoost (AE-SSL, 100 epochs)"
+none,no,AdaBoost (SL),13,G438,411,CICIoT 2023,Table 7,F1,80.4,70.7,"IEEE OJCOMS vol. 7, current version 2026-08-27",PDF,"AdaBoost (AE-SSL, 100 epochs)"
+some,no,MDDB-AETB (no traffic),10,G439,309,"BM50, test proportion 0.9",Table 7,F1,88,81,"Elsevier Computers & Security issue PDF, March 2026",PDF,MDDB-AETB (Full)
+none,no,"DYNAMO, GBT on raw NetFlow, NB 5000",12,G440,465,"CTU-13, seven known scenarios",Table 2 / Table 1,F1,79.1,65.3,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,"DYNAMO, GB on GraphSAGE features, NB 5000"
+none,no,"DYNAMO, PU on raw NetFlow, NB 5000",12,G441,465,"CTU-13, seven known and six unseen scenarios",Table 4 / Table 3,F1,100.0,89.3,"HAL hal-04877620v1, deposited 2025-01-10 with the 2024 proceedings PDF",PDF,"DYNAMO, PU on GraphSAGE features, NB 5000"
+none,no,"CNN, Loss 10%",3076,G442,197,"CIRA-CIC-DoHBrw-2020, d2 replay, 10% packet loss",Table IV / Table II,F1,98.15,70.48,"IEEE Transactions on Networking PDF, current version 2025-12-18",printed,"CNN+TFI, Imputed Loss 10%"
+not clear,no,"Loss without TFI, six-model UDP average at 10%",3084,G443,197,"CIC-AndAdw-2017, d1 mobile UDP, 10% packet loss",Fig. 14,F1,91.61,56.29,"IEEE Transactions on Networking PDF, current version 2025-12-18",printed,"Imputed Loss with TFI, six-model UDP average at 10%"
+none,no,Raw features + CBLOF,XML,G444,135,NF-CSE-CIC-IDS2018-v2 (without contamination),Table 4,F1,94.67,87.39,Publisher XML,XML,SSTD embeddings + CBLOF
+none,no,Raw features + HBOS,XML,G445,135,NF-UNSW-NB15-v2 (without contamination),Table 6,F1,92.64,71.12,Publisher XML,XML,SSTD embeddings + HBOS
+not clear,no,"STCNet, No Transferring",1398,G446,667,Milan SMS (last week),Table III,R2,87.14,85.93,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with Call"
+not clear,no,"STCNet, No Transferring",1398,G447,667,Milan Call (last week),Table III,R2,92.40,91.63,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with SMS"
+not clear,no,"STCNet, No Transferring",1398,G448,667,Milan Internet (last week),Table III,R2,95.11,94.11,"IEEE JSAC 37(6), 2019",printed,"STCNet, Transferring with SMS"
+none,no,XGBoost on flow features,2275,G449,713,NF-BoT-IoT-v2 (binary),Table III,F1,89.54,90.94,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,XGBoost on flow features,2275,G450,713,NF-BoT-IoT-v2 (multiclass),Table III,F1,73.74,76.01,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,XGBoost on flow features,2275,G451,713,NF-ToN-IoT-v2 (binary),Table III,F1,95.36,95.12,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,XGBoost on flow features,2275,G452,713,NF-ToN-IoT-v2 (multiclass),Table III,F1,62.12,65.94,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,XGBoost on flow features,2275,G453,713,NF-CSE-CIC-IDS2018-v2 (binary),Table III,F1,76.17,98.31,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,XGBoost on flow features,2275,G454,713,NF-CSE-CIC-IDS2018-v2 (multiclass),Table III,F1,73.74,74.75,Journal article,printed,Anomal-E [11] with XGBoost
+none,no,Raw RF,12,G455,583,CICIDS2017,Table 2,F1,98.8,97.3,"IJCISIM 18(2), 2026, pp. 11–25",PDF,HAEnRF (Proposed)
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G456,407,GTT23 closed world (week 1),Table 3,top-3 accuracy,69.4,52.1,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G457,407,GTT23 closed world (week 2),Table 3,top-3 accuracy,61.2,42.4,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G458,407,GTT23 closed world (week 3),Table 3,top-3 accuracy,62.5,44.4,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G459,407,GTT23 closed world (week 4),Table 3,top-3 accuracy,60.2,42.4,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G460,407,GTT23 closed world (week 5),Table 3,top-3 accuracy,58.8,40.8,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G461,407,GTT23 closed world (week 6),Table 3,top-3 accuracy,51.3,34.5,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G462,407,GTT23 closed world (week 7),Table 3,top-3 accuracy,58.3,41.6,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G463,407,GTT23 closed world (week 8),Table 3,top-3 accuracy,60.9,43.1,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G464,407,GTT23 closed world (week 9),Table 3,top-3 accuracy,60.8,42.9,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G465,407,GTT23 closed world (week 10),Table 3,top-3 accuracy,57.7,40.5,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G466,407,GTT23 closed world (week 11),Table 3,top-3 accuracy,55.3,38.6,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G467,407,GTT23 closed world (week 12),Table 3,top-3 accuracy,51.7,35.3,ACM Web Conference 2026,printed,Full TraVerse
+some,no,TraVerse w/o Unsupervised Fine-Tuning,2807,G468,407,GTT23 closed world (week 13),Table 3,top-3 accuracy,57.0,41.5,ACM Web Conference 2026,printed,Full TraVerse
+some,no,"No triplet training, PCA and K-fold",10,G469,160,ReCon,Table V,accuracy,95.68,93.86,arXiv 2502.09002v1,PDF,"KL HM⁶, all embeddings, PCA and K-fold"
+some,no,"No triplet training, PCA and K-fold",10,G470,160,AntShield,Table V,accuracy,96.90,94.83,arXiv 2502.09002v1,PDF,"KL SM⁶, all embeddings, PCA and K-fold"
+none,no,DF,628,G471,80,CIRA-CIC-DoHBrw-2020 (replay θ1),Table 6 / Table 2,F1,94.39,98.41,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G472,80,CIRA-CIC-DoHBrw-2020 (replay θ2),Table 6 / Table 2,F1,86.63,34.75,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G473,80,CIRA-CIC-DoHBrw-2020 (replay θ3),Table 6 / Table 2,F1,85.83,36.72,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G474,80,CIRA-CIC-DoHBrw-2020 (replay θ4),Table 6 / Table 2,F1,86.53,87.57,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G475,80,CIRA-CIC-DoHBrw-2020 (replay θ5),Table 6 / Table 2,F1,81.31,72.17,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G476,80,CIRA-CIC-DoHBrw-2020 (replay θ6),Table 6 / Table 2,F1,82.57,35.00,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G477,80,Real website TLS (τ1),Table 7 / Table 4,F1,90.10,91.15,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G478,80,Real website TLS (τ2),Table 7 / Table 4,F1,81.00,80.58,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G479,80,Real website TLS (τ3),Table 7 / Table 4,F1,90.14,83.50,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G480,80,Real website TLS (τ4),Table 7 / Table 4,F1,81.67,75.00,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G481,80,Real website TLS (τ5),Table 7 / Table 4,F1,80.48,66.91,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G482,80,Real website TLS (τ6),Table 7 / Table 4,F1,76.10,70.17,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G483,80,Real application TLS (τ1),Table 8 / Table 5,F1,95.06,98.06,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G484,80,Real application TLS (τ2),Table 8 / Table 5,F1,79.76,79.30,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G485,80,Real application TLS (τ3),Table 8 / Table 5,F1,79.04,69.90,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G486,80,Real application TLS (τ4),Table 8 / Table 5,F1,94.21,92.74,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G487,80,Real application TLS (τ5),Table 8 / Table 5,F1,95.43,98.60,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,630,G488,80,Real application TLS (τ6),Table 8 / Table 5,F1,92.35,98.91,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,628,G489,80,CIRA-CIC-DoHBrw-2020 (replay θ0),Table 9 / Table 2,F1,95.14,99.84,USENIX Security 2023,printed,Ours (DF + Rosetta)
+none,no,DF,642,G490,80,ISCX-VPN (replay θ1),Table 13 / Table 12,F1,77.78,72.35,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,642,G491,80,ISCX-VPN (replay θ2),Table 13 / Table 12,F1,74.83,63.89,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,642,G492,80,ISCX-VPN (replay θ3),Table 13 / Table 12,F1,77.07,64.73,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,642,G493,80,ISCX-VPN (replay θ4),Table 13 / Table 12,F1,76.00,61.31,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,642,G494,80,ISCX-VPN (replay θ5),Table 13 / Table 12,F1,72.85,59.03,USENIX Security 2023,printed,DF + Rosetta
+none,no,DF,642,G495,80,ISCX-VPN (replay θ6),Table 13 / Table 12,F1,77.84,57.61,USENIX Security 2023,printed,DF + Rosetta
+none,no,GraphSAGE+RF,10,G498,82,CICIDS2017,Table V,F1,99.51,99.01,"IEEE TIFS PDF, current version 2023-09-27",PDF,Graph2vec+RF
+none,no,GraphSAGE+RF,11,G499,82,CICIDS2018,Table VI,F1,97.53,97.55,"IEEE TIFS PDF, current version 2023-09-27",PDF,Graph2vec+RF
+none,no,4 w/o Large Language Model,13,G500,206,APP53-TIME (same period),Table VI,F1,93.19,86.95,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model)
+none,no,4 w/o Large Language Model,13,G501,206,APP53-VERSION (same version),Table VI,F1,92.11,85.72,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model)
+none,no,4 w/o Large Language Model,13,G502,206,APP53 to TIME (one-month shift),Table VI,F1,74.88,54.79,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model)
+none,no,4 w/o Large Language Model,13,G503,206,APP53 to VERSION (version shift),Table VI,F1,72.13,51.96,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model)
+none,no,4 w/o Large Language Model,13,G504,206,ISCX-Botnet (binary type shift),Table VI,F1,95.03,83.69,"IEEE TIFS paginated edition, current version 2025-06-12, 16 pp",PDF,ETooL (Full Model)
+none,yes,Random frozen (ProtoSPM),11,G505,334,ISCX-VPN-app,Table 5,F1,61.29,47.00,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)"
+none,yes,Random frozen (ProtoSPM),11,G506,334,TLS-120,Table 5,F1,67.98,51.24,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)"
+none,yes,Random frozen (ProtoSPM),11,G507,334,CipherSpectrum,Table 5,F1,71.28,37.29,"Research Square v1, 2026",PDF,"ProtoSPM Full (Pretrained, frozen)"
+none,no,Transformer (non-contrastive),6,G508,165,"Synthetic TLS 1.3, QUIC and VPN (five sites)",Table 2,ROC-AUC,93,91,"IEEE I-SMAC 2025 proceedings article, pp. 808–815",PDF,Proposed Model
+none,no,"MLP, Average",41,G509,708,CICIoT2023 (16 attack types and benign traffic),Table 1,F1,96.02,69.78,"IEEE Communications Magazine 64(5), May 2026, pp. 36–42",printed,"YaTC+MLP, Average"
+none,no,mixed_windows,61,G510,676,"CTU-13 (mixed traffic, window decisions)",Table 3,F1,79,67,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,mixed_filterenc
+none,no,mixed_windows,61,G511,676,"CTU-13 (mixed traffic, host decisions)",Table 4,F1,88,34,"IEEE Symposium on Security and Privacy Workshops 2018 proceedings PDF, pp. 57–62",printed,mixed_filterenc
+none,yes,RCML-nopre,12609,G512,245,Ton-IoT,Table V,F1,97.29,92.97,"IEEE Internet of Things Journal 13(7), April 2026, pp. 12598–12612",printed,RCML-IDS
+none,no,LR,10,G513,212,"Kyoto-2006+ (2010 test, labels from 2006–2009)",Table VI,F1,95.4,90.8,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,LR,10,G514,212,"Kyoto-2006+ (2011 test, labels from 2006–2009)",Table VI,F1,95.2,94.5,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,LR,10,G515,212,"Kyoto-2006+ (2012 test, labels from 2006–2009)",Table VI,F1,95.2,73.4,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,LR,10,G516,212,"Kyoto-2006+ (2013 test, labels from 2006–2009)",Table VI,F1,86.6,76.9,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,LR,10,G517,212,"Kyoto-2006+ (2014 test, labels from 2006–2009)",Table VI,F1,83.4,70.4,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,LR,10,G518,212,"Kyoto-2006+ (2015 test, labels from 2006–2009)",Table VI,F1,77.3,73.4,"IEEE Transactions on Dependable and Secure Computing 22(6), 2025, pp. 7632–7646",PDF,ReCDA+LR
+none,no,w/o Pre-train,177,G519,358,CICIDS2017,Table 4,PR-AUC,68.72,62.54,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed)
+none,no,w/o Pre-train,177,G520,358,CICIDS2018,Table 4,PR-AUC,33.06,12.82,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed)
+none,no,w/o Pre-train,177,G521,358,HIKARI2021,Table 4,PR-AUC,17.48,14.86,"Acta Electronica Sinica 54(1), January 2026, pp. 167–182",printed,NetGPrompt (proposed)
+some,no,"Frozen encoder (1), Random, R p→s",11,G522,304,"Paired IoT malware runs, Random, same-ISA gallery",Table 4,MRR,27.8,4.1,arXiv 2612.25906v1,PDF,"TwinView (5), Random, R p→s"
+some,no,"Frozen encoder (1), Random, F-pp",11,G523,304,"Paired IoT malware runs, Random, F-pp",Table 4,F1,90.7,87.2,arXiv 2612.25906v1,PDF,"TwinView (5), Random, F-pp"
+some,no,"ET-BERT [14] without filtering, Task 1",12618,G524,299,ISCX-VPN and ISCX-Tor,Table IX / Table VII,F1,74.72,69.90,Journal article,printed,"Ours (TraCare on ET-BERT), Task 1"
+some,no,"ET-BERT [14] without filtering, Task 2",12618,G525,299,ISCX-VPN,Table IX / Table VII,F1,93.85,91.91,Journal article,printed,"Ours (TraCare on ET-BERT), Task 2"
+some,no,"ET-BERT [14] without filtering, Task 3",12618,G526,299,USTC-TFC,Table IX / Table VII,F1,98.43,93.98,Journal article,printed,"Ours (TraCare on ET-BERT), Task 3"
+some,no,"ET-BERT [14] without filtering, Task 4",12618,G527,299,CIC-IoT,Table IX / Table VII,F1,89.39,88.91,Journal article,printed,"Ours (TraCare on ET-BERT), Task 4"
+none,no,"CNN (Before Denoising, Normal, row 1)",14,G528,600,"Local IoT flows, condition (1)",Table 2,accuracy,65.19,30.14,HAL hal-03266453v1,PDF,"CNN (After Denoising, Normal, row 1)"
+none,no,"CNN (Before Denoising, Attack, row 1)",14,G529,600,"BoT-IoT flows, condition (1)",Table 2,accuracy,53.1,51.55,HAL hal-03266453v1,PDF,"CNN (After Denoising, Attack, row 1)"
+none,no,LOF (original features),6,G530,210,X-IIoTID,Table 3,F1,96.41,74.14,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings)
+none,no,LOF (original features),6,G531,210,WUSTL-IIoT,Table 3,F1,99.40,96.25,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings)
+none,no,LOF (original features),6,G532,210,Edge-IIoTset,Table 3,F1,99.95,99.94,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings)
+none,no,LOF (original features),6,G533,210,MQTTset,Table 3,F1,91.38,44.69,arXiv 2502.07119v1,PDF,SAFE (LOF on MAE embeddings)
+none,no,XGBoost,12,G534,658,"Electra Modbus, deduplicated test",Table 9,F1,99.82,99.68,Journal article,PDF,DAE+SMOTE+T-Link+XGBoos
+none,no,XGBoost,12,G535,658,"Electra S7Comm, deduplicated test",Table 9,F1,99.98,99.98,Journal article,PDF,DAE+SMOTE+T-Link+XGBoost
+none,no,w/o Semantic representation,XML,G536,374,CSTNET-TLS 1.3,Table 8,F1,92.55,88.75,Publisher XML,XML,FLARE
+none,no,w/o Semantic representation,XML,G537,374,ISCX-VPN-App,Table 8,F1,90.09,68.31,Publisher XML,XML,FLARE
+none,no,w/o Semantic representation,XML,G538,374,UNSW-TON-IoT,Table 8,F1,94.07,91.76,Publisher XML,XML,FLARE
+none,no,w/o Semantic representation,XML,G539,374,CipherSpectrum-mix,Table 8,F1,99.37,97.50,Publisher XML,XML,FLARE
+some,yes,Train from scratch,8,G540,176,IoMT2024,Table VI,macro F1-score,97.60,92.63,Journal article,PDF,Continue-Pretraining
+none,no,Baseline (input-space top-1),8,G541,372,"CESNET-QUIC22 (week 3, held-out domains)",Table II,macro recall,79.35,37.86,Journal article,PDF,"Emb Φ, Top-1"
+none,no,SB,11,G542,269,QUIC (flows),Table IV,F1,96.54,93.75,Journal article,PDF,GSSL (ours)
+none,no,SB,11,G543,269,Orange'20 (flows),Table IV,F1,73.09,65.72,Journal article,PDF,GSSL (ours)
+none,no,SB,11,G544,269,ISCX (flows),Table IV,F1,42.76,42.45,Journal article,PDF,GSSL (ours)
+none,no,SB,11,G545,269,AppClassNet (flows),Table IV,F1,45.31,62.01,Journal article,PDF,GSSL (ours)
+none,no,Transformer,6,G546,280,CESNET-QUIC22 (Week 3),Table IV,F1-score,40.19,45.88,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head
+none,no,Transformer,6,G547,280,CESNET-QUIC22 (Week 4),Table IV,F1-score,38.97,44.32,arXiv 2606.17746v4,PDF,FlowCLIP + Linear Head
+none,no,DF [33],11,G548,78,"AWF-attack (lower throughput, 5 labeled traces per site)",Table 3,accuracy,80.2,47.7,ACM CCS 2023,PDF,NetCLR
+none,no,DF [33],11,G549,78,"AWF-attack (higher throughput, 5 labeled traces per site)",Table 3,accuracy,90.9,55.3,ACM CCS 2023,PDF,NetCLR
+none,no,DF [33] (tuned for precision),13,G550,78,AWF-attack and AWF-OW10k (5 labeled traces per monitored site),Table 8,F1,72.2,33.9,ACM CCS 2023,PDF,NetCLR (tuned for precision)
+none,no,DF [34],18,G551,78,"Drift90 (low guard bandwidth, 5 labeled traces per site)",Table 14,accuracy,65.1,35.1,arXiv 2309.10147v1,PDF,NetCLR
+none,no,DF [34],18,G552,78,"Drift90 (high guard bandwidth, 5 labeled traces per site)",Table 14,accuracy,69.9,37.8,arXiv 2309.10147v1,PDF,NetCLR
+none,yes,"netFound (L, T, M, H, without PT)",13,G553,317,Crossmarkets (210 apps),Table 4,top-10 accuracy,66.35,50.58,arXiv 2310.17025v4,PDF,"netFound (L, T, M, H, PT)"
+none,no,POI-based,8,G554,451,Nanchang (Jiutian live mobility trajectories),Fig. 9(a),served user ratio,81.7,65.2,arXiv 2410.15322v4,PDF,UoMo-based
+none,no,Textual Features,7,G555,666,DGArchive (50 families),Table 4,F1,50,36,"ACM CIKM 2020 Applied Research Track PDF, 8 pp",PDF,Helix Embeddings
+some,no,ByteBERT (Unfrozen),7,G556,370,CSTNET-TLS1.3 (flow),Table IV,F1,89.20,86.16,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+some,no,ByteBERT (Unfrozen),7,G557,370,ISCX-Direct (flow),Table IV,F1,83.92,77.39,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+some,no,ByteBERT (Unfrozen),7,G558,370,ISCX-Direct (packet),Table V,F1,74.34,66.43,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+some,no,ByteBERT (Unfrozen),7,G559,370,ISCXVPN2016 (packet),Table V,F1,83.36,75.92,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+some,no,ByteBERT (Unfrozen),9,G560,370,ISCX-Tor (packet),Table X,F1,25.78,25.65,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+some,no,ByteBERT (Unfrozen),9,G561,370,CSTNET-TLS1.3 (packet),Table XI,F1,24.97,37.21,arXiv 2611.07452v1,PDF,AlignTraffic (Unfrozen)
+none,no,FlowMeter-RF,9,G562,235,"HyperVision, flooding",Table 2,AUC,99.99,92.25,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G563,235,"HyperVision, Prob",Table 2,AUC,100.00,75.41,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G564,235,"HyperVision, Web",Table 2,AUC,100.00,87.01,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G565,235,"HyperVision, malware",Table 2,AUC,100.00,90.68,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G566,235,"HyperVision, Adv.",Table 2,AUC,99.61,94.71,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G567,235,CIC-IDS2017,Table 2,AUC,100.00,96.85,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G568,235,"CIC, IDS’18",Table 2,AUC,100.00,97.78,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G569,235,CIC-DDoS2019,Table 2,AUC,100.00,78.49,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G570,235,"CIC, Android",Table 2,AUC,100.00,74.94,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G571,235,"CIC, IoT",Table 2,AUC,93.44,86.10,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G572,235,"CIC, DoH",Table 2,AUC,98.57,92.61,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G573,235,CTU,Table 2,AUC,99.76,98.08,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G574,235,Whisper,Table 2,AUC,100.00,90.79,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G575,235,Kitsune,Table 2,AUC,100.00,97.47,ACM CCS 2025,PDF,tFusion-RF
+none,no,FlowMeter-RF,9,G576,235,NetBeacon,Table 2,AUC,99.99,86.68,ACM CCS 2025,PDF,tFusion-RF
+none,no,L2Retriever (baseline),9,G577,485,WLAN retransmission series (40 queries),Table 3,mean average precision,90.8,53.3,arXiv 2509.24446v1,PDF,CLSR-10-scale
+some,no,Case 1 (word order only),12,G578,332,SMB,Table II(a),F1,83.64,68.24,Journal article,PDF,SLMSP (Case 4)
+some,no,Case 1 (word order only),12,G579,332,Modbus,Table II(b),F1,84.45,80.19,Journal article,PDF,SLMSP (Case 4)
+some,no,Case 1 (word order only),12,G580,332,DNP3,Table II(c),F1,83.42,75.22,Journal article,PDF,SLMSP (Case 4)
+some,no,Case 1 (word order only),12,G581,332,S7Comm,Table II(d),F1,86.40,78.15,Journal article,PDF,SLMSP (Case 4)
+none,no,NEMESYS with SLMSP format inference,13,G582,332,SMB,Table III,message coverage,95.96,83.04,Journal article,PDF,SLMSP
+none,no,NEMESYS with SLMSP format inference,13,G583,332,BOTIM,Table III,message coverage,95.11,89.51,Journal article,PDF,SLMSP
+none,no,NEMESYS with SLMSP format inference,13,G584,332,Zoom,Table III,message coverage,95.49,52.79,Journal article,PDF,SLMSP
+none,no,NEMESYS with SLMSP format inference,13,G585,332,Skype,Table III,message coverage,94.58,70.62,Journal article,PDF,SLMSP
+none,no,NEMESYS with SLMSP format inference,13,G586,332,Youku,Table III,message coverage,98.38,81.78,Journal article,PDF,SLMSP
+not clear,no,w/o FR,XML,G587,339,NSL-KDD,Table 8,AUC,99.50,83.62,Publisher XML,XML,PCCA-Net
+not clear,no,w/o FR,XML,G588,339,CIC-IDS-2017 (Tuesday),Table 8,AUC,99.87,94.10,Publisher XML,XML,PCCA-Net
+not clear,no,w/o FR,XML,G589,339,CIC-IDS-2017 (Wednesday),Table 8,AUC,99.04,92.33,Publisher XML,XML,PCCA-Net
+not clear,no,w/o FR,XML,G590,339,CIC-IDS-2017 (Thursday),Table 8,AUC,85.30,70.22,Publisher XML,XML,PCCA-Net
+not clear,no,w/o FR,XML,G591,339,CIC-IDS-2017 (Friday),Table 8,AUC,99.85,93.17,Publisher XML,XML,PCCA-Net
+none,no,OC-SVM (standalone),9,G592,454,CSE-CIC-IDS-2018,Fig. 2 and text / Fig. 2,F1,95.58,80.38,Journal article,PDF,STE-GC
+none,no,OC-SVM (standalone),10,G593,454,CIC-IDS-2017,Fig. 3,F1,76.41,69.1,Journal article,PDF,STE-GC
+none,no,Baseline AE,8,G594,438,CSE-CIC-IDS2018,Table VIII,F1,77.42,60.37,IEEE TCCN 12 (2026),PDF,UniNet + AE head
+some,no,FT CodeBERT + MLP,4,G595,525,Private HTTP request-response pairs grouped by threat publication date,Table I,macro F1,30.1,26.0,arXiv 2603.20181v1,PDF,SALM
+some,no,FT CodeBERT + MLP,4,G596,525,"independent synthetic HTTP benchmark, 11 represented classes",Table I,macro F1,14.3,13.2,arXiv 2603.20181v1,PDF,SALM
+some,no,baseline (basic CLIP),4,G597,282,NF-ToN-IoT-v2,Table II,F1,97.50,90.48,"IEEE EEISS 2026 proceedings PDF, 6 pp",PDF,FOTIN
+none,no,BoW with RF (3072),5,G598,490,CSIC2010,Table 3,F1,98,99,Conference paper,PDF,RoBERTa with RF (3072)
+none,no,BoW with RF (3072),5,G599,490,UNSW-NB15 (HTTP requests),Table 3,F1,99,98,Conference paper,PDF,RoBERTa with RF (3072)
+none,no,GRAPH with DBSCAN,6,G602,3,CTU-13 (Scenario 50),Table IV,accuracy,86.57,85.90,"IEEE ICDMW proceedings PDF, November 2017",PDF,IP2Vec with DBSCAN
+none,no,GRAPH with DBSCAN,8,G603,3,"CIDDS-001 (OpenStack, week 3)",Table VII,accuracy,96.15,69.23,"IEEE ICDMW proceedings PDF, November 2017",PDF,IP2Vec with DBSCAN
+none,no,KAN-only,6,G604,204,CICIoT2022 (final 10% by time),Table 5,F1,99.90,68.90,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN
+none,no,KAN-only,6,G605,204,CIC-IDS2017 (final 10% by time),Table 5,F1,96.54,80.19,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN
+none,no,KAN-only,6,G606,204,CrossPlatform (Android) (final 10% by time),Table 5,F1,91.64,86.14,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN
+none,no,KAN-only,6,G607,204,USTC-TFC2016 (final 10% by time),Table 5,F1,99.69,81.92,"IEEE CAIBDA 2025 proceedings PDF, 8 pages",PDF,MAMBA-KAN
+none,no,Gausian NB,130,G608,590,NSL-KDD (four classes),Table 4,F1,66.4039871779,48.5707150101,Journal article,printed,SDAE+Gausian NB
+some,no,RearView-VAE,9,G609,336,CICIDS2017,Table II,weighted F1,99.15,94.93,Journal article,PDF,RearView
+some,no,RearView-VAE,9,G610,336,ACI-IoT-2023,Table II,weighted F1,97.90,84.77,Journal article,PDF,RearView
+some,no,RearView-VAE,9,G611,336,UNSW-NB15,Table II,weighted F1,94.72,74.60,Journal article,PDF,RearView
+some,no,RearView-VAE,9,G612,336,CICAPT2024,Table II,weighted F1,97.83,97.23,Journal article,PDF,RearView
+some,no,RearView-VAE,9,G613,336,CrossAttack,Table II,weighted F1,99.37,94.08,Journal article,PDF,RearView
+none,no,GS + GR with IF,20,G614,626,zanbil.ir and generated sessions (P99),Table 5,F2,71.56,67.30,"IEEE Access volume 14 PDF, current version 2026-10-07",PDF,"TraceLog (CNN + IF, GS + GR + GU, Full)"
+none,no,GS + GR with IF,20,G615,626,"Org Y (rebuilt, P99)",Table 5,F2,40.16,41.46,"IEEE Access volume 14 PDF, current version 2026-10-07",PDF,"TraceLog (CNN + IF, GS + GR + GU, Full)"
+none,no,iForest (two-stage with SVM),12,G619,464,own Wi-Fi testbed with Cloud VR,Table 2,weighted F1,81.60,72.24,"HAL hal-05219367v1, submitted 2025-08-22, cover plus 18 manuscript pages",PDF,RAID
+none,no,DQN (basic),7,G620,173,CSE-CIC-IDS2018,Fig. 6,F1,97,92,"IEEE ICUS 2025 proceedings PDF, 7 pages",PDF,Ours (BERT-RL)
+none,no,LSTM × NoAug,4561,G621,715,CIC-DoH D1 (browser),Table 2,F1,65.82,74.29,ACM CCS 2026,printed,LSTM × Rosetta
+none,no,LSTM × NoAug,4561,G622,715,CIC-DoH D2 (server),Table 2,F1,56.23,38.65,ACM CCS 2026,printed,LSTM × Rosetta
+none,no,LSTM × NoAug,4561,G623,715,CIC-DoH D3 (mixed),Table 2,F1,75.34,57.94,ACM CCS 2026,printed,LSTM × Rosetta
+none,no,LSTM × NoAug,4561,G624,715,CIC-IDS2017 to CIC-IDS2018 D4,Table 2,F1,0,0,ACM CCS 2026,printed,LSTM × Rosetta
+none,no,LSTM × NoAug,4562,G625,715,MAWILab D5 (12 to 19 May 2024),Table 3,F1,61.39,76.57,ACM CCS 2026,printed,LSTM × Rosetta
+none,no,LSTM × NoAug,4562,G626,715,CSD D6 (2 June to 19 August 2024),Table 3,F1,56.64,74.99,ACM CCS 2026,printed,LSTM × Rosetta
+some,no,EFTransformer 64 (Word2Vec),17,G627,513,ISCXIDS2012,Table 3,F1,95.12,87.01,"MDPI J. Cybersecur. Priv. PDF, version of record 2025-07-17, 24 pp",PDF,EFTransformer 384 (Word2Vec + FastText)
+some,no,MFNID (Only FDSC),31902,G629,312,NF-BoT-IoT,Table VI,F1,82.66,82.34,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete)
+some,no,MFNID (Only FDSC),31902,G630,312,NF-BoT-IoT-v2,Table VI,F1,97.92,95.15,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete)
+some,no,MFNID (Only FDSC),31902,G631,312,NF-CSE-CIC-IDS2018,Table VI,F1,95.12,94.79,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete)
+some,no,MFNID (Only FDSC),31902,G632,312,NF-CSE-CIC-IDS2018-v2,Table VI,F1,98.36,96.89,"IEEE IoT Journal issue PDF, 2026-07-15",printed,MFNID (Complete)
+none,no,LOF (standalone with replay),XML,G633,149,X-IIoTID,Table 4,lifelong PR-AUC,65.96,70.77,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+none,no,LOF (standalone with replay),XML,G634,149,UNSW-NB15,Table 4,lifelong PR-AUC,80.45,90.50,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+none,no,LOF (standalone with replay),XML,G635,149,WUSTL-IIoT,Table 4,lifelong PR-AUC,97.85,99.72,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+none,no,LOF (standalone with replay),XML,G636,149,MQTTset,Table 4,lifelong PR-AUC,72.74,69.98,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+none,no,LOF (standalone with replay),XML,G637,149,CIC-IDS 2017,Table 4,lifelong PR-AUC,54.49,62.27,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+none,no,LOF (standalone with replay),XML,G638,149,CIC-IDS 2018,Table 4,lifelong PR-AUC,47.45,50.82,Computer Networks (publisher XML),XML,CITADEL (LOF on MAE features)
+some,no,No PN Sequence,5023,G640,398,CTU-6 (Zeus) and Benign-ALL,Table II / Table III,AUC,99.8,99.8,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,No PN Sequence,5023,G641,398,CTU-6 (Emotet) and Benign-ALL,Table II / Table III,AUC,99.6,98.9,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,No PN Sequence,5023,G642,398,CTU-6 (Miuref) and Benign-ALL,Table II / Table III,AUC,98.1,95.1,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,No PN Sequence,5023,G643,398,CTU-6 (Trickbot) and Benign-ALL,Table II / Table III,AUC,99.7,97.9,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,No PN Sequence,5023,G644,398,CTU-6 (Dridex) and Benign-ALL,Table II / Table III,AUC,99.2,98.4,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,No PN Sequence,5023,G645,398,CTU-6 (Downloadguide) and Benign-ALL,Table II / Table III,AUC,99.9,99.7,"IEEE TIFS 18 (2023), pp. 5011–5025",printed,CBSeq
+some,no,"Traditional TL, Transferred model, gNB 5584 (Cluster 2), SMS",94,G649,564,Milan SMS (gNB 5584),Table 4 / Table 3,100 - MAPE,90.27,72.79,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), SMS"
+some,no,"Traditional TL, Transferred model, gNB 5584 (Cluster 2), call",94,G650,564,Milan call (gNB 5584),Table 4 / Table 3,100 - MAPE,90.15,78.27,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), call"
+some,no,"Traditional TL, Transferred model, gNB 5584 (Cluster 2), Internet",94,G651,564,Milan Internet (gNB 5584),Table 4 / Table 3,100 - MAPE,97.03,90.48,Journal article,printed,"DSTL, Second-step TL, gNB 5584 (Cluster 2), Internet"
+none,no,Baseline AE,6,G653,506,"Industrial control testbed (INL captures, 30-second windows)",Table III,detection rate,82.49,69.23,arXiv 2202.12997v1,PDF,NeT-AE
+some,no,w/o Transformer,117,G654,377,UAV-NIDD (held-out attack types),Table 5,accuracy,87.3,68.2,"Elsevier issue PDF, Alexandria Engineering Journal 136 (2026)",printed,Full Model (ZeroUAV)
+none,no,1D-CNN,285,G655,75,USTC-TFC2016 and ISCX VPN-nonVPN (held-out types),Table III,F1,98.97,96.94,"IEEE ICETCI 2023 proceedings PDF, pp. 282–287",printed,Bert+1D-CNN
+some,no,w/o MSP,1891,G656,143,ISCX-Tor,Table VII,F1,98.48,31.24,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+some,no,w/o MSP,1891,G657,143,ISCX-nonTor,Table VII,F1,90.51,22.75,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+some,no,w/o MSP,1891,G658,143,CICAndMal2017-8,Table VII,F1,98.86,97.63,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+some,no,w/o MSP,1891,G659,143,ISCX-VPN,Table VIII,F1,95.79,17.86,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+some,no,w/o MSP,1891,G660,143,ISCX-nonVPN,Table VIII,F1,92.54,1.17,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+some,no,w/o MSP,1891,G661,143,USTC-TFC2016,Table VIII,F1,99.67,65.83,IEEE ICAACE 2025 proceedings PDF,printed,CoMask
+none,no,Stage 1 1D-CNN,9,G663,654,USTC-TFC2016,Table 4 / Table 3,F1,96.64,95.93,"Electronics 15 (2026), 5013",PDF,Two-stage (τ = 0.80)
+none,no,1D-CNN,14,G664,654,MCFP-14-M2,Table 7,F1,93.11,88.08,"Electronics 15 (2026), 5013",PDF,Two-stage (τ = 0.80)
+some,no,ET-BERT+GFA(flow),6,G665,403,Cross-Platform (iOS) (flow),Table IX,F1,99.24,97.21,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow)
+some,no,ET-BERT+GFA(flow),6,G666,403,Cross-Platform (Android) (flow),Table IX,F1,96.61,93.12,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow)
+some,no,ET-BERT+GFA(packet),6,G667,403,Cross-Platform (iOS) (packet),Table IX,F1,99.43,98.13,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet)
+some,no,ET-BERT+GFA(packet),6,G668,403,Cross-Platform (Android) (packet),Table IX,F1,96.49,93.46,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet)
+some,no,ET-BERT+GFA(flow),7,G669,403,ISCX-Tor (flow),Table X,F1,59.14,58.28,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow)
+some,no,ET-BERT+GFA(flow),7,G670,403,USTC-TFC (flow),Table X,F1,99.67,99.03,"IJACSA 15(4), 2024",PDF,ET-CompBERT(flow)
+some,no,ET-BERT+GFA(packet),7,G671,403,ISCX-Tor (packet),Table X,F1,99.68,99.39,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet)
+some,no,ET-BERT+GFA(packet),7,G672,403,USTC-TFC (packet),Table X,F1,99.71,99.23,"IJACSA 15(4), 2024",PDF,ET-CompBERT(packet)
+none,no,DLRCM3-MODEL (Average),20,G673,632,UNSW-NB15 (five-fold validation),Table 7,F1,100,89.17,"Scientific Reports 16 (2026), 12886",PDF,BTWMM3-MODEL (Average)
+some,no,ET-BERT,13989,G674,265,Cross-Platform (Android),Table 1,F1,91.5,91.0,Conference paper,printed,Echo-Traffic
+some,no,ET-BERT,13989,G675,265,Cross-Platform (IOS),Table 1,F1,94.5,91.0,Conference paper,printed,Echo-Traffic
+some,no,ET-BERT,13989,G676,265,ISCX-Tor,Table 1,F1,98.9,98.3,Conference paper,printed,Echo-Traffic
+some,no,ET-BERT,13989,G677,265,USTC-TFC,Table 1,F1,99.5,99.2,Conference paper,printed,Echo-Traffic
+none,no,Supervised method,244,G678,38,Generated SDN testbed traffic (Table III test split),Table IV,F1,97.342,94.558,NetSoft 2022 conference paper,printed,Self-supervised method
+some,no,"SimCLR FT (NET | PSQ, late fusion)",XML,G679,314,IoT-NID,Table 5,F1,93.14,93.00,"Results in Engineering 2026, publisher XML, version of record",XML,"SimCLR FT (NET + PSQ, intermediate fusion)"
+none,no,"NN model (no feature selection, iteration 11)",1463,G680,514,InSDN,Table 2,accuracy,99.9685,99.7751,"Bulletin of Electrical Engineering and Informatics 14(2), April 2025",printed,"Our model (no feature selection, iteration 18, k=115)"
+none,no,"NN model (no feature selection, iteration 16)",1464,G681,514,CIC-DDoS2019,Table 4,accuracy,98.6536,98.0126,"Bulletin of Electrical Engineering and Informatics 14(2), April 2025",printed,"Our model (no feature selection, iteration 23, k=280)"
+none,no,RFE-M1-RNN,14,G683,633,"UNSW-NB15, fivefold cross-validation on the training file",Table 7,F1,99.55,99.95,"Scientific Reports 16, 14727 (2026)",PDF,BOW-M1-RNN
+none,no,LSTM†,11,G687,243,"CIC-IDS-2017, stratified 15% test across five days",Table 3,F1,58.6,90.6,arXiv 2606.00155v1,PDF,PLM-CLS (ours)
+none,no,S2-S (NetBeacon),18,G689,470,Kitsune (OS Scan),Table VI,attack success rate,99.9,99.0,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G690,470,Kitsune (Fuzzing),Table VI,attack success rate,99.9,93.6,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G691,470,Kitsune (SSDP Flood),Table VI,attack success rate,99.9,43.4,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G692,470,Kitsune (SYN DoS),Table VI,attack success rate,99.9,32.5,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G693,470,Kitsune (Mirai),Table VI,attack success rate,99.0,89.5,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G694,470,PeerRush (Zeus),Table VI,attack success rate,94.5,50.8,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G695,470,PeerRush (Storm),Table VI,attack success rate,99.7,23.3,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,S2-S (NetBeacon),18,G696,470,PeerRush (Waledac),Table VI,attack success rate,99.9,72.7,NDSS 2026 proceedings,PDF,NetM. (NetBeacon)
+none,no,HMMED-2,12,G697,636,USTC-TFC2016,Table 2,F1,99.12,99.93,"Security and Communication Networks 2024, article 8725832",PDF,HMMED
+some,no,K-Means,9632,G698,264,Drifted flow sample (collection unspecified),Table XI,silhouette score,85.28,62.39,IEEE TIFS 21 (6 November 2026 version),printed,Ensemble (Ours)
+some,no,w/o Dual-Encoder (Shared Encoder Only),26,G699,275,CSE-CIC-IDS2018 (quantity skew 0.1),Table 8,F1,96.57,90.89,"Sensors 26, 1918 (18 March 2026)",PDF,Fed-DTCN (Full)
+some,no,NetMamba+ Standard,9,G701,552,CipherSpectrum (held-out cipher suites),Table III,F1,67.24,68.50,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+some,no,NetMamba+ Standard,9,G702,552,NUDT-Mobile (held-out Android groups),Table III,F1,65.10,65.00,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+some,no,NetMamba+ Standard,9,G703,552,CICIDS2017 (held-out days),Table III,F1,95.34,92.47,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+some,no,NetMamba+ Standard,11,G704,552,"CipherSpectrum (mixed domains, 8:1:1)",Table V,F1,96.49,96.54,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+some,no,NetMamba+ Standard,11,G705,552,"NUDT-Mobile (mixed domains, 8:1:1)",Table V,F1,83.52,82.32,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+some,no,NetMamba+ Standard,11,G706,552,"CICIDS2017 (mixed domains, 8:1:1)",Table V,F1,99.95,99.95,arXiv 2605.17575v1,PDF,NetMamba+ NetAugment [22]
+not clear,no,N-gram,7,G707,138,Unspecified dataset in Table II,Table II,F1,93.29,80.95,IEEE IJCNN 2025 proceedings article,PDF,Ours
+not clear,no,STEG-PCA (Ours),13,G709,518,NF-UNSW-NB15-v2 (0% training contamination),Table VIII,F1,93.92,90.47,arXiv 2404.10800v3,PDF,N2V-EGS-PCA (Ours)
+not clear,no,STEG-PCA (Ours),13,G710,518,NF-CSE-CIC-IDS2018-v2 (0% training contamination),Table VIII,F1,96.16,95.33,arXiv 2404.10800v3,PDF,N2V-EGS-PCA (Ours)
+none,no,Statistics,12,G711,108,MIRAGE,Table 5,F1,87,78,arXiv 2405.02649v1,PDF,MAE
+none,no,Statistics,12,G712,108,DARKNET,Table 5,F1,98,98,arXiv 2405.02649v1,PDF,MAE
+none,no,Statistics,12,G713,108,ISCX (non-tunnelled),Table 5,F1,68,65,arXiv 2405.02649v1,PDF,MAE
+not clear,no,IHU-BERT(tiny) without distillation (window size 12),8489,G714,296,"not stated (Table V, sliding window study)",Table V,accuracy,91.74,88.62,"IEEE Transactions on Cognitive Communications and Networking, vol. 12, 2026, journal PDF",printed,IHUD-BERT (window size 12)
+some,no,NetTTT w/o TTT,12290,G715,694,ISCX-Tor,Table IV,weighted F1-score,99.38,80.28,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear
+some,no,NetTTT w/o TTT,12290,G716,694,ISCX-VPN,Table IV,weighted F1-score,99.43,80.12,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear
+some,no,NetTTT w/o TTT,12290,G717,694,CSTNET-TLS1.3,Table IV,weighted F1-score,100.00,80.00,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear
+some,no,NetTTT w/o TTT,12290,G718,694,USTC-TFC2016,Table IV,weighted F1-score,98.49,79.96,"IEEE Internet of Things Journal 13(6), 2026",printed,NetTTT-Linear
+some,no,PacketCLIP (No SSL Head),7,G719,200,ACI-IoT-2023,Table 1,macro top-1 accuracy,85.6,0.1,"Frontiers in Artificial Intelligence 8, 1593944, 2025",printed,PacketCLIP (SSL Head on both Encoder)
+some,no,MIMETIC-Enhanced (Aug_FT),14,G720,240,VPN-16,Table 6,macro F1-score,77.47,78.65,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT)
+some,no,MIMETIC-Enhanced (Aug_FT),14,G721,240,MIRAGE-19,Table 6,macro F1-score,90.01,90.20,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT)
+some,no,MIMETIC-Enhanced (Aug_FT),14,G722,240,MIRAGE-24,Table 6,macro F1-score,95.31,96.23,"Computer Networks 280, 112090, 2026",printed,MIMETIC-Enhanced (SimCon_PT → Aug_FT)
+none,no,PCA-3WD,499,G725,597,NSL-KDD,Table 3,F1,93.81,88.71,Conference paper,printed,DAE-3WD
+some,no,"AE-based Pseudo-Labels, Pseudo-label Source with Full Model",10033,G726,166,Self-generated traffic with ISCX VPN-nonVPN labels,Table 7,F1,96.16,93.91,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"Fusion (AE ⊕ TabCL), Pseudo-label Source with Full Model"
+some,no,"SSL Autoencoder, Federated",10036,G727,166,Self-generated traffic with ISCX VPN-nonVPN labels,Table 10,F1,89.32,86.84,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"SSL Fusion (AE+TabCL), Federated"
+some,no,"AE-based Pseudo-Labels, Pseudo-label Source with Full Model",10037,G728,166,UCDavis-QUIC,Table 14,F1,98.34,96.20,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"Fusion (AE ⊕ TabCL), Pseudo-label Source with Full Model"
+some,no,"SSL Autoencoder, Federated",10038,G729,166,UCDavis-QUIC,Table 16,F1,95.55,93.65,"IEEE OJ-COMS PDF, current 2025-12-05",printed,"SSL Fusion (AE+TabCL), Federated"
+some,yes,Collaborative No Adaptation,6,G731,422,"Customer darknet, 1 January 2023, darknet provider",Table II,macro F1-score,92,0,"IEEE TNSM accepted author manuscript, © 2023",PDF,Collaborative Transfer
+some,yes,Collaborative No Adaptation,9,G732,422,"Customer darknet, 1 January 2023, honeypot provider",Table IV,macro F1-score,86,1,"IEEE TNSM accepted author manuscript, © 2023",PDF,Collaborative Transfer
+none,no,"OS-ELM (原始数据, raw data)",183,G739,673,"Rimmer et al., Alexa Top 1200 (scenario B)",Table 4,accuracy,95.7,79.1,"Computer Engineering 49(3), March 2023",printed,"OS-ELM (数据编码, SDAE codes)"
+none,no,HeteroSAGE,4837–4858,G741,702,"PDNS-Net, mDNS",Table 5 / Table 3,F1,93.47,89.12,"Journal of Software 35(10), 2024, publisher HTML without page breaks",printed,MD-GCL (HeteroSAGE + HeteroGAT)
+none,no,HeteroSAGE,4837–4858,G742,702,"PDNS-Net, DNS",Table 5 / Table 3,F1,95.85,92.68,"Journal of Software 35(10), 2024, publisher HTML without page breaks",printed,MD-GCL (HeteroSAGE + HeteroGAT)
+none,no,+WordPiece,13,G743,727,MedBIoT,Table 5,F1,99.50,94.17,Journal article,PDF,+SFP(BERT4NID)
+none,no,+WordPiece,13,G744,727,MQTT_IoT,Table 5,F1,98.77,94.71,Journal article,PDF,+SFP(BERT4NID)
+none,no,+WordPiece,13,G745,727,Kitsune,Table 5,F1,99.45,94.34,Journal article,PDF,+SFP(BERT4NID)
+none,no,+WordPiece,13,G746,727,USTC-TFC,Table 5,F1,97.44,95.67,Journal article,PDF,+SFP(BERT4NID)
+some,no,w/o Pre-training,9,G747,729,ISCX-VPN (App),Table IV,macro F1,76.37,70.10,Author manuscript,PDF,FIDET (default)
+some,no,w/o Pre-training,9,G748,729,USTC-TFC,Table IV,macro F1,98.08,97.70,Author manuscript,PDF,FIDET (default)
+none,yes,Random Initialization,25,G749,733,Dataset not named in the ablation,Table 10,F1,98.7,97.7,Journal article,PDF,Self-Supervised Pretraining
+none,no,"DF, 5-shot",8,G750,735,AWF100,Table II,accuracy,87.0,61.6,Conference paper,PDF,"SwCC(ours), 5-shot"
+none,no,"DF, 5-shot",8,G751,735,DF95,Table II,accuracy,83.2,57.7,Conference paper,PDF,"SwCC(ours), 5-shot"
+none,no,"DF, 5-shot",8,G752,735,SwCC100,Table II,accuracy,83.5,52.4,Conference paper,PDF,"SwCC(ours), 5-shot"
+none,no,"DF, 5-shot",8,G753,735,SwCC100 with unmonitored websites,Table III,TPR,77.9,71.2,Conference paper,PDF,"SwCC(ours), 5-shot"
+none,no,DF,10,G754,736,AWF200-AWF100,Table II,accuracy,95.02,74.98,Journal article,PDF,WF-TFC
+none,no,DF,10,G755,736,DS-19,Table III,accuracy,90.77,74.03,Journal article,PDF,WF-TFC
+none,no,DF,11,G756,736,AWF200 re-collected after 3 days,Table IV,accuracy,95.86,67.25,Journal article,PDF,WF-TFC
+none,no,DF,11,G757,736,AWF200 re-collected after 10 days,Table IV,accuracy,95.56,67.13,Journal article,PDF,WF-TFC
+none,no,DF,11,G758,736,AWF200 re-collected after 2 weeks,Table IV,accuracy,95.60,66.06,Journal article,PDF,WF-TFC
+none,no,DF,11,G759,736,AWF200 re-collected after 4 weeks,Table IV,accuracy,93.22,63.24,Journal article,PDF,WF-TFC
+none,no,DF,11,G760,736,AWF200 re-collected after 6 weeks,Table IV,accuracy,92.62,61.70,Journal article,PDF,WF-TFC
+none,no,DF,12,G761,736,"AWF200-AWF100 with 10,000 unmonitored websites",Table VI,F1,87.20,74.80,Journal article,PDF,WF-TFC
+none,no,DF,13,G762,736,"DS-19 with 1,000 unmonitored websites",Table VII,F1,96.81,96.77,Journal article,PDF,WF-TFC
+none,no,DS (k-NN on engineered host features),5,G763,737,Darknet (15 host classes),Table 2,macro F1,90,83,Workshop paper,PDF,ML (darknet D)
+none,no,DS (k-NN on engineered host features),5,G764,737,Honeypot (15 host classes),Table 2,macro F1,91,73,Workshop paper,PDF,ML (honeypot H)
+none,no,w/o ET-BERT,6,G765,739,CTU-13,Table 2,F1,76.58,62.59,Conference paper,PDF,Proposed Method
+none,no,w/o ET-BERT,6,G766,739,CIC-DDoS2019,Table 2,F1,84.36,78.05,Conference paper,PDF,Proposed Method
+none,no,"k-means on the pre-processed flow features, k = 6",5,G767,744,GÉANT backbone flows,Table IV / Sec. V-B3,F1,70.6,59.0,Conference paper,PDF,"k-means on the embeddings, k = 3"
+none,no,"HBOS, Original Features",16,G768,746,CSE-CIC-IDS2018,Table 2,macro F1,94.26,56.28,Conference paper,PDF,"HBOS, Learned Embeddings"
+none,no,"HBOS, Raw Features",16,G769,746,UNSW-NB15,Table 3,macro F1,92.75,66.87,Conference paper,PDF,"HBOS, Learned Embeddings"
+none,no,Mahalanobis-only,18,G770,748,"CIC-IDS2017, CW examples from the DCN surrogate",Fig. 8,AUC,99.5,97.0,Conference paper,PDF,Full framework
+none,no,Mahalanobis-only,18,G771,748,"CIC-IDS2017, CW examples from the DCN surrogate",Fig. 8,AUC,98.9,97.3,Conference paper,PDF,Full framework
+none,no,w/o PT,4,G772,749,CrossPlatform (Android),Sec. 3.3 (Fig. 3),accuracy,95.63,63.09,Conference paper,PDF,full
+not clear,no,BERT,5,G773,750,CIRACIC DoH2021 with custom malicious DoH samples,Table V / Table IV,accuracy,99.69,94.71,Conference paper,PDF,SimCLR + BERT
+none,no,"F0, Stat",12,G774,751,"Mon(IoT)r-uk, known devices",Table VIII,macro F1,99.6,96.1,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+none,no,"F0, Stat",12,G775,751,"Mon(IoT)r-uk, known devices",Table VIII,macro F1,99.2,96.4,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+none,no,"F0, Stat",12,G776,751,"Mon(IoT)r-uk, known devices",Table VIII,macro F1,96.8,93.8,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+none,no,"F0, Stat",12,G777,751,"Mon(IoT)r-uk, held-out device models",Table VIII,accuracy,98.0,87.9,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+none,no,"F0, Stat",12,G778,751,"Mon(IoT)r-uk, held-out device models",Table VIII,accuracy,98.0,84.6,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+none,no,"F0, Stat",12,G779,751,"Mon(IoT)r-uk, held-out device models",Table VIII,unknown rate,95.6,89.8,Journal article,PDF,"F12, Stat+Seq-CL+Raw-CL"
+not clear,no,XGBoost w/o ITE,5,G780,752,"not named in the table (ISCX-VPN, MIRAGE-2019, CIC-IDS2018 and UNSW-NB15 are used in the paper)",Table II,F1,92.0,90.2,Conference paper,PDF,XGBoost w/ ITE
+none,no,Raw image,8,G781,754,RealPlant,Table II,normalized mutual information,54.69,65.22,"IEEE early access, issue not assigned",PDF,ET-BERT
+none,no,Raw image,8,G782,754,RT-Ethernet-State,Table II,normalized mutual information,86.50,89.90,"IEEE early access, issue not assigned",PDF,ET-BERT
+none,no,Raw image,8,G783,754,Cyber4OT,Table II,normalized mutual information,21.12,19.94,"IEEE early access, issue not assigned",PDF,ET-BERT
+none,no,Raw image,8,G784,754,Edge-IIoTset,Table II,normalized mutual information,26.17,43.76,"IEEE early access, issue not assigned",PDF,ET-BERT
+none,no,W/O Pre-training,4,G785,755,"Dataset not named in the ablation, clean traffic",Table 5,accuracy,96.7,92.3,Conference paper,PDF,METRA
+none,no,"W/O Pre-training, Adv. Rob.",4,G786,755,"Dataset not named in the ablation, traffic under adversarial attack",Table 5,accuracy,89.8,83.4,Conference paper,PDF,"METRA, Adv. Rob."
+some,no,STAPT w/o PSM,14,G787,757,SJTU-APT23 against MTA malware,Table VI,F1,99.48,92.09,Journal article,PDF,STAPT
+none,no,CRAD-Defender without MoCo v3,23,G788,761,UNSW-NB15,Table 3,F1,91,79,Journal article,PDF,CRAD-Defender (full model)
+none,no,A4: EC-GT-CDR,10,G789,763,TON_IoT,Table 3,macro F1,97.8,95.6,Conference paper,PDF,A5: EC-GT-full
+none,no,A4: EC-GT-CDR,10,G790,763,Edge-IIoT,Table 3,macro F1,96.0,93.7,Conference paper,PDF,A5: EC-GT-full
+none,no,A4: EC-GT-CDR,10,G791,763,CICIoT2023,Table 3,macro F1,58.7,58.7,Conference paper,PDF,A5: EC-GT-full
+none,no,w/o multi-objective pre-training,12,G792,765,TOR (source unspecified),Table 4,macro F1,97.95,97.42,Conference paper,PDF,Complete HPTF
+none,no,TabNet without pretraining,9,G793,766,Instant messaging dataset of Erdenebaatar et al.,Sec. 4.4 and Fig. 3 / Sec. 4.4,F1,99.15,97.95,Conference paper,PDF,TabNet with pretraining
+none,no,(d) Uncontrolled learning (fully supervised training),5,G794,767,NF-UNSW,Table IV,F1,79.5,77.2,Conference paper,PDF,Complete model
+none,no,Contrastive,9,G795,768,CICIoT2023,Table 9,macro F1,93.88,88.39,Journal article,PDF,Full hybrid
+none,no,Contrastive,9,G796,768,CICIoT2023,Table 9,macro F1,89.49,85.13,Journal article,PDF,Full hybrid
+none,no,w/o MAE-Diffusion + QA,11,G797,769,TLS-120 (imbalanced subset),Table 4,macro F1,67.46,8.58,Conference paper,PDF,PFMamba-Base
+none,no,B. Ours w/o SSL,9,G798,770,UNSW-NB15,Fig. 4,F1,97.05,96.52,Conference paper,PDF,A. Ours Full (SSL+PA)
+none,no,B. Ours w/o SSL,9,G799,770,UNSW-NB15,Fig. 4,F1,95.85,95.27,Conference paper,PDF,A. Ours Full (SSL+PA)
+none,no,B. Ours w/o SSL,9,G800,770,UNSW-NB15,Fig. 4,F1,95.72,95.10,Conference paper,PDF,A. Ours Full (SSL+PA)
+none,no,Without SSL (raw features + MD),26,G801,775,private industrial IoT testbed,Table 10,F1,86,81,Journal article,PDF,Without adaptation
+none,no,RL-Based Method,15,G802,776,"4G network, cells with traffic and user counts",Fig. 15 and text,energy saving rate,14.588,12.373,Journal article,PDF,Our Method (MARL with MobiFM forecasts)
+none,no,RL-Based Method,15,G803,776,"5G network, cells with traffic and user counts",Fig. 15 and text,energy saving rate,6.655,4.786,Journal article,PDF,Our Method (MARL with MobiFM forecasts)
+none,no,w/o Pre-training (PT),10,G804,779,USTC-TFC,Table 2,weighted F1,98.49,96.80,Conference paper,PDF,Ours (MACL)
+none,no,ST-SSM w/o pre-train,11,G805,780,SJTU-AN21,Table 2 / Fig. 4 and Sec. 4.3,F1,96.20,83.73,Conference paper,PDF,Ours
+none,no,OCSVM,4,G806,784,DAPT2020,Table III,AUROC,86.81,64.51,Conference paper,PDF,Ours
+none,no,"FS-NET, Uncalibrated",6,G807,786,"NUDT Mobile Traffic, 32 applications, 5 percent packet loss",Table III,accuracy,94.64,92.04,Conference paper,PDF,"FS-NET, TFMana"
+none,no,Ablation contrastive learning,16,G808,787,N-BaIoT,Table 5,accuracy,80.71,70.65,Journal article,PDF,CF-IDS
+none,no,ET,9,G809,790,"UNSW-NB15 (T1, balanced)",Table V,F1,96.99,55.17,Journal article,PDF,MTRF(Ours)-ET
+none,no,ET [12],10,G810,790,"UNSW-NB15 (T2, imbalanced)",Table VI,F1,95.06,47.17,Journal article,PDF,MTRF(Ours)-ET
+none,no,ET [12],10,G811,790,"MQTT-IoT-IDS2020 (T4, imbalanced)",Table VI,F1,94.94,82.77,Journal article,PDF,MTRF(Ours)-ET
+none,yes,Random-Init,6,G812,791,CTU-13,Table 1,accuracy,80.7,64.1,Conference paper,PDF,EPS-DDGI (ours)
+not clear,no,w/o pre-training task,9,G813,792,4SICS,Table 3,macro F1,48.05,46.93,Conference paper,PDF,PHierT
+not clear,no,w/o pre-training task,9,G814,792,PROTOCOL (own collection),Table 3,macro F1,99.20,79.34,Conference paper,PDF,PHierT
+not clear,no,w/o pre-training task,9,G815,792,2017QUT_DNP3,Table 3,macro F1,48.98,33.84,Conference paper,PDF,PHierT
+none,no,Only Linear,16,G816,795,"CESNET-TLS22, scenario alpha (single lost packets, p = 0.01)",Table 7,macro F1,87,66,Conference paper,PDF,Ours
+none,no,Only Linear,16,G817,795,"CESNET-TLS22, scenario beta (bursts of lost packets, p = 0.05)",Table 7,macro F1,93,53,Conference paper,PDF,Ours
+none,no,"HBOS, Original feature",4,G818,796,NF-UNSW-NB15-v2 (0% contamination),Table 2,macro F1,92.64,71.34,Conference paper,PDF,"HBOS, SID"
+none,no,w/o Pre-training,12,G819,798,ISCX-VPN,Table 2,accuracy,98.52,55.19,Conference paper,PDF,APMA(full model)
+none,no,w/o Pre-training,12,G820,798,ISCX-Tor,Table 2,accuracy,99.25,76.51,Conference paper,PDF,APMA(full model)
+none,no,w/o Pre-training,12,G821,798,USTC-TFC,Table 2,accuracy,97.11,51.80,Conference paper,PDF,APMA(full model)
+none,no,w/o Pre-training,12,G822,798,CICIoT2022,Table 2,accuracy,95.52,60.55,Conference paper,PDF,APMA(full model)
+none,no,IF on raw features,9,G823,799,NF-UNSW-NB15-v2,Table 2,F1,92.94,60.25,Conference paper,PDF,IF on embeddings (CoGN-IF)
+none,no,IF on raw features,9,G824,799,NF-CSE-CIC-IDS2018-v2,Table 2,F1,93.30,62.01,Conference paper,PDF,IF on embeddings (CoGN-IF)
+none,no,IM-CNN,5,G825,800,"ISCX-VPN, 12 classes",Table 3 / Table 4,accuracy,98.88,97.66,Journal article,PDF,"BCFNet, sequence length 64, Service"
+none,no,Only use low-level feature,12,G826,803,not stated (recall and false positive rate as for the Real World Dataset),Fig. 14,F1,92.95,84.85,Journal article,PDF,Feature fusion
+none,no,w/o pre-training,10,G827,804,University DNS traffic,Figure 2,macro F1,90.66,60.65,Conference paper,PDF,DoDe-CL
+none,yes,Experiment 2,10,G828,805,CIC-DDoS2019,Table 1,F1,99.52,97.35,Journal article,PDF,Experiment 3
+none,no,MLP,9,G829,808,NF-UNSW-NB15,Table 2,accuracy,99.71,91.02,Conference paper,PDF,SSAL
+none,no,MLP,9,G830,808,CIC-IDS2017,Table 2,accuracy,99.57,88.42,Conference paper,PDF,SSAL
+none,no,MLP,9,G831,808,CSE-CIC-IDS2018,Table 2,accuracy,99.89,83.13,Conference paper,PDF,SSAL
+none,no,"MLP, Overall",9,G832,808,"Merged NF-UNSW-NB15, CIC-IDS2017 and CSE-CIC-IDS2018",Table 3,accuracy,98.63,76.63,Conference paper,PDF,"SSAL, Overall"
+none,no,MCD without ODDITY,19,G833,809,KDD99,Table 6,AUC,49.65,49.14,Conference paper,PDF,MCD with ODDITY
+none,no,MCD without ODDITY,19,G834,809,UNSW-NB15,Table 6,AUC,84.07,82.19,Conference paper,PDF,MCD with ODDITY
+none,no,Statistical,5,G835,810,CSE-CIC-IDS2018,Table I,accuracy,98.36,96.34,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G836,810,CSE-CIC-IDS2018,Table I,accuracy,99.96,99.43,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G837,810,CSE-CIC-IDS2018,Table I,accuracy,99.80,98.58,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G838,810,CSE-CIC-IDS2018,Table I,accuracy,99.66,99.74,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G839,810,CSE-CIC-IDS2018,Table I,accuracy,99.82,98.33,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G840,810,CSE-CIC-IDS2018,Table I,accuracy,98.70,98.82,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G841,810,CIC-IDS2017,Table I,accuracy,99.01,92.93,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G842,810,CIC-IDS2017,Table I,accuracy,98.80,92.87,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G843,810,CIC-IDS2017,Table I,accuracy,99.44,99.92,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G844,810,CIC-IDS2017,Table I,accuracy,96.43,89.92,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G845,810,CIC-IDS2017,Table I,accuracy,93.24,93.05,Conference paper,PDF,Cascading Representation
+none,no,Statistical,5,G846,810,CIC-IDS2017,Table I,accuracy,99.53,98.84,Conference paper,PDF,Cascading Representation
+not clear,no,without GSC,14,G847,811,NF-BoT-IoT-v2,Table 2,accuracy,99.84,97.74,Conference paper,PDF,Proposed
+not clear,no,without GSC,14,G848,811,NF-ToN-IoT-v2,Table 2,accuracy,98.78,97.25,Conference paper,PDF,Proposed
+not clear,no,without GSC,14,G849,811,NF-UNSW-NB15-v2,Table 2,accuracy,99.29,95.37,Conference paper,PDF,Proposed
+none,no,AGCFL without Contrastive Learning,5,G850,812,CIC-IDS2017,Table 3,F1,98.30,96.66,Conference paper,PDF,Proposed AGCFL (Complete Model)
+none,no,E-GraphSAGE,8,G851,813,USTC-TFC,Table 1,F1,97.91,95.44,Conference paper,PDF,GSC-SAGE (ours)
+none,no,E-GraphSAGE,9,G852,813,DoHBrw,Table 2,F1,98.36,96.28,Conference paper,PDF,GSC-SAGE (ours)
+none,no,Before Training,5,G853,817,N-BaIoT,Table 1,AUC,86,63,Conference paper,PDF,After Triplet Training
+none,no,AGNN–LeNet + EWC,7,G854,819,NSL-KDD,Table II,F1,96.12,95.28,Conference paper,PDF,Proposed AGNN–LeNet (Full Model)
+not clear,yes,Student (scratch),3,G855,821,CIC-DDoS2019 (120 windows),Table III,F1,93.8,89.7,Conference paper,PDF,Tiny-MTCL (KD)
+none,no,HAN (Heterogeneous),9,G856,823,"IoT-23, known attack families and benign traffic",Table V,macro F1,99.6,98.7,Journal article,PDF,HeG-Defend (Ours)
+none,no,"V1, HAN-Only (Supervised)",11,G857,823,"IoT-23, known families, 5% of the graph edges perturbed at test time",Table IX,accuracy,91.4,71.4,Journal article,PDF,"Full, HeG-Defend (Full)"
+none,no,"V1, HAN-Only (Supervised)",11,G858,823,"IoT-23, held-out Mirai and Recon families, 5-way 5-shot",Table IX,accuracy,92.6,76.2,Journal article,PDF,"Full, HeG-Defend (Full)"
+none,no,Ablation experiment 2,14,G859,830,CICIDS2017,Table X,F1,99.74,65.08,Journal article,PDF,Original experiment
+none,no,GraphSAGE,5,G860,837,UNSW-NB15,Table 2,accuracy,96.7338,95.1398,Journal article,PDF,Our Model
+none,no,OCSVM[15],4,G861,838,CIC-IDS2017,Table IV,F1,71.68,69.1,Conference paper,PDF,DyGCN
+none,no,OCSVM[15],4,G862,838,CSE-CIC-IDS2018,Table IV,F1,95.29,80.38,Conference paper,PDF,DyGCN
+none,yes,Baseline MLP,56,G863,846,Internet Microscope household NetFlow,Table 4.2,macro F1,43.97,16.01,Thesis,PDF,NEGSC
+none,no,Without Word2Vec,5,G864,847,CIC-IDS2017,Table 2,F1,99.01,91.00,Conference paper,PDF,Full pipeline (W2V + CNN + Ensemble)
+none,yes,From Scratch,14,G865,850,CICIoMT,Table VIII,coverage,51.0,0.0,Journal article,PDF,DANT
+none,yes,From Scratch,14,G866,850,IoT-NUGU,Table VIII,coverage,54.5,0.0,Journal article,PDF,DANT
+none,yes,From Scratch,14,G867,850,ICS-NAD,Table VIII,coverage,44.0,12.7,Journal article,PDF,DANT
+some,no,"TP-SSL (64 CBOW vector dim), epoch 30",14,G868,853,SR-BH 2020 (balanced),Fig. 5(a) / Table X,F1,97.87,97.02,TechRxiv v1,PDF,"Ensemble TP-SSL and MP-SSL, epoch 30"
+some,no,"ML-SSL (the masked transformer MP-SSL), epoch 30",14,G869,853,"SR-BH 2020 (imbalanced, three benign requests per attack)",Table XII / Table XI,F1,94.42,94.13,TechRxiv v1,PDF,"Our model (ensemble), epoch 30"
+none,no,WEDoHTool without word embedding,10,G870,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 1",Table 3 / Text to Fig. 8,accuracy,99.96,92.00,Journal article,PDF,WEDoHTool
+none,no,WEDoHTool without word embedding,10,G871,856,"DoHBrw and DoH-Tunnel-Traffic-HKD, stage 2",Table 4 / Text to Fig. 8,accuracy,99.66,68.74,Journal article,PDF,WEDoHTool
+none,no,Without self-supervised pre-training,14,G872,857,"mean of ToN-IoT, BoT-IoT, UNSW-NB15 and CSE-CIC-IDS2018 in NetFlow version 3, each held out once","Text to Fig. 8, Sec. 3.6",macro F1,56.36,40.86,Journal article,PDF,Full SeqSwin-IDS
+none,no,Original Data,5,G873,858,UNSW-NB15,Table 2,F1,99,95,Conference paper,PDF,With Latent-Statistical Date
+none,no,Original Data,5,G874,858,KDD99,Table 2,F1,100,95,Conference paper,PDF,With Latent-Statistical Date
+none,no,DSAN,7,G875,860,"Telecom Italia Milan, SMS",Table I,R2,93.41,92.56,Conference paper,PDF,DAGTN
+none,no,DSAN,7,G876,860,"Telecom Italia Milan, calls",Table I,R2,95.33,94.65,Conference paper,PDF,DAGTN
+none,no,DSAN,7,G877,860,"Telecom Italia Milan, Internet",Table I,R2,96.28,95.38,Conference paper,PDF,DAGTN
+none,no,Structural only,6,G878,861,"T4, cyber defense exercise",Table IV,F1,20,21,Conference paper,PDF,Base model
+none,no,Structural only,6,G879,861,"MU, university campus",Table IV,F1,94,95,Conference paper,PDF,Base model
+none,yes,w/o UP,19,G880,863,"Obfuscated Tor traffic, own capture",Table 6,macro F1,99.89,99.04,Conference paper,PDF,TorHunter
+none,yes,w/o UP,19,G881,863,"Obfuscated Tor traffic, own capture",Table 6,macro F1,99.46,98.31,Conference paper,PDF,TorHunter
+none,no,Without Embedding,13,G882,864,UNSW-NB15,Table IV,F1,98.5,96.74,Journal article,PDF,With Word2Vec
+none,no,RF on the measured windows alone,10,G883,866,"UNSW IoT traces, 21 device types, 30% of the windows measured",Table VII / text of Sec. VII.B and Fig. 12,macro F1,68.01,62.69,Journal article,PDF,GTC-RF
+none,no,LSTM,5,G884,867,Own capture of 15 wireless cameras,Table I,F1,97.96,93.91,Conference paper,PDF,Pre-Finetuned-LSTM
+none,no,"SigCWGAN, w/o IP2Vec, Interactive",3,G885,873,"Labayen et al. user activity traffic, Interactive",Table II,R2,88.6,88.3,Conference paper,PDF,"SigCWGAN, w IP2Vec, Interactive"
+none,no,"SigCWGAN, w/o IP2Vec, Bulk",3,G886,873,"Labayen et al. user activity traffic, Bulk",Table II,R2,94.2,94.7,Conference paper,PDF,"SigCWGAN, w IP2Vec, Bulk"
+none,no,"SigCWGAN, w/o IP2Vec, Video",3,G887,873,"Labayen et al. user activity traffic, Video",Table II,R2,87.0,89.5,Conference paper,PDF,"SigCWGAN, w IP2Vec, Video"
+none,no,"SigCWGAN, w/o IP2Vec, Web",3,G888,873,"Labayen et al. user activity traffic, Web",Table II,R2,91.6,85.6,Conference paper,PDF,"SigCWGAN, w IP2Vec, Web"
+none,no,Without BehaviorClust,15,G889,878,"CIC-IDS2017, five logical tenants",Table 8,F1,98.4,93.9,Journal article,PDF,FTA-IDS (ablation-protocol complete)
+none,no,GCN,7,G896,886,CTU-13,Table I,F1,99.7,63.2,Conference paper,PDF,Ours
+none,no,GNN only,5,G897,887,"NSL-KDD (inferred, not named in the table)",Table III,AUC,91,82,Conference paper,PDF,Full model (SSL + GNN)
+some,no,- Twin Divergence,5,G898,889,Synthetic 6G edge benchmark,Table II,F1,89.5,81.1,Conference paper,PDF,Full PHOENIX
+some,no,- Twin Divergence,5,G899,889,Synthetic 6G edge benchmark,Table II,AUC,96.3,97.3,Conference paper,PDF,Full PHOENIX
+some,no,DistilBERT,12,G900,890,CSE-CIC-IDS2018,Table VI,F1,99.96,99.90,Journal article,PDF,HAECHI (Proposed)
+some,no,DistilBERT,12,G901,890,ToN-IoT,Table VI,F1,99.32,97.42,Journal article,PDF,HAECHI (Proposed)
+some,no,BERT,17,G902,894,"DApp traffic, 100 applications",Table 4,F1,91.08,71.89,Conference paper,PDF,GNN+BERT
+none,no,None,3,G903,895,USTC-TFC2016,Table 2,F1,94.39,82.00,Conference paper,PDF,MTP + BHP
+none,no,ISO,7,G904,896,CIC-IDS2017,Figure 3,macro F1,76,76,Conference paper,PDF,ProfilE-ISO
+none,no,ISO,7,G905,896,CICModbus2023,Figure 3,macro F1,52,51,Conference paper,PDF,ProfilE-ISO
+none,no,Hand-crafted features,4,G906,897,CICIoMT2024,Table II,F1,63.99,37.48,Conference paper,PDF,Embeddings-based features
+none,no,Hand-crafted features,5,G907,897,IoMT-TrafficData,Table III,F1,51.75,24.49,Conference paper,PDF,Embeddings-based features
+none,no,Hand-crafted features,5,G908,897,CICIoMT2024,Table IV,F1,62.55,32.16,Conference paper,PDF,Embeddings-based features
+none,no,Hand-crafted features,5,G909,897,CICIoMT2024,Table V,F1,19.38,17.57,Conference paper,PDF,Embeddings-based features
+some,no,w/o fine-tune,20,G910,901,passive DNS logs of three ISPs,Table 8,F1,91.77,4.12,Conference paper,PDF,Dom-BERT
+none,no,Enhanced E-GraphSAGE,23,G911,902,NF-BoT-IoT-v2,Table 5,weighted F1,99.94,96.06,Journal article,PDF,E-GRACL(Ours)
+none,no,Enhanced E-GraphSAGE,23,G912,902,NF-ToN-IoT-v2,Table 5,weighted F1,96.80,96.36,Journal article,PDF,E-GRACL(Ours)
+none,no,Enhanced E-GraphSAGE,23,G913,902,NF-CSE-CIC-IDS2018-v2,Table 5,weighted F1,99.33,99.44,Journal article,PDF,E-GRACL(Ours)
+none,no,Enhanced E-GraphSAGE,26,G914,902,NF-BoT-IoT-v2,Table 6,weighted F1,98.51,94.02,Journal article,PDF,E-GRACL(Ours)
+none,no,Enhanced E-GraphSAGE,26,G915,902,NF-ToN-IoT-v2,Table 6,weighted F1,95.53,95.12,Journal article,PDF,E-GRACL(Ours)
+none,no,Enhanced E-GraphSAGE,26,G916,902,NF-CSE-CIC-IDS2018-v2,Table 6,weighted F1,99.22,99.21,Journal article,PDF,E-GRACL(Ours)
+not clear,no,w/o PT,13,G917,906,ISCXVPN 2016,Table 3,F1,99.37,97.50,Conference paper,PDF,HetraNet
+not clear,no,w/o PT,13,G918,906,ISCXTor 2016,Table 3,F1,99.35,95.47,Conference paper,PDF,HetraNet
+not clear,no,w/o PT,13,G919,906,CICIoT 2023,Table 3,F1,96.09,80.43,Conference paper,PDF,HetraNet
+not clear,no,w/o PT,13,G920,906,USTC-TFC 2016,Table 3,F1,100,82.56,Conference paper,PDF,HetraNet
+none,no,w/o Pre-training,14,G921,907,CrossPlatform (Android),Table 3,F1,98.61,98.10,Conference paper,PDF,TrafficConMamba
+none,no,w/o Pre-training,14,G922,907,CrossPlatform (iOS),Table 3,F1,98.17,97.61,Conference paper,PDF,TrafficConMamba
+none,no,w/o Pre-training,14,G923,907,CICIoT2022,Table 3,F1,99.93,99.49,Conference paper,PDF,TrafficConMamba
+none,no,w/o Pre-training,14,G924,907,USTC-TFC2016,Table 4,F1,99.91,99.59,Conference paper,PDF,TrafficConMamba
+none,no,w/o Pre-training,14,G925,907,ISCXTor2016,Table 4,F1,99.93,97.97,Conference paper,PDF,TrafficConMamba
+none,no,w/o Pre-training,14,G926,907,ISCXVPN2016,Table 4,F1,99.91,99.84,Conference paper,PDF,TrafficConMamba
+none,no,w/o pretrain,13,G927,908,Browser,Table 2,accuracy,93.4,91.8,Conference paper,PDF,TCNL (Ours)
+none,no,w/o pretrain,13,G928,908,SEU-QUIC2022,Table 2,accuracy,96.2,93.6,Conference paper,PDF,TCNL (Ours)
+none,no,w/o pretrain,13,G929,908,CICIoT2022,Table 2,accuracy,90.7,84.9,Conference paper,PDF,TCNL (Ours)
+none,no,HDBSCAN,8,G930,910,"UNSW IoT, ICS PCAPs and CAIDA (ten protocols)",Table 2,V-measure (beta 0.1),93,86,Conference paper,PDF,EHFC
+none,yes,LHDI-Light,12,G931,911,UNSW-2016,Table V,macro F1,94.77,60.54,Journal article,PDF,LHDI
+some,no,w/o DAE Module,4,G932,914,ZE-CDT,Table IV,accuracy,99.41,98.65,Conference paper,PDF,SENTINEL (Full Model)
+none,no,"Direct Aggregation, CICIDS2017",5,G933,916,CIC-IDS2017,Table II / Table III,accuracy,98.08,99.34,Conference paper,PDF,"GraphSAGE, CICIDS2017"
+none,no,"Direct Aggregation, UNSW-NB15",5,G934,916,UNSW-NB15,Table II / Table III,accuracy,98.46,98.94,Conference paper,PDF,"GraphSAGE, UNSW-NB15"
+none,no,"Direct Aggregation, NSL-KDD",5,G935,916,NSL-KDD,Table II / Table III,accuracy,95.07,96.41,Conference paper,PDF,"GraphSAGE, NSL-KDD"
+none,no,"Direct Aggregation, Bot-IoT*",5,G936,916,BoT-IoT,Table II / Table III,accuracy,97.87,97.72,Conference paper,PDF,"GraphSAGE, Bot-IoT*"
+none,no,"Direct Aggregation, NF-UNSW-NB15-V1",5,G937,916,NF-UNSW-NB15-V1,Table II / Table III,accuracy,99.83,99.4,Conference paper,PDF,"GraphSAGE, NF-UNSW-NB15-V1"
+none,no,"Direct Aggregation, NF-UNSW-NB15-V2",5,G938,916,NF-UNSW-NB15-V2,Table II / Table III,accuracy,99.47,99.53,Conference paper,PDF,"GraphSAGE, NF-UNSW-NB15-V2"
+none,no,"Direct Aggregation, NF-Bot-IoT-V1",5,G939,916,NF-BoT-IoT-V1,Table II / Table III,accuracy,97.96,97.99,Conference paper,PDF,"GraphSAGE, NF-Bot-IoT-V1"
+none,no,"One-Hot Encoding, SVM",6,G940,917,Zeek logs,Table II,F1,99.511,95.948,Conference paper,PDF,"Doc2Vec Embeddings, SVM"
+none,no,"MLP, feature set A",11,G941,919,CICIDS2017,Fig. 8,macro F1,96.49,88.57,Journal article,PDF,"MLP, feature set L"
+none,no,"MLP, feature set A",12,G942,919,CICIDS2017,Fig. 9,F1,99.86,99.46,Journal article,PDF,"MLP, feature set L"
+none,no,"MLP, feature set A",14,G943,919,CICDDoS2019,Fig. 13,macro F1,86.18,86.05,Journal article,PDF,"MLP, feature set L"
+none,no,"MLP, feature set A",14,G944,919,CICDDoS2019,Fig. 13,F1,100.00,100.00,Journal article,PDF,"MLP, feature set L"
+none,no,w/o pretraining,7,G945,921,ISCXVPN-Service,Table 4,F1,97.42,86.44,Journal article,PDF,PreDyn-IDS (full model)
+none,no,w/o pretraining,7,G946,921,ISCXTor,Table 4,F1,97.01,91.77,Journal article,PDF,PreDyn-IDS (full model)
+some,no,Remove contrastive learning feature updates,14,G947,925,CTU-13,Table 4,F1,98.5,94.2,SSRN preprint 5336687,PDF,MUBOT
+some,no,Remove contrastive learning feature updates,14,G948,925,ISCX_Botnet2014,Table 5,F1,97.7,95.8,SSRN preprint 5336687,PDF,MUBOT
+none,no,Jaccard Index,5,G949,929,ISP flow graph,Table II,F1,69.1,54.6,Conference paper,PDF,Proposal
+some,no,Temporal Features,5,G950,931,"MAWILab (100,000 packets of 3 June 2018)",Table III,F1,97.7,88.0,Conference paper,PDF,Spatial-Temporal Features
+none,no,GRAPH,5,G951,933,"CIDDS-001, OpenStack, week 3",Table VI,accuracy,100,69.23,Conference paper,PDF,NeVe
+none,no,"Bag of Words, GMM",7,G952,934,"YouTube video streams, 100 titles",Table 4,cluster purity,72,48,Journal article,PDF,"Word2Vec, GMM"
+none,no,"RandomForest, character + PDNS (66 dim)",7,G953,941,passive DNS of CSTNET,Table IV,accuracy,94.1,93.1,Conference paper,PDF,"RandomForest, all (194 dim)"
+none,no,"SVM_count, 80% training data",6,G954,944,KDD99,Table III,F1,97,97,Conference paper,PDF,"SVM_w2v, 80% training data"
+none,no,"SVM_count, 80% training data",8,G955,944,KDD99,Table IV,F1,97,97,Conference paper,PDF,"SVM_w2v, 80% training data"
+none,no,"BoT-IoT, HR, 17 features",6,G956,948,BoT-IoT,Table I / Table IV,F1,52,67,Conference paper,PDF,"BoT-IoT, Ridge, 64 features"
+none,no,CTLP-NT,7,G957,950,"Telecom Italia Trentino, SMS",Table I,R2,95.06,94.56,Conference paper,PDF,CTLP (ours)
+none,no,CTLP-NT,7,G958,950,"Telecom Italia Trentino, calls",Table I,R2,97.22,96.77,Conference paper,PDF,CTLP (ours)
+none,no,CTLP-NT,7,G959,950,"Telecom Italia Trentino, internet",Table I,R2,98.52,98.21,Conference paper,PDF,CTLP (ours)
+none,no,TransTraffic (w/o TL),3,G960,954,"Labayen et al., Bulk",Table II,R2,91,81,Conference paper,PDF,TransTraffic (w/ TL)
+none,no,TransTraffic (w/o TL),3,G961,954,"Labayen et al., Video",Table II,R2,41,25,Conference paper,PDF,TransTraffic (w/ TL)
+none,no,TransTraffic (w/o TL),3,G962,954,"Labayen et al., Web",Table II,R2,25,13,Conference paper,PDF,TransTraffic (w/ TL)
+some,no,Graph Only,5,G963,957,DataCon 2019 web alarms,Table I,Rank@10,89.11,87.35,Conference paper,PDF,Graph and Requests
+none,no,"XGBoost, Non-Embedded",64,G964,961,UGR'16,Table 5.9,F1,78.69,70.16,Thesis,PDF,"XGBoost, Embedded"
+none,no,Char 2-grams,11,G965,964,HTTPS domain names of 21 networks,Table 3,recall at 80% precision,79,76,Conference paper,PDF,Neural
+none,no,"1 line, BoW, MLP",13,G966,966,"D3M and NCD, ten-fold cross-validation",Table 6,F1,93,44,Conference paper,PDF,"1 line, Doc2vec, MLP"
+none,no,"1 line, BoW, MLP",13,G967,966,"BOS and NCD, ten-fold cross-validation",Table 7,F1,98,96,Conference paper,PDF,"1 line, Doc2vec, MLP"
+none,no,"1 line, BoW, MLP",13,G968,966,"D3M and NCD, later half",Table 8,F1,93,33,Conference paper,PDF,"1 line, Doc2vec, MLP"
+none,no,"1 line, BoW, MLP",14,G969,966,"BOS and NCD, later half",Table 9,F1,80,95,Conference paper,PDF,"1 line, Doc2vec, MLP"
+none,no,LightGBM only,4,G970,968,CIC-IDS2017,Table 1,macro F1,93.9,91.6,Conference paper,PDF,AE + LightGBM
+none,no,initial PSO-optimized XGBoost classifier,4,G971,969,UNSW-NB15,Table II / Table I,macro F1,84.44,88.52,Conference paper,PDF,"XGB embeddings, UNSW-NB15 test"
+none,no,MLPNN alone,23,G972,971,NSL-KDD,Table 7,F1,99.24,97.35,Journal article,PDF,Combined Model
+none,no,"Random Forest, Raw",3,G973,972,CIC-IDS2017,Table I,F1,90.7,83.7,Conference paper,PDF,"Random Forest, DAE"
+none,yes,PSO-RELM (PR),9,G974,975,CTCS-3 simulation,Fig. 13,F1,97.63,96.52,Journal article,PDF,SPR
+none,yes,PSO-RELM (PR),10,G975,975,NSL-KDD (20 percent subset),Fig. 14a,F1,79.25,77.08,Journal article,PDF,SPR
+none,yes,PSO-RELM (PR),10,G976,975,Water Storage Tank,Fig. 14b,F1,86.45,86.38,Journal article,PDF,SPR
+none,yes,PSO-RELM (PR),10,G977,975,CIC-DDoS2019 (5% UDP-Lag),Fig. 14c,F1,99.96,99.92,Journal article,PDF,SPR
+none,yes,PSO-RELM (PR),10,G978,975,UNSW-NB15,Fig. 14d,F1,89.37,71.52,Journal article,PDF,SPR
+none,no,ABiGRU,4,G979,977,UNSW-NB15,Table II,F1,82.63,82.21,Conference paper,PDF,SDAE-ABiGRU
+none,no,w/o IDSda,6,G980,978,"CSE-CIC-IDS2018, first 500,000 observations",Table III,weighted F1,63.34,18.38,Conference paper,PDF,w IDSda
+none,no,Without Res-SDAE,4,G981,979,UNSW-NB15,Fig. 5,F1,94.18,90.46,Conference paper,PDF,Complete Model
+none,no,GRU,5,G982,985,AWF (CW100),Table 2,accuracy,97.05,95.54,Journal article,PDF,MHA-SDAE-GRU
+none,no,Pre-Process and SVM,4,G983,987,NSL-KDD,Text to Fig. 6 / Fig. 5 and text,accuracy,84.69,82.18,Conference paper,PDF,SDAE and SVM
+none,no,Pre-Process and SVM,5,G984,987,NSL-KDD,Fig. 7 (two figures) and text,accuracy,83.15,81.27,Conference paper,PDF,SDAE and SVM
+none,no,XGBoost,4,G985,988,NSL-KDD (four test sets),Table IV,macro F1,98.71,98.13,Conference paper,PDF,DAE-XGB
+none,no,XGBoost,5,G986,988,NSL-KDD (four test sets),Table V,macro F1,86.77,82.41,Conference paper,PDF,DAE-XGB
+none,yes,GASTN,9,G987,989,Telecom Italia Trentino,Table I,100 - MAPE,88.97,88.40,Journal article,PDF,CCTP
+none,yes,ELM,5,G988,992,NSL-KDD (KDDTest+),Fig. 7,accuracy,82.73,78.53,Conference paper,PDF,sDSAE-ELM
+none,yes,ELM,5,G989,992,NSL-KDD (KDDTest-21),Fig. 7,accuracy,65.89,61.53,Conference paper,PDF,sDSAE-ELM
+none,yes,ELM,5,G990,992,NSL-KDD (KDDTest+ with Gaussian noise),Fig. 7,accuracy,82.46,78.02,Conference paper,PDF,sDSAE-ELM
+none,yes,ELM,5,G991,992,NSL-KDD (KDDTest+ with salt-and-pepper noise),Fig. 7,accuracy,81.31,76.38,Conference paper,PDF,sDSAE-ELM
+none,yes,ELM,5,G992,992,NSL-KDD (KDDTest-21 with Gaussian noise),Fig. 7,accuracy,65.64,60.82,Conference paper,PDF,sDSAE-ELM
+none,yes,ELM,5,G993,992,NSL-KDD (KDDTest-21 with salt-and-pepper noise),Fig. 7,accuracy,64.34,59.26,Conference paper,PDF,sDSAE-ELM
+none,no,SVM,3,G994,994,NSL-KDD (test set of 18794 records),Table 3(a),F1,85.40,76.59,Conference paper,PDF,SDAE+SVM
+none,no,SVM,4,G995,994,NSL-KDD (test set of 18794 records),Table 3(b),F1,80.88,71.15,Conference paper,PDF,SDAE+SVM
+none,no,SVDD,4,G996,995,NSL-KDD,Table I,F1,96.47,80.49,Conference paper,PDF,SDA(ReLU)+SVDD
+none,no,SVM,3,G997,996,NSL-KDD,Table I,F1,95.31,89.30,Conference paper,PDF,SDSAE
+none,no,SVM,3,G998,996,KDD99 (10 percent subset),Table I,F1,95.37,82.13,Conference paper,PDF,SDSAE
+none,no,SVM,3,G999,996,UNSW-NB15,Table I,F1,95.69,91.61,Conference paper,PDF,SDSAE
+none,no,SVM,3,G1000,996,CIC-IDS2017,Table I,F1,96.54,91.86,Conference paper,PDF,SDSAE
+none,no,LSTM-LSTM,7,G1001,1004,"Provincial access network, inflow",Table 2,100 - MAPE,98.669,98.485,Journal article,PDF,TL-LSTM
+none,no,LSTM-LSTM,7,G1002,1004,"Provincial access network, outflow",Table 2,100 - MAPE,98.436,98.406,Journal article,PDF,TL-LSTM
+none,no,LSTM-LSTM,10,G1003,1004,"Information region network, inflow",Table 5,100 - MAPE,97.654,97.292,Journal article,PDF,TL-LSTM
+none,no,LSTM-LSTM,10,G1004,1004,"Information region network, outflow",Table 5,100 - MAPE,97.742,97.626,Journal article,PDF,TL-LSTM
+none,no,LSTM + Attention,12,G1005,1005,"simulated satellite traffic, constellation of 72 x 22",Table 3,100 - MAPE,95.188,92.16,Journal article,PDF,LSTM-Attention-DANN
+none,no,LSTM + Attention,12,G1006,1005,"simulated satellite traffic, constellation of 18 x 40",Table 3,100 - MAPE,90.341,82.961,Journal article,PDF,LSTM-Attention-DANN
+none,no,Model after adversarial attack,17,G1007,1011,NSL-KDD test set with adversarial perturbation,Table 12,accuracy,80.05,78.44,Journal article,PDF,Model after applying DAE
+none,no,MLP with dropout,11,G1008,1012,KDD99,Table 3,accuracy,96.85,93.70,Repository copy without a printed venue,PDF,SDAEs
+not clear,no,Transformer,8,G1009,1016,MQTT-IoT-IDS2020,Table 2 / Table 1,F1,99,99.90,Journal article,PDF,Proposed
+none,yes,"Adv. Trained MLP, FGSM",18,G1010,561,Edge-IIoTset (FGSM),Table 3,F1,99.01,99.56,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), FGSM"
+none,yes,"Adv. Trained MLP, PGD",18,G1011,561,Edge-IIoTset (PGD),Table 3,F1,98.98,99.52,"IJICC 2026, Emerald article with University of the Sunshine Coast cover",PDF,"Latent Pipeline (Part 2), PGD"
+some,no,"No SSL, Adv. Acc.",14,G1012,613,Edge-IIoTset (adversarial samples),Table 3,accuracy,99.0459,98.4125,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,"Full Model, Adv. Acc."
+some,no,"No SSL, Adv. Acc.",14,G1013,613,CICIoT2023 (adversarial samples),Table 3,accuracy,99.2630,98.6933,"IJIES vol. 19, no. 9, 2026, pp. 1107–1124",PDF,"Full Model, Adv. Acc."
+some,no,Frozen,5,G1014,732,"ISCX-VPN, ten VoIP or video applications",Table II,accuracy,90.41,90.48,Workshop paper,PDF,Joint
+not clear,no,A3,16,G1015,756,"FR, smart homes in France, event interception",Table 4,F1,99.13,98.72,Conference paper,PDF,A5
+not clear,no,A3,16,G1016,756,"GR, smart homes in Germany, event interception",Table 4,F1,99.72,98.86,Conference paper,PDF,A5
+not clear,no,A3,16,G1017,756,"FR, smart homes in France, event spoofing",Table 4,F1,99.26,98.25,Conference paper,PDF,A5
+not clear,no,A3,16,G1018,756,"GR, smart homes in Germany, event spoofing",Table 4,F1,99.53,97.76,Conference paper,PDF,A5
+not clear,no,A3,16,G1019,756,"FR, smart homes in France, command spoofing",Table 4,F1,99.42,99.03,Conference paper,PDF,A5
+not clear,no,A3,16,G1020,756,"GR, smart homes in Germany, command spoofing",Table 4,F1,99.47,98.21,Conference paper,PDF,A5
+some,no,SVD,13,G1021,794,"bDNS, part of PDNS-Net with mostly benign domains",Table VI,F1,90.47,89.23,Journal article,PDF,GAEs+SVD
+some,no,query graph,9,G1022,940,private campus DNS traffic,Figure 6 / Figure 7,AUC,94,89,Conference paper,PDF,combined feature vector of three graphs

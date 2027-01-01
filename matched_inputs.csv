@@ -1,0 +1,394 @@
+key,study,input,input_basis,labels,labels_basis,locator,note
+G8,40,same,stated,same,stated,p7,Table 4 marks a single packet for both rows
+G9,44,same,implied,same,stated,p4,Table II heads give one labeled fraction per dataset for GRU and GRU+Pretraining; 15 packet features for all
+G10,44,same,implied,same,stated,p4,Table II heads give one labeled fraction per dataset for GRU and GRU+Pretraining; 15 packet features for all
+G11,44,same,implied,same,stated,p4,Table II heads give one labeled fraction per dataset for GRU and GRU+Pretraining; 15 packet features for all
+G13,49,same,implied,same,stated,CCNC PDF pp. 3–4 (printed pp. 479–480) or arXiv 2205.04344v1 p. 5,same windowed traffic series
+G14,49,same,implied,same,stated,CCNC PDF pp. 3–4 (printed pp. 479–480) or arXiv 2205.04344v1 p. 5,same windowed traffic series
+G15,49,same,implied,same,stated,CCNC PDF pp. 3–4 (printed pp. 479–480) or arXiv 2205.04344v1 p. 5,same windowed traffic series
+G16,49,same,implied,same,stated,CCNC PDF pp. 3–4 (printed pp. 479–480) or arXiv 2205.04344v1 p. 5,same windowed traffic series
+G17,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G18,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G19,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G20,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G21,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G22,68,same,implied,same,implied,p12,Tables 6 and 7 on p17; 9:1 split p9; header and position ablations are separate rows
+G24,74,same,implied,same,implied,p6,Table IV; both models omit pseudo-label iteration; contrastive pretraining uses the class labels of the training set
+G25,74,same,implied,same,implied,p8,"Table VI; both models use pseudo-labeled data, and the pseudo-labels come from each model's own model"
+G26,74,same,implied,same,implied,p6,Table IV; both models omit pseudo-label iteration; contrastive pretraining uses the class labels of the training set
+G27,74,same,implied,same,implied,p8,"Table VI; both models use pseudo-labeled data, and the pseudo-labels come from each model's own model"
+G28,76,same,implied,same,implied,p13,"40% unlabeled, 40% training, 20% test p10"
+G29,78,same,stated,same,stated,p9,the variant of NetCLR with other augmentations is a separate column; NetCLR augments only in pretraining; same input representation stated p8
+G31,84,same,implied,same,implied,p7,"Table 2, row ""Ours w/o PT""; removal of MFR is a separate row"
+G32,84,same,implied,same,implied,p7,"Table 2, row ""Ours w/o PT""; removal of MFR is a separate row"
+G33,84,same,implied,same,implied,p7,"Table 2, row ""Ours w/o PT""; removal of MFR is a separate row"
+G34,84,same,implied,same,implied,p7,"Table 2, row ""Ours w/o PT""; removal of MFR is a separate row"
+G35,84,same,implied,same,implied,p7,Fig. 5
+G36,88,same,implied,same,implied,p4,input ablations are separate rows
+G37,88,same,implied,same,implied,p4,input ablations are separate rows
+G38,90,same,implied,same,implied,p10,Table IV; removal of header and payload are separate rows
+G39,90,same,implied,same,implied,p10,Table IV; removal of header and payload are separate rows
+G40,90,same,implied,same,implied,p10,Table IV; removal of header and payload are separate rows
+G46,94,same,implied,same,implied,p8,both models omit pseudo-label iteration; input ablations are separate rows
+G50,95,same,implied,same,implied,p7,Table II; the representation ablation (w/o MR) is a separate row
+G51,95,same,implied,same,implied,p7,Table II; the representation ablation (w/o MR) is a separate row
+G52,95,same,implied,same,implied,p7,Table II; the representation ablation (w/o MR) is a separate row
+G53,95,same,implied,same,implied,p7,Table II; the representation ablation (w/o MR) is a separate row
+G54,101,same,implied,same,implied,p7,Table IV on p8; removal of input embeddings are separate rows; augmentation only in pretraining
+G55,101,same,implied,same,implied,p7,Table IV on p8; removal of input embeddings are separate rows; augmentation only in pretraining
+G56,101,same,implied,same,implied,p7,Table IV on p8; removal of input embeddings are separate rows; augmentation only in pretraining
+G57,105,same,implied,same,implied,p4,Table III on p6; pretraining and fine-tuning sets 9:1 p3
+G58,105,same,implied,same,implied,p4,Table III on p6; pretraining and fine-tuning sets 9:1 p3
+G59,105,same,implied,same,implied,p4,Table III on p6; pretraining and fine-tuning sets 9:1 p3
+G60,109,same,implied,same,implied,p12,1:1:2 split with ten-fold cross-validation p8
+G62,112,same,implied,same,implied,p6,distillation is upstream
+G63,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G64,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G65,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G66,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G67,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G68,113,same,implied,same,stated,ICNP edition p7,"scores in the table on p10, ablation text p9"
+G72,118,same,stated,same,implied,p8,"at most 5000 samples per category, 8:1:1 p6"
+G73,118,same,stated,same,implied,p8,"at most 5000 samples per category, 8:1:1 p6"
+G74,118,same,stated,same,implied,p8,"at most 5000 samples per category, 8:1:1 p6"
+G75,118,same,stated,same,implied,p8,"at most 5000 samples per category, 8:1:1 p6"
+G76,118,same,stated,same,implied,p8,"at most 5000 samples per category, 8:1:1 p6"
+G77,119,same,implied,same,implied,p8,"both models omit IS and CT; unlabeled recent flows enter the representation stage, not the classifier stage"
+G78,119,same,implied,same,implied,p8,"both models omit IS and CT; unlabeled recent flows enter the representation stage, not the classifier stage"
+G79,125,same,stated,same,implied,p7,"Table 3 on p9 marks inputs M, I and R for both variants; 8:1:1 split p8"
+G80,125,same,stated,same,implied,p7,"Table 3 on p9 marks inputs M, I and R for both variants; 8:1:1 split p8"
+G82,128,same,stated,same,implied,p7,"Table V marks the same inputs L, T, P and H for both rows; 8:2 split p6"
+G84,137,same,implied,unclear,-,p4,"the only budget given is for the pretrained model; the budget of the row without pretraining (Table 2, p5) is not given"
+G85,147,same,implied,same,implied,p8,Table II on p9; 4:1 split; the control uses the hyperparameters of the pretraining stage
+G86,147,same,implied,same,implied,p8,Table II on p9; 4:1 split; the control uses the hyperparameters of the pretraining stage
+G87,147,same,implied,same,implied,p8,Table II on p9; 4:1 split; the control uses the hyperparameters of the pretraining stage
+G88,147,same,implied,same,implied,p8,Table II on p9; 4:1 split; the control uses the hyperparameters of the pretraining stage
+G93,154,same,implied,same,stated,p12,Table 12 on p16; fusion and hierarchical structure retained p15; augmentation only in a baseline
+G94,154,same,implied,same,stated,p12,Table 12 on p16; fusion and hierarchical structure retained p15; augmentation only in a baseline
+G95,162,same,stated,same,stated,p5,-
+G96,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G97,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G98,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G99,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G100,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G101,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G102,167,same,implied,same,implied,p14,Tables 12 and 13 on p15; tokenization ablation is a separate row; 8:1:1 p13
+G103,176,same,implied,same,implied,p7,Table V on p8; input ablations are separate rows; 5000 sequences per class p6
+G104,178,same,implied,same,implied,p5,Table II; removal of CLS is a separate row
+G105,178,same,implied,same,implied,p5,Table II; removal of CLS is a separate row
+G106,178,same,implied,same,implied,p5,Table II; removal of CLS is a separate row
+G107,178,same,implied,same,implied,p5,Table II; removal of CLS is a separate row
+G108,178,same,implied,same,implied,p5,Table II; removal of CLS is a separate row
+G109,182,same,implied,same,implied,p7,"Table 3, row ""from scratch""; 8:1:1 split, first five packets p6"
+G110,182,same,implied,same,implied,p7,"Table 3, row ""from scratch""; 8:1:1 split, first five packets p6"
+G111,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under DataCon2020. Balanced training set per dataset on p16."
+G112,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under DataCon2021-p1. Balanced training set per dataset on p16."
+G113,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under DataCon2021-p2. Balanced training set per dataset on p16."
+G114,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under NUDT_MobileTraffic. Balanced training set per dataset on p16."
+G115,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under Browser. Balanced training set per dataset on p16."
+G116,183,same,implied,same,implied,p11,"Table 3 on p12, MM4flow TFS row under CSTNET-TLS1.3. Balanced training set per dataset on p16."
+G117,184,same,implied,same,implied,p16,Table 4; no additional data augmentation p11; FRM ablation is a separate row
+G118,184,same,implied,same,implied,p16,Table 4; no additional data augmentation p11; FRM ablation is a separate row
+G119,184,same,implied,same,implied,p16,Table 4; no additional data augmentation p11; FRM ablation is a separate row
+G120,184,same,implied,same,implied,p18,Fig. 8; no additional data augmentation p11
+G123,195,same,implied,same,implied,p3,"Table II; 60% unlabeled for pretraining, 20% labeled for fine-tuning; the labeled share of the control is not repeated"
+G124,207,same,implied,same,implied,p10,"Table 5 on p11, 5-fold cross-validation in the caption"
+G125,207,same,implied,same,implied,p10,"Table 5 on p11, 5-fold cross-validation in the caption"
+G126,207,same,implied,same,implied,p10,"Table 5 on p11, 5-fold cross-validation in the caption"
+G127,209,same,implied,same,implied,p8,Table III on p9; augmentation is a separate strategy in Fig. 7
+G128,209,same,implied,same,implied,p8,Table III on p9; augmentation is a separate strategy in Fig. 7
+G129,209,same,implied,same,implied,p8,Table III on p9; augmentation is a separate strategy in Fig. 7
+G130,209,same,implied,same,implied,p8,Table III on p9; augmentation is a separate strategy in Fig. 7
+G131,209,same,implied,same,implied,p8,Table III on p9; augmentation is a separate strategy in Fig. 7
+G132,211,same,implied,same,implied,p5,"Table III; at most 5,000 packets per class, 8:1:1 p4"
+G133,218,same,stated,same,stated,"p. 336, Table V",The Table V caption names contrastive transformers on packet sequences for both models.
+G134,218,same,stated,same,stated,"p. 336, Table V",The Table V caption names contrastive transformers on packet sequences for both models.
+G135,218,same,stated,same,stated,"p. 336, Table V",The Table V caption names contrastive transformers on packet sequences for both models.
+G136,218,same,stated,same,stated,"p. 336, Table V",The Table V caption names contrastive transformers on packet sequences for both models.
+G137,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G138,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G139,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G140,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G141,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G142,232,same,implied,same,implied,PDF p. 11,"Field augmentation appears only in the separate row TrafficFormer w/ EA, which is not in the pair (p. 8). The label count is not given beside the ablation."
+G143,237,same,implied,same,implied,p. 15,Upsampling in the fine-tuning stage is the common procedure for both models (pp. 10-11).
+G144,241,same,implied,same,stated,p. 19; Table 3 p. 22,The sentence applies one sampling rule (at most 500 labeled flows per class) to the ablation as well.
+G145,248,same,implied,same,implied,"p. 10, Table III","Stage B, with pseudo-labels on the unlabeled set, is common to both models."
+G148,250,same,stated,same,stated,"pp. 12, 16",p. 16 says the input representation and architecture are kept without pretraining. The split is 8:2 (p. 12).
+G149,250,same,stated,same,stated,"pp. 12, 16",p. 16 says the input representation and architecture are kept without pretraining. The split is 8:2 (p. 12).
+G150,250,same,stated,same,stated,"pp. 12, 16",p. 16 says the input representation and architecture are kept without pretraining. The split is 8:2 (p. 12).
+G151,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G152,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G153,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G157,259,same,stated,same,stated,p. 6; Table 6 p. 10,"Descriptors are ""treated as fixed model inputs""."
+G158,263,same,stated,same,stated,§4.7,"The ablation ""retains the complete downstream architecture""."
+G159,263,same,stated,same,stated,§4.7,"The ablation ""retains the complete downstream architecture""."
+G160,263,same,stated,same,stated,§4.7,"The ablation ""retains the complete downstream architecture""."
+G161,263,same,stated,same,stated,§4.7,"The ablation ""retains the complete downstream architecture""."
+G162,266,same,stated,same,stated,PDF p. 15,-
+G169,272,same,implied,same,implied,p. 6,8:1:1 split (p. 4).
+G170,272,same,implied,same,implied,p. 6,8:1:1 split (p. 4).
+G172,279,same,stated,unclear,-,p. 4; split p. 3,"Labels: ""the split ratios differ by model family"" (p. 3: pretrained heads 80/20 less a 10% hold-back, classical baselines 7:2:1), and the paper does not say which ratio the model from scratch uses. By the paper the difference is 72% against 70% of the labeled data at most."
+G176,284,same,implied,same,implied,"p. 6, Table V",The protocol uses N = 10 labeled samples (p. 5).
+G177,284,same,implied,same,implied,"p. 6, Table V",The protocol uses N = 10 labeled samples (p. 5).
+G178,284,same,implied,same,implied,"p. 6, Table V",The protocol uses N = 10 labeled samples (p. 5).
+G179,284,same,implied,same,implied,"p. 6, Table V",The protocol uses N = 10 labeled samples (p. 5).
+G180,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G181,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G182,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G183,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G184,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G185,286,same,stated,same,stated,"pp. 8, 11","At most 300 flows per class and 8:1:1 ""for all experiments"" (p. 8)."
+G186,291,same,implied,same,stated,p. 14,-
+G187,292,same,implied,same,implied,pp. 7-8,-
+G188,292,same,implied,same,implied,pp. 7-8,-
+G189,292,same,implied,same,implied,pp. 7-8,-
+G190,292,same,implied,same,implied,pp. 7-8,-
+G191,292,same,implied,same,implied,pp. 7-8,-
+G192,292,same,implied,same,implied,pp. 7-8,-
+G193,292,same,implied,same,implied,pp. 7-8,-
+G194,294,same,implied,same,stated,p. 13; Table X p. 14,-
+G195,294,same,implied,same,stated,p. 13; Table X p. 14,-
+G196,294,same,implied,same,stated,p. 13; Table X p. 14,-
+G197,294,same,implied,same,stated,p. 13; Table X p. 14,-
+G198,294,same,implied,same,stated,p. 13; Table X p. 14,-
+G199,298,same,stated,same,stated,pp. 11-12,the behavior graph serving as the common structured input (p. 12). N = 100 is the default (p. 9).
+G200,298,same,stated,same,stated,pp. 11-12,the behavior graph serving as the common structured input (p. 12). N = 100 is the default (p. 9).
+G201,298,same,stated,same,stated,pp. 11-12,the behavior graph serving as the common structured input (p. 12). N = 100 is the default (p. 9).
+G202,298,same,stated,same,stated,pp. 11-12,the behavior graph serving as the common structured input (p. 12). N = 100 is the default (p. 9).
+G203,300,same,stated,same,stated,"pp. 10, 12; Table V p. 15",fine-tuning uses the full labeled training data unless otherwise specified (p. 10).
+G204,301,same,implied,same,implied,"pp. 11-12, Table VI",-
+G205,301,same,implied,same,implied,"pp. 11-12, Table VI",-
+G206,301,same,implied,same,implied,"pp. 11-12, Table VI",-
+G207,301,same,implied,same,implied,"pp. 11-12, Table VI",-
+G208,302,same,stated,same,stated,§4.5,8:1:1 split.
+G209,302,same,stated,same,stated,§4.5,8:1:1 split.
+G210,302,same,stated,same,stated,§4.5,8:1:1 split.
+G211,303,same,implied,same,implied,"v5 pp. 10-11, Table 8",-
+G212,303,same,implied,same,implied,"v5 pp. 10-11, Table 8",-
+G219,306,same,stated,same,implied,p. 9,"The scratch model trains ""from random initialization"". 8:1:1 split (p. 7)."
+G220,307,same,implied,same,implied,"pp. 10-11, Table 5","Rows w/ and w/o Pre-train. Both models use the joint labeled and unlabeled fit (pp. 6-7), so the unlabeled data is not one-sided."
+G221,307,same,implied,same,implied,"pp. 10-11, Table 5","Rows w/ and w/o Pre-train. Both models use the joint labeled and unlabeled fit (pp. 6-7), so the unlabeled data is not one-sided."
+G222,307,same,implied,same,implied,"pp. 10-11, Table 5","Rows w/ and w/o Pre-train. Both models use the joint labeled and unlabeled fit (pp. 6-7), so the unlabeled data is not one-sided."
+G224,319,same,implied,same,stated,p. 5; Fig. 5 p. 7,-
+G225,319,same,implied,same,stated,p. 5; Fig. 5 p. 7,-
+G226,320,same,implied,same,stated,p. 7369; Table VI p. 7372,Each dataset has one 8:1:1 partition (p. 7369). Both models are byte-only NetMamba.
+G227,320,same,implied,same,stated,p. 7369; Table VI p. 7372,Each dataset has one 8:1:1 partition (p. 7369). Both models are byte-only NetMamba.
+G228,320,same,implied,same,stated,p. 7369; Table VI p. 7372,Each dataset has one 8:1:1 partition (p. 7369). Both models are byte-only NetMamba.
+G229,320,same,implied,same,stated,p. 7369; Table VI p. 7372,Each dataset has one 8:1:1 partition (p. 7369). Both models are byte-only NetMamba.
+G230,320,same,implied,same,stated,p. 7369; Table VI p. 7372,Each dataset has one 8:1:1 partition (p. 7369). Both models are byte-only NetMamba.
+G233,324,same,implied,same,implied,"p. 8, Table III","Table III is one cross-time protocol. The label-based and augmented-view losses of fine-tuning are separate rows (w/o AFP, w/o TACL), so both models keep them."
+G235,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G236,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G237,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G238,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G239,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G240,328,same,stated,same,stated,p. 10; Table 7 p. 11,-
+G241,335,same,stated,same,stated,"pp. 7–8, Table II",D2 and D3 differ only in SSL. Section V.A(a) specifies common flow-disjoint splits and SII-masked traces for all methods.
+G242,335,same,stated,same,stated,"pp. 7–8, Table II",D2 and D3 differ only in SSL. Section V.A(a) specifies common flow-disjoint splits and SII-masked traces for all methods.
+G243,342,same,implied,same,stated,"p. 12, Table V(b); p. 7",Table V(b) reports 10-shot results. Temporal scaling and the ensemble are ticked in both rows.
+G244,342,same,implied,same,stated,"p. 12, Table V(b); p. 7",Table V(b) reports 10-shot results. Temporal scaling and the ensemble are ticked in both rows.
+G245,344,same,implied,same,implied,"p. 9, Table 2; p. 7",The 10% labeled share is stated for the pretrained framework only (p. 7). The label budget of the control row is not stated separately.
+G246,345,same,stated,same,stated,"p. 12, Table 4; p. 11",Both values stand in the column for 1% labels.
+G248,351,same,stated,same,stated,PDF p. 6; p. 4,"Page 4 gives the same datasets, preprocessing and split."
+G252,366,same,stated,same,stated,"p. 5 (Table 4, p. 7)",All four input branches are ticked in both rows.
+G253,366,same,stated,same,stated,"p. 5 (Table 4, p. 7)",All four input branches are ticked in both rows.
+G254,368,same,implied,same,implied,"p. 10, Table III",Temporal slicing is applied to each partition and is not described for one model alone.
+G255,368,same,implied,same,implied,"p. 10, Table III",Temporal slicing is applied to each partition and is not described for one model alone.
+G256,368,same,implied,same,implied,"p. 10, Table III",Temporal slicing is applied to each partition and is not described for one model alone.
+G257,368,same,implied,same,implied,"p. 10, Table III",Temporal slicing is applied to each partition and is not described for one model alone.
+G258,368,same,implied,same,implied,"p. 16, Table VI",Temporal slicing is applied to each partition and is not described for one model alone.
+G259,368,same,implied,same,implied,"p. 16, Table VI",Temporal slicing is applied to each partition and is not described for one model alone.
+G260,368,same,implied,same,implied,"p. 16, Table VI",Temporal slicing is applied to each partition and is not described for one model alone.
+G261,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G262,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G263,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G264,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G265,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G266,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G267,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G268,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G269,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G270,372,same,implied,same,implied,"p. 11; p. 13, Table VI",Results are averages over ten splits. The labeled fraction of the scratch model is not stated separately.
+G271,376,same,stated,same,stated,"p. 6 (Table II, p. 7)",Tables I and II report stratified 3-fold cross-validation for all models.
+G272,376,same,stated,same,stated,"p. 6 (Table II, p. 7)",Tables I and II report stratified 3-fold cross-validation for all models.
+G273,376,same,stated,same,stated,"p. 6 (Table II, p. 7)",Tables I and II report stratified 3-fold cross-validation for all models.
+G274,376,same,stated,same,stated,"p. 6 (Table II, p. 7)",Tables I and II report stratified 3-fold cross-validation for all models.
+G275,400,same,implied,same,implied,"p. 6, Table 1",The split is not specified.
+G276,406,same,implied,same,stated,p. 12; p. 13,Page 13 states the same data partitions and labeled indices. Both models use pseudo-labels.
+G277,406,same,implied,same,stated,p. 12; p. 13,Page 13 states the same data partitions and labeled indices. Both models use pseudo-labels.
+G279,431,same,implied,same,implied,PDF p. 14,"One labeled training set for the detector is described (5,000 normal and 3,500 attack sessions, 20% for the test)."
+G280,432,same,implied,same,stated,"pp. 2–3, Table I",Both values are at the 100% train fraction. The supervised steps differ (112.5k and 150k).
+G283,472,same,implied,same,implied,"p. 21 (Table 16, p. 23)",GAN augmentation is a separate row of the ablation and is kept in both models.
+G287,482,same,stated,same,stated,PDF p. 6,"The feature extraction method is retained. The semi-supervised pretraining also uses class labels of the March 2024 labeled subset, which are additional labels upstream of the downstream step."
+G288,542,same,implied,same,implied,"p. 11, Table V",The dataset and the labeled set of the ablation are not stated.
+G289,565,same,implied,same,stated,"PDF p. 147, Table 7.1; PDF p. 145",Both values are at 100% labeled data.
+G290,578,same,implied,same,stated,"p. 12, Table 5","Table 5 compares both models on at most 10, 50, or 100 labels per class and on all labels. This pair uses all."
+G291,578,same,implied,same,stated,"p. 12, Table 5","Table 5 compares both models on at most 10, 50, or 100 labels per class and on all labels. This pair uses all."
+G292,578,same,implied,same,stated,"p. 12, Table 5","Table 5 compares both models on at most 10, 50, or 100 labels per class and on all labels. This pair uses all."
+G295,618,same,implied,same,implied,"PDF p. 11, Table 6",Table 6 compares the full model with 本文方法-DM-PT. The authors equate removal of DM and PT with removal of PT alone.
+G296,618,same,implied,same,implied,"PDF pp. 11–12, Table 7","One training set of 2,098 images is stated for the Obfs4 experiment."
+G299,655,same,implied,same,implied,"PDF p. 9, Table 2; p. 6",STC-N trains on the first seven weeks (p. 6). The cluster schedule of the reference is not stated. The other service is the source of the transfer.
+G300,655,same,implied,same,implied,"PDF p. 9, Table 2; p. 6",STC-N trains on the first seven weeks (p. 6). The cluster schedule of the reference is not stated. The other service is the source of the transfer.
+G301,655,same,implied,same,implied,"PDF p. 9, Table 2; p. 6",STC-N trains on the first seven weeks (p. 6). The cluster schedule of the reference is not stated. The other service is the source of the transfer.
+G309,373,same,implied,same,implied,"§4.7.1, Table 8 (publisher XML, no pages)",Ablation on Datacon-2020 under one protocol.
+G310,233,same,stated,same,implied,"§4.3, Table 3","Table 3 ticks SV, BE and FF in both rows. Only the pretraining marks PR and DP are removed in w/o pretrain."
+G312,703,same,implied,same,implied,"printed p. 49, Fig. 5; p. 48",The common protocol takes at most 500 flows per class and an 8:1:1 split (p. 48). Both branches stay in both models.
+G313,705,same,implied,same,stated,"printed p. 199, Table 4; p. 200","Both rows tick packets as the fine-tuning input. The two columns for the pretraining encoding are unmarked for the row without pretraining, and its tokens are not described."
+G314,317,same,implied,same,implied,"arXiv v1, PDF pp. 12-13",-
+G322,141,same,implied,same,stated,"XML sections 7.1-7.2, Tables 4-5",same flow images; classifier layers and epochs differ; masking only in the pretext task
+G323,141,same,implied,same,stated,"XML sections 7.1-7.2, Tables 4-5",same flow images; classifier layers and epochs differ; masking only in the pretext task
+G330,78,same,stated,same,stated,p12,"Table 5, one row per N; the scores are split into inferior and superior traces; NetCLR augments only in pretraining; same input representation stated p8"
+G331,78,same,stated,same,stated,p12,"Table 5, one row per N; the scores are split into inferior and superior traces; NetCLR augments only in pretraining; same input representation stated p8"
+G332,78,same,stated,same,stated,p12,"Table 6, one row per N = 5, 10, 20, 90; the scores are split into same and different guards; NetCLR augments only in pretraining; same input representation stated p8"
+G333,78,same,stated,same,stated,p12,"Table 6, one row per N = 5, 10, 20, 90; the scores are split into same and different guards; NetCLR augments only in pretraining; same input representation stated p8"
+G334,614,same,stated,same,stated,"printed p. 131 (Table 7, p. 132)",SecureBERT keeps the log template and the downstream classifier. The domain pretraining corpus is the unlabeled training split.
+G335,614,same,stated,same,stated,printed p. 132 (Table 9),SecureBERT keeps the log template and the downstream classifier. The domain pretraining corpus is the unlabeled training split.
+G336,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G337,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G338,252,same,implied,same,implied,"p. 17, Table 5",Pretrain is Random or BYOL with the same ECA setting. K labeled samples per class is the common protocol (p. 12).
+G339,718,same,implied,same,stated,"PDF p. 14, Table 7; pp. 11–12","The seed fixes the split into labeled and unlabeled pools for both models. The contrastive epoch on the unlabeled 80% precedes the supervised step in every round, so the pretraining is interleaved with the downstream training."
+G340,718,same,implied,same,stated,"PDF p. 14, Table 7; pp. 11–12","The seed fixes the split into labeled and unlabeled pools for both models. The contrastive epoch on the unlabeled 80% precedes the supervised step in every round, so the pretraining is interleaved with the downstream training."
+G341,718,same,implied,same,stated,"PDF p. 14, Table 7; pp. 11–12","The seed fixes the split into labeled and unlabeled pools for both models. The contrastive epoch on the unlabeled 80% precedes the supervised step in every round, so the pretraining is interleaved with the downstream training."
+G342,303,same,implied,same,implied,"v4 p. 10, Table 7",-
+G343,637,same,stated,same,implied,"p. 390, Table 1; p. 389","Both values stand in the column of the basic representation. Neither model uses attack labels. The local fit on the context graph is the treatment, the reference is zero-shot."
+G344,637,same,stated,same,implied,"p. 391, Table 2; p. 389","Both values stand in the column of the basic representation. Neither model uses attack labels. The local fit on the context graph is the treatment, the reference is zero-shot."
+G345,725,same,stated,same,stated,"printed pp. 5:16–5:17; p. 5:20, Table 7",One 64/16/20 split is described for all models. The authors state that no oversampling or augmentation was used (p. 5:15).
+G346,244,same,implied,same,stated,p. 10,Neither row of the pair has a downstream fine-tuning loss on labels.
+G369,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G370,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G371,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G372,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G373,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G374,363,different,-,same,implied,"PDF p. 12, Fig. 10(c) p. 13","The reference reads frequency features, the pretrained model reads the raw traffic sequence. No separate label budget is stated for the reference; both are panels of one ablation section."
+G376,99,same,implied,same,stated,p5,Table 4 marks FT(m) for both rows. Only row 6 is labeled PT(DataStreamlet). The full model has PT-D checked and row 6 does not.
+G379,709,same,implied,same,implied,"p. 183, Table IV; p. 184",One detector and one reference set are described for the ablation. View augmentation belongs to the SimCLR training of the encoder.
+G402,365,same,implied,same,stated,"p. 9 (Table 4, p. 10)",The random reference has the same architecture without any pretraining.
+G403,365,same,implied,same,stated,"p. 9 (Table 4, p. 10)",The random reference has the same architecture without any pretraining.
+G404,365,same,implied,same,stated,"p. 9 (Table 4, p. 10)",The random reference has the same architecture without any pretraining.
+G405,365,same,implied,same,stated,"p. 13, Table 6","The reference row reads same architecture, no SSL."
+G439,309,same,stated,same,stated,"p. 10, Table 6","Only Behavioral Feature Fine-Tuning is removed, Auxiliary Text Features stay. Traffic features are ""used solely to compute similarity labels"" (p. 7), so the model input is text in both models."
+G446,667,same,implied,same,implied,"p. 1398, Table III; p. 1396",The training set covers the first seven weeks for all models (p. 1396). The other service is the source of the transfer.
+G447,667,same,implied,same,implied,"p. 1398, Table III; p. 1396",The training set covers the first seven weeks for all models (p. 1396). The other service is the source of the transfer.
+G448,667,same,implied,same,implied,"p. 1398, Table III; p. 1396",The training set covers the first seven weeks for all models (p. 1396). The other service is the source of the transfer.
+G456,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G457,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G458,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G459,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G460,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G461,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G462,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G463,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G464,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G465,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G466,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G467,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G468,407,same,implied,same,implied,"p. 2806 (Table 3, p. 2807)",The classifier of both models is trained on week 1.
+G505,334,same,stated,same,stated,"p. 11, Table 5",Dataset splits remain fixed across controls (p. 10).
+G506,334,same,stated,same,stated,"p. 11, Table 5",Dataset splits remain fixed across controls (p. 10).
+G507,334,same,stated,same,stated,"p. 11, Table 5",Dataset splits remain fixed across controls (p. 10).
+G519,358,same,implied,same,stated,printed pp. 175–177,Five labeled samples per class (p. 175). The variant without pretraining uses the same few labeled samples for prompt tuning.
+G520,358,same,implied,same,stated,printed pp. 175–177,Five labeled samples per class (p. 175). The variant without pretraining uses the same few labeled samples for prompt tuning.
+G521,358,same,implied,same,stated,printed pp. 175–177,Five labeled samples per class (p. 175). The variant without pretraining uses the same few labeled samples for prompt tuning.
+G522,304,same,implied,same,stated,p. 11; Table 6 p. 20,"Table 6 ""removes one component at a time"" and gives the masks a separate row. G522 is retrieval without labels, G523 fits heads on the same split."
+G523,304,same,implied,same,stated,p. 11; Table 6 p. 20,"Table 6 ""removes one component at a time"" and gives the masks a separate row. G522 is retrieval without labels, G523 fits heads on the same split."
+G524,299,same,implied,same,implied,"p. 12616; p. 12618, Table VII; p. 12619, Table IX","The ET-BERT reference has no such step. The record counts this unlabeled task stage as the pretraining difference, so the extra data is the treatment. No other one-sided data. The label count of few-shot fine-tuning is not stated."
+G525,299,same,implied,same,implied,"p. 12616; p. 12618, Table VII; p. 12619, Table IX","The ET-BERT reference has no such step. The record counts this unlabeled task stage as the pretraining difference, so the extra data is the treatment. No other one-sided data. The label count of few-shot fine-tuning is not stated."
+G526,299,same,implied,same,implied,"p. 12616; p. 12618, Table VII; p. 12619, Table IX","The ET-BERT reference has no such step. The record counts this unlabeled task stage as the pretraining difference, so the extra data is the treatment. No other one-sided data. The label count of few-shot fine-tuning is not stated."
+G527,299,same,implied,same,implied,"p. 12616; p. 12618, Table VII; p. 12619, Table IX","The ET-BERT reference has no such step. The record counts this unlabeled task stage as the pretraining difference, so the extra data is the treatment. No other one-sided data. The label count of few-shot fine-tuning is not stated."
+G540,176,same,implied,same,implied,p7,Table VI on p8; only the upstream data and initialization differ
+G548,78,same,stated,same,stated,p10,augmented DF variants are separate columns; NetCLR augments only in pretraining; same input representation stated p8
+G549,78,same,stated,same,stated,p10,augmented DF variants are separate columns; NetCLR augments only in pretraining; same input representation stated p8
+G550,78,same,stated,same,stated,p12,NetCLR augments only in pretraining; same input representation stated p8
+G551,78,same,stated,same,stated,arXiv edition p18,"Table 14, one row per N = 5, 10, 20, 90; the scores are split into low and high bandwidth; NetCLR augments only in pretraining; same input representation stated p7 of the arXiv edition"
+G552,78,same,stated,same,stated,arXiv edition p18,"Table 14, one row per N = 5, 10, 20, 90; the scores are split into low and high bandwidth; NetCLR augments only in pretraining; same input representation stated p7 of the arXiv edition"
+G553,317,same,stated,same,implied,"arXiv v4 p. 13, Table 4","Both rows tick L, T, M and H, and of the five switches only PT differs. The table lists 4 epochs with and 7 without pretraining. 70:30 split (p. 10)."
+G656,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G657,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G658,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G659,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G660,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G661,143,same,implied,same,implied,p9,Tables VII and VIII; 8:1:1 split p8; supervised contrastive stage kept in both models
+G674,265,same,stated,same,implied,pp. 13989-13990,The augmentation belongs to pretraining by the words of the paper. The label count is not given.
+G675,265,same,stated,same,implied,pp. 13989-13990,The augmentation belongs to pretraining by the words of the paper. The label count is not given.
+G676,265,same,stated,same,implied,pp. 13989-13990,The augmentation belongs to pretraining by the words of the paper. The label count is not given.
+G677,265,same,stated,same,implied,pp. 13989-13990,The augmentation belongs to pretraining by the words of the paper. The label count is not given.
+G701,552,same,implied,same,implied,"PDF p. 8; p. 9, Table III","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G702,552,same,implied,same,implied,"PDF p. 8; p. 9, Table III","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G703,552,same,implied,same,implied,"PDF p. 8; p. 9, Table III","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G704,552,same,implied,same,implied,"PDF p. 8; p. 11, Table V","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G705,552,same,implied,same,implied,"PDF p. 8; p. 11, Table V","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G706,552,same,implied,same,implied,"PDF p. 8; p. 11, Table V","NetAugment adds a contrastive pretraining stage over augmented samples before fine-tuning (p. 10). The augmented samples belong to the added pretraining, not to the labeled fit."
+G714,296,same,stated,same,implied,p. 8489; PDF p. 9,"The same window sizes with stride 1 apply to all three models (p. 8489), so window sampling is not one-sided."
+G720,240,same,implied,same,stated,"p. 9, Table 5","Both models fine-tune on the original and the augmented set, so augmentation is not one-sided. The SimCon model has a contrastive step on the shared layers, which Table 5 lists under pretraining."
+G721,240,same,implied,same,stated,"p. 9, Table 5","Both models fine-tune on the original and the augmented set, so augmentation is not one-sided. The SimCon model has a contrastive step on the shared layers, which Table 5 lists under pretraining."
+G722,240,same,implied,same,stated,"p. 9, Table 5","Both models fine-tune on the original and the augmented set, so augmentation is not one-sided. The SimCon model has a contrastive step on the shared layers, which Table 5 lists under pretraining."
+G731,422,same,implied,same,stated,"p. 6, Table II",The provider classifier and its labels are common to both models. Both models use customer traffic of one day only.
+G732,422,same,implied,same,stated,"p. 9, Table IV","The additional unlabeled data are on the reference side: No Adaptation fits the customer embeddings on 32 days, the transfer model on one day. They enter the embedding fit before the common provider classifier."
+G743,727,same,stated,same,implied,"PDF pp. 5–7, 12–13, Sec. 4.1-4.3, 5.1, 6.6","Both models use the medium configuration with 2-gram WordPiece tokens. On MedBIoT, F1 is 99.50% with both pretraining tasks and 94.17% with neither. Masked byte prediction alone gives 97.83%."
+G744,727,same,stated,same,implied,"PDF pp. 5–7, 12–13, Sec. 4.1-4.3, 5.1, 6.6","Both models use the medium configuration with 2-gram WordPiece tokens. On MQTT_IoT, F1 is 98.77% with both pretraining tasks and 94.71% with neither. Masked byte prediction alone gives 96.90%."
+G745,727,same,stated,same,implied,"PDF pp. 5–7, 12–13, Sec. 4.1-4.3, 5.1, 6.6","Both models use the medium configuration with 2-gram WordPiece tokens. On Kitsune, F1 is 99.45% with both pretraining tasks and 94.34% with neither. Masked byte prediction alone gives 98.18%."
+G746,727,same,stated,same,implied,"PDF pp. 5–7, 12–13, Sec. 4.1-4.3, 5.1, 6.6","Both models use the medium configuration with 2-gram WordPiece tokens. On USTC-TFC, F1 is 97.44% with both pretraining tasks and 95.67% with neither. Masked byte prediction alone gives 96.68%."
+G747,729,same,stated,same,implied,"PDF pp. 8–9, Sec. IV.A and IV.C, Table IV","The control drops masked byte prediction but retains both encoders, hierarchical feature fusion and self-supervised empty payload alignment. Both models thus receive self-supervised training before fine-tuning. The comparison measures the additional effect of masked byte prediction."
+G748,729,same,stated,same,implied,"PDF pp. 8–9, Sec. IV.A and IV.C, Table IV","The control drops masked byte prediction but retains both encoders, hierarchical feature fusion and self-supervised empty payload alignment. Both models thus receive self-supervised training before fine-tuning. The comparison measures the additional effect of masked byte prediction."
+G749,733,same,implied,same,implied,"PDF p. 24, Sec. 4.3, and PDF p. 25, Table 10","Only the initialization differs in name, but the table names no dataset, the scores of the full model equal those of CIC-IDS2017 in Table 8 (identity), and the accuracies are 99.1 and 98.2."
+G772,749,same,implied,same,implied,"Sec. 3.3, PDF p. 4","Only the pretraining is said to differ, the accuracies are printed in the text next to bars in Fig. 3, and the pretrained model also saw 40 GB of unlabeled gateway traffic."
+G785,755,same,implied,same,implied,"PDF p. 4, Sec. 4.6",The ablation removes pretraining and gives no dataset name. Its accuracy of 0.967 also occurs as F1 on CTU-Capture in Table 1. The match does not identify the dataset.
+G786,755,same,implied,same,implied,"PDF p. 4, Sec. 4.3 and 4.6","Only the pretraining is removed, and the table names neither the dataset nor the attack (identity), but the score of the full model equals that of the mixed attack in Table 2."
+G789,763,same,implied,same,implied,"PDF pp. 5–7, Sec. 3.5, Sec. 4.2, Table 2","Both rows are means over 10 seeds with the same layers and loss, and the spread of 2.5 and 4.4 points exceeds the difference."
+G790,763,same,implied,same,implied,"PDF pp. 5–7, Sec. 3.5, Sec. 4.2, Table 2","Both rows are means over 10 seeds with the same layers and loss, and the paper reports p = 0.0074 for this difference."
+G791,763,same,implied,same,implied,"PDF pp. 5–7, Sec. 3.5, Sec. 4.2, Table 2","Both rows are means over 10 seeds with the same layers and loss, and the text gives 58.73 with and 58.74 without pretraining."
+G792,765,same,stated,same,implied,"PDF pp. 5–8, Secs. 3.2 to 3.4; PDF p. 11, Sec. 4.3",The ablation removes multi-objective pretraining and uses a single fixed seed. The paper does not name the pretraining corpus. It calls the evaluation dataset TOR without identifying its source.
+G794,767,same,implied,unclear,-,"PDF p. 5, Sec. G, and PDF pp. 3–4, Sec. C",The supervised control does not specify its label budget. The complete model retains the contrastive term during fine-tuning. The authors selected the default sampling rate in a separate sweep that reports 79.2 F1 at that rate. The full ablation model scores 79.5.
+G795,768,same,implied,same,implied,"PDF p. 5, Sec. 3.4.6 and Fig. 1; PDF p. 6, Tables 1 to 3; PDF p. 9, Table 9","The ablation keeps data and labels, but the row of the reference is printed as Contrastive without a minus sign, so that its meaning as removal of the pretraining follows only from the text on p. 9."
+G796,768,same,implied,same,implied,"PDF p. 5, Sec. 3.4.6 and Fig. 1; PDF p. 6, Tables 1 to 3; PDF p. 9, Table 9","The ablation keeps data and labels, but the removal of the pretraining follows only from the text on p. 9, because the row label Contrastive has no minus sign."
+G797,769,same,implied,same,implied,"PDF pp. 4–9, 11, Sec. 3.2-3.4, 4.1, 4.3",Under the frozen protocol the reference lacks both pretraining stages. The backbone stays fixed apart from the CLS token and positional embeddings. Table 3 reports 68.69 for frozen PFMamba-Base on TLS-120 in Setting A. Table 4 gives 67.46 ± 0.85 and 58.65 with QA alone.
+G798,770,same,implied,same,implied,"Sec. 3.4 and 4.5, Fig. 4",The ablation keeps the architecture and predictive alignment. The paper does not specify how the frozen projections are initialized when self-supervised pretraining is omitted.
+G799,770,same,implied,same,implied,"Sec. 3.4 and 4.5, Fig. 4","Both variants are tested on the same records with added noise, and the fine-tuning of both contains perturbed inputs of this kind. The paper does not specify how the frozen projections are initialized without pretraining."
+G800,770,same,implied,same,implied,"Sec. 3.4 and 4.5, Fig. 4","Both variants are tested on the same records with masked features, and the fine-tuning of both contains perturbed inputs of this kind. The paper does not specify how the frozen projections are initialized without pretraining."
+G804,779,same,implied,same,implied,"PDF pp. 5–7, Sec. 3.3 and 3.4; PDF p. 10, Sec. 4.4","Removing only pretraining reduces F1 from 98.49% to 96.80%. Removing pretraining together with bursts, attention-guided pooling or contrastive learning gives 96.18%, 94.82% or 94.17%, respectively."
+G805,780,same,implied,same,implied,"Sec. 3.2 and 4.3, Fig. 4, PDF pp. 6–7 and 11","The reference is the same ST-SSM without pre-training on the same test, and ISCX-Tor is only drawn as bars in Fig. 4."
+G808,787,same,implied,same,implied,"PDF pp. 6–8, Sec. 4.1, PDF p. 15, Sec. 5.2.5, and PDF p. 16, Table 5 and Fig. 7","The check marks of the table contradict its row labels (flags identity and conflict): by the marks the model without contrastive learning has 75.81, while the row label gives 70.65 (p. 16), and the text and Figure 7 support only the order of the variants."
+G819,798,same,implied,same,implied,"Sec. 4.5, PDF pp. 10–12",Table 1 gives APMA 98.51% accuracy at zero packet loss. The ablation in Table 2 gives the same full model 98.52% and the version without pretraining 55.19%. It states no change in the test condition.
+G820,798,same,implied,same,implied,"Sec. 4.5, PDF pp. 10–12","Only the pretraining phase is named as removed, and the test has no packet loss."
+G821,798,same,implied,same,implied,"Sec. 4.5, PDF pp. 10–12","Only the pretraining phase is named as removed, but Table 1 prints 96.07 for the full model on the same test without packet loss."
+G822,798,same,implied,same,implied,"Sec. 4.5, PDF pp. 10–12",Table 1 gives APMA 95.55% accuracy at zero packet loss. The ablation in Table 2 gives the same full model 95.52% and the version without pretraining 60.55%. It states no change in the test condition.
+G827,804,same,implied,same,stated,"PDF p. 10, Sec. 5.3, and PDF pp. 5–7, Sec. 4.2-4.3",Both variants use the same encoder. With 20 labeled domains macro F1 is 90.66 with pretraining and 60.65 without it. With 60 labeled domains the scores are 94.02 and 64.71.
+G828,805,same,implied,same,stated,"Sec. 4.4.2, PDF pp. 9–10",Both selected arms use 1% of labels. The random start reaches 99.74 with all labels. The table gives an F1 gain of 2.17 points at 1% while the text reports 1.17%.
+G850,812,same,implied,same,implied,"PDF pp. 3–5, Sec. III and Sec. IV.E",The ablation removes contrastive learning from AGCFL. The paper gives the optimizer and mentions early stopping but identifies neither the downstream classifier nor the number of epochs for either model.
+G853,817,same,implied,same,implied,"Sec. III.E-G, PDF pp. 3–4, and Table 1, PDF p. 5","The encoder and distance detector are the same across stages. Table 1 gives ROC-AUC of 0.63 before training, 0.86 after triplet training and 0.89 after retraining. The text gives 0.93 for training with hard negative mining, which the methods say was enabled."
+G854,819,same,implied,same,implied,"PDF pp. 4–5, Sec. III.D-III.I and PDF p. 7, Table II",With EWC the hybrid scores 96.12 versus 95.28 F1. Without EWC the pair scores 95.01 versus 93.74. Figure 7 places the proposed model last even though the text says it leads at every training fraction.
+G855,821,same,stated,same,stated,"Sec. II-A, II-C and II-D, PDF p. 2","Both students have the same size and folds, and the pair measures the distillation from a pretrained teacher, while the own objective of the scratch student is not described."
+G858,823,same,implied,unclear,-,"PDF pp. 5–6, Sec. IV.B-C, PDF p. 8, Sec. V.B, and PDF pp. 10–11, Sec. VI.D",The five-way test uses five labeled examples per class and a prototype classifier. The HAN-only reference uses supervised training on the known families and reaches 76.2%. The full model adds contrastive learning and adversarial augmentation and reaches 92.6%. Table IX calls the 88.1% variant HAN + Standard CL. It does not explicitly identify its views as random.
+G872,857,same,implied,same,implied,"PDF pp. 7–8, 13–14, Sec. 2.4-2.5, 3.6",The ablation removes pretraining and reports mean macro F1 over four held-out networks for seed 0. The paper does not say whether the encoder without pretraining stays frozen under the adapters.
+G880,863,same,implied,same,implied,"PDF pp. 14, 18–19, Secs. 4.4 and 5.5",The network and labeled packets are the same. The paper gives a 5:1:4 split but does not say whether packets from a single flow can appear in both training and test sets.
+G881,863,same,implied,same,implied,"PDF pp. 14, 18–19, Secs. 4.4 and 5.5",The network and labeled packets are the same. The paper gives a 5:1:4 split but does not say whether packets from a single flow can appear in both training and test sets.
+G903,895,same,implied,same,implied,"PDF pp. 2–3, Sec. II.A and IV.A, Table 2","Only the pretraining tasks differ, but accuracy, precision and recall of the pretrained row equal the averages over four datasets in Table 3 (flag dependence), and Table 1 prints an F1 of 95.19 for the proposed model on the same dataset (flag conflict)."
+G917,906,same,implied,same,implied,"Sec. 3.2, 3.3 and 4.4","The ablation removes the three pretraining tasks, and the paper does not say whether the packet encoder of the reference still starts from the ET-BERT weights."
+G918,906,same,implied,same,implied,"Sec. 3.2, 3.3 and 4.4","The ablation removes the three pretraining tasks, and the paper does not say whether the packet encoder of the reference still starts from the ET-BERT weights."
+G919,906,same,implied,same,implied,"Sec. 3.2, 3.3 and 4.4","The ablation removes the three pretraining tasks, and the paper does not say whether the packet encoder of the reference still starts from the ET-BERT weights."
+G920,906,same,implied,same,implied,"Sec. 3.2, 3.3 and 4.4","The ablation removes the three pretraining tasks, and the paper does not say whether the packet encoder of the reference still starts from the ET-BERT weights."
+G921,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4",The ablation uses the same dataset and classifier design in both rows. The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining.
+G922,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4",The ablation uses the same dataset and classifier design in both rows. The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining.
+G923,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4",The ablation uses the same dataset and classifier design in both rows. The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining.
+G924,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4","The rows share the dataset and the classifier design, but two other rows of Table 4 repeat the numbers of other datasets from Table 3. The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining."
+G925,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4","The rows share the dataset and the classifier design, but the accuracy gain of 1.95 points in the table exceeds the range of 0.06 to 1.02 given in the text (conflict). The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining."
+G926,907,same,implied,same,implied,"PDF pp. 8–10 and 13-14, Sec. 3.3, 4.4","Table 4 prints an F1 of 99.91 beside an accuracy of 98.92 for the pretrained model, Table 2 prints 98.92 for both, and the accuracy of the reference is higher at 99.84 (conflict). The paper gives neither the source of the unlabeled pretraining data nor the initialization used without pretraining."
+G927,908,same,implied,same,implied,"PDF p. 6, Sec. 3.1.2; PDF p. 13, Sec. 4.3","The ablation at 10% label noise omits only the pretraining, and the accuracies with and without it are 92.9 and 91.5, 92.0 and 90.7, 91.2 and 77.1, and 87.8 and 74.8 at 20, 30, 40, and 50% noise."
+G928,908,same,implied,same,implied,"PDF p. 6, Sec. 3.1.2; PDF p. 13, Sec. 4.3","For SEU-QUIC2022 the ablation removes pretraining. Accuracy improves by 2.6 points at 10% label noise, 3.4 at 40% and 0.5 at 50%."
+G929,908,same,implied,same,implied,"PDF p. 6, Sec. 3.1.2; PDF p. 13, Sec. 4.3","The ablation at 10% label noise omits only the pretraining, and the accuracies with and without it are 90.0 and 81.7, 88.5 and 83.2, 85.9 and 81.1, and 80.8 and 75.4 at 20, 30, 40, and 50% noise."
+G931,911,same,implied,same,implied,"PDF pp. 9 and 13, Sec. IV-F and V-D5","The score of LHDI is that of the encoder pruned to 60% of its operations (p. 11), and the paper does not say whether the reference is pruned as well (identity), while both F1 scores exceed the mean of macro precision and recall, which Eqs. 33 to 35 do not allow (conflict)."
+G945,921,same,implied,same,implied,"PDF pp. 5–6, Sec. 4.2 and 4.4","The ablation compares both models on ISCXVPN-Service. The pretraining corpus combines 203,817 unlabeled samples from four datasets including the evaluation source. The paper does not say whether test flows were excluded."
+G946,921,same,implied,same,implied,"PDF pp. 5–6, Sec. 4.2 and 4.4","The ablation compares both models on ISCXTor. The pretraining corpus combines 203,817 unlabeled samples from four datasets including the evaluation source. The paper does not say whether test flows were excluded."
+G957,950,same,implied,same,implied,"PDF pp. 6–7, Sec. V.A-B, VI.A.4 and VI.B.1","Table I compares CTLP with CTLP-NT on the same city. The paper does not identify the split or how it selected the auxiliary series. For SMS, the calls variant also gives 95.06% R² and the internet variant gives 94.73%. The main MAE is 12.0889 and the calls variant has 12.2340."
+G958,950,same,implied,same,implied,"PDF pp. 6–7, Sec. V.A-B, VI.A.4 and VI.B.1","Table I compares CTLP with CTLP-NT on the same city. The paper does not identify the split or how it selected the auxiliary series. For calls, using SMS gives 97.22% R² and using internet gives 97.03%. Without stage two the SMS variant has higher R² at 97.39% but higher RMSE at 18.4612 versus 18.3392."
+G959,950,same,implied,same,implied,"PDF pp. 6–7, Sec. V.A-B, VI.A.4 and VI.B.1","Table I compares CTLP with CTLP-NT on the same city. The paper does not identify the split or how it selected the auxiliary series. For internet, the SMS variant also gives 98.52% R² and the calls variant gives 98.42%. The main MAE is 30.5752 and the SMS variant has 29.9722."
+G1005,1005,same,implied,same,implied,"PDF p. 6, Sec. 3.3; PDF pp. 9–10, Sec. 4.3.1 and 4.3.2","Both are fitted to the simulated target series, but the settings of the framework were searched on the two test scenarios (selection), and the claimed fall in RMSE of 9.57 to 33.47% would need an RMSE near 5.88 where Table 3 prints 5.42 (conflict)."
+G1006,1005,same,implied,same,implied,"PDF p. 6, Sec. 3.3; PDF pp. 9–10, Sec. 4.3.1 and 4.3.2","Both are fitted to the simulated target series, but the settings of the framework were searched on the two test scenarios (selection), and a GRU without transfer has a lower MAPE of 11.096 than this reference."
+G1014,732,same,stated,same,stated,"PDF p. 3, Sec. III.D, Figs. 1 and 2; PDF p. 4, Sec. IV.A","Frozen is the main model. It omits Stage II, while Joint trains the backbone and fusion head together. Joint trails Frozen at ten labels per class and leads at twenty."
+G1015,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","A3 removes the reconstruction loss. The paper does not say what trains it before fine-tuning. Table 3 does not specify a common class or averaging rule for precision, recall and F1."
+G1016,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","A3 removes the reconstruction loss. The paper does not say what trains it before fine-tuning. Table 3 does not specify a common class or averaging rule for precision, recall and F1."
+G1017,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","The reference lacks the only loss of the pretraining, and the paper does not say what trains it before the fine-tuning (training)."
+G1018,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","A3 removes the reconstruction loss. The paper does not say what trains it before fine-tuning. Table 3 does not specify a common class or averaging rule for precision, recall and F1."
+G1019,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","A3 removes the reconstruction loss. The paper does not say what trains it before fine-tuning. Table 3 does not specify a common class or averaging rule for precision, recall and F1."
+G1020,756,same,implied,same,implied,"PDF pp. 10–11, Sec. 4.3 and 4.4; PDF pp. 15–16, Sec. 5.3, Table 4","The reference lacks the only loss of the pretraining, and the paper does not say what trains it before the fine-tuning (training)."
